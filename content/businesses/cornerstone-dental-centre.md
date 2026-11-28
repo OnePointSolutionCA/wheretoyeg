@@ -24,28 +24,19 @@ photos:
   - "/photos/cornerstone-dental-centre-g1.jpg"
   - "/photos/cornerstone-dental-centre-g2.jpg"
 rating: 5.0
-review_count: 509
+review_count: 510
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Olufunmilayo Okundaye"
+  - name: "Rachel Anderson"
     rating: 5
-    date: "2026-06-08"
     comment: |
-      We were welcomed warmly by staff and while in the Waiting Room we were constantly checked on by the desk. The staff were excellent as well as polite. The cleaning process was painless and my assigned dentist kept checking for any discomfort, which was very kind, for there were none.Entertainment was provided during the waiting process of the checkup. Overall, five stars. It is a very kid-friendly establishment. It also gave a goodie bag that contained hygiene items which to me felt like a reward. Would come again and a definite recommendation for friends/family!⭐️⭐️⭐️⭐️⭐️
-  - name: "Victoria Schonbeck"
-    rating: 5
-    date: "2026-06-09"
-    comment: |
-      I’ve been seeing Dr Steve for a while now and was thrilled when he moved & bought this clinic. The level of care from both him and the entire team is outstanding. Everyone is friendly, welcoming, and genuinely takes the time to make patients feel comfortable.
-      
-      The clinic itself is clean and well organized, and every visit has been a positive experience. It’s clear that patient care is a top priority here. I would highly recommend this clinic to anyone looking for a kind, knowledgeable, and compassionate dental team.
+      I usually have severe anxiety about going to the dentist and getting work done. I'm bad at avoiding going to dentists but decided to go since my husband went here recently and had a wonderful experience. I came in nervous but the front desk were so welcoming and amazing, shanine was absolutely lovely. I felt as so much ease while she was cleaning my teeth that it's made me want to come back regularly. And dr Steve is compassionate and so knowledgeable, he answered all my questions and I left feeling very happy. The front desk also scheduled me right away to get some more work done and I'm just very grateful. I'll continue coming here from now on! An amazing experience!
   - name: "Sal Al"
     rating: 5
-    date: "2026-08-25"
     comment: |
       I can’t say enough good things about Cornerstone Dental. My mother has been a patient here for years, and the care she has received from Dr. Swanson, Dr. Lim, and the entire team has always been exceptional.
       
@@ -54,22 +45,22 @@ reviews:
       Recently, my mom broke one of her molars, and they were able to see her quickly and repair it. The whole experience was smooth and comfortable, and she had no pain afterwards.
       
       From the quality of the dental care to the kindness, professionalism, and honesty of the team, Cornerstone Dental has been amazing in every aspect. Dr. Swanson and Dr. Lim are truly among the most trustworthy dentists you could ask for. We are incredibly grateful for the care they have given my mom over the years and would recommend them without hesitation!
-  - name: "Sonny Aello"
+  - name: "Karen Gagne"
     rating: 5
-    date: "2026-05-01"
     comment: |
-      Dentist did an amazing job usually they hurt with the needle but dr.Steve has the magic touch! Get my teeth cleaned here regularly and the hygienist does a great job as well. Highly recommend!
-  - name: "Mirian Romano"
+      I was hesitant about making a switch in dentists, but it was definitely time to see someone new. They made me feel at ease from minute one, and Dr Steve definitely made me feel so comfortable and welcome and taken care of. Thorough, caring, explained everything. Absolutely top notch. My hygienist was also very friendly, professional and gentle as well, I almost fell asleep. I just had a great experience all around.
+  - name: "Tetti Rumondang"
     rating: 5
-    date: "2026-06-11"
     comment: |
-      Absolutely amazing! They truly saved me and gained a patient for life.
+      I was thoroughly pleased with my dental appointment at Cornerstone Dental Centre on November 20, 2025. From the moment I arrived, the front-line staff were incredibly warm, nice, and welcoming. I was immediately offered a choice of mineral water, juice, or coffee, which made the waiting experience very comfortable.
       
-      I arrived at the clinic with an excruciating toothache, the kind that leaves you completely desperate. From the very first moment, the service was fantastic, but Dr. Lim and Elle were absolute angels.
+      The wait was minimal before I was called in for my check-up and cleaning. The entire team who performed the service was professional and kind. Overall, it was a pleasant and reassuring experience. I highly recommend this clinic! Thank you!
       
-      My case needed immediate attention, and they actually stayed past their regular closing hours just to make sure I wouldn't leave in pain and that the treatment was completed safely and thoroughly.
+      Tetti Fougere
+  - name: "Victoria Schonbeck"
+    rating: 5
+    comment: |
+      I’ve been seeing Dr Steve for a while now and was thrilled when he moved & bought this clinic. The level of care from both him and the entire team is outstanding. Everyone is friendly, welcoming, and genuinely takes the time to make patients feel comfortable.
       
-      They were so gentle, kind, and reassuring throughout the entire process. The level of comfort and trust they provided was so incredible that I actually fell asleep during the treatment! Who would have thought it’s possible to nap in a dentist's chair while getting a toothache treated?
-      
-      Thank you so much, Dr. Lim and Elle, for your impeccable professionalism, huge hearts, and for going above and beyond. I highly recommend them to anyone!
+      The clinic itself is clean and well organized, and every visit has been a positive experience. It’s clear that patient care is a top priority here. I would highly recommend this clinic to anyone looking for a kind, knowledgeable, and compassionate dental team.
 ---

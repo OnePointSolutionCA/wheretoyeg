@@ -23,36 +23,31 @@ hours:
 photos:
   - "/photos/core-wellness-fort-saskatchewan-g1.jpg"
 rating: 4.9
-review_count: 27
+review_count: 44
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "chiropractors"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Kristen Kenny"
+  - name: "Allison Esau"
     rating: 5
-    date: "2026-06-20"
     comment: |
-      The absolute best. Dr. Pilling is such a pro, I always leave feeling my best. The staff are always so kind and welcoming and space is beautiful. 10/10, recommend to everyone I know.
-  - name: "cara pullan"
+      Core wellness provides exceptional customer service, brought to you in part by the FANTASTIC Briel who always has a warm smile to welcome you, but also from my favourite chiropractor Dr. Blake who will always go above and beyond to make sure your in tip top shape, and a truly wonderful Kelsey Slade providing butt kicking clinical Pilates that helps me feel brand new after recovering from a surgery! It takes fantastic team members in every position to make a truly wonderful experience and CORE is where it’s at regardless of if you find yourself at the original Sherwood location, or at their new home in Fort Saskatchewan!
+  - name: "J Jacobsen"
     rating: 5
-    date: "2026-06-21"
     comment: |
-      I’m so glad you’re now in Fort Sask!!! Can’t wait to book 👍🏻👍🏻
-  - name: "Briel Bulycz"
+      I’ve been seeing Dr. Dustin for over five years now and so glad he’s back in the fort! The new office is beautiful and conveniently located. Great availability and hours for either before or after work. Briel at the front desk is friendly and welcoming! Thanks team 😊
+  - name: "Sara Smith"
     rating: 5
-    date: "2026-06-16"
     comment: |
-      Great place for chiro and physiotherapy!
-  - name: "Jordan"
+      This space is beautiful. Modern, clean, and very welcoming staff. Dr. Dustin Kalynchuk is fantastic. Knowledgable, kind, and great at his job. He’s helped me immensely post MVA. I like that the clinic also offers other services such as physio. Highly recommend to anyone looking for a fantastic care team.
+  - name: "lauren russell"
     rating: 5
-    date: "2026-10-02"
     comment: |
-      Great people and service. Dr Dustin is handsome and they have bubbly.
-  - name: "Relieta Fielding"
+      Jordan was fantastic! Such a great experience from start to finish. He made me feel comfortable, really listened to my concerns, and genuinely cared about helping me. You can tell he truly loves what he does. I’m so glad I found him and would definitely recommend him to anyone looking for a great chiropractor!
+  - name: "Alyssa Noyen"
     rating: 5
-    date: "2026-10-02"
     comment: |
-      Love the place and service
+      Dr. Dustin has been incredibly helpful to my everyday body aches and tweaks. He always explains his treatments in a way that is easy to understand and values my time— I’ve never had to wait longer than 5 minutes. Oh and the aesthetic of the clinic is gorgeous!
 ---

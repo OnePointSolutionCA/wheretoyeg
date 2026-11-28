@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/cornerstone-insurance-brokers-ltd-1.jpg", "/photos/cornerstone-insurance-brokers-ltd-2.jpg", "/photos/cornerstone-insurance-brokers-ltd-3.jpg"]
 rating: 4.9
-review_count: 710
+review_count: 717
 price_range: "$$"
 amenities:
 
@@ -28,6 +28,32 @@ tags: ["edmonton", "insurance"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Meliah Brodland"
+    rating: 5
+    comment: |
+      I cannot rave enough about how fantastic Kayla is! She handles commercial policies and has never steered us wrong. Anytime we've need something, even if it's last minute, she comes through for us. Any questions we have, she thoroughly answers and explains it all in detail. We have been doing business with cornerstone for almost 7 years; Kayla has been taking care of our policy for about 2-3 years - it has been great service provided and we're very happy with/grateful for our experience.
+  - name: "Nadine Canning"
+    rating: 5
+    comment: |
+      ⭐⭐⭐⭐⭐
+      
+      Absolutely outstanding service!
+      
+      I cannot say enough good things about my experience with this brokerage! Jamie and her incredible Underwriter are absolute rockstars
+      
+      After relocating from Saskatchewan to Alberta, I found myself dealing with an incredibly frustrating insurance situation involving my previous registration and insurance history. What should have been a straightforward process turned into weeks of stress, uncertainty, and extremely high insurance premiums.
+      
+      Throughout the entire process, my broker was patient, understanding, professional, and willing to work with me to find a solution even after witnessing a minor meltdown on my part :)
+      
+      The result? My annual premium was cut in half!
+      
+      I cannot express how much of a difference this makes for me financially, especially after such a stressful experience.
+      
+      I am beyond grateful for the support, patience, and exceptional customer service I received.
+      
+      If you’re looking for an insurance brokerage that truly cares about its clients, Jamie IS YOUR GIRL!!
+      
+      Thank you for helping turn an incredibly frustrating situation into such a positive outcome!
   - name: "Christopher Aquino"
     rating: 5
     comment: |
@@ -36,25 +62,14 @@ reviews:
       Her outstanding customer service made the process simple and stress-free. I truly appreciate her dedication and willingness to help. I highly recommend Kyla to anyone looking for reliable and trustworthy insurance assistance.
       
       Thank you, Kyla, for your exceptional service!
-  - name: "Silvia Stantieru"
+  - name: "John Jagersma"
     rating: 5
     comment: |
-      We would like to extend our thanks to Kayla who went above and beyond to help us with our vehicle insurance. From all other many companies I called she was amongst the very few ones who actually answered the phone. It is almost impossible to reach an insurance broker nowadays, hold times on the phone could be more than 2 hours and it takes 48 hours for someone to return your call I found out. Kayla was amazing, exceeded our expectations in customer service, and provided us with the best deal for our insurance in a timely manner. We are very grateful for your service Kayla!
-  - name: "Christopher Cabalce"
+      We received excellent service, prompt answers and good advice. Having Cornerstone Insurance as our broker not only saved us considerable money on our home renewal, but also gave us confidence that we were getting the right coverage.
+  - name: "Mike M"
     rating: 5
     comment: |
-      First time using an insurance broker, and I struck gold. I was looking for home and auto insurance, and Jay was amazing to work with. Communication was flexible and convenient, with Jay connecting with me through whatever method worked best for my schedule, whether by phone or email.
+      I recently needed to secure insurance for my corporation and came across Cornerstone Insurance. I was connected with Briana, their Commercial Lines Account Manager, and she made the entire process incredibly clear, transparent, rapid, and easy.
       
-      Jay took the time to answer all of my questions, and every explanation was clear and easy to understand. The entire process was smooth and stress free.
-      
-      I would 100% recommend Jay's services to anyone looking for insurance. Thank you for all your help!
-  - name: "Jenwunder"
-    rating: 5
-    comment: |
-      I have dealt with Cornerstone and with Ann Sulaiman for many years and it has always been a pleasure. I have referred friends to Ann as well, and they have had success in their dealings with her. I look forward to having her on my file for many years to come.
-      Thanks Ann!
-  - name: "Joyce Glesman"
-    rating: 5
-    comment: |
-      We have been very impressed with the quotes we have gotten for our automobile and home insurance through Cornerstone Insurance. Ann Suliaman is very helpful, knowledgeable, and so great to speak to a “person”.  Ann also provided us with a substantial discount on our automobile insurance, thank you Ann!  Highly recommended and will definitely do business with Cornerstone in the future.
+      Commercial insurance can often feel overwhelming, but Briana’s expertise and streamlined approach stripped away all the complexity. A big thank you to Briana for the great service, I highly recommend reaching out to her for your business insurance needs!
 ---

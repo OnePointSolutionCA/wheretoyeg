@@ -23,30 +23,23 @@ photos:
   - "/photos/complete-fitness-and-martial-arts-g1.jpg"
   - "/photos/complete-fitness-and-martial-arts-g2.jpg"
 rating: 4.9
-review_count: 52
+review_count: 51
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "gyms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Daniel Edwards"
+    rating: 5
+    comment: |
+      Recently had the pleasure of dropping in to a class. The new owner/instructor, Terence, was very welcoming and his Jiu Jitsu was top notch. Well worth the visit!
   - name: "Mykhailo Niemtsev"
     rating: 5
-    date: "2026-07-18"
     comment: |
       The best community and coaches in Edmonton! Amazing place, highly recommend!!!!
-  - name: "Marcus Varela"
-    rating: 5
-    date: "2023-10-17"
-    comment: |
-      I recently started training at Complete Fitness and Martial Arts, and I couldn't be more thrilled with the experience. The level of Brazilian Jiu-Jitsu instruction here is truly top-notch. The instructors are not only highly skilled but also excellent at breaking down techniques for all levels of students.
-      
-      What sets this gym apart is the warm and welcoming environment. From day one, I felt like part of the group. Everyone, from the staff to fellow students, is supportive and encouraging. It's a place where you can train hard and have fun at the same time.
-      
-      The best part? They offer daily classes, which makes it convenient to fit training into my schedule. I'm highly pleased with my decision to join this gym, and I would wholeheartedly recommend Complete Fitness and Martial Arts to anyone looking to get into Brazilian Jiu-Jitsu or martial arts in general. It's a 5-star experience all the way!
   - name: "Alun Davies"
     rating: 5
-    date: "2022-11-01"
     comment: |
       An incredible place.
       
@@ -57,14 +50,16 @@ reviews:
       Whether you are an experienced athlete, or a complete novice to training (like I was), you will be treated like family from the moment you arrive.
       
       I would like to thank everyone at Complete for all of the training, kindness, and motivation!
+  - name: "Marcus Varela"
+    rating: 5
+    comment: |
+      I recently started training at Complete Fitness and Martial Arts, and I couldn't be more thrilled with the experience. The level of Brazilian Jiu-Jitsu instruction here is truly top-notch. The instructors are not only highly skilled but also excellent at breaking down techniques for all levels of students.
+      
+      What sets this gym apart is the warm and welcoming environment. From day one, I felt like part of the group. Everyone, from the staff to fellow students, is supportive and encouraging. It's a place where you can train hard and have fun at the same time.
+      
+      The best part? They offer daily classes, which makes it convenient to fit training into my schedule. I'm highly pleased with my decision to join this gym, and I would wholeheartedly recommend Complete Fitness and Martial Arts to anyone looking to get into Brazilian Jiu-Jitsu or martial arts in general. It's a 5-star experience all the way!
   - name: "Daniel May"
     rating: 5
-    date: "2020-03-12"
     comment: |
       Been training here ever since I came to Edmonton some 2.5 years ago. I visited a good amount of places in the city, but I stayed here for the level of instruction and the 'friendly but rough' atmosphere. This is very much a gym of open minded martial artists working together to get better in every way!
-  - name: "James Bowering"
-    rating: 5
-    date: "2022-10-13"
-    comment: |
-      Amazing atmosphere. Everyone is so welcoming and personally vested in helping you improve. The instruction is truly world class. Compared to other gyms, especially in St. Albert, this one is not a “belt factory”… the gym truly prides itself on quality technique which demonstrated every class. Antun as the owner and head instructor shows amazing empathy and understanding  while teaching absolutely beautiful Jiujitsu. Something you have to see to believe
 ---

@@ -19,8 +19,8 @@ hours:
   saturday: "9:00 AM–6:00 PM"
   sunday: "10:00 AM–4:00 PM"
 photos: ["/photos/corner-pharmacy-1.jpg", "/photos/corner-pharmacy-2.jpg", "/photos/corner-pharmacy-3.jpg"]
-rating: 3.6
-review_count: 82
+rating: 3.7
+review_count: 84
 price_range: "$$"
 amenities:
 
@@ -28,30 +28,27 @@ tags: ["edmonton", "pharmacies"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "RMA CANADA"
+    rating: 1
+    comment: |
+      They dont accept walk in im here now sitting on my car just came out from inside . I asked the receptionist she said they are closed for today for walk in patients. So not all they said in the website walk in anytime but they actually had end of time for walk ins its 4:40pm... I went dont walk in at this time you going to waste ur time for sure coming
+  - name: "Josh Vander Leek"
+    rating: 5
+    comment: |
+      Was able to get me in pretty soon after I visited..  friendly doctor kind and respectful staff.  Was really happy with the visit there
   - name: "Jay Talbot-Duplessis"
     rating: 5
     comment: |
       Impeccable service . I’ve read some of these reviews and I honestly believe that  some are  a result of the person  being unreasonable because this is the most professional office I’ve ever been in.
       Now the doctor I recommend anyone who wants a doctor that is Competent,Caring& involved sincerely in their patients well being dr Shamaka and his staff are where you should consider. Never have I heard let’s try this …….. he is all about sending you where you need to be according to your needs. He doesn’t guess.  Consistent with learning and creating the most efficient n knowledgeable medical service possible.
-  - name: "KittyKat Kat"
+  - name: "Gemini Fire"
     rating: 1
     comment: |
-      Waited an hour and a half beyond my scheduled appointment time and people that came in after me were getting served while I sat there with possible Colin cancer and in extreme pain pain.  I had to leave and go home to because of the pain. Could not stand sitting there anymore
-      DONT come to this centre
+      Made an appointment friday for Sunday, I showed up at 10 am for appointment place was closed and no doctor even after receiving a confirmation email . Waitting 15 mins then left ,staff didn't know what was happening either.
   - name: "Laila Simi"
     rating: 3
     comment: |
       I would like to share my honest opinion about the current appointment system at the clinic. Unfortunately, it has not been effective. Despite having scheduled appointments, patients are often not seen on time, and the wait times are still very long. In many cases, the doctor is only able to spend a few minutes with each patient, which doesn’t feel sufficient.
       
       Given this experience, I believe the clinic might function better as a walk-in facility, where expectations around timing are more flexible. I hope this feedback is taken constructively, as it comes from a place of concern and a desire to see the service improve for all patients.
-  - name: "Camille M"
-    rating: 1
-    comment: |
-      Really hard to deal with. I came late by 15 mins on my appointment and the receptionist ask that I come back however when I asked her if I came on time will the doctor see me at my booked appointment, and she said no as that depends on the doctor. We usually wait over an hour to be seen by the doctor so I am unsure what the big deal was. They decided to accommodate us when I pointed that out and we still had to wait for 40 mins to see the doctor.
-      
-      My insurance sent an APS few weeks ago, but they didn’t respond. I called to ask, and they said the way their fax prints it the form gets cut, so we have to send it by mail. My insurance sent it by mail, but I never heard back from the clinic. The clinic does not call to inform if any action is required from my side. They just leave the form and I have to keep on calling to follow-up. Unfortunately, no one answers when I call and when I was able to reach someone they ask me to call back as the person in charge of the form is not there.
-  - name: "Karen K"
-    rating: 5
-    comment: |
-      Love this pharmacy. I'll be there for life because  I love the staff they are all so amazing group of people. They always go above and beyond cuz they generally care about you. Amir and Karen are by far the best pharmacist I've ever had in my life. And Nola and Yvette have such big hearts they go that extra mile for you. However Its fair to say that they all do.
 ---

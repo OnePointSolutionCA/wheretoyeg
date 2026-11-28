@@ -24,7 +24,7 @@ photos:
   - "/photos/concrete-blonde-hair-and-body-g1.jpg"
   - "/photos/concrete-blonde-hair-and-body-g2.jpg"
 rating: 4.6
-review_count: 703
+review_count: 706
 amenities:
   - "Family Friendly"
   - "Wheelchair Accessible"
@@ -34,35 +34,26 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Chloe"
     rating: 5
-    date: "2026-08-30"
     comment: |
       Big rave!!!!! Thank you so much to KELLY, she is so talented and so very accommodating to all your needs. She took the time to explain everything and we came up with a great plan together. She is wonderful to work with. So if you’re wanting a “raccoon tail” hair, this is your girl!!! I am in LOVE 🙈
+  - name: "Ashley Glenn"
+    rating: 5
+    comment: |
+      Kendra is hands down the best hair dresser I have ever been to. I went to her for a last minute colour correction and I was on a time crunch. Not only did she produce incredible work (my hair looks amazing and was NOT an easy fix) but she was so kind and went out of her way to make me feel comfortable and get me out of there on time.
+      
+      The salon itself was a great and welcoming atmosphere. From the time I called to book an appointment to paying, my experience was 10/10.
+  - name: "Kate Schlachter"
+    rating: 5
+    comment: |
+      I had the utmost pleasure to spend a spa morning at Concrete Blonde with nine other gals and I was delighted with the salon, the staff and the atmosphere!  We were greeted by Chad with mimosas, pastries, fruit and cheese which was lovely!!!  My first service was with Monica for a signature facial and it was absolutely fantastic!!!  My face felt totally refreshed and rejuvenated.  My next service was a pedicure with Monica again and she worked her magic on my feet.  And my last service was with Rebekah for a blowout … her cranial massage was over the top!!!  All of my experiences at CB paved the way for a lovely gals day out!!!  My compliments to Chad and his staff … you certainly know how to make an old gal feel pampered!!!🩷
+  - name: "Lea-Ann Maier"
+    rating: 1
+    comment: |
+      Very disappointed with the customer service. I booked online and had my appointment cancelled twice in just over 24 hours. Repeated cancellations show little respect for a customer’s time or schedule. To make matters worse, the woman who called was rude and unprofessional.
+      
+      I understand that unexpected situations happen, but that does not excuse treating customers poorly. My time matters, and rearranging my schedule twice should not be taken lightly. Reliable bookings and respectful communication are basic expectations, and this business fell short on both. Based on my experience, I would not recommend them.
   - name: "Jaedyn Callies"
     rating: 5
-    date: "2026-04-01"
     comment: |
       Will forever recommend Chelsea! From helping me achieve my platinum blonde dreams to bringing me back to my natural colour so seamlessly, she is honestly the best. She follows inspo photos perfectly and always makes you feel so confident leaving her chair!
-  - name: "Kira Heck"
-    rating: 5
-    date: "2026-08-08"
-    comment: |
-      I had a great pedicure from Shayla. And that’s saying a lot, because I usually relate pedicures to torture.
-      
-      The price was very comparable to other spots in the area and I appreciated their full menu of drinks. My dirty soda was great! The back waiting room was also very relaxing.
-      
-      I’ll be back! Now that I’ve found Shayla, I won’t have to wait 16 months before I brave another pedicure - I’ll be looking forward to my next one now!
-  - name: "Kalum Lamothe"
-    rating: 5
-    date: "2026-07-04"
-    comment: |
-      Just got blessed with the best perm I’ve ever had. Did you know perms can singe hair off if they’re not done properly? I didn’t. Until I got one in Toronto and my front 30 hair follicles were annihilated leaving me with a bald spot. Vicky not only didn’t singe anything off, but she informed me how it happened, why some hair perms quicker than others, and why she was checking my hair every 5 minutes after she put the perm solution in.
-      
-      She cares. Shes professional. She’s a savant when it comes to the Lucious locks on your dome. I’m used to paying $400 for a perm and this was half the cost and way better. I might actually be able to get a girlfriend now. Because of Vicky, the goat.
-      
-      Don’t take my word for it. Book a session and see for yourself why I’ll be edifying Vicky till I’m 6 feet deep. She is forever my perm pal. She is amazing. She is Vicktorious
-  - name: "Andie Macmillan-Sware"
-    rating: 5
-    date: "2026-03-18"
-    comment: |
-      Had Calsea do my style my hair for an event recently and she did such an amazing job! She is incredibly talented and super easy to get along with. I would absolutely recommend her for wedding day hair!
 ---

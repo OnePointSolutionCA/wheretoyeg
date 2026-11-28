@@ -24,30 +24,44 @@ photos:
   - "/photos/copperwood-sauna-g1.jpg"
   - "/photos/copperwood-sauna-g2.jpg"
 rating: 5.0
-review_count: 62
+review_count: 71
 amenities: []
 tags: ["edmonton", "day-spas"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Nolan Trudeau"
+  - name: "Brian Maude"
     rating: 5
-    date: "2026-03-10"
     comment: |
-      Best investment into our health! My wife and I recently purchased a barrel sauna from Copperwood Sauna, and we cannot say enough good things about our experiences with the whole process from our first call with questions to now.  The process of ordering a sauna was very smooth, with some custom sizing available to us, our sauna was ready for pickup in a week. The craftsmanship in the build is wonderful, we love the cedar smell, and it is a fancy addition to our backyard. We went with an electric heater, and we love the fact that we can start the sauna from our phones, that way the sauna is ready for us after a cold day at the hockey rink. Super happy with Copperwood Sauna!
-  - name: "MFranco 3144"
+      Bought a 6.5x8ft square barrel from Copperwood last February and could not be happier. This sauna has the best possible layout for a barrel type sauna by keeping the user up near the top of the stove , even to your feet - this is the way to sauna ! Mark was super helpful in assisting us with any questions we had on the build, and it went together in a day. The level of precision on the pre fabricated pieces was crazy , everything fit pressure tight and perfect. Highly recommend. Went with a 7.5kw heater which is way more than we need but the thing is hot in 30 mins
+  - name: "Daryl Lambertus"
     rating: 5
-    date: "2025-11-04"
     comment: |
-      A dream come true. My wife and I have wanted our own sauna for years. Copper wood sauna delivered an incredible product and we absolutely love it. They arrived at our house and built the sauna in only a few hours. They even helped me level out the landscaping area as I was having trouble doing it myself. The company is very diligent in answering any questions and offers great advice and suggestions to help plan your sauna out based on your needs and budget. Our family is very active and appreciates the benefits of what the sauna offers for our health. We have used it every night since it has been functional and absolutely love it. Top notch service and we love the smell of the cedar in our backyard. The company has a small showroom which they allow you to take a look at different styles that will meet your needs.
-  - name: "Corey Bellemore"
+      I purchased a sauna from another company, which ended up being my first mistake. The quality and workmanship just weren’t where they should have been.
+      I then reached out to the guys at Copperwood. They got me scheduled in and did a great job fine tuning everything, fixing the issues, and making the sauna look and function the way it should.
+      I’m really happy with the end result.
+      They were professional, knowledgeable, and clearly take pride in their work.
+      I would definitely recommend the guys at Copperwood to anyone looking for a well-built sauna.
+  - name: "Joel Cubley"
     rating: 5
-    date: "2025-10-21"
     comment: |
-      Extremely impressed with the craftsmanship and customer service from Copperwood Sauna. We researched high & low for a quality sauna that was designed to last. We went with the 4ft barrel kit + 5kw Homecraft revive heater. My dad and I assembled in within a day. We had a guide of instructions to follow within the kit and Mark was also available by text/call to help with any questions that came about. Extremely happy with how it turned out and impressed with how thought out the design, construction and assembly was. Would highly recommend Copperwood Sauna to anyone looking. Incredible value and pricing.
+      Very happy with both our product from Copperwood Sauna, plus the customer experience we had with Mark and his team.
+      
+      Living in the Yukon, I had some initial concerns about the suitability of a barrel sauna for our winter temperatures and reached out to Copperwood for input. Mark responded with in-depth information to help me make an informed decision, and then worked with me to make some adaptations to my order to get the best result (bigger stove, etc.).
+      
+      The kit came very well packaged - no damage to any of the wood or stove components. Thought was clearly given to how to arrange things so there was no movement during transit.
+      
+      We built our sauna over a weekend, and I did have some questions about the specifics of stove installation. I reached out to Mark and we had constructive conversations over the phone to make sure that everything turned out right. I really appreciated not getting the "call us back when the office reopens on Monday" response that I half expected.
+      
+      Once again, good customer service and a solid product from Copperwood. Would highly recommend!
+  - name: "staci hajjar"
+    rating: 5
+    comment: |
+      I recently purchased a 5.5 x 6 ft square barrel sauna with two-tier seating and a large window, and it is absolutely beautiful! The craftsmanship is impeccable, and the guys who built it were efficient, professional, and had it assembled in no time.
+      
+      My sauna has quickly become my favourite part of the day. The incredible warmth and amazing cedar aroma create such a relaxing experience that I look forward to every day. I couldn’t be happier with my purchase and the overall experience. The quality, attention to detail, and professionalism exceeded my expectations. Highly recommend!
   - name: "Arnold D'souza"
     rating: 5
-    date: "2025-12-13"
     comment: |
       I purchased a 6x8 ft barrel wood-burning sauna from Copper Wood Sauna in October, and it has genuinely become one of the best investments I have ever made for the well-being for my wife and myself.
       
@@ -58,9 +72,4 @@ reviews:
       The experience of working with Copper Wood Sauna was equally positive. They were knowledgeable, professional, and clearly passionate about their craft. You can tell they take pride in building saunas the right way, and that pride shows in the finished product.
       
       If you are considering a wood-burning sauna and want something built properly—not just as a product, but as a long-term wellness experience—I would highly recommend Copper Wood Sauna. It has become a meaningful and permanent part of my daily routine, and I could not be happier with the purchase.
-  - name: "Shawn Judge"
-    rating: 5
-    date: "2025-10-20"
-    comment: |
-      Copperwood saunas has been amazing to deal with. I love the fact that they are made locally it gives you the peace of mind that you have a point of contact if you have any questions. The quality is top knotch and communication has been extremely smooth. I highly recommend Copperwood from management team to the skilled carpenters they make the process seamless. Thank you
 ---

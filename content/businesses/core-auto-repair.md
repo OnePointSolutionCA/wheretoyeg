@@ -5,13 +5,25 @@ category: "auto-repair"
 subcategory: "mechanics"
 neighborhood: "Beverly"
 address: "12843 58 St NW, Edmonton, AB T5A 4X1"
-rating: 4.9
-review_count: 41
+rating: 4.8
+review_count: 45
 tier: "featured"
 phone: "(780) 860-0919"
 google_maps: "https://maps.google.com/?cid=7357831437897751420&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 photos: []
 reviews:
+  - name: "Terri Castle"
+    rating: 5
+    comment: |
+      I can call anytime and never have I been told not today or tomorrow. The work is always on point and the prices are very reasonable. Great job Core Auto!
+  - name: "GrassMasters Inc."
+    rating: 5
+    comment: |
+      Fixed the no-start on my truck. Quick turnaround got me back on the road. Great service all around!
+  - name: "Pamela Peters"
+    rating: 5
+    comment: |
+      Mo always does an awesome job, I wouldn't take my car anywhere else. Fair pricing and the most reliable mechanic I've known 😊
   - name: "Nick V"
     rating: 5
     comment: |
@@ -24,19 +36,6 @@ reviews:
       No gimmicks, no upselling, no shortcuts—just straight-up quality work and fair pricing. They actually care about fixing the problem the right way instead of trying to make a quick buck. Every time I leave, I know the job was done properly.
       
       If you want mechanics you can actually trust, this is the spot!
-  - name: "David Sullivan"
-    rating: 5
-    comment: |
-      Best mechanics and service in the city. Been going to them for many years always honest
-  - name: "Samantha Bosch"
-    rating: 5
-    comment: |
-      Recommend this shop to everyone, Khalil and Moe do a absolute fantastic job. They have helped me out of a few jams and gotten my vehicle back on the road quick. Fair and honest pricing. They are very thorough and honest about what needs to be done, and will explain the hole process to you. Also they have the most adorable shop cat!
-  - name: "B B"
-    rating: 5
-    comment: |
-      10/10 would recommend this shop over and over again! They are very quick and honest. I have brought my vehicle here a few times and even with tight deadlines on their ends they manage to get my car back to me running better than ever. Good pricing and honest work. I will for sure be bringing my cars here again.
-      Thank you for being a great shop!
 hours:
   monday: "9:00 AM–5:30 PM"
   tuesday: "9:00 AM–5:30 PM"

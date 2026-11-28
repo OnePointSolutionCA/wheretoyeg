@@ -24,48 +24,43 @@ photos:
   - "/photos/contact-renovations-custom-homes-ltd-g1.jpg"
   - "/photos/contact-renovations-custom-homes-ltd-g2.jpg"
 rating: 4.8
-review_count: 75
+review_count: 78
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "renovations"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Rene Wong"
+    rating: 5
+    comment: |
+      Contact Renovations recently completed a full renovation of our home, a project that took approximately nine months. From the initial planning and design stages through construction and warranty follow-up, Paul and his team were consistently knowledgeable, trustworthy, professional, and responsive to our questions. Regular updates and clear communication about timelines kept us well informed and gave us confidence and peace of mind throughout such a significant undertaking.
+      
+      Chelsea from EBO Design was fantastic in helping us navigate the many decisions involved in designing our renovated home. Her expertise, thoughtful guidance, and attention to detail were invaluable throughout the process.
+      
+      Paul and the entire Contact Renovations team, including Ryan, Francois, Chad, Stephanie, and Katie, were a pleasure to work with. Their professionalism, dedication, and commitment to quality were evident throughout the project.
+      
+      We are extremely pleased with the quality of the workmanship and the beautiful transformation of our home. Our family and friends have also been very impressed with the results. We would highly recommend Contact Renovations without hesitation to anyone considering a home renovation.
+  - name: "Andrew Finlaison"
+    rating: 5
+    comment: |
+      We recently completed a major main-floor and kitchen renovation with Contact Renovations, and we are thrilled with the results. As detail-oriented homeowners, we set a high bar for craftsmanship and execution, and the Contact team delivered completely.
+      
+      Right from the start, the extensive time Paul and his designer spent during the planning and design phase built a deep sense of trust and confidence. Throughout the project, the team remained professional, highly transparent, and respectful of our home. They guided us through all the design choices and changes that naturally come with a major project.
+      
+      When the inevitable hiccups arose, they brought clear options and resolved issues promptly. Even with a few last-minute delays beyond their control, Contact kept the overall project on schedule, allowing us to move back into our home right on time. Every completion list item and follow-up fix was handled quickly and efficiently.
+      
+      We love our newly transformed space. If you are looking for a skilled, trustworthy contractor who takes genuine pride in their work, we highly recommend Paul and the entire Contact Renovations team.
+  - name: "Paula Chaves"
+    rating: 5
+    comment: |
+      We are extremely pleased with the experience of having Contact renovate our kitchen. Right from the initial meeting Paul listened closely to our concerns and had creative ideas on solutions. The designer worked closely with us and our style preferences to render our ideas into a tangible and pragmatic design. They balanced their experience during design decisions, while respecting and being open to our own aesthetic preferences and vision.  The project team. led by Ryan, was conscientious in providing a plan and stages for the renovation, and were responsive to our queries and comments throughout the life of the project. This staged approach was methodological, structured, and logical. No kitchen renovations goes to the exact plan, and we understand that -- and want to acknowledge that the Contact team was responsive to any concerns and mistakes, making significant and authentic efforts to ensure we were happy with the results. Our site manager, Francois was exceptional, demonstrating his expert-know-how, problem-solving, and advocacy for what was best and what we wanted. Our finishing carpenter, Chad, was creative and thoughtful to detail. Paul was accessible throughout the project, and we appreciated his wisdom throughout the process. We would recommend Contact for anyone looking for a renovation -- they made what could have been a stressful experience and greatly positive one, and our have created a kitchen we will enjoy for many years!
   - name: "Michelle Mybelle"
     rating: 5
-    date: "2026-07-25"
     comment: |
       Our overall experience with Contact was excellent. We undertook an extensive basement and main floor bathroom renovation that we'd been putting off for many years. We knew there would likely be surprises along the way because we have an older home, so it was critical to us that we find a contractor familiar with renovating older homes. We chose Contact after Paul explained the communication platform they use to keep the client informed about the schedule, payments and messaging functions, which we really appreciated having access to throughout both projects and which kept us feeling informed and involved. François, Katie, Ryan, Chad, Stephanie, and Paul were all excellent and professional throughout. When unexpected issues and subsequent costs arose, Paul and Katie worked to find ways to keep us on budget. Our renovation is now complete and we are thrilled with the result...our old house feels brand new and we love it. We will definitely work with Contact again for our next project. Thank you Contact!
-  - name: "Johanna Boyd"
+  - name: "Erin Young"
     rating: 5
-    date: "2026-06-23"
     comment: |
-      The Contact Renovations team was truly excellent to work with. We were kept in the loop throughout the entire process, and given options to consider along the way. The team considered our budget, requests and timelines in the planning of the full project. Highly recommend going with one of their associated Interior Designers (shoutout to Chelsey @EBO Design) to help elevate your renovation ideas. Every trade team involved was friendly, professional and did high quality work. It was massive to have a crew that was so organized, responsive and patient with us and our family. We are incredibly pleased with the final space that now suits our needs and we are proud to show to our family and friends. Paul, Katie, Stephanie, Ryan, Francois and Chad (and teams) made our old home new again. Thank you Contact!
-  - name: "Scootergirl Tymms"
-    rating: 5
-    date: "2024-09-03"
-    comment: |
-      Paul and his entire team at Contact Renovations provided me with without a doubt, the best renovation experience I’ve ever had.  This is certainly not my first renovation experience, but working with Contact Renovations, and the end result, have had such an enormous impact in the liveability of my space.  It took my space from ‘meh to amazing’!
-      I have a definite decorative style and ensuring that was continued through my very open home was paramount.
-      Paul, along with his ‘design queen’ Michelle, all the elements we collaboratively brought together, helped to make my small kitchen ‘tweak’ far surpass even what I had envisioned.
-      The work completed was meticulous with every detail thoroughly checked regularly by my Project Manager Garrett, as well as at regular check-ins and final project completion by Paul.
-      Despite my job, being smaller than what Contact Renovations normally takes on, I was treated with the same respect as if I was their most important client.
-      All of Paul’s team members were respectful of my home, taking great care at the end of each work day to leave everything as clean as possible - tough to do with any renovation. In addition to my space, Contact’s staff members and any contractors required were cognizant of making certain all common areas within the building I live in, were also kept clean. Everyone remotely linked to my job was equally polite and respectful.
-      I would without hesitation hire Paul and Contact Renovations for any home renovations requirements.
-  - name: "Shannon and Abe Van Dorp"
-    rating: 5
-    date: "2023-10-22"
-    comment: |
-      This was our first project with Contact Renovations, after seeing their work done at my parents house. Our second story was not updated when we did the main floor a few years ago, so it was looking old and tired. Paul and the team at Contact turned the design, by Michelle at Refresh Interiors, into reality, and the finished product is beyond our expectations. The team and all of the trades who came in were professional and the site was always kept clean. Their workmanship is excellent. Garret, the PM, was on top of the project from start to finish. We are extremely happy with the finished space!
-  - name: "John Chung"
-    rating: 5
-    date: "2023-06-16"
-    comment: |
-      It took us awhile to find a contractor we felt comfortable working with. From start to finish, Paul and his team have been amazing. You can feel rest assured that they are knowledgeable and have your best interest in mind.
-      
-      We had little experience dealing with renovations prior to this, but Contact laid everything out to us in detail, walked us through the whole process, and had timelines we could track in real-time. Rather than feeling overwhelmed, we felt educated and therefore confident throughout the project.
-      
-      Contact is really good at what they do and made the whole experience very seamless along the way. If there are issues or hiccups, they are quick to find solutions and ensure you as the client are not stressed. They will work within the timeline you give and there are no hidden surprises which we really appreciated.
-      
-      If you are looking for quality work and a great contractor to deal with, it’s Contact! We would definitely choose Contact again to help us with any other renovations we need done!
+      Contact was a pleasure to work with for my home repair project. Everyone I interacted with was excellent to work with, from their carpenters to their project managers. Contact was always prompt with updates and replies and always kept the project moving forward. I got multiple quotes for the work I needed done and Contact was fairly priced.
 ---

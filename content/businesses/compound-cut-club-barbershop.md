@@ -22,7 +22,7 @@ photos:
   - "/photos/compound-cut-club-barbershop-g0.jpg"
   - "/photos/compound-cut-club-barbershop-g1.jpg"
 rating: 4.9
-review_count: 1305
+review_count: 1316
 price_range: "$$$"
 amenities:
 
@@ -30,31 +30,30 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Chris Mok"
+  - name: "Rheena Sugatan"
     rating: 5
     comment: |
-      Absolutely top-notch haircut skills.
-      Took the time to truly understand exactly what I wanted.
-      The entire experience was smooth, professional, and comfortable from start to finish.
-      Outstanding attitude and customer service.
-      Highly recommended for anyone looking for a premium barber experience.
-      Definitely worth every dollar.
-  - name: "Mercedes Cachuela"
-    rating: 5
-    comment: |
-      A friend of mine got a cut from KENNETH, and I had to ask who did it because it was honestly one of the cleanest fades I’ve ever seen. The blend was absolutely flawless, the lineup was razor sharp, and every detail was perfect. It looked like one of those haircuts you only see on Instagram—but even better in person.
+      I genuinely cannot recommend Tracy enough!! 🥹❤️ I’ve been going to her exclusively for my haircuts for the past 3 years, and there’s a reason I keep coming back to her. She has NEVER disappointed me! She always takes the time to listen to exactly what I want, pays attention to every little detail, and never cuts more than I ask for.
       
-      You can tell KENNETH is genuinely passionate about his craft. He doesn’t just give haircuts—he creates them. If you’re looking for a barber who takes his time, pays attention to every detail, and leaves you looking your absolute best, this is your guy. After seeing my friend’s cut, I completely understand why people keep coming back to him.
+      What I appreciate most is how much she genuinely cares about the health of my hair. My hair has grown so much healthier and longer since I started seeing her, and I honestly trust her with my hair more than anyone else. Finding someone who not only gives you a beautiful haircut but also prioritizes keeping your hair healthy is so rare.
       
-      If you’re debating who to book with, stop looking. Book with KENNETH. You won’t regret it.
-  - name: "Raneem"
+      Four years later, I still leave every appointment so happy with the results. I’ll literally follow Tracy wherever she goes because I refuse to let anyone else touch my hair!! 😂❤️
+  - name: "Robby Salvador"
     rating: 5
     comment: |
-      Me and my friends had an amazing experience with Hussein! He’s very professional and amazing at what he does. He communicated so well throughout my time there and ensured I was satisfied every step of the way. He’s very efficient and delivered exactly what I was looking for, will definitely be coming back! I’ve personally recommended him and Compound Cut Club to everyone I know :)
-  - name: "Guillermo Arroyo"
+      My experience with Kenneth was excellent. He introduced himself right away and when I floated the idea of a mullet, he was down to experiment. I usually cut my hair short so I was a little unsure if I could pull off long hair but Kenneth was confident we could make it work. He was very personable and it was fun to talk card games. Also very accommodating to my sweaty head lol. I will definitely be seeing Kenneth again!
+  - name: "Alla Popova"
     rating: 5
     comment: |
-      This place is awesome! The vibe is great and all staff is amazing! Wilson is a very talented young man! He is passionated about his profession and very skilled. The conversation was delightful. You can tell this guy really loves his job. A real professional.
+      My husband and son have been coming to this barbershop for over a year. My son is only 4 years old, and I honestly can’t imagine him ever not enjoying a haircut. For him, haircut day is always a special day! After every visit, he proudly shows everyone his new haircut and can’t stop admiring it.
+      
+      Recently, I decided to book an appointment with Tracy as well. It was a big step for me because trusting a new hairstylist with your hair can be stressful. But from the moment I sat in her chair, I knew I was in good hands. Tracy was warm, friendly, and took the time to carefully listen to exactly what I wanted. She paid incredible attention to every detail and made sure everything was done with precision and care.
+      
+      I don’t regret trusting her for a second. The result exceeded all my expectations! Thank you so much for your professionalism, kindness, and amazing work. I highly recommend Tracy to anyone looking for a truly talented stylist!
+  - name: "A. E."
+    rating: 5
+    comment: |
+      Precision beard work by Tony! Been looking for this quality service for a while.  Excellent job with the blade for lineup.  An amazing second option Kenneth! Thanks for seeing me last minute before my trip! Great vibe,  friendly and good-looking staff.
   - name: "Judy"
     rating: 5
     comment: |

@@ -24,7 +24,7 @@ photos:
   - "/photos/complete-wellness-physiotherapy-g1.jpg"
   - "/photos/complete-wellness-physiotherapy-g2.jpg"
 rating: 4.8
-review_count: 16
+review_count: 18
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
@@ -33,36 +33,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Simon Pickford"
     rating: 5
-    date: "2026-03-13"
     comment: |
       Complete Wellness is excellent. Megan is amazing with physiotherapy treatments and is extremely easy to communicate with. She explains everything clearly and provides great care. Sam is great at designing exercises that help strengthen muscles and support recovery. The massages are also outstanding, and Tijana is excellent at working out knots and kinks. They are also very veteran-friendly and direct bill DVA, which is a huge benefit. Highly recommend.
-  - name: "Flo Poetz"
+  - name: "Natalie Forcier"
     rating: 5
-    date: "2026-03-26"
     comment: |
-      My Journey:
-      
-      I would like to tell you about my continuing journey from having a stroke (right cerebral infarct) in 2023 at age of 83 to where I am today.
-      
-      Discharged from the Glenrose Rehabilitation, with my left hand unable to do any activity,  severe impairment  (ie: unable to squeeze toothpaste) to the ability of useful movement,  guiding a walker and now using my hand in everyday living, to functional independence.
-      
-      Very limited Leg movement to using a walker, a cane and in some limited instances walking without any assistance
-      
-      These accomplishments have been possible through the patient treatment and guidance of Robert Nichols of Top Form Physiotherapy and entailed many hours of hard work both by Robert and myself.  Robert encouraged and oversaw the work effort.  Treatment  included physio as well as medical acupuncture and IMS dry needling.  I am so fortunate to have been treated and helped by Robert.
-      
-      Still working for  continued improvement and ability to maintain daily living abilities.
-      
-      MOTTO:   I don’t know how my journey will end but no where in my text will it ever read I gave up
+      Much gratitude for the incredible staff @CompleteWellness. Thank you Meghan for the physio, Carrie for the massage…. ❤️❤️❤️
   - name: "Tom Gaskell"
     rating: 5
-    date: "2025-11-25"
     comment: |
       Meghan is the best! After, weeks of pain and a final stretch too far im on the road to recovery.  Her bubbly, empathetic personality mixed with a clear expert knowledge and professionalism is a winner in my eyes.  Would totally recommend, and they can direct bill to insurance which is a bonus!
-  - name: "Autumn Maronuik"
+  - name: "Fiacre Rwirangira"
     rating: 5
-    date: "2025-10-27"
     comment: |
-      I found Meghan on Google thanks to some amazing reviews. 100% met and exceeded expectations. Dramatically reduced pain after one appointment and she set up a great program to keep it that way by looking at root cause rather than just quick fix.
-      10⭐️ ⭐️ ⭐️ ⭐️ ⭐️
-      Would recommend to anyone.
+      I finally found Meghan, my Physiotherapist! The one who previously fixed most of my muscle-related and sciatica issues!! Her knowledge and expertise added to her dynamic and friendly type of personality make her approach and therapy process going way smoother!! I strongly recommend her for any type of injuries (sports, accidents, etc.) that requires PT!
+  - name: "Robert Lawton"
+    rating: 5
+    comment: |
+      I went to see Meghan regarding neck and face pain, I suffer from tmj and trigeminal neuralgia. Amazing I’m feeling a difference after just 2 sessions. Very knowledgeable. Also she recommended I use Gabriel for massage on my neck and face which has worked also. Gabriel showed me some stretches on my jaw to do at home which has gave me some much needed relief. If you are looking for help, this is the place to come.
 ---

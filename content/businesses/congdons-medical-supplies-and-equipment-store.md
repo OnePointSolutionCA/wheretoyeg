@@ -24,7 +24,7 @@ photos:
   - "/photos/congdons-medical-supplies-and-equipment-store-g1.jpg"
   - "/photos/congdons-medical-supplies-and-equipment-store-g2.jpg"
 rating: 4.4
-review_count: 230
+review_count: 237
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -32,33 +32,27 @@ tags: ["edmonton", "medical-supplies"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Laurina"
+  - name: "Jim Noble"
     rating: 5
-    date: "2026-04-03"
     comment: |
-      Top notch customer service!! Josh is my wheelchair guy and he makes the process so smooth and he is so very kind, and for me that means a lot as I am new to needing a wheelchair and that comes with a lot of emotions. Josh was very caring and brings good vibes and that definitely made me feel calmer about navigating my new world. Francis installed some things in my home and he was great. I’ve had email communications with Dawn and Randa and both were very friendly and efficient. My wheelchair needed to be serviced and i am so pleased with the work they did—unfortunately I do not know the technician(s) names. I would recommend Congdon’s to anyone, they made this transition easier on me and I am so grateful.
-  - name: "Hal Zalmanowitz"
+      Very friendly and professional, easy to deal with. Everyone I dealt with on the purchase of my new power wheelchair were very helpful. They set up my chair so that I was able to drive away with my pet carrier attached. My fur baby and I are very grateful and appreciative.
+  - name: "Randall Maclennan"
+    rating: 4
+    comment: |
+      Great place to deal with. Shelly explained everything. This a Fantastic wheelchair that I just received today City 2 plus. Plus the accessories, all put together when arrived. Couldn’t figure out some safety issues. They explained them very well. I highly recommend
+  - name: "Michael"
     rating: 5
-    date: "2025-10-29"
     comment: |
-      Here’s a polished version of your Google review that sounds warm, sincere, and professional:
+      I would like to give a shout‑out and a heartfelt thank you to Maddie in the boutique for helping me this week as I tried on a few breast shapers. Maddie was wonderfully warm, open, and understanding of my unique needs. She was very supportive and hands‑on, showing me both swim forms and balancers in different sizes and helping me assess each option.
       
-      ⸻
-      
-      ⭐️⭐️⭐️⭐️⭐️
-      I had a great experience with Congdon’s when purchasing a home care bed. Shelley B was exceptionally kind and understanding of what I was looking for, and she went above and beyond to make sure the bed I received was exactly what I needed. She’s still working with me to see if there are other items that could be helpful in my multiple sclerosis journey, which I truly appreciate.
-      
-      I also want to mention the delivery and assembly team, Frances and James, who were absolutely amazing — professional, efficient, and very considerate throughout the setup process.
-      
-      Overall, I highly recommend Congdon’s for their excellent service, caring staff, and attention to detail.
-  - name: "Heritage Court Board"
+      I can’t say enough about their service and their willingness to help. It truly means a lot to find a place — and a person — who is genuinely there for people and open to an individual’s unique needs.
+  - name: "Terry"
     rating: 5
-    date: "2026-02-21"
     comment: |
-      I was lucky to get the same representative again Shelly Brisson as I did for buying my battery mobile chair when I went in to buy a new sleeping chair and walker.  Thank you Shelly for the positive experience.
-  - name: "Nick Paquette"
+      I was in Congdons today after speaking with Shelly about a back order and to give her a Order. Within an hour Shelley had my order waiting ready for pickup and payment put through. Shelly has always gone above and beyond more than I would ever expect. She is kind, courteous and treats me with the utmost respect and I appreciate her for that. I also appreciate that I can ask Shelly any question and if she can’t answer she will check and get back to me as soon as she can! Thank you Shelly!
+      Thank you Congdons to hiring people who care for others!
+  - name: "A Beaudoin"
     rating: 5
-    date: "2025-09-27"
     comment: |
-      Jessica provided excellent customer service! She was very helpful and took the time to explain all the options when I asked about getting a walker for my grandma. She was patient, informative, and made sure I understood the differences between models. I really appreciated her knowledge and friendly attitude — it made the process much less overwhelming.
+      Ordered original purple simply cushion.  Congdon's had the best price point and free shipping.  Very hard find in Canada.  Quick to ship to Ontario within a few days received, well packaged for the distance in travel.  Would recommend Congdon's for your medical supplies and equipment.  AAA+++
 ---

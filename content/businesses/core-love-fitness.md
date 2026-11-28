@@ -22,35 +22,35 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 5.0
-review_count: 44
+review_count: 57
 amenities: []
 tags: ["edmonton", "womens-only"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Lauren Cook"
+  - name: "Candace H"
     rating: 5
-    date: "2026-04-15"
     comment: |
-      Kaye, Shannon and the entire Core Love team do such an incredible job of making their workout classes a space that meets you where you are at. I regularly attended their group classes throughout my maternity leave and always felt so welcomed, encouraged and genuinely cared for as I rebuilt some strength. I loved that I could bring my baby and really appreciated the care put into the programming and the way they build authentic community within each class.
-  - name: "Christine Brodbin"
+      Core Love has been so helpful for me post partum with my second baby. I've experienced gains in my strength and less back issues since attending regularly.
+      
+      The coaches are wonderful. They're supportive, encouraging and knowledgeable. They provide variations for exercises to meet participants where they're at and will provide feedback so you can feel confident about having proper form and avoiding injury. The programming is well designed, offering challenge and progression.
+      The environment is supportive and baby/kid friendly, which is helpful. It's a space where you can feel seen and heard, in addition to getting a good workout in. Would highly recommend!
+  - name: "Anna Sharek"
     rating: 5
-    date: "2026-02-11"
     comment: |
-      I’m so grateful for Core Love Fitness. The workouts have improved not only my overall strength, but my balance, flexibility and mental health as well. I love the feeling of community and the built-in friendships that come with attending classes. The coaches are so knowledgeable and supportive. As someone who was often intimidated and overwhelmed by gyms and strength-training, this is the perfect environment for me. They are so encouraging and genuinely want the best for me. Joining Core Love while pregnant and continuing to workout with them post-partum is hands down the best thing I have done for myself. I would recommend Core Love to anyone!
-  - name: "Kristyn Mayner"
+      I have known about CoreLove for a long time through my sister, but only started attending in the last couple months, after having my baby. WOW, I truly cannot say enough good things about Kaye and her wonderful team of coaches. They are SO knowledgeable and it’s the warmest, kindest community of women and mothers a gal could ask for.
+      They have helped me feel confident and safe getting back into exercise and strength training after my c section and I am forever grateful! 🫶🏼🩷
+      If you’re thinking about checking it out, absolutely don’t hesitate!
+  - name: "Bianca Young"
     rating: 5
-    date: "2026-02-05"
     comment: |
-      The Core Love coaches get to know you, and your specific needs/challenges so they can offer modifications or support to help you reach your goals without pain. They also give constant pelvic floor queues which, over time, subliminally train you to engage without even thinking about it. Really great group for moms who want to keep up with their kiddos.
-  - name: "Kim Kiel"
+      Meeting Kaye and finding the Core Love community saved my postpartum life. As I was trying to navigate and understand my PP body these experienced professionals could EMPATHIZE and actually EXPLAIN to me what was happening and why my body felt the way it did. It felt so good to be seen in that. AND we can BRING OUR BABIES to class with us. Core Love's early post partum foundations class was exactly what I needed to slowly build up my strength and feel at home in my body again. My now toddler loves going to Core Love with me, it's so wonderful to have a place that can take care of both our needs at once ! (But prioritizing mine)
+  - name: "Erin Flaherty"
     rating: 5
-    date: "2025-05-21"
     comment: |
-      I’ve been attending Core Love classes for almost 3 years. I feel strong and flexible. I’m moving easier and more agile which are becoming increasingly important as I go through perimenopause. Kaye and her crew of coaches are all terrific humans with great understanding of human and female bodies and great at making modifications if needed. Every woman should take classes with Core Love.
-  - name: "Katie Nakonechny"
+      Core Love is an amazing place for women of all ages to connect and move in a welcoming and supportive environment. I've been going to classes for 7 or 8 years and have gained so much strength and confidence in my body and what it's capable of. If you've never stepped foot in a gym--this is a great place to start, and if you are already active and want to move and push yourself with great people in a great space--this is also a great place for you!
+  - name: "Kaitlyn Parsons"
     rating: 5
-    date: "2025-05-22"
     comment: |
-      I’ve been working out with Core love for a couple years now. It’s a very welcoming environment where I can get a great workout in while learning about my body so I make great gains without injury. The coaches are very attentive and check in to make sure you feel good in challenging yourself to get the most out of the workout. Classes come with the added bonus of being with like minded mothers which add a level of fun to each class. Highly recommend for women and mothers at all stages in life!
+      An amazing place to workout! The coaches take such good care of everyone both physically and socially. Core love creates a comfortable vibe where you can both push yourself or take breather. So happy I found this space postpartum. 10 out of 10 recommend!
 ---

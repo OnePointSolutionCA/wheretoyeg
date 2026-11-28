@@ -39,14 +39,14 @@ reviews:
       Excellent pharmacy with excellent staff. They took the time to give me a call the day of my vaccination appointment to let me know about the latest study regarding my vaccine choice for my age group as there were new low-risk side effects found. They ensured that I had the most up to date information to make an informed decision.
       
       They’re well-informed and truly care about their patients. I highly recommend this pharmacy!
-  - name: "Joy Jannette-Walen"
-    rating: 5
-    comment: |
-      To all the lovely ladies at Complete Care Pharmacy, thank you. thank you for all the times you went above and beyond to fill my prescriptions at very short notice. Thank you seems not enough for such service. I would recommend anyone to make this pharmacy theirs in a heartbeat.
   - name: "Tammy Speranza"
     rating: 5
     comment: |
       One of the best pharmacies I have ever been too.   I just wish there were more of them, but with the same staff at each.  Carmen the Pharmacist is so personable and a pleasure to deal with (but so are the rest of them).  Carmen you're awesome!
+  - name: "Joy Jannette-Walen"
+    rating: 5
+    comment: |
+      To all the lovely ladies at Complete Care Pharmacy, thank you. thank you for all the times you went above and beyond to fill my prescriptions at very short notice. Thank you seems not enough for such service. I would recommend anyone to make this pharmacy theirs in a heartbeat.
   - name: "Mickey Green"
     rating: 5
     comment: |

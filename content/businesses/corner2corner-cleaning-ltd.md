@@ -30,29 +30,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Jessica S"
     rating: 5
-    date: "2025-01-24"
     comment: |
       I have been a residential client of Corner2Corner for over 10 years! Tracy, the owner, has always shown care and attention to my home and she passes that on to how she trains her team. Nikki currently cleans my house every 2 weeks and the extra little touches she does makes my home feel so wonderful. She is always on time, gives love to my new puppy every visit and takes great care in her work. Cleaning day is my favorite day. Highly recommend Corner2Corner!
   - name: "Jodie Martens"
     rating: 5
-    date: "2023-08-24"
     comment: |
       I have had the absolute pleasure of dealing with Corner2Corner Cleaning for over 3 years. They have provided exceptional service and are always professional. It’s the best feeling of walking in to your home feeling a sense of relief and peace of mind knowing it’s clean, especially as a busy, working parent. I’ve also used them for a move out clean from a home sale and their service was simply amazing. Not only did they take an enormous amount of stress off, but were so organized and eager to help. I highly recommend their services!
   - name: "Four Elements Construction Inc."
     rating: 5
-    date: "2024-04-22"
     comment: |
       We have been using Corner2Corner cleaning on our projects for years now, and wanted to thank Tracy and the rest of the team for keeping our sites clean and our clients happy! We wouldn’t hesitate in recommending them to anyone looking for a reliable and detail-oriented cleaning company!
   - name: "Vanessa Crawford"
     rating: 5
-    date: "2023-09-12"
     comment: |
       The service is outstanding, reliable, dependable, and extremely professional. Thank you for taking such great care of our home. We have been very pleased with your service and we are very grateful for the help. We will continue using Corner2Corner Cleaning as our home cleaner. I highly recommend this company.
-  - name: "Jason Gill"
+  - name: "trevor gowan-sand"
     rating: 5
-    date: "2025-12-05"
     comment: |
-      Shelley was fabulous to work with. Very professional, polite and informative. Definitely recommend.
-      
-      Jason
+      We have hired Corner2Corner cleaning for various full home post-construction cleanings and have been very happy with the attention to detail and friendly team. The communication has always been great. I would highly recommend Corner2Corner cleaning
 ---

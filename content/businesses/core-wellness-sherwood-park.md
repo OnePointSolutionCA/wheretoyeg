@@ -24,42 +24,31 @@ photos:
   - "/photos/core-wellness-sherwood-park-g1.jpg"
   - "/photos/core-wellness-sherwood-park-g2.jpg"
 rating: 4.9
-review_count: 694
+review_count: 710
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "chiropractors"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Shannon Breen"
+  - name: "Yvonne Regnier"
     rating: 5
-    date: "2026-06-20"
     comment: |
-      Dr. Pilling, Brooke and the entire CORE team are amazing! They helped me get rid of my sciatica and lower back pain, and our whole family goes to CORE Wellness. They’re fantastic with young athletes, caring, knowledgeable, and always take the time to help. Highly recommend!
-  - name: "luciana densky"
+      This was my first time seeing Kelsey Slade and she was a delight to deal with. She is incredibly professional, courteous and really took the time to listen to my concerns. She clearly knows what she is doing, but what I appreciated most was that she explained every step of the process to me and always asked for permission before doing anything. Highly recommend!
+  - name: "Michael Kalenchuk"
     rating: 5
-    date: "2026-05-11"
     comment: |
-      I can’t say enough wonderful things about Core Wellness. From the moment you walk through the doors, you’re greeted with warm, welcoming smiles and an environment that instantly makes you feel comfortable and cared for. Every experience I’ve had here has been incredibly positive, and it’s clear that the entire team genuinely values their patients and the care they provide.
-      
-      I especially want to give a huge thank you to Blake Ackerman, the chiropractor at Core Wellness. Blake consistently goes above and beyond to make me feel comfortable and supported during every appointment. He is not only extremely knowledgeable and professional, but also incredibly kind, patient, and compassionate. He truly takes the time to listen, answer questions thoroughly, and make you feel heard instead of rushed. You can tell he genuinely cares about helping people feel their best, and that level of care is so rare and appreciated these days.
-      
-      The rest of the staff are equally amazing — friendly, accommodating, and always creating such a positive atmosphere. It’s refreshing to find a clinic where everyone is both highly skilled and genuinely kind. You can feel the positive energy the moment you walk in.
-      
-      I’m incredibly grateful to have found Core Wellness and would highly recommend them to anyone looking for compassionate, professional, and exceptional care. Thank you to Blake and the entire team for making every visit such a great experience!
-  - name: "Sofia Hussein"
+      I have visited Core Wellness a few times now, every time has been a healing and supportive experience. Lauren the Massage Therapist was attentive and friendly. She worked very hard with great effort the entire 60 minutes. I left feeling refreshed and ready to take on the work week. Highly Recommend. Thanks again Lauren.
+  - name: "Jacqueline Bruglemans"
     rating: 5
-    date: "2026-08-10"
     comment: |
-      I had such a great experience with Kelsea at Core Wellness! As a first-time mom preparing for birth with pelvic physio, I really appreciated how knowledgeable, friendly, and easy to talk to she was. She made me feel comfortable and explained everything so well. I feel much more prepared and would definitely recommend Kelsea!
-  - name: "Arlene Blackmore"
+      Kelsey was incredibly knowledgeable and professional. She took the time to really listen to me and explained everything she was doing in a way that made me feel comfortable and involved in my care. I really appreciated how creative she was in modifying movements to work within my current limitations. I felt heard, supported, and confident in her approach, and I’m genuinely looking forward to continuing to work with her!
+  - name: "Scott Schuster"
     rating: 5
-    date: "2026-04-30"
     comment: |
-      A friend of mine recommended Dr Clayton Pilling at Core Wellness and I am so grateful that she did.  He is the best chiropractor I’ve ever experienced.  My husband has now changed over to Pilling and is also very satisfied the results he gets from seeing him.
-  - name: "Taryn McCartney"
+      Braden has been great helping me with my plantar fasciitis. It has gone from unbearable pain to functional mobility in two weeks. To me, that’s pretty amazing since nothing else was helping. I appreciate his help and would recommend him to anyone with similar issues.
+  - name: "James Carter"
     rating: 5
-    date: "2026-06-16"
     comment: |
-      I have seen Sydney for Massage and Brooke for Physio and both are absolutely fantastic. I've never done physio before and Brooke explained things really well and helped guide me through the necessary movements and was so easy to talk to. Sydney was able to make me feel better without the pain/soreness I usually get after a massage as well also being so easy to talk to and responsive to my preference for pressure etc. Would highly recommend either or both for your aches and pains!
+      Dr Ackerman is excellent. I've seen several chiropractors over the years and none of them have the same knowledge and passion that Dr Ackerman has. I highly recommend his services.
 ---

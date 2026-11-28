@@ -24,7 +24,7 @@ photos:
   - "/photos/coras-breakfast-g1.jpg"
   - "/photos/coras-breakfast-g2.jpg"
 rating: 4.2
-review_count: 858
+review_count: 867
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -36,19 +36,25 @@ tags: ["edmonton", "specialty"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Courtney Schultz"
-    rating: 5
-    date: "2026-07-14"
-    comment: |
-      Sooo good. My moms first time to Cora’s and she loved it too! We both got the avocado toast 🤤
   - name: "Leigh Guy"
     rating: 5
-    date: "2025-07-17"
     comment: |
       This place is amazing all round. The helpings, the menu, the food (presentation, prep, taste) the service, the aesthetics. Just a great place to eat out...especially breakfast or brunch.
+  - name: "Courtney Schultz"
+    rating: 5
+    comment: |
+      Sooo good. My moms first time to Cora’s and she loved it too! We both got the avocado toast 🤤
+  - name: "TheSettler"
+    rating: 3
+    comment: |
+      Went here today and the food looked good but it wasn’t good. The poutine was okay but it wasn’t what I expected. It was a weird looking sauce and not fries but pieces of potatoes that were like hashbrowns. The burger sucked! It has egg on it with processed cheese that was nasty to eat. The server had already asked how things were but it was too soon and I couldn’t answer that. It felt awkward. So I will save you the trouble of this dish. My party said their food was good so just avoid the burger and poutine. The burger was really bland tasting. Would never get that dish again. It looks good from a picture but it was not good
   - name: "Kai K"
     rating: 5
-    date: "2026-06-04"
     comment: |
       My family went out for breakfast for one of our kids birthday's and the experience was excellent! Our server Chantel, was friendly, engaging and excellent at making genuine connection. The atmosphere was calm because the music was not obnoxiously loud. The food was served quickly and was very good. After our meal, our server brought out an apple slice swan as a surprise which brought the biggest smile to our kid! Thank you for a great experience.
+  - name: "sh be"
+    rating: 5
+    comment: |
+      sweet & salty  September is delish!
+      Flavour display packaging  quality Cora's has it all. Most expensive breakfast I ever had. But an excellent treat no regrets. Thank you to the staff.
 ---

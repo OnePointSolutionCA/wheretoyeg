@@ -20,7 +20,7 @@ hours:
   sunday: "9:00 AM–9:00 PM"
 photos: ["/photos/community-natural-foods-1.jpg", "/photos/community-natural-foods-2.jpg", "/photos/community-natural-foods-3.jpg"]
 rating: 4.3
-review_count: 131
+review_count: 132
 price_range: "$$"
 amenities:
 
