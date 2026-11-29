@@ -23,34 +23,41 @@ photos:
   - "/photos/cozy-nail-lounge-stalbert-g1.jpg"
   - "/photos/cozy-nail-lounge-stalbert-g2.jpg"
 rating: 4.7
-review_count: 39
+review_count: 54
 price_range: "$$$"
 amenities: []
 tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Angie Rutherford"
+    rating: 5
+    comment: |
+      100/100 Beautiful Place. Decorated for Fall.. Great Massage Chairs.. and VIVIAN Is EXCELLENT.. Great Humour, EFFICIENT...I didnt feel rushed. I had the Jo Malone Pedicure. Loved EVERY minute of it.... Rhankyou I Appreciate YOU🥰
+  - name: "Corry Hruschak"
+    rating: 5
+    comment: |
+      After seeing a video of the Cozy Nail Lounge, I knew I had to go there to get my nails done. It is an absolutely gorgeous place and they are very good at doing naiIs.
+      
+      I ended up getting the cat’s eye nail polish (Cats Eye B) and it is so beautiful.
+      
+      My husband and I are going to be going back to have pedicures done,  maybe within the next month or so.
+      
+      Thank you very much to everyone at the Cozy Nail Lounge.
+  - name: "Katelyn Sherman"
+    rating: 5
+    comment: |
+      5 out of 5 experience! The staff are truly the sweetest and make you feel so welcome from the moment you walk in. Hands down the best pedicures I’ve ever had!
+      
+      The space is absolutely beautiful, incredibly clean, and so relaxing. You can tell they really care about every little detail and making sure you have the best experience. I can’t recommend them enough — I’ll definitely be back! 🤍
   - name: "Karla KFed"
     rating: 5
-    date: "2026-07-21"
     comment: |
       Cozy Nails deserves every one of these five stars! The staff are absolutely amazing, professional, and so welcoming. I had a wonderful evening enjoying a pedicure, scalp massage, and facial, and every service was exceptional.
       
       A special thank you to Chou for making me feel like royalty from the moment I arrived. Your kindness, attention to detail, and outstanding care made for such a relaxing and memorable experience. You’re a sweetie and I can’t wait to come back! ❣️
-  - name: "Kara McClure"
+  - name: "Alex Spence"
     rating: 5
-    date: "2026-08-31"
     comment: |
-      Checked out the newly open nail salon near the Mercato. Didn't have an appointment but walked in to have my shellac removed and Bi took wonderful care of me! The space is clean and beautiful! And the Manager also chatted to me about the services that they offer. This would be a great spot for a bridal party or gals day out! They have 6 Pedicure chairs with the massage function and several manicure stations too. Can't wait to come back again! I ended up staying for a Pedicure with regular polish and it was so relaxing!
-  - name: "Athena P"
-    rating: 5
-    date: "2026-07-25"
-    comment: |
-      This place is AMAZING!
-      Girls are so talented! I had such a great experience here! The salon is clean, welcoming, and has a relaxing atmosphere. The nail technician was very detail-oriented, patient, and made sure everything looked perfect before I left. My nails turned out beautiful, and I've already received so many compliments. If you're looking for quality work and friendly service, I highly recommend this salon. I'll definitely be coming back!
-  - name: "Skye Dyrland"
-    rating: 5
-    date: "2026-08-09"
-    comment: |
-      Had a great mani and pedi! Really took the time to make it perfect. Clean, friendly, will go back!
+      11/10 would highly recommend cozy nails! The staff was soo nice and helpful when we couldn’t find our way there. We’re from out of town and just finished driving 13 hours. They accommodated myself and two of my daughters and did an absolutely amazing job! They just opened 4 days ago, go check them out!
 ---

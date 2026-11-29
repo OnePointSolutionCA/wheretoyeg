@@ -16,11 +16,11 @@ hours:
   wednesday: "8:00 AM–6:00 PM"
   thursday: "8:00 AM–6:00 PM"
   friday: "8:00 AM–6:00 PM"
-  saturday: "9:00 AM–5:00 PM"
+  saturday: "Closed"
   sunday: "Closed"
 photos: ["/photos/coronation-physiotherapy-1.jpg", "/photos/coronation-physiotherapy-2.jpg", "/photos/coronation-physiotherapy-3.jpg"]
 rating: 4.8
-review_count: 102
+review_count: 108
 price_range: "$$"
 amenities:
 
@@ -28,14 +28,26 @@ tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Susan Bolseng"
+  - name: "ELLEN DORCAS WANJIRU"
     rating: 5
     comment: |
-      I was welcomed from the first time I went in to inquire about physio. The receptionist was pleasant and caring. My consultation was very professional and everything was explained to me. When I go for my treatments I feel like the staff really care and the treatments and follow up are great. The center is clean and well equipped
-  - name: "Dave"
+      I had a very positive experience at Coronation Physiotherapy. The front staff are friendly, courteous, and welcoming. My therapist, Gugan, is professional, knowledgeable, and particularly experienced in treating shoulder tears. He takes the time to understand the injury and focuses on proper healing and recovery. The home exercises given are simple and work I appreciate the care and professionalism I have received and highly recommend for complicated  injuries
+  - name: "Beverly Dantzer"
     rating: 5
     comment: |
-      Gugan and the rest of the team were such a pleasure to work with during my knee replacement rehab. Very patient and knowledgeable in response to my questions and we worked at a reasonable pace. I had very good progress.
+      I’ve been coming for physio since I broke my humerus in a skiing accident six months ago.
+      Kate and Naz have been fantastic… I started treatment with Serife and now am being treated by Gugan..
+      
+      My journey to recovery has been long and ongoing but with the help  of this amazing group I can see a great improvement ♥️
+      
+      Gugan certainly knows his stuff.
+      I highly recommend coronation Physiotherapy
+      
+      Bev Dantzer
+  - name: "handy man"
+    rating: 5
+    comment: |
+      I’ve been going to Coronation Physiotherapy for various injuries over many years, and I can't recommend them enough. Whether it's dealing with the physical wear and tear of a demanding job or recovering from specific injuries, their team is top-notch. They take the time to figure out the root of the problem, provide practical treatment, and give you the tools to recover properly and stay moving. Fantastic clinic and a genuinely great group of professionals!"
   - name: "Kaycie Richard Frederick"
     rating: 5
     comment: |
@@ -46,8 +58,4 @@ reviews:
     rating: 5
     comment: |
       I went in with vertigo.  I had been suffering with it for 5 weeks.  After one session with Gugan, I was over it.  Wonderful experience.  I highly recommend this location for your physiotherapy needs.  Staff are amazing!
-  - name: "Karen Pacheco"
-    rating: 5
-    comment: |
-      I have been suffering from back pain for quite some time and have not been able to see any sense of relief from the many chiropractic and acupuncture offices that I have visited. I recently began seeing Leigh at Coronation Physiotherapy and right away I knew that things were going to look a bit different than I was used to. Leigh took the time to properly access my issues and we came to realize that what I thought was the issue was in fact not the problem area. Leigh has been able to use a combination of services at each of my visits to properly deal with all of the problematic areas. Her staff that she has working with her are all so pleasant and welcoming and checking in on me to make sure that everything is feeling OK! Im glad I have found Coronation Physio and look forward to finally feeling relief from the pain I have been encountering!
 ---

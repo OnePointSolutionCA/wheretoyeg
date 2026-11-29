@@ -24,55 +24,37 @@ photos:
   - "/photos/cougar-paint-collision-inc-g1.jpg"
   - "/photos/cougar-paint-collision-inc-g2.jpg"
 rating: 4.7
-review_count: 464
+review_count: 472
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "collision"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Thais Sahib"
+    rating: 1
+    comment: |
+      This shop was recommended to me by my insurance company as a Goldstar shop. People were helpful and great to talk to however, I’m severely disappointed in the outcome. I had one fender brand new , painted, and replaced. Colour match is alright. Paint job itself seems well done however I can see many aggressive sand scratches left under the paint and a dent in the panel. For some reason I wasn’t called when my vehicle was finished. I was waiting for several days even though my car was already done. My car was given back to me extremely dirty, covered in a muddy rain pattern, full of dust. My tires were also flat when retuned… thats very annoying. they also replaced a lightbulb for my headlight which I truly appreciate however it is a very different colour so it does not match the other headlight.
+  - name: "Avel Espiritu"
+    rating: 5
+    comment: |
+      I took my Kia Sorento to Cougar Paint & Collision for rust above the windshield and on the rear hatch. I’d already waited 30 minutes at another shop for an appointment that no one showed up for, so I really appreciated the time Graham took with me. He gave me a quote and suggested looking for a used rear hatch. He even gave me a list of places to call. That advice saved me a lot compared with repairing and repainting the original hatch or buying a new one.
+      
+      The team repaired the rust above the windshield, replaced the windshield, and added a 3M protective strip to help keep the rust from coming back. They also installed the replacement hatch. My Sorento looks like new again!
+      
+      When I dropped it off, Graham even gave me a ride home, which saved me from having to book an Uber. I really appreciated that. Everyone I met, from the front desk to the shop, was kind and welcoming. I’d highly recommend Cougar Paint & Collision and will go back for any future bodywork.
+  - name: "Sasagawa Nanako"
+    rating: 5
+    comment: |
+      I highly recommend you to bring your car to Couger if you are struggling to find the right shop.
+      After a minor collision, my insurance told me to find a shop which would perform the repair for lower cost, or it would have to be a write off. I went to a few places, but only Cougar could help me. The joy I felt in my own car driving home after the repair was beyond words.
+      The repair work was flawless. All the staff was friendly and caring. I am sincerely grateful for the excellent job they did.
   - name: "nolan shone"
     rating: 5
-    date: "2026-04-07"
     comment: |
       Talked to Gordon about getting my fairing, fender, saddle bags and side panels painted to match the rest of my bike. Him and the rest of the team there are great to deal with. Prices were fair and the paint was a perfect match. Can't recommend them enough. They are a busy shop so you do gotta have patience but they keep you updated along the way plus you are supporting local using them. Will definitely use them again in the future.
-  - name: "Jennifer Ferguson"
+  - name: "Stephanie"
     rating: 5
-    date: "2026-06-26"
     comment: |
-      Brought my daughter’s car to Cougar to fix it after she rear ended someone. I am so happy with the work they did. The car looks great now, their price was fair, and it was finished early. Great place to deal with.  Thank you for taking care of us!!
-  - name: "Dee Sayer"
-    rating: 5
-    date: "2026-07-15"
-    comment: |
-      Wanted to reach out to Graham! The best auto repair shop in town
-      If I may I remember my dad at the office of Ardvark Auto which was on 120 ave and 66 St. Then moving the business to just before the underpass southbound on 66 street , right hand side going northbound about 124 ave . My dad had 2 vehicles painted back then and one I lived was a Ford Bronco with side rails and the vehicle was painted with flames over top a black base
-      Wow the work man ship was amazing and I’m older now but the auto body shop was an amazing memory that I still hold dear to my heart!
-      
-      Everyone, this shop is the best shop in Edmonton and need any work done , this is the place
-      
-      Congratulations on your success Graham
-      
-      Regards
-      D.Sayer
-  - name: "Grant Inman"
-    rating: 5
-    date: "2026-07-17"
-    comment: |
-      I needed a repair done on my classic car and was recommended to Cougar Paint and Collision by a fellow classic car enthusiast.  They did an excellent job of blending the new paint in with the existing paint.  I challenge anyone to tell what areas they repainted.  Graham and Cameron were a pleasure to deal with.  As well I had some decal stripes to put on that were OEM and they did not fit very well.  They have a shop close by they work with, and they cut new ones and installed them for a very reasonable price.  That shop did an excellent job with the stripes.  I would recommend this shop for all your paint and body work needs.
-  - name: "Glen Buchta"
-    rating: 5
-    date: "2026-02-20"
-    comment: |
-      Last fall I ordered a sidecar kit for my Royal Enfield motorcycle.  It only came in the color black and I wanted it painted to match the motorcycle.  I contacted Graham at Cougar Paint & Collision who quoted me a fair price to do the job.  After breaking down and scuffing the sidecar kit I brought the body and various pieces into Cougar, dealing with Gordon at this point.
-      
-      Firstly, I have to say all the staff at Cougar were tremendous to deal with.  Very friendly, accommodating and professional.  Secondly, they matched the color with the motorcycle side cover I gave them to a tee.  Very happy with this.
-      
-      One minor hiccup occurred in that the bracket used to mount the tail light onto the fender was lost in the process.  I give credit to Gordon who immediately offered to manufacture a new bracket to remedy the problem.
-      
-      Overall my experience with Cougar Paint & Collision was first class.  From the moment I walked in the door until I picked up the finished product the process was painless.  When a part went missing, they fixed the problem without hesitation.  And of course, the workmanship was awesome!
-      
-      I highly recommend Cougar Paint & Collision and will use them in the future should the need arise.
-      
-      Now, I can't wait for spring to get my sidecar on the road!
+      We had a great experience with Cougar Paint & Collision. Everyone was so friendly and helpful, the work was done really well and our vehicle looks great! I really appreciated all the little touches too, like the water bottles in the car at pick up. It’s those small things that make a difference and give a more personal touch! Would definitely recommend them!
 ---

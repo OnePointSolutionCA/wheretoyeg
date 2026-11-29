@@ -32,24 +32,24 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Cami Tyree"
     rating: 5
-    date: "2025-12-03"
     comment: |
       I had an excellent experience with Crescent Electrical Services. Mustafa was kind, prepared, and extremely professional from start to finish. He arrived on time, quickly diagnosed the issue, and explained everything clearly so I understood what was happening. He was thorough and careful. I really appreciated his respectful attitude and the quality of his service.
       
       I highly recommend Mustafa and Crescent Electrical Services for any electrical work. I will be using them again.
   - name: "Ahmed S"
     rating: 5
-    date: "2025-02-08"
     comment: |
       I had a recent issue with some outlets not working and a couple of light fixtures failing to turn on, and I called Crescent electrical with Mustafa. He fixed the issue quickly because it turned out to be a minor issue with the breaker switches. Really nice guy with prompt service,  and he also arrived on time. Highly recommended.
   - name: "Rama Nabhan"
     rating: 5
-    date: "2024-08-26"
     comment: |
       I highly recommend them. They did a wonderful job doing all the electrical work in my basement. They responded quickly and their prices are very fair.
+  - name: "Lindsay Smith"
+    rating: 3
+    comment: |
+      The job was well done but unfortunately the tech left and the Ecobee door sensors are not working. The rating would have been 5 Stars otherwise for the work that was done
   - name: "Nor Hajrshed"
     rating: 5
-    date: "2024-08-25"
     comment: |
       I needed some new security camera installed. They did a very well-done job. We will definitely work with them again.
 ---

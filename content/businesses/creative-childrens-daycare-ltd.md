@@ -30,32 +30,27 @@ tags: ["edmonton", "childcare"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Colby Miller"
+    rating: 5
+    comment: |
+      Wonderful experience here with our 2 young boys for the last 4 years. Amazing people here and my kids love it here, a lot of times hard to even get them back home lol.
   - name: "Freddie Nuez"
     rating: 5
-    date: "2025-04-22"
     comment: |
       This daycare is a child friendly and safe environment for the children. My baby loves coming here for almost two years now. He likes to go to daycare everyday because all the staffs are protective, responsive, loving and caring. They treat and protect my little one like their own.
       I would highly recommend this daycare to anyone in the area. 100/10
-  - name: "flerry ann abarca"
-    rating: 5
-    date: "2025-04-12"
-    comment: |
-      my little one coming here for 2 yrs and he loves it specially when teacher Russell is the one who watch him. Before  we just park to daycare my little one start crying but when Russell is his teacher he even ignore my husband and run to his teacher Russell right away. Russell had patience to do crafts with him. We're happy and satisfied in this daycare. Highly recommended.
   - name: "Marilou Revilla"
     rating: 5
-    date: "2023-11-10"
     comment: |
       My two boys love coming to this daycare for about 1.5 years now. Moving from the city, I was worried I wouldn't be able to find a loving daycare for them. But the staff are great here. Very flexible and accommodating, and best of all my boys are happy! Every single day when I pick them up, they always tell me they had an awesome day. They are always looking forward to going to daycare.
       I also love that there's always activities for them to do, especially in the summer when they have a carnival day and they get to win prizes. They love it! I would definitely recommend them to my friends and family 😀
-  - name: "james goerke"
-    rating: 5
-    date: "2025-04-17"
-    comment: |
-      Amazing and very friendly staff! My daughter has been going here for over a year and loves all the staff! They have great communication skills and also seem to care deeply about entertaining and educating the kids. 10/10 would recommend
   - name: "mar b"
     rating: 5
-    date: "2023-10-04"
     comment: |
       Before having to put my son in daycare I was very anxious about the process. Creative Children’s daycare has been wonderful though, my son loves the staff and has made lots of friends there. The staff are great at keeping me informed of everything going on with him and are very accommodating when it comes to communicating with me, even after hours. I’ll be putting my second son into daycare at 12 months and thanks to them I have no anxiety about it this time.
       A great daycare!
+  - name: "flerry ann abarca"
+    rating: 5
+    comment: |
+      my little one coming here for 2 yrs and he loves it specially when teacher Russell is the one who watch him. Before  we just park to daycare my little one start crying but when Russell is his teacher he even ignore my husband and run to his teacher Russell right away. Russell had patience to do crafts with him. We're happy and satisfied in this daycare. Highly recommended.
 ---

@@ -21,7 +21,7 @@ hours:
 photos:
   - "/photos/cozy-home-maid-service-inc-3.jpg"
 rating: 4.8
-review_count: 186
+review_count: 189
 price_range: "$$"
 amenities:
 
@@ -29,24 +29,24 @@ tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Marion Comeau"
+  - name: "andrea santerini"
     rating: 5
     comment: |
-      We have been using Cozy Home Maid Service regularly and are never disappointed. They come prepared, on time and always do an amazing job! I would highly recommend this company to come clean your home!!  Trustworthy, kind, hardworking and efficient!
+      Fantastic company. I had an excellent experience with Cozy Maid. Everybody is extremely professional and very very easy to deal with. Elena in the head office is extremely accommodating but very professional and able to solve any problem that may arise. Irina the housekeeper is very hard working, honest, accommodating and very caring. She is very good with pets, and I always felt confident in leaving my two dogs with her when she was working. I would recommend this company to everybody. Satisfaction guaranteed!
+  - name: "Hilary Nash"
+    rating: 5
+    comment: |
+      Had Cozy Home Maid, come to do a after renovation clean , prior to our move in date. The condo was filled with dust from the flooring install, Iryna and her partner did and amazing job. They arrived on time, and got straight to the job and had all of their cleaning supplies with them. When we returned, I could see the clean as soon as i walked it, everything was wiped down and the place smelled fresh. Would certainly recommend then to anyone looking for a professional clean.
+  - name: "Betty Kalathoor"
+    rating: 5
+    comment: |
+      We have been using Cozy Home Maid Service Inc. and have been extremely happy and satisfied with their cleaning services. Eleana is very easy to deal with and is very responsive with scheduling and inquiries. We also find that the cleaners are professional, timely and efficient. We would highly recommend their services!
+  - name: "Mike MacBeath"
+    rating: 5
+    comment: |
+      I have used Cozy Home Maid Service quite a few times and have always been pleased with the work they do. I would recommend using them if you are looking for someone to clean your house.
   - name: "Heather H"
     rating: 5
     comment: |
       I booked Cozy Home Maid Service for a first-time deep clean. The cleaner was thorough, easy to work with, and careful with my belongings. I would happily book with this company again.
-  - name: "Dolores Wynnyk"
-    rating: 2
-    comment: |
-      I have used these cleaners for a few years. Most often I received good service depending on who did the cleaning. There were some good ones but the last time I had them in, the person did a horrible job.  When she first walked in her comments were strange and you could see she wasn't happy with the size of the house. She was here 3.5 hours and didn't vacuum anything, claiming that my vacuum was difficult which is not.  I had left something on the rug by our TV and it was still there when I came back. The ottoman was not vacuumed either. There were no vacuum marks and still things on the rugt. We are in a bungalow and she didn't vacuum the stairs to the basement or the rugs in the basement which is finished. There was no dusting down there either. I am not sure what she did for 3.5 hours. I was very, very dissatified with the work that was done. I complained to the owner who said it was the first time this person had a complaint which is hard to believe. I took pictures of the areas that were not vacuumed but the owner disregarded them, not even looking at them. She took one hour of work off our bill. If there was good customer service she would have had another person come in and redo it. My husband who has a bad knee vacuumed it as I was unable to. I want to fully support the ladies from Ukraine but because this happened, and the fact that some emails in the past were rude, this was the last straw. I will not be using them again.
-  - name: "Jonathan Blackley"
-    rating: 5
-    comment: |
-      Lesya and Irina were lovely to work with and left our apartment spotless in the 3 hours we had them for. We would happily hire them again for any future cleaning needs!
-  - name: "Michael McTeague"
-    rating: 5
-    comment: |
-      Very good service. Iryna always made sure that everything was spotless before she left. We would certainly use Cozy Home Maid again.
 ---

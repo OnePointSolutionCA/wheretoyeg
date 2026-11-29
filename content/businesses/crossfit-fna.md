@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/crossfit-fna-1.jpg", "/photos/crossfit-fna-2.jpg", "/photos/crossfit-fna-3.jpg"]
 rating: 4.9
-review_count: 118
+review_count: 119
 price_range: "$$"
 amenities:
 
@@ -28,26 +28,25 @@ tags: ["edmonton", "crossfit"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Christie Bezaire"
+    rating: 5
+    comment: |
+      As an affiliate owner myself (All Level CrossFit)
+      I am always looking for other CrossFit gyms with great energy, people, programming and equipment. I definitely have found that here. The staff are positive, fun and welcoming. The members all seem great so far. The gym is impressively organized and clean. I am very excited to be sweating with this group of great people.
   - name: "Cindy Van Damme"
     rating: 5
     comment: |
       I'm new to Crossfit and everyone at FNA has been so helpful and nice to workout with. The staff and even the other members made me feel welcome and helped me understand and properly do each workout. It's obvious they know what they're doing and love doing it
+  - name: "Dave Van Oene"
+    rating: 5
+    comment: |
+      My son just completed a (hockey specific) summer training program at FNA, and it was amazing. Mike and the team are great, they really pushed the athletes to push themselves!  We will definitely be back!
   - name: "Andrew Geimar"
     rating: 5
     comment: |
       good sweat with coach kayla. friendly staff and members.  super clean gym.  if you’re into crossfit or just want to get back into shape check them out.
-  - name: "Ravi Sunder"
+  - name: "Lisette"
     rating: 5
     comment: |
-      Did a drop in class while visiting Edmonton. Was an awesome gym. Very welcoming and safe, clean and good technique tips from Coach Mike.
-  - name: "Bennet Williams"
-    rating: 5
-    comment: |
-      Very clean and organized gym with more equipment than you could want it’s all current mostly rogue. The programming is awesome. The coaches  Are very good. It’s one of the better CrossFit gyms I’ve been to by far.
-  - name: "Jen Blake"
-    rating: 5
-    comment: |
-      I recently worked with the nutrition team at CrossFit FNA, and absolutely LOVED IT! Brittney and Kayla helped set me up with my daily required nutrition intake, kept me motivated with check ins, and made me realize that food is definitely my friend, not the enemy! I’m eating more food now than I used to, and feeling fitter! I love it! In the last four weeks I lost an inch and a half on my waist alone!
-      I recommend this nutrition team to help you hit your goals!
-      Thanks Brittney and Kayla! ❤️
+      I reached out to Kayla to help me work on kicking my grazing habits and motivate me to meal prep, eat more balanced meals throughout the day and prioritize building muscle and feeling better. She kept me accountable throughout, kept track of my daily habits and goals and I found her very professional and knowledgeable. I'm grateful for the tools I've been given and the new habits and energy Kayla has given me.
 ---

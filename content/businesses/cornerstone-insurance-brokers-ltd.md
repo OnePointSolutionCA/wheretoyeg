@@ -28,6 +28,16 @@ tags: ["edmonton", "insurance"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Freddy Rodriguez"
+    rating: 5
+    comment: |
+      I had an excellent experience working with Kayla! I purchased a commercial vehicle on Sunday and had been struggling to get insurance in place so I could bring it home. My existing insurance provider required me to obtain and submit several documents myself, while another broker I contacted on Monday was still waiting for a response from their insurance partners by Wednesday.
+      
+      I reached out to Kayla on Wednesday, and within 15 minutes, she had gathered all the necessary information over the phone and had my insurance completely sorted out by the end of the day.
+      
+      Kayla was professional, efficient, knowledgeable, and incredibly responsive. She made what had been a frustrating and time-consuming process feel effortless. Thanks to her, I was finally able to bring my vehicle home that same day.
+      
+      I’m extremely grateful for her help and genuinely impressed with the level of customer service she provided. I would highly recommend Kayla to anyone looking for a reliable insurance broker who values their time and gets things done!
   - name: "Meliah Brodland"
     rating: 5
     comment: |
@@ -66,10 +76,4 @@ reviews:
     rating: 5
     comment: |
       We received excellent service, prompt answers and good advice. Having Cornerstone Insurance as our broker not only saved us considerable money on our home renewal, but also gave us confidence that we were getting the right coverage.
-  - name: "Mike M"
-    rating: 5
-    comment: |
-      I recently needed to secure insurance for my corporation and came across Cornerstone Insurance. I was connected with Briana, their Commercial Lines Account Manager, and she made the entire process incredibly clear, transparent, rapid, and easy.
-      
-      Commercial insurance can often feel overwhelming, but Briana’s expertise and streamlined approach stripped away all the complexity. A big thank you to Briana for the great service, I highly recommend reaching out to her for your business insurance needs!
 ---

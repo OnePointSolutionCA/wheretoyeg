@@ -11,16 +11,16 @@ phone: "(780) 885-2538"
 website: "https://www.cosw.ca/"
 google_maps_url: "https://maps.google.com/?cid=5606567273965020374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "11:00 AM–6:00 PM"
-  tuesday: "10:00 AM–6:00 PM"
-  wednesday: "10:00 AM–6:00 PM"
-  thursday: "10:00 AM–6:00 PM"
-  friday: "10:00 AM–6:00 PM"
-  saturday: "11:00 AM–6:00 PM"
+  monday: "11:00 AM–6:00 PM, 8:00 PM–12:00 AM"
+  tuesday: "10:00 AM–6:00 PM, 8:00 PM–12:00 AM"
+  wednesday: "10:00 AM–6:00 PM, 8:00 PM–12:00 AM"
+  thursday: "10:00 AM–6:00 PM, 8:00 PM–12:00 AM"
+  friday: "10:00 AM–6:00 PM, 8:00 PM–1:00 AM"
+  saturday: "11:00 AM–6:00 PM, 8:00 PM–1:00 AM"
   sunday: "Closed"
 photos: ["/photos/cosw-1.jpg", "/photos/cosw-2.jpg", "/photos/cosw-3.jpg"]
-rating: 4.9
-review_count: 655
+rating: 5
+review_count: 799
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -30,29 +30,28 @@ tags: ["edmonton", "dessert-cafes"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Samantha N."
+  - name: "Cyril Nuere"
     rating: 5
     comment: |
-      HIGHLY RECOMMEND!
-      I have to say I truly appreciate the late hours!
-      Sometimes you just need some fresh and delicious cookies! Biscoff Oreo brownie and the pistachio one were sooo good!
-      Definitely have to try the 10second game! That’s a fun one!
-      Service was great and they answered all our questions too!
-      Will definitely come back!
-  - name: "Meredythe Juch"
+      The cookies were delicious and freshly baked in taste and texture. The red velvet cookie was perfect for something unique and indulgent, while the chocolate chip cookie was ideal for a classic sweet treat. Definitely worth trying!! Deserving of their perfect score here. Get yourself these tasty treats!
+  - name: "Ameerah"
     rating: 5
     comment: |
-      Most amazing cookies you will ever taste. By far reordering for any occasion!!! They still taste like homemade cookies. The flavours are exquisite, my fav being the pistachio and red velvet. But you can’t go wrong with any of them. I wish I bought each one!! The worker that served me was so nice and helpful. They have really killed it with this place !!! Highly, highly recommend!!!
-  - name: "Paige Hamborg"
+      Great experience! The owner was very welcoming and positive, which made the visit even better. According to my sister, they have the best milkshakes she’s ever tried, so I’ll definitely be back to try one myself!
+      
+      The cookies were also really good and definitely worth the hype. My favorite was the Kinder cookie... it was so good! I also tried the chocolate chip cookie, which was a bit too chocolatey for me personally, but overall the cookies were delicious.
+      
+      Overall, we had a great experience, and I’ll definitely be back!
+  - name: "Phat Boy"
     rating: 5
     comment: |
-      My boyfriend and I came here for the first time today and what a wonderful experience, greeting with a warm hello and a SAMPLE?! How amazing, the cookies literally came right out of the oven are fall apart in your hands. Great atmosphere, great customer service. All around great experience. 10/10
-  - name: "Mike Kehl"
+      Popped in to try their cookies and was greeted with sample from the friendly owner, Ibrahim! Tried the salted caramel and the red velvet and both were fantastic! Not overly sweet and baked perfectly throughout. If you like big, stuffed cookies, you’re going to love this place! Will definitely be back to try their dipped ice cream treats! Highly recommend…enjoy playing the 10 second challenge and win your cookie for free!
+  - name: "Andres Dorado"
+    rating: 4
+    comment: |
+      Decadent and delicious. Not all of the cookies were equally as delicious - there were definitely some we preferred more than others, but being able to choose from a wide selection of cookies was quite fun. My favourite was the red velvet cookie, as the cream cheese filling was wonderful! I also enjoyed that they offer a cookie subscription program, allowing you to try their newest cookie - delivered to you! And for $1 a month, it's a bargain.
+  - name: "Christian"
     rating: 5
     comment: |
-      Great cookies. One of the best I have had in a while. Owner seems nice and friendly. Will come back and support this place every time I visit Edmonton.
-  - name: "Davin Yu"
-    rating: 5
-    comment: |
-      Cookies were delicious and owner was super friendly! Definitely will come back!
+      Best cookies I’ve tried in town! Definitely check it out.
 ---

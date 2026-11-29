@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 4.9
-review_count: 95
+review_count: 97
 price_range: "$$"
 amenities:
 
@@ -40,12 +40,12 @@ reviews:
     rating: 5
     comment: |
       CreoLogic Design is a great company.  Kelly the Owner is wonderful to work with.  Him and his team are very knowledgeable and provide excellent service with AWESOME Results.  I highly recommend them.  We have been using CreoLogic for almost 10 years!  :)
-  - name: "ed powley"
-    rating: 5
-    comment: |
-      We have been using Kelly and his team for the last 10 years he and his team has designed our website for Garage104, our seo is  updated,  our site is changed up regularly to keep us ranking high with google searches. We highly recommend Kelly and his team for your website needs.
   - name: "ed smith"
     rating: 5
     comment: |
       My business have been using Creologic for over the last 5 years, Kelly and his team are very attentive to our needs on keeping  our website current and relevant to keep us ranking high with google. I highly recommend CreoLogic for you website creation and updating of our content.
+  - name: "Mark Bakker"
+    rating: 5
+    comment: |
+      Kelly has always had exceptional service and communication!!! Great to work with!
 ---

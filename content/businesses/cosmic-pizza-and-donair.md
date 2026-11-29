@@ -6,7 +6,7 @@ subcategory: "pizza"
 neighborhood: "Spruce Grove"
 address: "93 McLeod Ave #108, Spruce Grove, AB T7X 2Z7"
 rating: 4
-review_count: 301
+review_count: 310
 tier: "featured"
 phone: "(780) 571-1997"
 website: "https://sprucegrove.cosmicpizza.ca/"
@@ -14,26 +14,32 @@ google_maps: "https://maps.google.com/?cid=1550618856362903633&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/cosmic-pizza-and-donair.jpg"
 reviews:
-  - name: "Ramneek Kaur"
+  - name: "Ameen Ahmed"
     rating: 5
     comment: |
-      CRAVING SATISFIED!! Ordered takeout from Cosmic Pizza yesterday and it was amazing! The pizza was hot, fresh and loaded with toppings. Highly recommend this place for quality pizza! 💯 Special thanks to the staff for customizing my pizza the way I asked.
+      Best pizza in Spruce Grove. The quality of meat is always good- tender and is tasty thanks to the right blend of ingredients. The crust and toppings are in the right quantity. The staff is welcoming. Recommend.
+  - name: "Emma Rand"
+    rating: 5
+    comment: |
+      *EDIT FROM 1 TO 5 STAR*
+      Owner called me once he saw this review and was super apologetic and a great dude. Offered to resolve everything and was super helpful. Small business owners really do care after all :)
+      
+      *ORIGINAL REVIEW*
+      Ordered at 7 pm to make an order, called at 8:20pm to ask where it was. Woman on the phone said that the phone number i entered was incorrected so they couldn't reach me. Asked what number they had and it was my correct phone number. She didn't know what to say to that so I just asked why that stopped them from delivering as the address was correct on the order as well. All i was told was that they "tried to call you" but i had no missed calls. I had my husband call me to make sure my phone was working afterwards and it was. There was no attempt from a driver to deliver anything (we have a door bell cam and looked). I told her this and she told me to come get my order then. I declined and canceled the order. What a shame, last time I had their donair, it was pretty good. Lesson learned to not cheat on my regular dominio's delivery driver ever again, I know he'd never do this to me haha
+  - name: "Zeeba"
+    rating: 5
+    comment: |
+      Had a good experience, customer service superb
+      
+      Staff made me customized pizza on my request
   - name: "Ashley Steinkey"
     rating: 1
     comment: |
       Pizza quality reflected the price point. $22 for an XL-16inch. Very short on toppings barely ant at all and the sauce had a very odd taste to it. Won't be buying from them again. Service was great.
-  - name: "shahzaib shakil"
+  - name: "Ramneek Kaur"
     rating: 5
     comment: |
-      Best pizza store in town always fresh.They are friendly and welcoming when you walk-in. They've always smile and great customer service.
-  - name: "Nouman Toor"
-    rating: 5
-    comment: |
-      I came here last night with a friend for late night cravings. Manager Nisar made us customize pizza in his own style & put the chicken on top. It was really amazing & so so delicious. Surely coming back here again.
-  - name: "Jossy B"
-    rating: 3
-    comment: |
-      A bit disappointed, ordered some wings tonight and placed the order to be delivered for 7:45 as we wanted them after our toddler went to bed. But they showed up around 6:30-6:45, so our wings sat for an hour getting cold at home. And then when we finally opened them there was hardly any sauce on either of them, and the hot wings weren’t even hot. We have had good wings / pizza from here in the past but tonight I regret not just going to pizza 73 for wings.
+      CRAVING SATISFIED!! Ordered takeout from Cosmic Pizza yesterday and it was amazing! The pizza was hot, fresh and loaded with toppings. Highly recommend this place for quality pizza! 💯 Special thanks to the staff for customizing my pizza the way I asked.
 hours:
   monday: "10:30 AM–11:00 PM"
   tuesday: "10:30 AM–11:00 PM"
