@@ -2653,5 +2653,10 @@
     "source": "/cleaning-services/home-pros-group",
     "destination": "/electricians/home-pros-group",
     "statusCode": 301
+  },
+  {
+    "source": "/grocery-markets/h-mart-edmonton",
+    "destination": "/grocery-markets/h-mart-2",
+    "permanent": true
   }
 ]

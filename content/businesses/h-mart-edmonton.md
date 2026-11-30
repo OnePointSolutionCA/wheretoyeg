@@ -26,7 +26,7 @@ amenities:
   - "Deli"
   - "Hot Food"
 tags: ["korean", "asian", "grocery", "seafood", "kimchi"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Denis Koshelev"

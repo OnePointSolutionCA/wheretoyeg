@@ -13,7 +13,7 @@ Big-box grocery stores have their place, but Edmonton's real food shopping happe
 
 Edmonton's Asian grocery game is strong, and these stores carry everything from fresh tofu to imported snacks you won't find at Superstore:
 
-- **[H Mart Edmonton](/grocery-markets/h-mart-edmonton):** The Korean supermarket chain that changed grocery shopping in Edmonton. Fresh produce, a massive snack aisle, banchan (side dishes), and a food court. The seafood section alone is worth the trip.
+- **[H Mart Edmonton](/grocery-markets/h-mart-2):** The Korean supermarket chain that changed grocery shopping in Edmonton. Fresh produce, a massive snack aisle, banchan (side dishes), and a food court. The seafood section alone is worth the trip.
 - **[T&T Supermarket](/grocery-markets/tt-supermarket-edmonton):** The go-to for Chinese, Japanese, and Southeast Asian ingredients. The bakery section turns out surprisingly good pastries, and the hot food bar is a legitimate lunch option.
 - **[Seafood City Supermarket](/grocery-markets/seafood-city-supermarket):** Filipino supermarket with a deep selection of frozen and canned goods from the Philippines, plus a hot food counter that serves lechon, pancit, and other staples.
 - **[Lucky Supermarket](/grocery-markets/lucky-supermarket):** Chinese grocery with excellent produce prices and a solid selection of sauces, noodles, and frozen dumplings.
