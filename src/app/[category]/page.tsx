@@ -185,6 +185,13 @@ export default function CategoryPage({ params }: { params: { category: string } 
                 <span aria-hidden>🥩</span>
                 Halal-only ({businesses.filter((b) => b.amenities?.includes("Halal")).length})
               </Link>
+              <p className="mt-2 text-sm text-ink/70">
+                Planning a food crawl? Try our tour of the best{" "}
+                <Link href="/collections/halal-foodie-tour" className="font-semibold text-coral underline-offset-2 hover:underline">
+                  halal restaurants in Edmonton
+                </Link>
+                .
+              </p>
             </div>
           )}
         </div>
