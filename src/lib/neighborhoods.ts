@@ -5,6 +5,9 @@ import { areaSlug } from "./place";
 
 export const neighborhoodSlug = areaSlug;
 
+/** Neighborhood pages with fewer listings than this are noindexed and left out of the sitemap (thin pages read as Soft 404). */
+export const NEIGHBORHOOD_MIN = 3;
+
 const score = (b: Business) => {
   const v = Number(b.review_count) || 0;
   return ((Number(b.rating) || 0) * v + 4.3 * 50) / (v + 50);

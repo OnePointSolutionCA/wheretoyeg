@@ -11,7 +11,7 @@ import { CATEGORY_HEADING, fitTitle, listJoin, metaDescription, nf, pageMeta } f
 import { FilterableList } from "@/components/FilterBar";
 import { toListItem } from "@/lib/slim";
 import { getCategories } from "@/lib/content";
-import { neighborhoodStats } from "@/lib/neighborhoods";
+import { NEIGHBORHOOD_MIN, neighborhoodStats } from "@/lib/neighborhoods";
 import { areaSlug, areaTitle, placeLabel } from "@/lib/place";
 
 const toSlug = areaSlug;
@@ -51,6 +51,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     title: { absolute: title },
     description: desc,
     ...pageMeta({ path: `/neighborhoods/${toSlug(name)}`, title, description: desc, image: cover || undefined }),
+    ...(businesses.length < NEIGHBORHOOD_MIN ? { robots: { index: false, follow: true } } : {}),
   };
 }
 

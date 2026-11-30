@@ -6,6 +6,7 @@ import { COLLECTIONS } from "@/lib/collections";
 import { HUB_INDEX, allHubs, duplicateCanonicals, hubHref, isRedundantSubHub } from "@/lib/areas";
 import { areaSlug } from "@/lib/place";
 import type { Business } from "@/lib/types";
+import { NEIGHBORHOOD_MIN } from "@/lib/neighborhoods";
 
 const toSlug = areaSlug;
 
@@ -105,7 +106,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...businesses
       .filter((b) => !dups.has(b.slug))
       .map((b) => entry(`/${b.category}/${b.slug}`, 0.6, listed.get(b))),
-    ...SITE.neighborhoods.map((n) => entry(`/neighborhoods/${toSlug(n)}`, 0.7, byArea(n))),
+    ...SITE.neighborhoods
+      .filter((n) => businesses.filter((b) => b.neighborhood === n).length >= NEIGHBORHOOD_MIN)
+      .map((n) => entry(`/neighborhoods/${toSlug(n)}`, 0.7, byArea(n))),
     ...posts.map((p) => entry(`/blog/${p.slug}`, 0.8, postDate(p))),
     ...COLLECTIONS.map((c) => entry(`/collections/${c.slug}`, 0.7, newestOf(businesses.filter(c.match)))),
   ];
