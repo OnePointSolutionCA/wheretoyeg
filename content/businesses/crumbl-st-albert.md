@@ -24,7 +24,7 @@ photos:
   - "/photos/crumbl-st-albert-g1.jpg"
   - "/photos/crumbl-st-albert-g2.jpg"
 rating: 4.6
-review_count: 770
+review_count: 779
 amenities:
   - "Takeout"
   - "Delivery"
@@ -33,32 +33,27 @@ tags: ["edmonton", "pastries"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Angela H"
+    rating: 1
+    comment: |
+      Not happy with this location. Upper management needs to do quality control on this location. Look at how bad the cookies looked. The banana pudding one was supposed to come with a wafer. The snicker doodle skillet cookie should have more icing.
+      This is my 2nd time here and both were not good experience. Both customer service wise and food. I will stick to my usual location ( namao) from now on.
   - name: "Alister Aaltonen"
     rating: 5
-    date: "2026-08-04"
     comment: |
       Came all the way from Kelowna to have these and they were worth every $ and calorie. Definitely would recommend, we tried every cookie from that week. The minis are definitely the way to go, regulars are too big
   - name: "LuzViMinda"
     rating: 5
-    date: "2025-08-01"
     comment: |
       Absolutely love this place! Crumbl St. Albert is my go-to whenever I need a pick-me-up or want to surprise friends and family with a sweet treat. The cookies are always gigantic, soft, and bursting with flavor—honestly, it’s almost impossible to pick a favorite because every week brings a new lineup of deliciousness. The rotating menu keeps things fun, and I find myself looking forward to seeing what’s next.
       
       The staff here are always upbeat and welcoming, making sure every customer feels right at home. Whether you’re stopping in for a single cookie or ordering a box to share, the experience is consistently fantastic. I can't recommend Crumbl St. Albert enough—it's truly a cookie lover’s paradise!
   - name: "R C"
     rating: 5
-    date: "2025-03-24"
     comment: |
       Fantastic cookies! Great weekly selection. The current deal of buy 6 for the price of 4 makes the price palatable. I would also recommend that Costco members buy the gift cards there, if you are going to go often, and download the app to collect points for free cookies. 🍪 (Pics from two different visits.)
-  - name: "Tiffany Albert"
+  - name: "Deb G"
     rating: 4
-    date: "2026-01-23"
     comment: |
-      I finally decided to try out these fancy cookies I've heard so much about.
-      I bought a pack of 4
-      Strawberry shortcake
-      Dubai chocolate
-      Semi sweet chocolate chip
-      Brownie cookie
-      And I loved the fancy cookies, but I was so disappointed in the chocolate chip and brownie. The brownie one didn't even taste like a brownie. It was just a regular chocolate fudge type cookie. And for a place that only makes cookies, you can't even make a good chocolate chip cookie. I honestly was craving a cookie from Tim Hortons after that. The other 2 were really good. But come on, do better for a chocolate chip cookie. My husband had one bite and put it back.
+      First time here and when you walk in you are pretty much sold on taking something home, if you last that long. Cookies are really good but they're expensive, not something you would do too often. I was a little surprised when the tip come up when you pay, wasn't impressed with this as I've not seen it before. Service was good.
 ---

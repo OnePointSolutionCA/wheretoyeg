@@ -24,41 +24,39 @@ photos:
   - "/photos/csn-harolds-g1.jpg"
   - "/photos/csn-harolds-g2.jpg"
 rating: 4.7
-review_count: 225
+review_count: 228
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "collision"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "JD Cas"
-    rating: 5
-    date: "2026-07-01"
+  - name: "Jason Superkoski"
+    rating: 1
     comment: |
-      I had my car repair at CSN month of June and it was great. They replaced my right side passenger door and it came out really good. I got it like as brand new. They did really good job. Thank you! I appreciate you guys do. 100% recommend this company.
+      If you would like everything taken apart to be wrecked and or not put back properly go here. If you want your headlight washers disconnected go here. If you want your headlights adjusted to point as low as they can go here. If you want your chrome trim destroyed go here. If you like paint on all your plastic trim this is the place you should go. If you want to spend 4k after this place has had your car for a month to get it fixed properly go here. If you like having to push in the corners of your front bumper every morning because the clips are broken go here. This place destroyed my vehicle and refused to take any responsibility. If you like writing 3 page defiency list this is the place for you. The countless hours I've spent fixing things they broke is ridiculous. Multiple missing clips and covers under my hood too. Then to top it off it they will claim all the damage they caused is existing just to make sure your insurance won't cover it.
+  - name: "ltm"
+    rating: 5
+    comment: |
+      I came to CSN Harold's today to fix my car's window failed operation.
+      The office place is clean, wide, bright and has good fresh air. The staff here are very nice and the mechanist is so great and nice. He found the issue and fixed it right then, and refused to give a bill because "it is just a fuse" is what he said.
+      Super kind and reliable!
+      (I am quite sure that a guy in my community would charge me at least $50 for it)
+      This is the best auto clinic I have ever dropped my car to.
+      I didn't take any pictures there, so I will leave here a picture of my planting flowers to say Thank You!
   - name: "Faisal Jammaz"
     rating: 5
-    date: "2025-12-23"
     comment: |
       These guys were great to deal with. It was an easy,  smooth transaction. They worked with my insurance company and got to work right away. They ordered OE authentic parts for my vehicle. My rear passenger door was hit in an accident and after the repair it looks brand new.
       Thanks guys
-  - name: "Dailan Filippov"
+  - name: "Wendy Sereda"
     rating: 5
-    date: "2026-08-19"
     comment: |
-      Their service exceeded our expectations. Great service and great job on fixing and painting. People are very friendly. They provide shuttle service in both ways. They even cleaned our car inside and out. Thank you for your great service!
-  - name: "Joe Turvey"
-    rating: 4
-    date: "2026-04-23"
-    comment: |
-      I don't like when companies hound me to leave a review. As for the work they did on my vehicle so far excellent work.
-      
-      It did however take almost a month for parts to come in or so they say. When I first came in to book it for repairs I had a sense they really didn't want to do the work maybe because they were busy.
-      
-      They didn't really Communicate very well on the arrival of the parts. I was the one calling on the status.
-  - name: "Theo De Leon"
+      Received excellent service for a small repair required for slight damage received in a parking lot. The repair was done quickly once the insurance claim was approved and parts were in.
+      We received excellent service when the car was ready and received a pick up at our home so the car could be picked up.
+      Questions were always answered with friendliness and respect.
+  - name: "Jodie Begic"
     rating: 5
-    date: "2026-05-27"
     comment: |
-      I have had to bring my vehicle in due to a collision and Nam and team have always been terrific to deal with. Warm greetings. Keeping you in the loop. Making sure your needs are met ie: car rental. The insurance Company, Peace Hills ought to take a page out of Harold's playbook. God what a horrible company they are.
+      Awesome people! Very organized and friendly. Everything was perfect from the quote to taking my car for repairs. Excellent customer service. I cant wait to get my car back from their repair.
 ---

@@ -24,7 +24,7 @@ photos:
   - "/photos/cupcake-mama-g1.jpg"
   - "/photos/cupcake-mama-g2.jpg"
 rating: 4.9
-review_count: 235
+review_count: 243
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -35,37 +35,47 @@ tags: ["edmonton", "cupcakes"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Paullene G"
+    rating: 5
+    comment: |
+      We had such a wonderful experience with Cupcake Mama for our wedding cake! We placed our order in June for our September wedding, and the entire process was smooth from start to finish. Communication was great, everything was clear and organized, and delivery on our wedding day went perfectly.
+      
+      We ordered a custom-designed wedding cake and sent her a few inspiration photos of the style we wanted. She brought the ideas together beautifully and created something even prettier than I imagined. It was genuinely the prettiest cake I have ever seen!!! So many of our guests kept asking where we got it and telling us how beautiful it was.
+      
+      We chose the Salted Caramel Mocha flavour, and it tasted just as amazing as it looked. The cake was incredibly moist, the flavour was delicious, and the sweetness was perfect.
+      
+      Before the wedding, we tried the wedding cake sample cupcakes in Espresso, Dreamy Chocolate, Salted Caramel Mocha, and Cookies & Cream. They were all really tasty, but Salted Caramel Mocha was definitely my favourite, so that’s what we chose for the wedding cake.
+      
+      Our friends also ordered our engagement cake from Cupcake Mama, and that cake looked beautiful and tasted great too!!!
+      
+      We couldn’t have been happier. The cake was beautiful, delicious, and exactly what we hoped for, and the whole process was completely stress-free. Thank you so much for making such a special part of our wedding day so perfect! 🤍🎂
+      
+      Update: a week later and our wedding cake still remained moist and tasted amazing.
   - name: "Grace Embernate"
     rating: 5
-    date: "2026-09-05"
     comment: |
       We decided to order our wedding cake with cupcakemama and could not be any happier with this decision. When we inquired about our wedding cake, Stephanie responded promptly and was easy and pleasant to work. She was able to create our custom cake to perfection. Not only was the cake beautiful, it was loved by all of our guests. Overall, we highly recommend this bakery!
       We’ll definitely be ordering future cakes from here.
       Thank you Stephanie for making such a beautiful and delicious cake for our special day! We loved it very much!
+  - name: "M J"
+    rating: 5
+    comment: |
+      After much research into bakers in and around Edmonton, I ordered from Cupcake Mama for my daughter's wedding. Excellent!
+      
+      We ordered a traditional style 3-tier cake, which was had a lot of presence and could feed 100 people. The cake looked even better than the inspo pic we supplied. Even the shade of pink was perfect; my daughter had requested it be a rather nuanced, toned-down pink, and it was exactly that way. The fresh flowers were stunning and artfully arranged, and the piping was done very delicately and with a steady hand.
+      
+      Setup at the venue was flawless (worth every penny), and people admired it during cocktails and after speeches. People couldn't believe that it was real actually.
+      
+      We were also very happy with how it tasted, with people giving compliments afterwards. We chose vanilla raspberry. We took home and froze what was left and enjoyed having it again.
+      
+      Stephanie, you were one of our favourite vendors for the wedding day, delivering even better than what we were expecting. Thank you sooo much. Please pass along our gratitude to your team as well. ❤️
+  - name: "Barb Rayburn"
+    rating: 5
+    comment: |
+      I ordered a bridal shower cake Gluten free and it was absolutely fabulous! It was so moist and the icing was not too sweet, it was perfect! And it was visually stunning!
+      Everyone loved it and you couldn’t even tell it was Gluten Free.
   - name: "Rhiannon Berube"
     rating: 5
-    date: "2026-09-08"
     comment: |
       I had an amazing experience with cupcake mama! Will for sure go back, not only were our cupcakes amazing but our cake was fantastic! Will definitley recommend them over and over again! They nailed the cupcakes and went above on our cake! Amazing job to you guys!
-  - name: "JK Padilla"
-    rating: 5
-    date: "2026-03-26"
-    comment: |
-      Everytime we go to Edmonton from Calgary we always stop by at My Cupcake Mama. If you’re anywhere near and even thinking about dessert, do yourself a favor and stop by.
-      
-      These cupcakes are next level. The moment you open the box, you already know you’re in for something special—the presentation alone is clean, elegant, and straight-up mouthwatering. But the real magic hits with the first bite. The cake is unbelievably moist, rich without being too heavy, and perfectly balanced.
-      
-      And that frosting? Smooth, creamy, and not overly sweet—just the way it should be. The toppings (that caramel drizzle and crumb combo 👀) take it over the top, adding texture and flavor that make every bite addictive.
-      
-      You can tell these aren’t just mass-produced cupcakes—there’s real care and craftsmanship behind them. Whether it’s for a celebration or just a “treat yourself” moment, this place absolutely delivers.
-  - name: "Becka Faith"
-    rating: 5
-    date: "2026-03-02"
-    comment: |
-      Can’t rave enough about how delicious and beautiful our wedding cake and cupcakes were. It was so easy working on a custom request with Stephanie for my husband who is lactose intolerant and she was able to provide lactose free options which is such a game changer to my husband who usually ends up having to go full vegan for baked goods. We ordered an abundance of mini cupcakes for our micro wedding and they went so fast people just kept going back for more!
-  - name: "Kim Jay"
-    rating: 5
-    date: "2026-02-16"
-    comment: |
-      It was our first time ordering a cake from Cupcake Mama, and we’re truly impressed! Stephanie was incredibly responsive and accommodating throughout the process. The cake tasted just as amazing as it looked, absolutely delicious. Even our guests really enjoyed it. Highly recommended, and we will definitely be ordering again! Thank you again Stephanie!
 ---

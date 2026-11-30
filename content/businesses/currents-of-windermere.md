@@ -4,8 +4,8 @@ slug: "currents-of-windermere"
 category: "restaurants"
 neighborhood: "Windermere"
 address: "6004 Currents Dr NW, Edmonton, AB T6W 0L9"
-rating: 4.3
-review_count: 4828
+rating: 4.4
+review_count: 4846
 tier: "featured"
 phone: "(780) 229-4800"
 website: "http://www.shopcurrents.ca/"
@@ -13,6 +13,10 @@ google_maps: "https://maps.google.com/?cid=12710084559392722552&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/currents-of-windermere.jpg"
 reviews:
+  - name: "Adrian Desjarlais"
+    rating: 5
+    comment: |
+      An amazing and beautiful location that adds a modern feel and attractive shops. It feels like a chunk straight out of a Louisiana hospitality almost .. I had a great time and will be back again for some more dining and fun 😊👌🏽✨
   - name: "Yamariposa"
     rating: 5
     comment: |
@@ -21,29 +25,20 @@ reviews:
       We also loved the performances and the overall vibe of the event. It felt very welcoming, fun, and family-friendly. Definitely a great place to hang out with friends and take photos!
       
       We’re already looking forward to coming back next year. Highly recommended if you’re in Edmonton! 🎉✨
-  - name: "Dennis Gane"
-    rating: 4
-    comment: |
-      A large spread out shopping area with many flagship stores. Also many restaurants including fast food and a movie theater. I like the way they have built housing in the area, it feels like a small community. It takes a bit of getting used to driving around the area. The roads are a bit rough in places from heavy traffic and there is some construction. On this occasion, I visited Walmart Garden Centre. Other times, to pickup on-line orders from Canadian Tire and to visit Wine and Beyond, who have an extensive collection of wines and my favorite spirits to imbibe, Scotch and Irish Whisky (decent prices too). When the weather is lovely, the shopping area is worth checking out. And when it's not so pleasant, reserve a seat at the VIP movie theatre and get waited on with food and beverages while sitting in your reserved seat before the movie starts.
-  - name: "Joe Chowaniec"
+  - name: "Alona Belo"
     rating: 5
     comment: |
-      Currents is our go to on the south side.   Way better that the nightmare that South Common is.   Everything you need for stores and great restaurants.  Only thing is traffic is sometimes very congested.
-  - name: "Emily"
+      This is definitely my husband’s favorite store! He is really into fishing and shops here regularly for pretty much everything he needs. The selection of fishing and hunting gear is incredible — we honestly haven’t found another store with this much variety in one place.
+      
+      There is always something new to look at, and somehow he never leaves empty-handed 😂 If you’re into fishing or hunting, this place is definitely worth checking out. My husband could probably spend hours here!
+  - name: "Dalla"
+    rating: 1
+    comment: |
+      The restaurant was taken over by new management earlier this year, prices for breakfast have gone up 40% the 3 day senior discount is gone. The place is empty now for breakfast what used to be a great seniors gathering pave has disappeared because of management greed. There is a far better less expensive option with home cooked food around the corner at Denny’s. All the old A&W folks are there now. Sink slowly owner because of your greediness. Ha ha
+  - name: "Milagro Rosa Zamora"
     rating: 5
     comment: |
-      Shopped atvthe Winners Homesense and spent a bunch of money on dishes, napkins and placemats. Was really happy with my purchases. Will definitely go back. Had the exact plates I had been looking online at.
+      ⭐⭐⭐⭐⭐
       
-      Huge beautiful store. Has so much available to see. Tons of Spring decor, Easter Decor, planters, dishes, cushions, everything for your kitchen or dining tables, a bit of furniture and wall decor too.
-      
-      The clothing section in Winner's has some really cute Spring outfits for young kids all the way up to adults. Loads of Spring dresses too.
-      Definitely worth checking it out.
-      
-      Friendly staff and just a positive vibe at this store. Loved it!
-      
-      Definitely recommend it!
-  - name: "Orange"
-    rating: 5
-    comment: |
-      I love whole Windermere area , currents. My  all time grocery store to go in my daily routine
+      Love shopping at Winners! Great prices, amazing selection, and friendly, helpful staff. I always find something I love. Great shopping experience every time! Highly recommend! ❤️
 ---

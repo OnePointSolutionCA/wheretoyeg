@@ -6,7 +6,7 @@ subcategory: "eye-care"
 neighborhood: "Edmonton"
 address: "12534 132 Ave NW, Edmonton, AB T5L 3P9"
 rating: 4.9
-review_count: 89
+review_count: 91
 tier: "featured"
 phone: "(780) 453-5220"
 website: "http://www.custom-eyes.ca/"
@@ -28,22 +28,24 @@ reviews:
       I recommend this clinic is very important in our beloved city, Edmonton, for those who are looking for personal care every time.
       
       Once again, I will say thank you very much to the team of Dr.Traiban.
-  - name: "JC"
+  - name: "Raj Subedi"
+    rating: 1
+    comment: |
+      Writing
+      
+      I am extremely disappointed and frustrated with the poor appointment management. The receptionist clearly does not seem to respect patients’ time. I had to come in three separate times, and not once was the appointment handled on time. This is completely unacceptable and a waste of my time and effort. If they cannot keep appointments on schedule, the least they can do is inform patients well in advance instead of making them show up and wait unnecessarily. Patients have their own responsibilities and busy schedules, and our time deserves respect too. This level of disorganization and lack of communication is very unprofessional. I sincerely hope they take this complaint seriously and make immediate improvements.
+  - name: "Jason C"
     rating: 5
     comment: |
-      Outstanding customer service was Greeted as soon as I walked in, got pretested for my eye exam nice and smooth Great selection of eyeglasses. I got my eye exam and glasses all done in one day outstanding fast effective and efficient. I highly recommend this place and the prices are a lot better than others. Highly recommend.
-  - name: "Shannon Evans"
+      I have been coming here for years and have always been given great service and my glasses have helped me greatly.  I will continue to come back.
+  - name: "Ahmad Alsaadi"
     rating: 5
     comment: |
-      I have been coming here for years. Ali is so nice and is always very helpful. Have only had one bad experience but was fixed very fast
-  - name: "SYLVIA GAMBLER"
+      Best eye doctor clean and kind people here and I been wearing my glasses every day cause of them and I got addicted to it more often I used to not wear my glasses at all untill now thank you customeyes I would highly encourage you go here other than any eye doctors in the city
+  - name: "brady robinson"
     rating: 5
     comment: |
-      They're honest, friendly, helpful and prompt. Great trustworthy service. I have been going here for a couple of years.  Thank you Customeyes.
-  - name: "Thomas mekk"
-    rating: 5
-    comment: |
-      Love this place, it's the only place I've gone for glasses so perhaps it might be my own bias but from the very first time coming here I felt welcome. Whether it was the front desk, in the back getting my prescription ironed out, or even while browsing the walls for a pair of glasses, every step of the way I had someone friendly and eager to help me find exactly what kind of glasses I was looking for.
+      Quick,helpful and accommodating.  Lots of choices of frames on hand. Definitely would recommend
 hours:
   monday: "11:30 AM–6:30 PM"
   tuesday: "10:00 AM–6:00 PM"

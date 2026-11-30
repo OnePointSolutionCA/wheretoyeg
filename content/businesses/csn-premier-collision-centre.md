@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/csn-premier-collision-centre-1.jpg", "/photos/csn-premier-collision-centre-2.jpg", "/photos/csn-premier-collision-centre-3.jpg"]
 rating: 4.8
-review_count: 182
+review_count: 185
 price_range: "$$"
 amenities:
 
@@ -28,14 +28,14 @@ tags: ["edmonton", "collision"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Anna-Molly"
+    rating: 5
+    comment: |
+      The service was awesome and there was excellent communication!! If I didn't understand something, it was clearly explained in a way I could. They did a great job repairing my car in a cost effective yet durable manner too! Would highly reccomend👍🏻
   - name: "Rahim Bhimji"
     rating: 5
     comment: |
       I had an excellent experience with Terry Richter, Auto Body Manager at CSN Premier Collision Centre. Terry was professional, honest, and kept me informed throughout the entire repair process. My car was repaired to a very high standard and looks like new again. The quality of workmanship and attention to detail were outstanding. Terry made the whole experience stress-free and provided exceptional customer service from start to finish. I highly recommend Terry and the team at CSN Premier Collision Centre to anyone looking for quality collision repairs. Thank you for a job well done!
-  - name: "Pam Manegre"
-    rating: 5
-    comment: |
-      Highly recommend Terry! He came right to my home, took the time to thoroughly inspect my vehicle, and gave me an honest overview of the repairs and expected costs. I especially appreciated that he pointed out a few potential issues to keep an eye on without any pressure or upselling. It’s refreshing to find someone who is knowledgeable, trustworthy, and genuinely looking out for your best interests. Thank you, Terry!
   - name: "Jack Brisbane"
     rating: 5
     comment: |
@@ -46,16 +46,22 @@ reviews:
       The workmanship itself was outstanding. Not only was the repair completed exactly as promised, but they actually finished the work sooner than the timeline they originally provided. When I arrived to pick up my vehicle, I was genuinely impressed. The car looked fantastic. The repair work was flawless, and the vehicle had obviously been cleaned and detailed before being returned to me. Opening the door and being greeted by that fresh, detailed car smell was the finishing touch that showed the level of care and attention this team puts into their work.
       CSN Premier Collision managed to turn what is usually a frustrating experience into an exceptionally positive one. Between the warm and welcoming atmosphere, the friendly office dogs, the outstanding customer service from the receptionist and Jen, Terry’s honesty and professionalism, and the exceptional quality of the repairs, I truly couldn’t have asked for a better experience.
       Hopefully I won’t need collision repairs again anytime soon, but if I ever do, there is absolutely no question where I’ll be taking my vehicle. I would highly recommend CSN Premier Collision to anyone looking for quality workmanship, fair pricing, and a team that genuinely cares about the people who walk through their doors.
-  - name: "Sarah Keats"
+  - name: "Pam Manegre"
     rating: 5
     comment: |
-      Brought my car here with some pretty deep scratches on several doors, and was warned that touching them up would make them look better but not erase them. Getting the whole car doors taken off and repainted was not in my budget, so I went for the touch-up option and was offered a very reasonable price. When I got my car back, the marks were almost completely invisible! Their paint guy is a magician. Overall, nice people and great service for a great price.
-  - name: "Lena K"
+      Highly recommend Terry! He came right to my home, took the time to thoroughly inspect my vehicle, and gave me an honest overview of the repairs and expected costs. I especially appreciated that he pointed out a few potential issues to keep an eye on without any pressure or upselling. It’s refreshing to find someone who is knowledgeable, trustworthy, and genuinely looking out for your best interests. Thank you, Terry!
+  - name: "Lex Byers"
     rating: 5
     comment: |
-      Such a great place. Terry the owner is super smart, kind and helpful. The CSN designation means that they will honour the repairs for as long as you own it.  Too good to be true, however 1.5 years later I was having indicator lights coming up. Since it was related to the repair they looked at it for me and was able to troubleshoot even trying to help me with a warranty issue. The part is over $2000 and because Mazda only has a 1 year warranty and it was 15 months they tried to  see if Mazda would do something. No luck but they tried.
-      His team is awesome from the person who drove me to work,  Brooklyn and Lisa who I first dealt with and then with Kira and Jennifer (the manager) and Terry.
-      All amazing and kind.
-      As a woman I hate anything to do with car repairs and feeling like you are going to be taken advantage of (and I have) but CSN is AWESOME and honest!
-      Thank-you Terry and team!
+      I absolutely have to recommend Terry and the team at CSN for any repairs.
+      
+      I unfortunately bought a car about a year ago and have had nothing but issues due to a serious lack of transparency and, honestly, integrity from the shop I bought it from. When we brought the car to Terry after being told it was unsafe to drive because of a damaged subframe, we asked him to do a thorough inspection so we could understand the full scope of the supposed damage.
+      
+      He did exactly that. After a very thorough inspection, he cleared the car of any frame or subframe damage. It did, however, have a different type of rather substantial damage that needed to be addressed. Terry took his time explaining everything, answered every single one of my questions honestly, and genuinely helped ease a lot of my anxiety surrounding the repairs.
+      
+      It took us an entire year of dealing with the place we bought the car from before we were finally able to get the repairs at CSN paid for. Terry held onto the car that entire time with no complaints, no insane additional fees, and simply waited for us to be able to resolve everything. When it finally came time to pick it up, a few issues had developed after the car had been sitting for an entire year. Again, he didn’t hesitate to be completely honest with us about what was going on.
+      
+      Despite how insanely frustrating this car and the whole situation has been, I have so much respect for Terry and his team. This experience left me genuinely scared to trust anyone working on my car, but Terry has consistently been honest, transparent, and straightforward about what the car actually needs and what the best route forward is. He has told me multiple times that if anything comes up, I should bring the car straight back and they will inspect it. Fortunately, the car is now driving great.
+      
+      If you’ve ever been screwed over by a car purchase and are struggling to trust mechanics when it comes to repairs and costs, I genuinely recommend giving CSN a try. Maybe also just don’t buy a lemon lol
 ---

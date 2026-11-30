@@ -15,36 +15,31 @@ longitude: -113.497421
 photos:
   - "/photos/cryptic-characters-g2.jpg"
 rating: 4.9
-review_count: 145
+review_count: 155
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "escape-rooms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "d t"
+  - name: "Rae Hagan"
     rating: 5
-    date: "2026-05-10"
     comment: |
-      First time at Cryptic Characters and it was a blast! Did the Containment Breach Z: Last Survivors room which was challenging but definitely satisfying. The live actor who provided us with clues elevated our experience by staying in chatacter and adding elements of urgency and humor throughout the 90 minutes of game play. Would definitely return to try out the other themes offered. Great place, staff & storyline! Thanks so much! :)
-  - name: "April C"
+      This place was so fun! The room was very thoughtfully put together, very unique design and fun puzzles. We did the Starship Minerva room and it wasn’t too difficult but also not too easy. I think Jordan was our host and they did an awesome job and put up with our chaotic family :) Would come again to try out a different room!
+  - name: "friesontheside _"
+    rating: 4
+    comment: |
+      Really enjoyed the Starship Minerva, it was very fun and definitely had a starship feel to it. The overall atmosphere of the facility (not the escape room itself) is a bit thematically dark, which might not be comfortable for everyone. But our group still had an enjoyable time!
+  - name: "Tyson S"
     rating: 5
-    date: "2026-04-05"
     comment: |
-      We hosted a birthday party for my kid. They all had a great time! Thanks a lot for letting us use the lounge to serve snacks and drinks. Their staffs were so nice to store our birthday cake in the fridge and ice cream in the freezer. They were so helpful to guide these young folks to escape from the rooms. Overall ，it's a great birthday!
-  - name: "Rae Bot"
+      We did the Starship Minerva and we found it an absolutely exceptional experience. Perfect for team building, very challenging, very fun, and a great way for the team to bond. It was very expertly guided in a way that we weren't expecting. Far exceeded our expectations
+  - name: "Andrei Cagalcal"
     rating: 5
-    date: "2026-04-28"
     comment: |
-      This place is incredible! From the first interaction booking on the phone; the staff were very friendly and helpful! Upon arrival for my son's birthday party, the lady at the desk was so positive and fun to deal with - she did a fantastic job orienting the boys and getting us started. When the actor took over - wow, what an amazing experience!! She kept it engaging throughout, lots of jokes & kept in character (even had witty comebacks for the sassy boys) - awesome! I had a good laugh every time she chimed in! The facility was in immaculate shape from the ornate entrance to the elaborate Dungeon - even customized it for the birthday boy, really thoughtful. Still in complete awe at what a surreal experience it was. Definitely coming back for the other rooms - and I'm not an escape room person. So fun!!  Great price too!
-  - name: "Davin Steidel"
+      AMAZING, Me and my friends did the dungeon of despair room our guide was very fun as they talked with us when we were truely struggling! We escaped and bolted out of the building by the exit door! Very fun 10/10 recommend the puzzles were slightly hard but it’s fun!
+  - name: "Shannon Anderson"
     rating: 5
-    date: "2026-07-26"
     comment: |
-      Great rooms with even better hosts, the actress for Minerva was perfect, never let her go! I also appreciated the fact that things were not overly labelled and marked with big gaudy black and yellow tape and other distracting elements that take away from immersion.
-  - name: "David B"
-    rating: 5
-    date: "2026-01-30"
-    comment: |
-      We did the dungeon one and it was amazing! It was completely immersive and loved the live action actor part! Would heavily recommend! The this in my top 3 favourites, not the most difficult but vibes wise top tier. Truly top tier for families and people new to escape rooms.
+      Very immersive and campy in a good way. I loved the inclusion of an interactive character that we could influence for hints and help. Great room! Can't wait to do another!
 ---

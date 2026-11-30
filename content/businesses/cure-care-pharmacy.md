@@ -24,7 +24,7 @@ photos:
   - "/photos/cure-care-pharmacy-g1.jpg"
   - "/photos/cure-care-pharmacy-g2.jpg"
 rating: 4.8
-review_count: 59
+review_count: 62
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -34,29 +34,24 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Dalya Cadieux"
     rating: 5
-    date: "2026-06-11"
     comment: |
       I absolutely love this pharmacy. Rayan and Sid are the best pharmacists I've ever dealt with. Kind, knowledgeable, and genuinely caring. They always take the time to help, answer questions thoroughly, and make sure everything is taken care of. Their personal service is exceptional, and they consistently go above and beyond. I truly appreciate everything they do and highly recommend this pharmacy to anyone looking for quality care.
   - name: "Mose"
     rating: 5
-    date: "2026-04-23"
     comment: |
       I’ve been going to Cure Care Pharmacy for years, and the care has always been top-tier. Sid, the pharmacist, is incredibly knowledgeable and genuinely takes the time to make sure you understand your medications and feel confident in your care.
       
       The whole team is friendly, efficient, and reliable prescriptions are always ready on time and everything is handled smoothly. It’s one of those rare places where you feel looked after, not rushed. Highly recommend to anyone looking for a pharmacy they can trust.
   - name: "Hussam Mustafa"
     rating: 5
-    date: "2026-04-25"
     comment: |
       Sid is absolutely the best pharmacist I’ve ever dealt with! Very caring and always takes the time to make sure my family and I are well taken care of. The wait times are shorter than any pharmacy around and the rest of the staff are also very helpful and knowledgeable. This pharmacy is truly a gem in the city!
   - name: "Tammy Fayd"
     rating: 5
-    date: "2026-06-11"
     comment: |
       I've been coming here for a while and have always had a great experience. Rayan is always super friendly and helpful! They always take the time to answer questions and make sure everything is sorted out. You can tell they genuinely care about the people who come in. Couldn't ask for better service
   - name: "Corrie Gardner"
     rating: 5
-    date: "2024-01-06"
     comment: |
       The pharmacist is amazing. He remembers you when you go in, and we'll take the time to thoroughly explain things to you. Most of our family goes here, and has for over 10 years.
       

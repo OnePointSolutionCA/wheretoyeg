@@ -24,44 +24,33 @@ photos:
   - "/photos/csn-collision-absolute-g1.jpg"
   - "/photos/csn-collision-absolute-g2.jpg"
 rating: 4.8
-review_count: 433
+review_count: 441
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "collision"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Barbara Kreamer"
+    rating: 5
+    comment: |
+      Sholean went above and beyond my expectations. The time, effort, and determination she put into tracking down the parts we needed were absolutely phenomenal. She was always quick to respond to my messages, kept me informed, and genuinely cared about helping us. Her dedication and outstanding customer service did not go unnoticed. Thank you so much, Sholean, for going that extra mile. Your efforts were truly appreciated, and I would highly recommend you to anyone!
   - name: "Tina"
     rating: 5
-    date: "2026-08-20"
     comment: |
       I have used CSN Absolute in two different situations and both times they were amazing! Everyone there was very friendly, it was easy and they did amazing work! They use Enterprise if you need a rental and make sure everything is set up for you for easy pickup/drop off! If you need a ride to Enterprise they will set it up that someone from Enterprise is there to pick you up at the time of your appointment! ⭐️⭐️⭐️⭐️⭐️
       Definitely recommend!
-  - name: "Laurina"
+  - name: "Esmeralda Respondo"
     rating: 5
-    date: "2026-04-09"
     comment: |
-      My insurance company chose this place for the repairs. For good reason!! They were absolutely excellent to deal with from start to finish and the repairs are great! They must have magicians in the shop because I actually don’t know how they were able to repair the damage in certain spots. Very talented crew for sure. Thank you for your amazing service on my little Nissan.
-  - name: "Charles Hallett"
+      My 3rd times the only one I trusted for my vehicle to fixed got there exceptional service all time..
+  - name: "Fedja Lazarevic"
     rating: 5
-    date: "2026-06-05"
     comment: |
-      Great experience with CSN Absolute. Professional staff, excellent communication throughout the process, and top‑quality repairs. The vehicle looked brand new when I picked it up, and the work was completed on time. Highly recommend.
-  - name: "Danial Gibb"
+      My 2025 Outlander had significant hail damage. Brought it to CSN Absolute where they restored it to like new condition. Did a great job communicating with me.  Would highly recommend them.
+  - name: "Leyna Kenzle"
     rating: 5
-    date: "2026-07-01"
     comment: |
-      Friendly, quick and did an incredible job. Truck came back cleaner then my 400$ details at the dealership. 10/10 recommend. I don’t suggest you smash your vehicle up, but if you do these are your guys!
-  - name: "M. E."
-    rating: 5
-    date: "2026-05-01"
-    comment: |
-      We had a great experience with CSN Absolute. Wanda was always willing to take the time to explain every step and detail, and if she didn’t have an answer right away, she made sure to double-check and get back to us.
-      
-      We’ve been here twice, as our insurance recommended them and they were authorized for our vehicle make. The second time, parts took longer than expected to arrive, but the staff kept us consistently updated and in the loop, which we really appreciated.
-      
-      Jason is wonderful—very informative, reassuring, and thorough. He took the time to calm us down, explain everything clearly, double-check details, and even answer additional questions we had.
-      
-      You can truly see that the whole team cares about their clients and takes pride in their work. I would absolutely recommend them—they’ll take care of you during a stressful time, which is one less thing to worry about after an accident. Plus, they offer a lifetime warranty on their work!
-      Magdalena & Bjoern
+      These guys were wonderful! If you happen to get your vehicle banged up these are the guys you want fixing it.
+      Very friendly, professional, and made the process feel so simple. Bonus points for how quick they are and my truck looks gorgeous. Thank you CSN!
 ---

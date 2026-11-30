@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/csn-collision-herbers-west-1.jpg", "/photos/csn-collision-herbers-west-2.jpg", "/photos/csn-collision-herbers-west-3.jpg"]
 rating: 4.7
-review_count: 1209
+review_count: 1224
 price_range: "$$"
 amenities:
 
@@ -28,35 +28,30 @@ tags: ["edmonton", "body-shop"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Karen Hothi"
-    rating: 5
-    comment: |
-      We recently had work completed on our vehicle after a bird hit and broke the grill and bumper. We were recommended to them by Lexus.
-      
-      The insurance approval took a few weeks but once everything was approved, herbers west Edmonton were able to get us in quite quickly and were efficient and extremely honest in their work. Jigar was the individual working with us on this and he was extremely professional. We would 10/10 recommend this location.
-      
-      The ladies at the front desk were also great !
-  - name: "Sean Clarke"
-    rating: 5
-    comment: |
-      Over the past few years I’ve had 3 different repairs on (3 separate vehicles) completed at CSN Herbers Autobody in Edmonton. I’ve had excellent service and quality repairs every time. I’ve found to staff to be very professional and friendly, and the quoted price was better than their competitors. In fact, on two occasions the final price was significantly less than originally quoted. I highly recommend CSN Herbers in Edmonton for autobody repairs.
-  - name: "Sharon Taschuk"
-    rating: 5
-    comment: |
-      Flawless Paint Job and Excellent Service!
-      I brought my vehicle in after a minor collision, and could not be happier with the results. They did an an absolutely flawless job with the paint repair. The match is perfect, and you wouldn't even know it was in an accident.
-      The team was professional, and the work was finished right on time. If you need autobody or paint work done, I highly recommend this location. Thank you for making a stressful situation so easy and getting my SUV looking brand new again !
-  - name: "Vasyl Bondarenko"
+  - name: "Cathryn McDermid"
     rating: 1
     comment: |
-      I would like to leave a review about the Body Shop. I am extremely dissatisfied. I honestly don’t understand who gave them a license. They repaired my car for 14 days instead of the promised 4, and the job was done very poorly. The door panel was not fixed. They painted over the door seals. The silicone work was, frankly speaking, disgusting.
+      I was there two months ago on one vehicle, THOUGHT I had a great experience. Turns out, I was just happy to get my car back. I found parts boxes and waste, and a box containing broken glass left in my trunk. I had to dispose of it. Then, found a 2 in gash on the plastic moulding from a box knife "slip" that nobody mentioned, and I only found it as I was cleaning out my car. (Which I no longer have).
       
-      After I made a complaint, they promised to fix it within 1–2 days, but it took them 5 days. Instead of proper silicone, they glued a strip of tape, which literally fell off together with the paint after 2 days.
+      Now present day, and different vehicle.  I found out my car went out on a 30+km "calibration test", which apparently included going to a McDonald's for a snack. That driver left their garbage in my car when I picked it up. Or, at least SOMEBODY did. Wish I had my dash cam installed. We are also discovering the weather stripping isn't done right at the trunk as there's wind noise at highway speeds. Plus there's also a 3/8th of an inch gap in the panel that they "fixed". The seam should be way tighter. This is a BRAND NEW CAR. They racked up mileage, used gas like crazy, took it for a joyride, and did shoddy work. I am NOT happy at all. One time I can forgive, but twice now??? There's a pattern. They said nothing when we gave them back their McDonald's garbage, but just looked at each other stunned. Hopefully whomever was the McDonald's culprit got fired as that is not acceptable. Never again.
       
-      The third time I came back for them to correct their mistakes, they gave me a replacement car from the body shop, a Nissan Sentra, which would not lock and had very poor brakes. It felt like there were no brake pads at all.
-      
-      In the end, I finally got my own car back after the third repair. But to be honest, I am still not satisfied, because the quality is very poor. I would not recommend this company to anyone. I would do everything possible to have their license revoked, or even take them to court.
-      After their repair, my trunk stopped opening. They said they didn’t do anything there, but I have the impression that they failed to reconnect some sensor or connector. They never managed to fix the trunk, and it still does not open. I had to go to the dealership, and now they have to repair it under warranty.
+      For the record, I am not much of a complainer, and I do forgive easy etc... but this?? This is not good.
+  - name: "Robert Nugent"
+    rating: 5
+    comment: |
+      CSN Herbers West completely exceeded my expectations from start to finish. Finding a shop you can trust with your vehicle can be stressful, but the entire team here made the process completely seamless.
+      ​Flawless Front-Desk Intake: Wendy handled my intake and was absolutely amazing—welcoming, attentive, and incredibly organized. She set an accurate, helpful tone for the whole experience right from the moment I walked through the door.
+      the technicians did an outstanding job. Their attention to detail was exceptional, ensuring every repair was completed thoroughly and to the highest standard. The vehicle looks and drives good as new.
+      ​ Management was incredibly helpful and accessible, making sure every detail of the repair and customer experience was handled smoothly.
+      ​It is rare to find a business where every layer of the team—from intake to the shop floor to management—delivers at such a high standard. I couldn't be happier with the results and wouldn't hesitate to recommend CSN Herbers West to anyone needing top-tier repair work!
+  - name: "KM McDermid"
+    rating: 5
+    comment: |
+      Great service. Extremely approachable and friendly, yet maintaining a professional standard. My car was done 2 days earlier than estimated, and they did a perfect job. Lifetime warranty of their work, which I will never probably need to use. The entire operation between conversations to me, my insurance company and the rental company was absolutely seamless. There were no surprises besides faster completion. 10 out 10 ⭐⭐⭐ s
+  - name: "Yogesh Mandiwal"
+    rating: 5
+    comment: |
+      I had a great experience with CSN Herbers West! Jigar kept me updated throughout the entire car repair process and always answered my questions whenever I reached out. I’m very happy with the service and the final result—my car looks brand new again! Thank you, Jigar, for your excellent communication and professional service. Highly recommend CSN Herbers West!
   - name: "Paul Walker"
     rating: 5
     comment: |

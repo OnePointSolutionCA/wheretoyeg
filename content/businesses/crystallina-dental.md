@@ -23,46 +23,44 @@ hours:
 photos:
   - "/photos/crystallina-dental-g1.jpg"
   - "/photos/crystallina-dental-g2.jpg"
-rating: 4.9
-review_count: 176
+rating: 5
+review_count: 180
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "C C"
+  - name: "Diljeet Samra"
     rating: 5
-    date: "2026-06-18"
     comment: |
-      This is an all-women run clinic. It was the best experience I’ve ever had at the dentist from the second I walked in the door. The receptionist was -amazing- when I booked over the phone, and was very welcoming upon arrival. The dentist and her technician were thorough and made me feel so comfortable. I got my tooth extracted yesterday, and have barely any discomfort today with zero swelling. I even got a little jaw massage! I can’t say enough good things about this clinic! This clinic would be great for young kids or someone who stresses about the dentist! Thanks ladies!
+      I had a wonderful experience with Dr. Arashdeep Kaur, and I genuinely cannot recommend her enough! She did an absolutely excellent job and exceeded my expectations in every way. From the moment I met her, she made me feel comfortable, welcomed, and confident that I was in good hands.
+      
+      What impressed me the most was her professionalism, patience, knowledge, and attention to detail. She explained everything thoroughly, guided me through the entire process, and made sure I understood each step. Her approach was extremely gentle, reassuring, and caring. She never made me feel rushed and took the time to address my concerns and answer all my questions.
+      
+      Dr. Arashdeep Kaur is not only highly skilled at her work but also an amazing person who genuinely cares about her patients. Her dedication, friendly attitude, and commitment to providing the best possible treatment truly make her stand out. She has a wonderful way of making dental visits feel much less stressful.
+      
+      I would also like to appreciate the excellent guidance she provided throughout the treatment. Her recommendations were clear, helpful, and informative. It is rare to find a professional who combines such great expertise with kindness, patience, and genuine care.
+      
+      I am extremely satisfied with my experience and grateful for the excellent work she has done. If you are looking for a dentist who is knowledgeable, professional, gentle, trustworthy, and genuinely passionate about her work, I would highly recommend Dr. Arashdeep Kaur without hesitation.
+      
+      Thank you, Dr. Arashdeep Kaur, for your outstanding work, wonderful guidance, and exceptional care. You truly deserve all the appreciation! Five stars from me! ⭐⭐⭐⭐⭐
+  - name: "Ankit Chhabra"
+    rating: 5
+    comment: |
+      My wife and I had an amazing experience at Crystallina Dental! The doctor and her entire team do incredible work. A special shout-out to Cecilia, who was absolutely wonderful. She took the time to explain everything to us clearly and did an excellent job with our care. We are so happy with our visit and highly recommend them!
   - name: "Tea Tuh"
     rating: 5
-    date: "2026-08-15"
     comment: |
       Everyone at Crystallina Dental is so kind and welcoming! They know their craft and very professional. The space is beautiful which makes my experience great every visit. I'm so glad my husband and I chose to come here. It’s highly recommended.
-  - name: "Andy Nguyen"
+  - name: "Sara Abdulrahim"
     rating: 5
-    date: "2026-03-18"
     comment: |
-      Where do I even begin — Crystallina Dental is simply outstanding from start to finish.
-      
-      I have very sensitive teeth, so dental visits have always been a source of anxiety for me — but my hygienist Cecilia completely changed that. She was incredibly kind, gentle, and patient throughout the entire cleaning. Her professionalism made what is usually an uncomfortable experience feel completely painless. She genuinely cared about my comfort every step of the way.
-      Then Dr. Arash came in and continued that same standard of excellence. She took the time to thoroughly explain my dental situation and walked me through every available remedy in detail — no rushing, no vague answers. I left feeling truly informed and confident about my treatment plan.
-      
-      The front office staff deserve recognition too — warm, welcoming, and supportive from the moment I walked in.
-      
-      And the facility itself? Brand new, spotlessly clean, and modern. You can tell this practice was built with the patient experience in mind.
-      
-      From check-in to check-out, I was taken care of every step of the way. If you’re looking for a dental office where you feel genuinely seen and cared for — Crystallina Dental is it. I won’t be going anywhere else. 🦷✨
-  - name: "g dhaliwal"
+      Amazing experience! I definitely recommend . The receptionist was so kind, and my hygienist did such a good job at the hygiene itself along with explaining everything thoroughly. I will definitely be back !
+  - name: "Lucy Locvan"
     rating: 5
-    date: "2026-07-02"
     comment: |
-      We had a great experience today. Everything happened very quickly. The doctor listened to us very well and explained everything to me in my own language so I could understand. All the staff were very nice and kind. Thank you so much for taking care of my daughter.😊
-  - name: "Hunerjeet Singh"
-    rating: 5
-    date: "2026-05-26"
-    comment: |
-      I had a really good experience  at the dental clinic. The staff were kind, professional and made me feel comfortable  throughout my visits. The clinic was clean and Organized and Dr. Kaur  explained everything  clearly. I'm happy with the service and would definitely  recommend this place to others.
+      After a prolonged period of neglecting my teeth, I am so happy that I chose this Dental Clinic. Staff was so friendly, very knowledgeable and went above and beyond for comfort and care.
+      
+      Awesome. My teeth are looking great and I am feeling amazing.
 ---
