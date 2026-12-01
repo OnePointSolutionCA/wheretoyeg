@@ -4,6 +4,21 @@ import { sendGetListedEmail } from "@/lib/email";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
+// Senders Moe asked to block (2026-12-01): Coast2Coast First Aid/CPR keeps
+// resubmitting. Their requests get a normal "ok" but no email is sent.
+const BLOCKED_EMAIL_PARTS = ["globalcitationshub.com", "c2cfirstaid"];
+
+function isBlocked(businessName: string, email: string, website: string): boolean {
+  const e = email.toLowerCase();
+  if (BLOCKED_EMAIL_PARTS.some((p) => e.includes(p))) return true;
+  const squash = (v: string) => v.toLowerCase().replace(/[^a-z0-9]/g, "");
+  return [squash(businessName), squash(website), squash(e)].some(
+    (v) =>
+      v.includes("c2cfirstaid") ||
+      ((v.includes("coast2coast") || v.includes("coasttocoast")) && (v.includes("firstaid") || v.includes("cpr")))
+  );
+}
+
 function validEmail(s: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s);
 }
@@ -29,6 +44,8 @@ export async function POST(req: Request) {
     if (!contactName || contactName.length < 2) return NextResponse.json({ error: "Contact name is required." }, { status: 400 });
     if (!validEmail(email)) return NextResponse.json({ error: "Valid email is required." }, { status: 400 });
     if (notes.length > 5000) return NextResponse.json({ error: "Notes are too long." }, { status: 400 });
+
+    if (isBlocked(businessName, email, website)) return NextResponse.json({ ok: true });
 
     await sendGetListedEmail({ businessName, contactName, email, phone, website, category, tier, notes });
     return NextResponse.json({ ok: true });
