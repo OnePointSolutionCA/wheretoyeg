@@ -20,11 +20,13 @@ hours:
   friday: "5:00 PM–10:00 PM"
   saturday: "5:00 PM–10:00 PM"
   sunday: "5:00 PM–9:00 PM"
-# Christmas light display, open only in its season (leduccountrylights.ca). Add from and to once the
-# 2026 dates are posted; until then the listing shows "Closed for the season" at every hour.
+# Christmas light display, open only in its season. 2026 dates from leduccountrylights.ca
+# (Location & Hours page, checked 2026-11-30): December 1 to 31, 2026.
 season:
-  note: "Open evenings for the Christmas season only. Last season ran November 29 to December 31, and the 2026 dates are not posted yet."
-  # Same special days as the 2024 and 2025 seasons; check them against the 2026 dates when they are posted.
+  from: "2026-12-01"
+  to: "2026-12-31"
+  note: "Open evenings December 1 to 31, 2026: 5 PM to 9 PM Sunday to Thursday, 5 PM to 10 PM Friday and Saturday. Closes at 8 PM on December 24 and 31, closed Christmas Day."
+  # Special days confirmed on leduccountrylights.ca for the 2026 season.
   dates:
     "2026-12-24": "5:00 PM–8:00 PM"
     "2026-12-25": "Closed"
