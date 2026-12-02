@@ -23,7 +23,7 @@ hours:
 photos:
   - "/photos/daisy-nails-beaumont-g1.jpg"
 rating: 4.9
-review_count: 162
+review_count: 169
 price_range: "$$"
 amenities:
   - "Wheelchair Accessible"
@@ -31,32 +31,27 @@ tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Bailee Steele"
+    rating: 5
+    comment: |
+      I had an amazing experience at Daisy Nails! The 2 staff I met were incredibly friendly and very sweet. I had an acrylic fill and pedicure, both turned out absolutely perfect—my nails look stunning! The quality of work is top-notch. My nails are shaped literally perfect! I highly recommend this Daisy to anyone looking for excellent service and beautiful nails. I’ll definitely be coming back!
   - name: "Elizabeth W"
     rating: 5
-    date: "2025-12-11"
     comment: |
       ⭐️⭐️⭐️⭐️⭐️
       I had the best experience at Daisy Nail Salon! A huge thank-you to Sarah and May for doing my nails perfectly—hands and toes. They were so warm, welcoming, and attentive that it honestly felt like visiting a friend’s house. The atmosphere was relaxed, and even the other clients were super friendly, which made the whole visit even better. I will definitely be going back. Thanks so much, ladies! 💕
-  - name: "Bailee Steele"
+  - name: "Jodi Lesergent"
     rating: 5
-    date: "2025-04-02"
     comment: |
-      I had an amazing experience at Daisy Nails! The 2 staff I met were incredibly friendly and very sweet. I had an acrylic fill and pedicure, both turned out absolutely perfect—my nails look stunning! The quality of work is top-notch. My nails are shaped literally perfect! I highly recommend this Daisy to anyone looking for excellent service and beautiful nails. I’ll definitely be coming back!
-  - name: "Sohnwoo22"
+      Just wow.  Super great staff. Super friendly and knowledgeable. Fixed my nails to perfection. Wish I lived here, I would make this my go to nail salon.
+  - name: "Carolyne Legault"
     rating: 5
-    date: "2024-11-19"
     comment: |
-      My sister got her nails done for her birthday and she absolutely loves them. She requested a French tip with chrome and a snowflake design for a winter theme. The nail artist was amazing! He was an absolute perfectionist and they look stunning. She is so pleased with how her nails turned out and will be coming back.
-      I tagged along, and while I didn't get anything done, they treated me very well. They offered me a drink and offered for me to sit in a massage chair while I waited since they had one open. I really enjoyed my experience as well and i'm super jealous of my sister. So we definitely will be back!
-      Thanks again.
-  - name: "Sarah Mead"
+      Best pedi ever!! Clean salon, friendly staff.. Great selection of nail polish! Highly recommend
+  - name: "Gurpreet Aujla"
     rating: 5
-    date: "2026-06-24"
     comment: |
-      Best nail experience in Beaumont!! So friendly made me feel comfortable!  And my nails looked amazing!!!! I will definitely be going back!!!
-  - name: "Nikea Erickson"
-    rating: 5
-    date: "2026-07-07"
-    comment: |
-      Fantastic place. May gave me a pedicure and she didn’t rush but took her time. Definitely would come back and recommend to friends.
+      Absolutely Amazing Experience!
+      I had the best experience at DAISY NAILS ! From the moment I walked in, the atmosphere was warm and welcoming. The staff was incredibly friendly and professional, making sure I was comfortable the entire time.
+      My nail technician was attentive to every detail, taking the time to ensure my nails looked flawless. The quality of the work was outstanding—my nails have never looked better! They used high-quality products, and the results lasted much longer than I expected.
 ---

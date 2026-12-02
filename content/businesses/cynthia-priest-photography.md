@@ -22,7 +22,7 @@ photos:
   - "/photos/cynthia-priest-photography-2.jpg"
   - "/photos/cynthia-priest-photography-g4.jpg"
   - "/photos/cynthia-priest-photography-g2.jpg"
-rating: 4.9
+rating: 4.8
 review_count: 96
 price_range: "$$"
 amenities:
@@ -39,6 +39,16 @@ reviews:
       What truly sets Cynthia apart is her warm, friendly personality. She has a natural ability to make everyone feel comfortable and at ease in front of the camera, resulting in genuine smiles and moments that truly reflect the people she's photographing.
       
       If you're looking for a talented photographer who delivers stunning images while creating an enjoyable, relaxed experience, I highly recommend Cynthia Priest.
+  - name: "Kim Vermeire"
+    rating: 5
+    comment: |
+      We couldn’t have asked for a better wedding photographer! Cynthia was absolutely amazing from start to finish. She showed up early to make sure she had time to capture all the little details, and she made sure we had plenty of family photos and all the important moments of the day.
+      
+      She went above and beyond in ways we never expected. When it started raining cats and dogs, Cynthia came prepared with umbrellas to help keep us (and our photos!) as dry as possible. And when my dress absolutely refused to stay where it was supposed to, she somehow even had skin tape on hand! 😂
+      
+      Cynthia was so kind, patient, professional, and genuinely such a pleasure to have around on our wedding day. She was more than just our photographer—she was basically part photographer, part problem-solver, part wedding-day lifesaver!
+      
+      She truly was a gem, and we are so grateful she was there to capture our day. We would recommend Cynthia to anyone looking for someone who genuinely cares about making your wedding day special!
   - name: "Tina nghiem"
     rating: 5
     comment: |
@@ -55,8 +65,4 @@ reviews:
     rating: 5
     comment: |
       Cynthia is an amazing photographer - I've always admired her food and wedding photos and knew that she did headshots so I decided to try her services. I have zero regrets; she has such an eye for how to make you look your best in a photo and she has a wonderful capability of making you feel comfortable while having your photo taken, especially if you hate having your photo taken like me. You absolutely will not regret using her services.
-  - name: "Meg Wolodko"
-    rating: 5
-    comment: |
-      I worked with Cynthia this past weekend at a wedding where I was the hired planner. She was nothing short of incredible, extremely professional, friendly and went above and beyond with her service to provide such a beautiful experience for the couple. Her photos are absolutely stunning, and I hope to get to work with her on many more opportunities.
 ---

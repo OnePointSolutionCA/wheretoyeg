@@ -11,16 +11,16 @@ phone: "(780) 220-9998"
 website: "http://www.deccani.ca/"
 google_maps_url: "https://maps.google.com/?cid=5293891402151501161&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "11:00 AM - 9:00 PM"
-  tuesday: "11:00 AM - 9:00 PM"
-  wednesday: "11:00 AM - 9:00 PM"
-  thursday: "11:00 AM - 9:00 PM"
-  friday: "11:00 AM - 10:00 PM"
-  saturday: "11:00 AM - 10:00 PM"
-  sunday: "11:00 AM - 9:00 PM"
+  monday: "3:00 PM–9:30 PM"
+  tuesday: "Closed"
+  wednesday: "3:00 PM–9:30 PM"
+  thursday: "3:00 PM–9:30 PM"
+  friday: "3:00 PM–10:00 PM"
+  saturday: "1:00 PM–10:00 PM"
+  sunday: "1:00 PM–9:30 PM"
 photos: ["/photos/deccani---indian-hyderabadi-kitchen-1.jpg", "/photos/deccani---indian-hyderabadi-kitchen-2.jpg", "/photos/deccani---indian-hyderabadi-kitchen-3.jpg"]
 rating: 4.7
-review_count: 346
+review_count: 360
 price_range: "$$"
 amenities:
   - "Halal"
@@ -31,14 +31,34 @@ tags: ["edmonton", "biryani", "halal"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Anu Saripalli"
+    rating: 5
+    comment: |
+      Authentic Hyderabadi food done right! The biryani is fragrant and full of flavour, the curries are rich without being overly oily, and the naan comes out fresh and soft. Everything tastes homemade, portions are generous, and the staff are warm and welcoming. A hidden gem for anyone craving real Hyderabadi flavours in Edmonton — highly recommended!
   - name: "Francis"
     rating: 5
     comment: |
       We've been twice now and every dish has been great and the staff / owner really nice and willing to explain the various dishes. We've tried the Desai butter chicken, red beef curry, bagjaar-e-baingan, and beef kheema biryani. The bagjaar dish is eggplant with peanut sauce which was really good. Never had anything quite like it before. The Biryani was also really good. Will definitely go back to try more things and would highly recommend.
-  - name: "Yumcha"
-    rating: 4
+  - name: "Iman Khan"
+    rating: 5
     comment: |
-      The food here is pretty tasty. Quite enjoyed the Apollo Fish, garlic naan and Mutton Biryani. The chicken curry we tried packed quite a bit of heat (even as mild) and while it wasn't bad, was a bit too oily. Very friendly service and nice interior decor.
+      ⭐⭐⭐⭐⭐
+      
+      Absolutely amazing experience at Deccani! Authentic Hyderabadi food that is halal, delicious and full of flavour. We even had the pleasure of speaking with the Muslim chef, who was incredibly kind and welcoming.
+      
+      What truly stood out was the owner’s hospitality. When they brought out our Chicken 65, they actually waited for us to try it and asked whether the spice level was to our liking, knowing that we’re Pakistani and enjoy spicy food. I’ve genuinely never experienced this level of thoughtfulness and personal attention from a restaurant owner before. Their biryani was one of the best we’ve had in Edmonton.
+      
+      You can tell they genuinely care about their customers, the quality of their food and making sure everyone leaves happy. It felt more like being welcomed into someone’s home than visiting a restaurant.
+      
+      They also mentioned that they have some exciting Ramadan deals coming up!
+      
+      Please come out, support this business and give their food a try. They truly deserve the recognition. We’ll definitely be coming back!
+  - name: "Seerat Sandhu"
+    rating: 5
+    comment: |
+      Amazing food! Ordered red curry with garlic naan and gluten free cheela. First Indian restaurant where we have come across gf option in breads.
+      
+      Must try the “khubani ka meetha” dessert. Its combination with custard and ice cream is something every dessert lover should try.
   - name: "maneesh sah"
     rating: 5
     comment: |
@@ -55,17 +75,4 @@ reviews:
       Easily my new favorite Indian spot. We’ll be regulars for sure.
       
       Highly Recommended five stars plus 👌 👌
-  - name: "Heather"
-    rating: 5
-    comment: |
-      We ordered Tangdi Kebab and
-      Chicken Biryani. Finely crafted and  succulent with complex aromas and flavors.
-      Uniquely devine and fragrant-Fit for the Gods.
-      Service-Perfect!
-      Decor-Modern, clean and comfortable.
-      It wasn't just a meal, it was "An Experience!"
-  - name: "Sena Sezer Syed"
-    rating: 5
-    comment: |
-      We hadn’t had authentic Hyderabadi chicken biryani for months since we came to Canada and this place did it for us. The biryani was delicious, the chicken fell off the bone. It was enough to feed two of us, the quantity was quite generous for $22. Mr Vamsi was very helpful and kind, the food was amazing. We also had jannat-e-aam ananas, it was very creamy and the chunks of pineapple were so fresh. The saffron and the tiny rose petals along with sliced almond created a delicious dessert. The decoration of the place was super cool too. Shout out to Mr Vamsi’s wife! We will definitely be back to try other dishes inshaallah.
 ---

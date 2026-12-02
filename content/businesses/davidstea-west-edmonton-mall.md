@@ -24,7 +24,7 @@ photos:
   - "/photos/davidstea-west-edmonton-mall-g1.jpg"
   - "/photos/davidstea-west-edmonton-mall-g2.jpg"
 rating: 4.2
-review_count: 328
+review_count: 331
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tea"]
@@ -33,7 +33,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Joseph Walker"
     rating: 5
-    date: "2026-08-14"
     comment: |
       Tommy is an absolute weapon—in the best possible way.
       
@@ -44,27 +43,25 @@ reviews:
       He was upbeat, personable, helpful and genuinely enjoyable to talk to. My girlfriend left extremely happy, and I left seriously impressed—which is saying something because I’m very picky and probably more judgmental than I should be.
       
       Tommy delivers exactly what great customer service should be: no pressure, no nonsense, complete transparency, outstanding product knowledge and a fantastic attitude. DAVIDsTEA struck gold with this guy. Give him a raise, clone him, and have him train everybody.
-  - name: "Paula Diaz Bollain"
+  - name: "Paula"
     rating: 4
-    date: "2026-06-12"
     comment: |
       I love how they offer samples to customers. It's a smart way to get people to try new products, and it definitely makes me more likely to buy something I enjoy. I also appreciate that they offer non-caffeinated samples too. The staff are always friendly and welcoming when handing out samples, which makes the experience even better
-  - name: "Paige"
+  - name: "Jessica Berry"
     rating: 5
-    date: "2026-05-02"
     comment: |
-      This is easily one of my favorite stops in the mall! The staff is incredibly friendly and genuinely knowledgeable about their blends. I love the massive variety they carry, and it’s become a special tradition for my daughter, who loves getting to smell the different teas before we pick our favorites. Her absolute top choice is the Strawberry Lemonade tea!
-      ​They have a fantastic selection of both caffeinated and caffeine-free options, so there is something for everyone. I always end up leaving with a big stash of yummy teas that taste just as good iced as they do hot. If you're in the mall, this shop is a must-visit!
+      Great selection of teas! Their staff are always nice and accommodating and great to deal with. Ive had one of the Nordic mugs for almost ten years and after dishwasher, drops, and hundreds of cups or tea, it has not faded or chipped, and the metal mesh of the strainer has not rusted or deteriorated. Their prices can be high, as they are a luxury tea brand, but their products are typically high quality. I will say that a lot is worth it- select teas, mugs, etc. But also chunkier/heavy teas can get more expensive than they are worth, and their seasonal stuff like advent calendars ($80) can be a bit ridiculously priced for what they are.
+      
+      Overall, a great store and staffed by some really nice individuals- you just have to find what's worth the price point for you. The most worth it teas, in my opinion are their peppermint, chamomile, cream of earl Grey, coffee pu'uerh, and green jasmine dragon. If you're wanting to splurge, the white zen pearls is incredible!
   - name: "MsTeeM"
     rating: 5
-    date: "2025-11-22"
     comment: |
       As a tea collector, this place had me swooning the second I walked in. The colors, the quirky displays, the gorgeous décor; everything felt like stepping into a little tea wonderland. I swear I turned into a kid in a candy store. It’s spotless, vibrant, and full of unique blends you won’t find anywhere else.
       Highly, highly recommend for fellow tea lovers!
       Oh, did I mention the friendly staff? I’m adding that to the list of reasons why I need go back for more!
-  - name: "Tzad"
+  - name: "Paige"
     rating: 5
-    date: "2026-01-12"
     comment: |
-      This tea place is amazing! They offer a wide variety of teas to choose from, and the girls working there are very friendly, respectful, and welcoming. The customer service is truly the best, and they always make the experience enjoyable. I highly recommend this place to anyone who loves great tea and excellent service.
+      This is easily one of my favorite stops in the mall! The staff is incredibly friendly and genuinely knowledgeable about their blends. I love the massive variety they carry, and it’s become a special tradition for my daughter, who loves getting to smell the different teas before we pick our favorites. Her absolute top choice is the Strawberry Lemonade tea!
+      ​They have a fantastic selection of both caffeinated and caffeine-free options, so there is something for everyone. I always end up leaving with a big stash of yummy teas that taste just as good iced as they do hot. If you're in the mall, this shop is a must-visit!
 ---

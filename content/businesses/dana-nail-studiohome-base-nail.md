@@ -20,7 +20,7 @@ hours:
   sunday: "8:00 AM–9:30 PM"
 photos: ["/photos/dana-nail-studiohome-base-nail-1.jpg", "/photos/dana-nail-studiohome-base-nail-2.jpg", "/photos/dana-nail-studiohome-base-nail-3.jpg"]
 rating: 5
-review_count: 91
+review_count: 114
 price_range: "$$"
 amenities:
 
@@ -28,27 +28,33 @@ tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Mackenzie Saddleback"
+  - name: "Dani Brewster"
     rating: 5
     comment: |
-      It was my first time getting my nails done here and Dana was very kind and welcoming. She did an amazing job with creating the nails I requested! I asked for a natural style and she did them perfectly and she was also very efficient with time while still having high attention to detail. :)
-  - name: "Farha Machiwala"
+      I’ve been going to Dana for about 5 months now, and I always leave happy. Dana’s studio is the best!! After a bad experience at a chain nail salon I wanted to find a smaller business to support where I could have a reliable person to return to time after time—Dana is exactly what I was looking for. Despite being a smaller business her color selection is HUGE including a very wide variety of cateye, chrome, etc. I never ever have issues with chipping, lifting etc after weeks and weeks on end. Her prices are exceptionally reasonable and quality is awesome. Dana takes her time with you, always happy to change colors, shape, length as she goes so you ALWAYS leave happy. I am the kind of person who won’t tell the waiter if they brought the wrong thing but Dana has always made me feel so welcome to make adjustments as we go so I get exactly what I want. Aside from the high quality service, the atmosphere is another thing that has me coming back time and time again. Dana is happy to chat if you’re an extrovert but if you just want to put on your favorite show on the tv and turn your brain off for an hour that’s great too. Her booking is super easy, quick, and convenient. Do yourself a favor and go to Dana
+  - name: "ayaz ahmed"
     rating: 5
     comment: |
-      Such a great experience! Dana was so sweet and did an amazing job on my nails. I love the shape and the length, and the whole appointment was comfortable and relaxing. Her prices are also very reasonable compared to other salons. I’m really happy with how they turned out and will definitely be coming back!
+      Posting on behalf of my wife, Samia -
+      
+      “Dana is honestly the sweetest! She’s so kind, patient, and really knows what she’s doing. She works super fast without compromising on the quality at all, which I absolutely love.
+      She was able to accommodate me really early in the morning, which honestly surprised me, and it showed me how much she genuinely cares about her clients and making things work for them.
+      
+      She has SO many nail colours and design options, and her space is really cozy, clean, and welcoming. She’s always smiling, has so much knowledge about nails, and I really appreciate that she gives her honest professional opinion when she feels something would be better for the health of your nails.
+      
+      One thing I really appreciated was that she helped me understand why my nails are so thin and white and why they burn when I get them done. I’ve been to other nail techs before, and no one had ever explained it to me the way she did! I was honestly surprised because I finally understood what was actually happening with my nails.
+      
+      I genuinely feel like I found my nail person in Edmonton. I’m so happy I came across Dana and got the chance to meet her. You can tell she really cares about her work and her clients. Definitely recommend her!”
+  - name: "Ashe Ouellette"
+    rating: 5
+    comment: |
+      Dana is amazing! She has a very extensive selection of colours and my nails always come out looking amazing. She also has a big tv with Netflix and lets you put on whatever you'd like during your appointment. Cannot recommend her enough!
+  - name: "Guerin Laboucan"
+    rating: 5
+    comment: |
+      This was my second time getting my nails done by Dana and both times have been the most comfortable experience I’ve had from a nail tech! She’s nice and very welcoming. 10/10 would recommend!😁
   - name: "Kyana BD"
     rating: 5
     comment: |
       I got my nails done here for the first time and it was lovely! Her studio is so cute and cozy! And Dana was so nice and friendly! Her service is very quick and efficient! Most importantly, I got EXACTLY what I asked for! My nails came out beautifully, I couldnt be happier! 😊 100/10 I recommend getting your nails done here!
-  - name: "Gloria Linney"
-    rating: 5
-    comment: |
-      I’ve been going to Nails by Dana for over 3 years, and I wouldn’t trust anyone else with my nails! Dana is incredibly talented and consistently delivers high-quality work every single time. My nails always look flawless and last for weeks without lifting or chipping. Her cuticle work is my favourite part of the process.
-      
-      Her home salon is spotless, professional, and welcoming. She takes such pride in her work, and it truly shows in the detail and durability of every set. She has a large selection of colours and can create any design.  Dana is the best!
-  - name: "Koman"
-    rating: 5
-    comment: |
-      It was my first time visiting her, and I had such a great experience! She has a quiet, comfortable home-based setup that is beautifully done. She even lets you choose whatever you'd like to watch on Netflix while she works on your nails, which makes the appointment so relaxing.
-      She takes great care of your cuticles, and her attention to detail really shows. My nails turned out so clean, neat, and beautiful. I'm very happy with the results and will definitely be coming back. Thank you for such a wonderful experience! 💅✨
 ---

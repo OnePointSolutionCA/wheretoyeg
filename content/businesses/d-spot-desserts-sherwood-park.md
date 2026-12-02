@@ -6,7 +6,7 @@ subcategory: "ice-cream"
 neighborhood: "Sherwood Park"
 address: "270 Baseline Rd #330, Sherwood Park, AB T8H 1R4"
 rating: 4.6
-review_count: 537
+review_count: 556
 tier: "featured"
 phone: "(587) 269-1065"
 website: "http://www.dspotdessert.com/"
@@ -36,19 +36,23 @@ reviews:
       🎂🍰🍪🍩🧁🍦🍫, I LOVE THE WIDE SELECTION OF DIFFERENT DESSERTS and really wanted to love this place, but the experience was honestly underwhelming. While the desserts themselves tasted good, they are nowhere near worth the price tag💰💸💵. I’m still trying to figure out why it’s so expensive for what you actually get.
       The service was the biggest letdown. It was slow and felt completely uncaring. It took the staff almost half an hour to prepare just two crepes and a waffle. To make matters worse, we watched them serve several customers who ordered after us while we were still waiting for our food. And my younger brothers kept asking why it’s taking so long and the guy just shrugged it off and acted like he had more important priorities. 😡
       If you’re looking for a sugary fix for a very special occasion and don’t mind overpaying for a "pretty okay" crepe, this might work—but otherwise, save your money. There are better ways to spend it than on slow service and overpriced sweets.💵💸💰
+  - name: "Tayah Moen"
+    rating: 2
+    comment: |
+      Went in October 16 in the evening. The lady working didn’t even bother to acknowledge myself and my friend for 20 minutes.
+      She had her earbuds in and 3/5 tables were dirty.
+      There was no greeting. No friendly service. Nothing.
+      Food was okay.
+      I don’t recommend this place. The one on manning is WAY better.
   - name: "Daysha B"
     rating: 5
     comment: |
       The Dubai chocolate strawberry cup is so amazing. I’ve ordered it many many times and I love it so much it is so good and would recommend to anyone who likes Dubai
       Chocolate strawberries, while more on the expensive side I find it is a delicious treat once and while, and not to mention tonight I seen they had a deal on there non alcoholic passion fruit mojitos which was buy one get one for free which you know I had to indulge in a little bit of that for me and my friend, overall love this place. Oh also I tried the funnel cake fries and absolutely loved those too, if you’re looking for a sweet treat late at night this is the perfect spot since they are open until 2 am. Okay this is an edit, just one annoying thing I would have to say is I tried to order the Dubai chocolate strawberry cup and normally I’d call and ask for it to have no milk cake but this time I called multiple times and nobody picked up the phone I’m very upset and disappointed that I spent 20 dollars and I’m not even getting what I wanted I do not like the milk cake with it so honestly just would like to say I might not be ordering again as I am very unhappy with this and don’t want to risk happening again, yet I do understand places may be busy sometimes but I called 5 times alll at separate times.
-  - name: "Surbhi Ghaider"
+  - name: "Julieta De la Cruz"
     rating: 5
     comment: |
-      The red velvet cheesecake was absolutely amazing! The combination of rich, creamy cheesecake with the classic red velvet base was perfect. It had a smooth, velvety texture and just the right level of sweetness. The slight cocoa flavor blended beautifully with the creamy topping, making every bite feel indulgent but not too heavy. Presentation was also beautiful. Definitely a must-try for dessert lovers!
-  - name: "Honest Shopper"
-    rating: 3
-    comment: |
-      I’ve visited many D-Spot locations and I truly love their desserts. However, my recent visit to this store was not very pleasant. The staff is great as usual but the owner/manager has their own pricing structure. They charge extra for everything, unlike other locations. This is unprofessional, especially since the same item cost less online. I’ll recommend going to Calgary trail location instead.
+      We came here to have dessert and it didn’t disappoint. They have many many many options including vegan options. I got the vegan waffle with strawberries, blueberries and dark chocolate sauce and it was delicious. Highly recommended!
 hours:
   monday: "1:00 PM–2:00 AM"
   tuesday: "1:00 PM–2:00 AM"

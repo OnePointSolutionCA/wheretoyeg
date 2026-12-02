@@ -24,50 +24,39 @@ photos:
   - "/photos/deer-valley-dental-leduc-g1.jpg"
   - "/photos/deer-valley-dental-leduc-g2.jpg"
 rating: 4.9
-review_count: 316
+review_count: 331
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Adrianace Macaspac"
+    rating: 5
+    comment: |
+      I had an excellent experience at this dental clinic. Dr. Manmeet was professional, gentle, and took the time to listen to my concerns. She explained everything clearly and addressed my dental issue directly, making me feel comfortable throughout the procedure.
+      
+      I would also like to thank Jennie and Grace for being so kind, friendly, and welcoming. They made the entire visit smooth and stress-free.
+      
+      I highly recommend this clinic to anyone looking for a caring, skilled, and trustworthy dental team.
+  - name: "Sidharth Balan"
+    rating: 5
+    comment: |
+      5/5 stars! I had an exceptional experience with Dr. Puneet Kohli and the entire team at Deer Valley Dental. Dr. Kohli is an remarkably skilled, honest, and professional dentist who takes the time to clearly explain procedures and prioritize patient comfort, ensuring every visit is completely smooth and stress-free. The clinic itself is spotless, welcoming, and operated by a incredibly friendly, attentive staff. If you are looking for top-notch, reliable, and gentle dental care, I highly recommend Dr. Kohli and his practice.
   - name: "Cathy Rein Dela Cruz"
     rating: 5
-    date: "2026-07-13"
     comment: |
       I had a great experience at Deer Valley Dental. Everyone was so kind, welcoming, and professional. Dr. Puneet has a very gentle touch and made me feel comfortable throughout my treatment. Laura and Jennie were also amazing—they were friendly, caring, and easy to talk to. They took the time to answer my questions and made sure I felt at ease during my visit. I truly appreciate the excellent care I received and highly recommend Deer Valley Dental to anyone looking for a compassionate and professional dental team.
-  - name: "Micheal Houle"
+  - name: "CA Borys"
     rating: 5
-    date: "2026-04-30"
     comment: |
-      Couldn't ask for a better place for myself or my kids the staff are amazing. No wait at all and from a dentist office is so crazy no overlapping appointments so when they give you a time you go right in.  Would highly recommend this place for adults, teens children or anyone so glad we stopped and asked if they were taking new patients.
-  - name: "Lovepreet Kaur"
+      As a senior in need of dental work, I have been here several times recently.  I have received excellent professional services from all the staff involved.  They put the customer first and are always checking to make sure you are ok. They even give you written after-care instructions. I healed up very quickly and didn’t have any pain at all. Best dentist I have ever had. Best staff I’ve had in a dental office. I would highly recommend them.
+  - name: "Eidy K"
     rating: 5
-    date: "2026-07-04"
     comment: |
-      I had a great experience at Deer Valley Dental Clinic. Dr. Manmeet did my cleaning and check-up and was very kind, professional, and thorough. Dr. Kohli performed my root canal treatment, and he made the entire procedure smooth and comfortable. He explained everything clearly and made me feel at ease throughout. The entire team was friendly, caring, and welcoming. I truly appreciate the excellent care I received and highly recommend Deer Valley Dental Clinic to anyone looking for quality dental care. Thank you, Dr. Manmeet, Dr. Kohli, and the whole team!
-  - name: "James R Libradilla"
-    rating: 5
-    date: "2026-06-18"
-    comment: |
-      I had an amazing experience at Deer Valley Dental! From the moment I walked in, Jennie and Timmy made me feel welcomed with their friendliness, professionalism, and genuine care. The entire team was knowledgeable, attentive, and made sure I was comfortable throughout my visit.
+      I’ve been coming to this dental clinic for years, and every visit has been a great experience! Dr. Manmeet is calm, patient, and takes the time to listen to my concerns, which helps me feel comfortable and at ease. I truly appreciate the care and understanding they provide.
       
-      What really stood out was their exceptional customer service and attention to detail. They took the time to answer my questions and made the whole experience stress-free and enjoyable.
+      The staff are also very friendly and professional. Jenny is especially efficient when booking appointments and always does her best to accommodate my schedule, which I really appreciate.
       
-      As an added bonus, I received a free Oral-B electric toothbrush and teeth whitening products, which was such a thoughtful and generous touch!
-      
-      I highly recommend Deer Valley Dental to anyone looking for a dental clinic that truly cares about their patients. Thank you, Jennie and Timmy, for the outstanding service—I’ll definitely be back and will be recommending you to family and friends!
-      
-      ⭐️⭐️⭐️⭐️⭐️ 5/5 Service!
-  - name: "Marifi"
-    rating: 5
-    date: "2026-03-29"
-    comment: |
-      Our family had an excellent experience at Deer Valley Dental Clinic. We visited with my husband and our three children, and the entire team made us feel very welcome and comfortable from the moment we arrived.
-      
-      Jennie and Shannela were especially wonderful, very accommodating, friendly, and professional. They were so patient and kind with us which made a big difference and helped everyone feel at ease.
-      
-      The whole staff created a warm and positive atmosphere, and everything was handled smoothly and efficiently. We also truly appreciate the thoughtful extras and freebies—it was such a nice touch.
-      
-      We are very happy with the care we received and highly recommend Deer Valley Dental Clinic to other families looking for a caring and professional dental team. Thanks to all of you!!!
+      The clinic is always clean, tidy, and welcoming. I’m very happy with the service and care I receive, and I highly recommend this clinic to anyone looking for a dentist who genuinely listens and a team that provides excellent service!
 ---

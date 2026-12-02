@@ -20,7 +20,7 @@ hours:
   sunday: "1:00 PM–12:00 AM"
 photos: ["/photos/d-spot-dessert-cafe-edmonton-1.jpg", "/photos/d-spot-dessert-cafe-edmonton-2.jpg", "/photos/d-spot-dessert-cafe-edmonton-3.jpg"]
 rating: 4.8
-review_count: 11664
+review_count: 11831
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -30,6 +30,14 @@ tags: ["edmonton", "dessert-cafes"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Mouhanad Abu Marzouk"
+    rating: 5
+    comment: |
+      We had a fantastic experience at D Spot Dessert Cafe! 🍰🧇  thank you Adil for great service!
+      
+      The waffles and crepe were delicious, beautifully presented, and definitely worth trying. The service was excellent, the atmosphere was welcoming and comfortable, and everything came together for a great family outing.
+      
+      Highly recommend D Spot if you’re looking for a great dessert spot in Edmonton. We’ll definitely be coming back!
   - name: "Gail Richards"
     rating: 5
     comment: |
@@ -37,28 +45,26 @@ reviews:
       Huge shoutout to our server Zoya, who made the experience even sweeter with her friendly and attentive service. ⭐️⭐️⭐️⭐️⭐️
       
       Dessert was 10/10, service was 10/10, and Zoya deserves extra points for keeping up with our dessert decisions! Highly recommend! 🍪🍦✨
-  - name: "Tricia Young"
+  - name: "Olla"
     rating: 5
     comment: |
-      We went last night, we were thinking a cookie or cupcakes but we were blown away with options!
-      We ordered a Hazelnut Cheesecake, Ooey Gooey Chocolate Lava, and a Shortcake Smash Crepe Cake
+      Great place 😃😃.
       
-      All three were delicious, the Chocolate Lava was rich and chocolatey.
-      The Hazelnut Cheesecake came with  Ferrero on top, it was sweet and the flavors blended well.
-      The Crepe was soo good, cake on the inside, wrapped in a Crepe and drizzled toppings.
+      T'was my first time there.
       
-      We all had a great time, the service was amazing! We will definately be back!
+      Delicious food 🥑🥝. It smelled SOO GOOD 💯.
+      
+      However they were under- staffed ( 3 guys - One making the shakes and drinks, One greeting people , letting them in and multi tasking. Then lastly One guy Serving ... So many tables ) .
+      
+      Few Staff employees - BUT Over all great 😃👍 service
+      
+      Cutlery 🍴 was piling up, and no one came to get it cause . Our server was taking orders or delivering food.
   - name: "Matin Tavakoli"
     rating: 5
     comment: |
       Inda served us great! So energetic and helpful. She explained a lot about the foods. Food was at another level! We had burgers, butter chicken poutine, cookie butter and milk cake. All were superb. If you want a premium experience, do check them out!
-  - name: "casey dc"
+  - name: "Odeza Insao"
     rating: 5
     comment: |
-      My friend and I went to the Gateway Blvd location for an afternoon dessert/treat and we ordered the Don’t Make Me Blush crêpe & My Treat croffle. Both were prepared beautifully and quite yummy. Our server Adil was very helpful, excellent service!  Awesome desserts and nice weather on a Saturday afternoon
-  - name: "Irinka Pry"
-    rating: 5
-    comment: |
-      It’s my favourite spot in Edmonton now!)
-      The waffles were absolutely delicious! Judy was awesome too, so friendly and welcoming, and she made the whole experience even better. we would definitely come back again.
+      We had a wonderful experience at D Spot! The place was very clean, welcoming, and well-maintained. We ordered our usual chocolate milk cake and waffles it was absolutely delicious. A special shoutout to Ishita, our server, who was so warm, friendly, and kind. She provided great service and made us feel genuinely welcomed and taken care of.
 ---

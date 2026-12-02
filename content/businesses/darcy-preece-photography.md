@@ -22,41 +22,34 @@ hours:
   sunday: "Open 24 hours"
 photos: []
 rating: 5.0
-review_count: 65
+review_count: 73
 amenities: []
 tags: ["edmonton", "wedding"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Connor R"
+  - name: "Cherie Laplante"
     rating: 5
-    date: "2026-07-15"
     comment: |
-      Darcy Preece photographed our wedding, and we couldn't be happier with the experience. From start to finish, he was incredibly personable, professional, and a pleasure to work with.
+      Darcy isn't a typical photographer, he is so much more!
+      He is so passionate about people and relationships and capturing so much more than just a "moment".  He gets invested to capture the feelings and joy in each moment in a picture and its reflected in . As the Mother of the Bride, his work. His photos captured were full of feelings from that special day!  So many beautiful,  fun, emotional and special moments throughout the entire day and evening! We couldn't recommend a more passionate photographer for your special day!
+      Thank-you Darcy! Your work is truly very special!
+  - name: "Sarah Ogle"
+    rating: 5
+    comment: |
+      If we could give more than 5 stars we would! Darcy was a pleasure to work with and was just as invested in our day as we were! He recommended our baker and florist and made the process of getting married more fun! His craftsmanship is unbelievable and the moments he caught of us are ones we’ll treasure all our lives. We would recommend him for any life event you want to remember fondly.  - Mr.&Mrs B. (August 22nd, 2026)
+  - name: "Sam Costa"
+    rating: 5
+    comment: |
+      Darcy was phenomenal to have around on our wedding day, I cannot say enough great things about him and his team. From start to finish, he captured so many beautiful moments and helped keep everything organized so that there was never any stress. We will be recommending him to anyone and everyone we can
+  - name: "Kimberly Cunningham"
+    rating: 5
+    comment: |
+      Darcy was an absolute pleasure to work with! His calming presence and outgoing energy made our wedding day so easy. When we got our pictures back we were so happy with them! He captured all those fun and special moments. Thank you, Darcy!
+  - name: "C"
+    rating: 5
+    comment: |
+      We used Darcy Preece to capture our engagement and wedding photos. From the very start, Darcy was amazing to work with. He is very easy to communicate with and very professional. He gives great directions when capturing your photos. During the wedding day, he was in all the right places capturing every moment! When things were running behind, he didn’t rush and made sure he and the second photographer still captured all the photos we were wanting. Our photos turned out so beautiful!
       
-      The photos he delivered are absolutely stunning. He captured every special moment so beautifully, and we'll cherish these memories for the rest of our lives.
-      
-      Darcy truly went above and beyond to make our wedding day even more special. His calm, friendly presence made us feel comfortable in front of the camera, and his attention to detail and passion for his work show in every photo.
-      
-      If you're looking for a top tier wedding photographer, I can't recommend Darcy highly enough. We're so grateful for everything he did and absolutely love our photos. Thank you, Darcy!
-  - name: "Gabrielle Boucher"
-    rating: 5
-    date: "2025-10-22"
-    comment: |
-      We couldn’t be happier with our experience working with Darcy! From start to finish, he was professional, kind, and incredibly talented. He had a calm and reassuring presence through the big day. He showed up fully prepared and brought a second photographer as well, which meant no moment went uncaptured. He shot all the big moments and the small candids that we’ll cherish forever. Highly recommend to anyone looking for a photographer who will capture your special day well.
-  - name: "Kayla Boucher"
-    rating: 5
-    date: "2020-11-15"
-    comment: |
-      My husband and I used Darcy Preece Photography for both our engagement photos and our wedding photos and we couldn't be happier with how the photos turned out! Darcy and his wife Jackie were so much fun to work with. They were easy going and seemed to compliment each other on photo styles to get just the right angle. The response time was incredible and Darcy always made sure to answer all our questions no matter how many emails we sent haha Darcy Preece Photography was a perfect fit for us and we would most definitely recommend them to anyone looking for photos taken. Can't wait to use them again!!!
-  - name: "Fatiha (Prema)"
-    rating: 5
-    date: "2025-09-13"
-    comment: |
-      Darcy was such an amazing person to work with! During the day, he was so caring, patient and incredibly efficient. It was really helpful that he understood what we needed and when, and along with being an excellent photographer, he has great social awareness. We adored our wedding photos, and many guests at our wedding commented on what a nice person he was. Thank you for making our day extra special!
-  - name: "Rebecca Holt"
-    rating: 5
-    date: "2024-03-11"
-    comment: |
-      I couldn’t say enough great things about Darcy Preece Photography. I had a bigger outdoor wedding and do not think I could have managed without him and his assistant Isabella! Thru the planning process; to the day of, Darcy was so wonderful, personable and helpful! When energy’s were high and the weather was crazy, he brought an energy that was calming and gentle. So many things happened unexpectedly that day but, he was able to capture every great moment and roll with it with grace. We loved how every picture turned out and will treasure them forever!! I 10000000% recommend!! :)
+      Thank you Darcy for such a great experience!
 ---

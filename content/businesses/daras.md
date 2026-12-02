@@ -33,28 +33,23 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Kirk Dewhurst"
     rating: 5
-    date: "2021-10-14"
     comment: |
       October 8, 2021.  Came back with the parents and enjoyed the coffee shop.  Once again we enjoyed our visit.
       Really cool gift store and coffee ☕️ shop.  The ambiance is great and easy to get around.  The store is well lit and clean.  There are no washroom facilities available here.  It’s a unique combination of gift store and coffee shop.  My wife and I enjoyed our visit.
   - name: "Babi"
     rating: 5
-    date: "2026-08-21"
     comment: |
       Lovely coffee shop, they have so many different types of flavored coffee
   - name: "Janine M"
     rating: 5
-    date: "2021-06-08"
     comment: |
       Cozy and cute little store with super delicious coffee and treats! All baked in house! If in Stony Plain for the day, don't miss checking them out! They also are a little gift shop with home decor and things for all the family! Best find in this little town!
   - name: "Nancy Zenari"
     rating: 5
-    date: "2025-12-12"
     comment: |
       My daughter and I make this our little date and drive in from the city a couple times a year just to enjoy the delicious coffee and ambiance.  Well worth the time and drive for this little getaway and small town feel.
   - name: "Pete S"
     rating: 4
-    date: "2024-11-16"
     comment: |
       Excellent coffee and fresh blueberry muffin
       Nice selection of household bedding and accessories.

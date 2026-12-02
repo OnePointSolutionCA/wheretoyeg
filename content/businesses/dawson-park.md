@@ -24,37 +24,35 @@ photos:
   - "/photos/dawson-park-g1.jpg"
   - "/photos/dawson-park-g2.jpg"
 rating: 4.5
-review_count: 862
+review_count: 860
 amenities:
   - "Family Friendly"
 tags: ["edmonton", "outdoor"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "dr9106"
-    rating: 5
-    date: "2025-05-11"
-    comment: |
-      AMAZING park in the heart of downtown Edmonton. We are so lucky in the city to have access to such amazing green spaces. The amenities (bathrooms, campgrounds, parking) is extremely well maintained and the trails are all well maintained and accessible as well. Overall highly recommended!
-  - name: "Andrew"
-    rating: 5
-    date: "2025-08-29"
-    comment: |
-      This is a great off-leash park. People are friendly except for the ones who don’t like dogs but they don’t count. The trails are well maintained, there are garbage cans around to dispose of the dog waste, fire pits to cook if you bring your own wood, and it’s so quiet for being so close to a busy part of the city. The only con is the stink near the beginning of the trail for the sewage treatment but that’s not even a big deal for how beautiful this park is. The water is safe to swim but I recommend a shower when you get home because it’s a little muddy. This is my favourite place to bring my dog and she always has the best time.
   - name: "Kirk Dewhurst"
     rating: 5
-    date: "2020-09-08"
     comment: |
       Parks deserve a 5 star rating for what they are.  This one definitely deserves the 5 star rating. Open green spaces with trails and benches, what’s not to love. There are picnic tables and wood fireplaces that you can use if you bring your own wood.  Public washrooms are available. There is a boat launch. It’s a great park. I definitely recommend this place.  It’s also dog friendly.
-  - name: "Tenika “arthurnelson”"
+  - name: "Andrew"
     rating: 5
-    date: "2026-04-30"
     comment: |
-      Excellent off leash dog park, miles of paved trails and most important of all, it is clean. People pick up after their pets.
-      It also has a fabulous stick library. My grandpuppy loves that library.
-  - name: "Eugenia Dilonh"
+      This is a great off-leash park. People are friendly except for the ones who don’t like dogs but they don’t count. The trails are well maintained, there are garbage cans around to dispose of the dog waste, fire pits to cook if you bring your own wood, and it’s so quiet for being so close to a busy part of the city. The only con is the stink near the beginning of the trail for the sewage treatment but that’s not even a big deal for how beautiful this park is. The water is safe to swim but I recommend a shower when you get home because it’s a little muddy. This is my favourite place to bring my dog and she always has the best time.
+  - name: "Katie Mustafayeva"
     rating: 5
-    date: "2024-09-02"
     comment: |
-      The beauty of this park is in its wilderness and at the same time well-groomed paths. You can walk along the river alone, with friends or with a dog. You can find barbecue spots with the tables and wide lawn for playing ball. There's a passage to the river for fishing, boating, and walking in the water.
+      I love bringing my pup for walks here. There is a long stretch of trail that is a designated off leash area. The bathrooms are well-maintained. It’s a gorgeous sliver of nature so close to the city centre. There are two paths - one paved and the other gravel, that are separated by a stretch of grass and sometimes trees and brush. Sometimes there’s mud puddles- but the city is quick to fill them in with wood chips.
+  - name: "Daniel Tran"
+    rating: 5
+    comment: |
+      Visit:April 2023
+      
+      Dawson park is very nice, it has long trails next to the river valley. It's an off-leash dog area as well, and there was a good amount of people and dogs at the time I went. It's a great nature spot and pretty isolated from traffic.
+      
+      Would definitely come back, and there's lots of areas to explore as you go down the trails
+  - name: "Todd Junck"
+    rating: 5
+    comment: |
+      I had nearly forgotten about this little gem in the river flats. Nice area that also has off-leash walks for dogs. Picnic benches, walking trails, and on top of it all, beautifully scenic vistas of Edmonton's impressive river valley at the height of autumn colours.
 ---

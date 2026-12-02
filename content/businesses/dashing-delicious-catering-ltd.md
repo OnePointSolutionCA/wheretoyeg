@@ -20,7 +20,7 @@ hours:
   sunday: "6:00 AM–2:00 PM"
 photos: ["/photos/dashing-delicious-catering-ltd-1.jpg", "/photos/dashing-delicious-catering-ltd-2.jpg", "/photos/dashing-delicious-catering-ltd-3.jpg"]
 rating: 4.9
-review_count: 43
+review_count: 42
 price_range: "$$"
 amenities:
 
@@ -38,19 +38,17 @@ reviews:
       Dashing & Delicious provided exceptional catering services for our Christmas party. The menu options were varied and accommodating, the staff were so kind,  friendly and attentive, and the food was outstanding. The attention to detail and professionalism were impressive. The service was great. They truly went above and beyond. We appreciate the hard work and attention to detail. We Highly recommend them for any event!
       
       They also came and delivered during a winter storm ♥️ Incredibly grateful to Dave and his team.
-  - name: "Alex Hiebert"
-    rating: 5
-    comment: |
-      I have had a lunch truck around my work for years now and this particular truck / operator is awesome. I believe her name is Mary and she takes great pride in her stock and truck. Super nice lady , always great to see her in the morning. We here at Crysyal Glass west side appreciate her.
-      Alex Hiebert
-      Crystal Glass
   - name: "Tasha Jean"
     rating: 5
     comment: |
       10/10 would recommend Dashing & Delicious Catering for any special events!
       We had more than plenty of food for a backyard wedding celebration for our 60 guests. Everything was delicious and there was a ton of variety of food to choose from. The delivery was excellent and everything was fresh, so big thanks to Dave and his team for making our day so much easier!!
-  - name: "Carole Marlowe"
+  - name: "Kathy Kelly"
     rating: 5
     comment: |
-      Lunch truck has been coming to my work everyday for the past couple weeks. Didn't give it a try until today. I'm glad I did. So many options. Got the chow mein and it was fantastic. Also the lady who drives the truck is such a sweet heart. Thank you, dash and delicous.
+      If you are looking for a catering company look no further.   The employees are wonderful and very helpful with setting up the food and refreshments and clean up afterwards.  I have used them a few times, they are always on time and very pleasant!  I would highly recommend Dashing and Delicious to everyone!
+  - name: "Paul E. J. Pomerleau"
+    rating: 5
+    comment: |
+      Dave Ritcey and his catering services are wonderful! He delivered the prepared food plates on time with plates, bowls, and utensils. The food included soup, sandwiches, vegetables, fruits, and finger deserts. It was very delicious.
 ---

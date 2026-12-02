@@ -20,7 +20,7 @@ hours:
   sunday: "10:00 AM–10:00 PM"
 photos: ["/photos/daily-bazar-halal-meat-grocery-1.jpg", "/photos/daily-bazar-halal-meat-grocery-2.jpg", "/photos/daily-bazar-halal-meat-grocery-3.jpg"]
 rating: 4.8
-review_count: 165
+review_count: 167
 price_range: "$$"
 amenities:
   - "Halal"
@@ -31,39 +31,30 @@ tags: ["edmonton", "halal-meat", "halal"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Ghazan Khan"
+    rating: 5
+    comment: |
+      Just moved from Toronto and found this store with Great selection of South Asian groceries and halal meat. They also have a small eatery spot inside. Visited first time today and will be visiting them regularly. I wish you all the best
+  - name: "Julekha Nusrat"
+    rating: 5
+    comment: |
+      After many years of living abroad, it is truly refreshing to come across a Bangladeshi business like Daily Bazaar that genuinely listens to and values its customers’ feedback.
+      
+      What I appreciate most is the wonderful business mindset of the people behind it. The staff are always helpful, respectful, and caring. They understand that a successful business is not just about one-time customer service, but about building trust and long-term relationships.
+      
+      It is wonderful to see a Bangladeshi business with such professionalism and genuine care for its customers. Highly recommended! Wishing the entire Daily Bazaar team all the very best for their continued growth and success!
   - name: "Huda"
     rating: 5
     comment: |
       I visited this place today looking for halal meat, and I had a great experience. The staff were very kind, friendly, and welcoming. They also offer a delivery service, so you can place an order and have it delivered at a reasonable price. I highly recommend this place if you’re looking for quality halal meat and excellent customer service.
-  - name: "Jeeshan Mirza"
+  - name: "Nuraya Nusrat"
     rating: 5
     comment: |
-      Hidden gem in Edmonton. They have a kitchen that does a limited selection of authentic Bangladeshi food. I emphasize on the word authentic as the food reminds you of exactly what you would get in restaurants in Dhaka. They also have a wide array of groceries, meats and a smaller section of vegetables. But its the readymade food that shines.
-  - name: "MD Robiul Hossain"
+      I recently ordered catering from Daily Bazar, and I was extremely impressed! Every single dish was exceptionally delicious, fresh, and full of Bangladeshi flavor. Everything was prepared perfectly and our guests really enjoyed the food.
+      The chicken roast deserves a special mention, it was absolutely delicious and tasted just like Bangladeshi biye bari style chicken roast.
+      Highly recommended!
+  - name: "Abu taher Chowdhury"
     rating: 5
     comment: |
-      This store offers a wide range of Asian products that customers are often searching for. The staff and owner are friendly, helpful, and always willing to assist customers in finding the right items.
-  - name: "Musfika Rahman"
-    rating: 1
-    comment: |
-      I am extremely frustrated and disappointed with my repeated experiences at Daily Bazaar. The quality of their groceries is consistently unacceptable, and in some cases, outright unsafe. I have personally received koi fish that was spoiled, smelled bad, and clearly not fresh. This is not just poor service—it is a serious food safety concern.
-      
-      Despite charging high prices, the store continues to provide low-quality and questionable products. It feels like customers are being taken advantage of. Selling spoiled fish and substandard groceries shows a complete lack of responsibility toward public health.
-      
-      This level of negligence is unacceptable for any grocery business, especially when dealing with food that people and families consume daily.
-      
-      Because of these repeated and serious issues, we are preparing to file a formal complaint with Alberta Health Services. Food safety violations and disregard for customers cannot and should not be ignored.
-      
-      I would strongly advise members of the Bangladeshi community and others to be cautious and avoid shopping at Daily Bazaar until there is clear improvement. Businesses must understand that customers are the foundation of their success. If they continue to ignore quality and safety, they will lose the trust and support of the community.
-      🙏🏻😡😡
-  - name: "Wasiul Wasty"
-    rating: 5
-    comment: |
-      Great experience doing groceries here. Great interior design. It was really easy to walk around and find what I needed. Also some awesome customer service which was really amazing.
-      
-      But at the end of the day, as a student I will always go somewhere affordable and budget friendly.
-      Extremely affordable prices here which is great not only for students but also for everyone.
-      
-      Highly recommended store.
-      At least go once and see for yourself. You will like it just as I did.
+      The crew here absolutely nails customer service with their cheerful and quick attention. You are greeted with warm smiles and taken care of every step of the way. Food comes out hot and fresh, so you never have to sit around waiting. Incredible vibes paired with outstanding hospitality!
 ---

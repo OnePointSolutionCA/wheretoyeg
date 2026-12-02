@@ -24,7 +24,7 @@ photos:
   - "/photos/dance-theme-academy-g1.jpg"
   - "/photos/dance-theme-academy-g2.jpg"
 rating: 4.8
-review_count: 78
+review_count: 83
 amenities:
   - "Family Friendly"
   - "Wheelchair Accessible"
@@ -32,41 +32,42 @@ tags: ["edmonton", "dance"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Courtney Gaind"
+  - name: "Tania Blais"
     rating: 5
-    date: "2026-03-07"
     comment: |
-      Dance Theme Academy is truly a special place. From the moment you walk in, the studio feels warm, welcoming, and full of positive energy. It’s such an inviting space for dancers of all ages — especially for little ones who are stepping into the dance world for the very first time.
+      We absolutely love Dance Theme! My daughter recently started attending and she is loving her dance class.
       
-      The teachers are incredible and so supportive. You can really tell they care about each dancer and work hard to build confidence, skill, and a love for dance. The environment they create is encouraging, uplifting, and inclusive, which makes such a difference for both dancers and parents.
+      Her class is designed to be unparented, and she has needed a little time to get comfortable with the idea of being in the room without me. The teacher and staff have been incredibly supportive and patient, allowing her to take baby steps and adjust at her own pace. Their kindness and understanding have made such a positive difference in helping her feel safe and comfortable.
       
-      A huge shoutout to Miss Leah in the 2–3 year old Bend & Boogie class. She is absolutely wonderful with the tiny dancers. Her patience, kindness, and genuine passion for working with young children shines through every class. She has such a thoughtful and caring way of guiding the little ones, making them feel comfortable, confident, and excited to participate. It takes a very special teacher to connect with toddlers the way she does, and she truly goes above and beyond.
-      
-      Dance Theme Academy has created such a supportive dance family where dancers encourage each other and teachers celebrate every small milestone. It’s the perfect place for beginners and experienced dancers alike to grow, learn, and fall in love with dance.
-      
-      Highly recommend this studio to any family looking for a positive, nurturing, and inspiring dance environment!
-  - name: "Matt Erickson"
-    rating: 4
-    date: "2026-04-20"
-    comment: |
-      Staff is friendly and patient.  The helpers are the real MVPs in my daughters class.  Miss Arya is fantastic with the kids and right from day 1 made my daughter comfortable and ensured she had a great experience
-  - name: "Tasha Yagos"
+      She is becoming more confident with each class and is really starting to enjoy her time at dance. I truly appreciate the teacher and staff for creating such a welcoming and encouraging environment. I’m so excited to watch her grow, gain confidence, and continue to develop her love for dance!
+  - name: "Bobbe M."
     rating: 5
-    date: "2025-09-12"
     comment: |
-      We couldn't be happier with Dance Theme Academy! The studio provides such a safe, welcoming, and inviting atmosphere. The staff and owner are truly amazing—it's clear how much they care about the students, and the students absolutely love them in return.
+      My child has autism, but the dance theme academy is so accommodating. They invited us to the free "test" dance class to see where my child could fit. Happy to say we found a class for my daughter to try.
       
-      My daughter has been dancing here for 11 years, and it has become her second home. It's more than just a dance studio; it's a place where lasting friendships have been made, and we’ve become part of a wonderful dance family.
+      Then the teacher has called me and asked for better ways to help my daughter focus and learn, take turns, and give the other kiddos their special time.
+      Though its tough, I appreciate the effort and time that she took to reach out and brainstorm with me.
       
-      We are so grateful to be part of this incredible community. Highly recommend Dance Theme Academy to anyone looking for a positive and inspiring dance environment!
-  - name: "Melinda Moscaluk"
+      Plus the studio is so close to my house, and so reasonably priced im very greatful!
+      
+      Thank you DTA♡
+  - name: "Chynna Pankiw"
     rating: 5
-    date: "2025-10-17"
     comment: |
-      My daughter started at Dance Theme a year and a half ago doing a short term class. Her teacher made such an impact on her that she started begging to take dance classes. We put her in one full year class last year and are now up to 3 classes (all that are offered for her age). The teachers are absolutely amazing. Teachers she hasn't had in the past year still recognize her and call her by name. It is very personalized and feels more like a family than a dance school. She has made friends and asks to go to dance class every day of week. She has a love for dancing that is being fostered and the teachers are helping her grow and become a more confident person.
-  - name: "Julie Sidoroff"
+      I highly recommend Dance Theme! My children have been dancing for a number of years since 2018 and they love their dance teachers! They look forward to seeing their friends every week and look forward to learning new choreography and new dance steps. Dance is incredible for the mind and body. You're exercising and having a blast! Before you know it, your children have friends in their dance classes and the parents become friends.
+      If you or your children are looking to take dance classes, check out Dance Theme! There is a variety of dances for all ages.
+  - name: "niman vinaik"
     rating: 5
-    date: "2025-10-10"
     comment: |
-      Dance theme is an amazing dance school. We have been here now 4 years and each year my kids add more dances because they love this school. Would definitely recommend anyone to enroll their child
+      My daughter Baani Vinaik, joined Dance Theme Academy for jazz and hip hop and she’s absolutely loving it! The teachers are kind, welcoming, and encouraging, making the classes such a positive experience for her. It’s wonderful to see her enjoying dance so much. Thank you to the lovely team for making her feel welcome. Highly recommended
+  - name: "Nancy Johnson Fitness"
+    rating: 5
+    comment: |
+      ⭐⭐⭐⭐⭐
+      
+      We have had such a positive experience with Dance Theme! With dancers in our family, finding a place where they feel supported, encouraged, and excited to dance means so much to us.
+      
+      The instructors are kind, professional, patient, and truly care about their dancers. They create such a welcoming and positive environment while helping each dancer build confidence, improve their skills, and most importantly, enjoy what they are doing.
+      
+      We are so grateful for the time, energy, and heart that goes into everything at Dance Theme. It is wonderful seeing our dancers come home happy, proud of themselves, and excited to go back each week. We are very thankful to be part of the Dance Theme community and would absolutely recommend them to other families! 💕💃
 ---

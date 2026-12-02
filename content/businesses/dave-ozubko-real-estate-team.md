@@ -31,32 +31,66 @@ tags: ["edmonton", "real-estate"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Brandon Steel"
+    rating: 5
+    comment: |
+      My wife and I are very thankful to have been recommended to Dave and Maria. We worked primarily with Dave and he was fantastic! He always responded right away and was very accommodating - seeing houses that we were interested in quickly was never a problem.
+      
+      What we really appreciate is that Dave was very honest about issues he saw with certain houses - he wasn’t just trying to sell us any house, he wanted to find something we would be happy with! Additionally, he advocated for us to the builder by pointing out subpar workmanship regarding items they had previously agreed to fix. It felt like he really had our back. Overall, working with Dave was an absolute pleasure and we would recommend him to anyone! Thank you!!
+      
+      Also, shout-out to their associate, Hailey! If Dave was occupied, she would step in to help us look at houses. She is very knowledgeable and a joy to work with. Her input was instrumental to us when deciding to buy our place. Absolutely no regrets. Thank you so much, Hailey!
+  - name: "Jennifer S"
+    rating: 5
+    comment: |
+      Dave and Hailey are the epitome of professionalism. Hailey worked her butt off for me!
+      Communication was excellent. I was kept in the loop at all times and every question (so so many questions) I had was answered quickly.
+      I sold and bought with them. They helped me navigate all the stress that comes with a quick possession sale and I felt reassured by their calm approach that comes from experience.
+      All their recommendations/suggestions for brokers and inspectors were on point.
+      I am happy to say I am now moved in and loose ends are tied!
+      Dave sold me my home 10yrs ago and I was happy to work with him and his team again.
+      I don’t want to move again but if I have to, it’ll be with them!
   - name: "Sarah Jacobs"
     rating: 5
-    date: "2026-08-31"
     comment: |
       We recently has the pleasure of working with Dave and Maria to sell our Highlands home and and the experience exceeded our expectations. From the start, they were responsive and attentive, taking the time to really understand what made our property unique and what we hoped to achieve with the sale. Their marketing strategy was outstanding, and after hosting a successful open house, we received multiple offers. Throughout the process, their communication kept us abreast of all the next steps, which made everything seamless and stress-free. But beyond their professionalism, they were fun to work with. In short, it was a stellar experience all around and we wouldn't hesitate to recommend them to anyone looking to buy or sell.
-  - name: "Christine Shubert"
+  - name: "Marius Curteanu"
     rating: 5
-    date: "2026-04-27"
     comment: |
-      One of the absolute best referrals I’ve ever had was for Dave and Maria! Super professional with quick response times to our MANY queries. We sold our current home and purchased the new home with them and I just can’t say enough good things about the whole experience. Dave knows Edmonton so well and was able to direct us to the neighbourhoods that suited our needs. Maria’s promotion of our home for sale was amazing.
-      We also utilized their recommendations for our house inspection - excellent team of inspectors that sealed the deal on our new dream home.
-      Highly recommend!!
-      Thank you Dave, Maria and Marichelle
-      10 stars!
-  - name: "Mikee Canasa"
-    rating: 5
-    date: "2026-04-09"
-    comment: |
-      I had the pleasure of working with Dave on one of his listings where I represented my buyers. The experience was seamless from start to finish, with clear and consistent communication throughout the transaction. During negotiations, Dave was highly collaborative while remaining a strong advocate for his clients’ best interests.
+      Some Realtors Sell Properties. Others Make the Entire Experience Exceptional.
       
-      I was very impressed during the final walkthrough, as the property was presented impeccably. He even went above and beyond by proactively addressing an item that fell outside the scope of the agreement, reflecting a level of care and professionalism that is rarely seen.
+      Throughout our lives, my partner and I have worked with numerous Realtors, both buying and selling properties. But every once in a while, you meet professionals who raise the bar so high that everyone else becomes a difficult comparison.
       
-      Dave is truly a master of his craft, consistently getting deals across the finish line, and I would gladly work with him again.
+      Dave Ozubko and his wife, Maria, are exactly that.
+      
+      Their professionalism, genuine personalities, exceptional communication, and dedication to their clients are second to none. They were always available, responsive, patient, and willing to answer every question, making us feel supported and confident throughout the entire process.
+      Selling our condominium as winter approached, with the market slowing and several competing units in our building, I honestly wasn't expecting a quick sale.
+      
+      Dave, however, apparently had other plans! Within just one month, he sold our condominium—and achieved the price we wanted.
+      
+      I was beginning to wonder whether he had a crystal ball, a secret network of buyers, or perhaps a direct line to people looking for a new home!
+      The truth was much simpler: exceptional marketing, professional photography, outstanding presentation, strategic advertising, hard work, and impressive negotiation skills.
+      
+      Dave knew exactly how to make our property stand out and deliver results when it mattered most.
+      
+      What makes Dave and Maria truly special, however, goes beyond real estate. They are genuinely wonderful people who give back to their community through charitable initiatives and fundraising. Their professionalism, integrity, generosity, and genuine care for others say everything about the people they are.
+      
+      Their team's motto, “Work Hard. Be Kind.”, couldn't be more fitting.
+      
+      They certainly work hard, and they treat people with kindness, respect, and genuine care. In our experience, those aren't simply words on a slogan—they are qualities reflected in the way they work, the way they treat their clients, and the way they give back to their community.
+      
+      Having worked with many Realtors throughout our lives, we can honestly say Dave and Maria are the best we have ever had the pleasure of working with. We recommend them without hesitation to anyone buying or selling a property.
+      
+      Dave and Maria, thank you for making what could have been a stressful experience remarkably smooth—and for proving that even in a challenging winter market, the right Realtors can make things happen. You didn't just sell our condominium—you earned our trust, our gratitude, and our highest recommendation.
+      
+      And if we ever buy or sell again, there will be no need to interview Realtors, compare portfolios, or negotiate commissions. We already know who gets the call! After all, you have spoiled us for everyone else!
+      
+      Some people sell homes. The right people leave a lasting impression. Dave and Maria did both.
+      
+      With sincere appreciation and our highest recommendation,
+      
+      Marius&TK
   - name: "Chelsea K"
     rating: 5
-    date: "2026-06-13"
     comment: |
       From our first meeting we could tell that Dave and Maria were going to be rockstars and the fact that they are so actively involved with HART sealed their fate (I’m kidding, we’re great. I think).
       
@@ -67,15 +101,4 @@ reviews:
       I believe that a realtor’s true character really shows in how they treat clients after the transaction is done.
       Dave’s team gifted us two goodie bags for each of our dogs, a sweet toy for our 4 year old, and doughnuts and a very thoughtful gift for mum and dad. They have checked in on us and made us feel like we aren’t just some other ‘sold’ sign.
       I would recommend the Dave Ozubko team to anyone looking for competent, down to earth realtors who really know their stuff.
-  - name: "austin ditschun"
-    rating: 5
-    date: "2026-03-19"
-    comment: |
-      My Fiancée and I just bought a home together through Dave and his team.
-      
-      As a life-long skeptic of real estate agents, I must say they have completely changed my view on the experience a good team can offer.
-      
-      Dave is extremely knowledgeable and diligent. Doesn’t just answer your questions but teaches you what to look for and how to be an educated buyer. All you can ask for in what is one of the most important purchases of your life.
-      
-      This was truly an excellent experience, should I ever be in the market for more property, I know who I’ll be using.
 ---
