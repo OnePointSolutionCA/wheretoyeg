@@ -23,8 +23,8 @@ hours:
 photos:
   - "/photos/dickeys-barbecue-pit-g1.jpg"
   - "/photos/dickeys-barbecue-pit-g2.jpg"
-rating: 4.6
-review_count: 208
+rating: 4.5
+review_count: 230
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -35,9 +35,16 @@ tags: ["edmonton", "bbq"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "rjhollywood"
+    rating: 5
+    comment: |
+      What a great first visit! My wife and I were greeted right away, and the owner was super friendly and easygoing. He even stopped by our table to chat and answer my questions, which made us feel welcome.
+      
+      I had the limited-time chicken sandwich with fries, and my wife had the brisket sandwich with cauliflower. The food took a little time, but it was absolutely worth the wait!
+      
+      Forgot to take photos this time of the food, but we’ll definitely be back and will be ordering catering from them, too. Great food, warm hospitality, and an easy recommendation!
   - name: "Maria J Reyes"
     rating: 5
-    date: "2026-07-22"
     comment: |
       The atmosphere was great! Honestly, the staff was chill which made the experience feel relaxing and not rushed.
       
@@ -48,24 +55,20 @@ reviews:
       My boyfriend and I came around almost 9:30pm (and their closing is at 10pm), but they still made sure we had a good meal and we were looked after, especially Fahad.
       
       I would definitely recommend coming here, and for sure will be back again.
-  - name: "Crazy Little Book Page"
+  - name: "Sheik Tanvir Ahmed"
     rating: 5
-    date: "2026-07-08"
     comment: |
-      We went to Dicky’s at Ellerslie and the food was so good, the service was quick and I would highly recommend coming here, the food was enough to feed me and my husband from just one plate
-  - name: "Layla"
-    rating: 5
-    date: "2026-07-09"
-    comment: |
-      Delicious food plus great service. Fahad gave my family 2x complimentary rice on the side and was very kind. Appreciate the great service and food!
-  - name: "Dany Rivero"
-    rating: 5
-    date: "2026-08-06"
-    comment: |
-      Delicious and very good portions! Excellent service and the place is nice and clean.
+      Really enjoyed my experience. I ordered the 4 Meat Plate and the Giant Pit-Smoked Baker with Meat Combo, and the food was great. Everything was flavorful and filling.
+      
+      A special shoutout to Fahad, who provided excellent service. He was friendly, helpful, and gave us some great suggestions. You could tell he genuinely cared about making sure we had a good experience.
+      
+      Great food and even better service. Thanks, Fahad! Definitely looking forward to coming back.
   - name: "Francis"
     rating: 5
-    date: "2026-08-10"
     comment: |
       This is only our 2nd Dickey's location we've been too and this one was even better. We both had the brisket poutine which was super good. A bit pricy but it's a good size so worth it. We did ask for extra cheese on one of them and the upcharge is definitely worth it. Unlike the Rabbit Hill location they actually put enough gravy on it so wasn't dry. Service was super friendly and he actually brought the food to our table which was a nice surprise. Will be back for sure!
+  - name: "Nish Ashta"
+    rating: 5
+    comment: |
+      Love BBQ and the choices were amazing. To top it all off Fahad was a gracious host and provided us with excellent service. 10/10 would recommend 👌🏾
 ---

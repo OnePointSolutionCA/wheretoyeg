@@ -22,8 +22,8 @@ hours:
 photos:
   - "/photos/delta-pharmacy-g1.jpg"
   - "/photos/delta-pharmacy-g2.jpg"
-rating: 4.7
-review_count: 178
+rating: 4.8
+review_count: 189
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -31,28 +31,24 @@ tags: ["edmonton", "pharmacies"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "emad gharaibeh"
+  - name: "Ifrah Mahamood"
     rating: 5
-    date: "2026-05-06"
     comment: |
-      I had a great experience at Delta Pharmacy. The staff were friendly, professional, and made me feel welcome from the moment I arrived. They took the time to answer my questions and explain everything clearly.
-      
-      Mohammad, the pharmacist, was especially helpful. He was patient, knowledgeable, and made sure I understood my medication and how to use it properly. His clear explanations and attention to detail made the whole process simple and reassuring.
-      
-      I truly appreciate the excellent care and service I received, and I would gladly recommend Delta Pharmacy to others.
-  - name: "Brittany Sontag"
+      Love this pharmacy! Everyone is so friendly and welcoming, and they really make you feel at ease. Especially the manager, Mohammed, such a great guy! Always a pleasure chatting with him. And their service is fast too, which is a bonus! 😃
+  - name: "Eileen Gonzaga"
     rating: 5
-    date: "2026-03-27"
     comment: |
-      Words can’t describe how much I recommend this pharmacy. The staff are all wonderful and kind and go above and beyond. And they offer delivery which is an added bonus. I have never had a pharmacist so compassionate and I will never change as long as I’m in the area. Been going there for 5+years
+      I have never been to a pharmacy as caring as this one! I highly recommend it, especially Mohamed. He was incredibly friendly, kind, professional, and helpful. He made my visit such a pleasant experience, and the free candy was a thoughtful bonus! Thank you for the outstanding customer service, Mohamed!!!
+  - name: "Irah Rebadona"
+    rating: 5
+    comment: |
+      The owner is very open minded to all opinions and perspectives. He made me understand what happens in their system. Their service is as usual impeccable and the medicine delivery is also for free!! And they give candies along with the meds. Thank you.
   - name: "Nerissa Haynes"
     rating: 5
-    date: "2026-01-14"
     comment: |
       This pharmacy is one of the most amazing pharmacies I’ve ever experienced. Mohammed and his crew are very helpful, supportive and understanding. if you’re looking for one of the best pharmacies in Edmonton, this is the place to go. Thank you so much for everything you’ve done for me and my family and keep doing.
-  - name: "Jacqueline Fuller"
+  - name: "Naomi"
     rating: 5
-    date: "2026-04-02"
     comment: |
-      I have never met a pharmacist more caring than Mohamed. After only a few visits, he remembered me. After going through a really tough time, when I went it to pick up a prescription, he could see that I was struggling so he walked away from the counter and when he came back, he had a chocolate bar for me. I walked out of the clinic, got into my car and started to cry uncontrollably. It was such a small gesture but it was enough to really restore my faith in humanity. It is truly an amazing place and they genuinely care about their patients. Thank you Delta and thank you Mohamed.
+      Quick Service, knowledgeable and fun prescribing pharmacist. Always ready to serve and they give treats! 😁
 ---

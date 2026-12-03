@@ -23,7 +23,7 @@ photos:
   - "/photos/desire-laser-g1.jpg"
   - "/photos/desire-laser-g3.jpg"
 rating: 4.9
-review_count: 451
+review_count: 493
 price_range: "$$"
 amenities:
 
@@ -31,24 +31,32 @@ tags: ["edmonton", "laser-hair-removal"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Nehal Solanki"
+  - name: "kanika sharma"
     rating: 5
     comment: |
-      I had my laser treatment at Desire Laser last month, and I had an amazing experience! I was a little nervous before my appointment, but the staff  made me feel comfortable and at ease throughout the process. The treatment was professional, and I started seeing great results within just one month. I'm really happy with the outcome and the overall service. I highly recommend Desire Laser to anyone looking for effective laser treatments. Thank you for such a wonderful experience!
-  - name: "harleen kaur"
+      I had a wonderful experience with my facial laser treatment! The results have been amazing, and I can still notice the positive difference even after my visit. The staff was friendly, professional, and made me feel comfortable throughout the process. I’m really happy with the service and the care they provided. Highly recommend this place to anyone considering facial laser treatments! Looking forward to my next visit. ❤️
+  - name: "vavreet kaur sidhu"
     rating: 5
     comment: |
-      I had my second full-face laser session with Kiran, and it was great experience! Kiran is very friendly, professional, and made me feel comfortable throughout the entire treatment. She explained everything clearly and was very attentive to my comfort. I booked my appointment at a moment and she booked me in for the another day coz it was already 6 weeks completed other clinics were rescheduling me everytime….The clinic is clean and welcoming, and I’m already noticing positive results. Thank you, Kiran, for the excellent service. Highly recommend!!!!
-  - name: "Pawandeep Sidhu"
+      I had a wonderful experience at Desire Laser! The service was absolutely amazing, and the staff were very professional, friendly, and welcoming. I can already see a noticeable difference after just my first session, which has made me even more excited to continue the treatment. I'm really happy with the results so far and would definitely recommend this clinic to anyone considering laser hair removal. Great service and a great experience overall!
+  - name: "Anupreet bajwa"
     rating: 5
     comment: |
-      I had a great experience at Desire Laser. Kiran was friendly, professional, and made me feel comfortable throughout my appointments. The treatments were quick, and I’ve already noticed great results. I would definitely recommend Desire Laser to anyone looking for laser hair removal!
-  - name: "Carla Silva"
+      I absolutely love my experience at Desire Laser! The staff is incredibly kind, friendly, and professional, and they always make me feel comfortable and welcome. The service is outstanding, and they take the time to explain each treatment and answer all my questions. I truly appreciate their care, attention to detail, and dedication to making every visit a positive experience. I’m so happy I chose Desire Laser and would highly recommend it to anyone considering laser hair removal. Thank you for such a wonderful experience! ❤️
+  - name: "Valentina Barrera"
     rating: 5
     comment: |
-      I had a great experience at Desire Laser with Kiran. She was professional, knowledgeable, and made me feel very comfortable throughout the process. She explained everything clearly and was very attentive to my concerns. The clinic was clean, welcoming, and the service was excellent. I’m very happy with the results and would highly recommend Kiran to anyone looking for laser treatments. 😉😉
-  - name: "Kimberly B"
+      I’ve had two laser hair removal sessions with Elaine so far, and I honestly love the experience! I’m already going back next week for my third session. I’ve already seen really good results, and I’m so happy with the progress.
+      
+      Elaine is such a kind, sweet, and lovely person. From my very first appointment, she made me feel comfortable and welcomed, and I always feel so comfortable during my appointments. She is amazing at what she does, and her kindness makes the whole experience even better.
+      
+      Honestly, laser hair removal has been one of the best investments I’ve made for myself, and I would definitely recommend it to any woman. I’m so glad I found Elaine and I’ll definitely keep going back! ❤️
+  - name: "Aniston"
     rating: 5
     comment: |
-      So far ive had a few sessions here, my experience has been really good. The prices are great, the ladys are fabulous (I book with Anrei, shes been lovely) My first appointment i was quite nervous, as I didnt know what to expect. They made me feel so comfortable, they also answered all the questions i had. It is a 2 hour drive for me so I was hoping it would be worth it. So worth it! Im very pleased with my results so far, I will continue my laser hair removal journey with Desire laser. 10/10 would recommend to anyone interested
+      I had such a great experience at Desire Laser today! The whole process was comfortable and professional, and I felt very well taken care of throughout my appointment.
+      
+      I especially want to recommend Elaine — she was absolutely wonderful! She was very friendly, patient, and professional, and made sure I felt comfortable during the entire treatment. She explained everything clearly and made the whole experience so easy and pleasant.
+      
+      I’m really happy with my visit and will definitely be coming back. Highly recommend Desire Laser, and especially Elaine! 😊
 ---

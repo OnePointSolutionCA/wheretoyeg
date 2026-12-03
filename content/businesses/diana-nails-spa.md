@@ -32,17 +32,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Dani Cardona"
     rating: 5
-    date: "2025-08-16"
     comment: |
       I’ve been coming to Diana’s for over 3 years now and I’ve never been disappointed with her service, anytime I bring her new ideas in designs for my nail, she completely meet my expectations. I always recommend her to anyone that is looking to get their nails done.
   - name: "giannaleyla farran"
     rating: 5
-    date: "2025-02-15"
     comment: |
       I highly recommend Diana’s nails and Spa, she’s very professional and I love her work!! Did exactly what I asked for!! She’s very pleasant and I would definitely keep going to get my services with her !!! Thank you 😊
+  - name: "Donanna"
+    rating: 3
+    comment: |
+      My husband bought me a gift card for Christmas with the expirery being May 2026(good thing I checked cause i was saving it for my Birthday which is in July)so i booked in for a Basic French tip manicure . Did a wonderful job but disappointed with price. She painted my natural nails  and the cost was $73 I find that expensive for just using gel polish and no gel nails.
   - name: "Vanessa García"
     rating: 5
-    date: "2022-11-26"
     comment: |
       One of the best manicurists ever, Diana is an excellent person, attentive to detail and customer service, she gives you what you ask for and more.
+  - name: "anie aguero"
+    rating: 5
+    comment: |
+      My first time at Diana Nails & Spa, I loved the work on my nails ... Diana is a great person... thank you 😊
 ---

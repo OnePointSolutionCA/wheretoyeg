@@ -24,38 +24,42 @@ photos:
   - "/photos/dentist-allie-co-g1.jpg"
   - "/photos/dentist-allie-co-g2.jpg"
 rating: 5.0
-review_count: 402
+review_count: 421
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Michael Price"
+  - name: "Vanessa Wicks"
     rating: 5
-    date: "2026-06-15"
     comment: |
-      I recently visited Dentist Allie & Co. for a tooth extraction and I cannot recommend them highly enough. From start to finish the entire experience was exceptional . The clinic is bright, clean and modern,equipped with all the up-to-date facilities that immediately put you at ease. The overall ambience is cheerful and friendly, which makes a huge difference the moment you walk through the door. Dr. Sihota and team were fantastic.I was incredibly impressed by how quick and totally painless the extraction process was. Dr. Sihota is hands down the best dentist I`ve seen in years. If you are looking for top tier dental care from a team that genuinely  cares about your comfort, I highly recommend Dr. Sihota and the team at Dentist Allie & Co.
-  - name: "Clara Olafson"
+      Truly, this is the best dentist clinic I have ever been to. They take my dental anxiety seriously and ensure that I am always comfortable. I feel well taken care of when I'm there and they make follow up calls after treatments to make sure all is still well. Everyone from reception to hygienists and Dr. Allie herself are all so kind and welcoming. 10/10 service! THANK YOU!
+  - name: "Pam K"
     rating: 5
-    date: "2026-07-09"
     comment: |
-      Highly recommend! I switched dentists after years of being at the same place and I am extremely happy I did! The entire staff is extremely professional and friendly. I saw Dr Allie for a few concerns and she was extremely knowledgable and made me feel at ease. Additionally their clinic is clean and beautiful. Cannot recommend more!
-  - name: "Sacha lynn"
-    rating: 5
-    date: "2026-07-22"
-    comment: |
-      We had such an amazing experience with Dentist Allie !!! My child has a lot of dental anxiety, and she was incredibly patient, kind, and reassuring from start to finish. She took the time to explain everything, made my child feel safe, and never rushed the appointment.
+      This is a long review - skip to the bottom for my TL/DR summary.
       
-      It's not easy to find someone who can turn a stressful dental visit into such a positive experience, but Dentist Allie did exactly that. Her calm, caring approach made all the difference, and we left with smiles instead of tears. I can't recommend her enough to any parent, especially if your child is nervous about going to the dentist. Thank you, Allie, for your compassion and exceptional care.
-  - name: "Lynne Washington"
+      My husband and I are both new patients.  The entire experience from calling to book the appointments, to the in office cleaning and exam, was great. The ladies I met at the front desk were smiling & engaged. The one who checked me in was so welcoming and expressed appreciation for choosing them.
+      
+      My hygienist was outgoing, genuine, thorough, gentle, & knowledgeable. The dental assistant was fabulous as well. She has an ability to bring instant calm & as someone who struggles with dental anxiety, it was very welcome. The dentist I met was a breath of fresh air. So relatable & her sense of humour was right up my alley. Through my exam with her observations, to advice on how to take better care during a life transition, I felt like I was in good hands.
+      
+      Checking out was simple and no surprises. They ran estimates beforehand & had my insurance claim processed within minutes after a chat with the dental assistant. We left our longtime dentist so we researched as best we could & chose Dentist Allie & we are happy with our first experience.
+      
+      TLDR:
+      
+      Left our longtime dentist, found Dentist Allie through research & a share from someone I followed on IG. 10/10 great first experience. Great people, great service.
+  - name: "Mel Z"
     rating: 5
-    date: "2026-07-17"
     comment: |
-      We have been to this dental office for decades. The change over to the new owner has been smooth. I had a cleaning with Jeanette. She has a gentle touch and explains everything she is doing. The treatment area is spotless; using up to date equipment, materials and techniques. All hygienic safety protocols are followed. Front desk personnel are friendly, efficient and organized.
-  - name: "Ba Ba"
+      I had an above-and-beyond experience at this dental office, especially thanks to Samantha, my dental hygienist. She is clearly passionate about her work and is incredibly kind, personable, and knowledgeable. She was thorough, took the time to answer all of my questions, and made me feel genuinely cared for throughout my appointment.
+      I also recently brought my toddler in for his checkup, and I was so impressed with the care he received. From the front desk staff to the hygienist and dentist, everyone was warm, kind, and made him feel comfortable and at ease. It's clear this office truly cares about its patients. Highly recommend!
+  - name: "Ashley Wilkinson"
     rating: 5
-    date: "2026-08-08"
     comment: |
-      Amazing dentist services we have ever experienced!! All staff is very friendly, professional, caring, and goes above and beyond to make sure you get the best treatment. Highly recommended.
+      I had such a great experience at Dentist Allie & Co. I originally went in for a consultation, and they were able to squeeze me in for a cleaning and my desired treatment all in the same day, which I really appreciated!! The energy in the office was amazing. Everyone was so friendly, welcoming, and genuinely made me feel comfortable from the moment I walked in. I left feeling 100% better and more confident about my smile. Couldn’t recommend them enough :)
+  - name: "CG"
+    rating: 5
+    comment: |
+      I can't recommend Dentist Allie & Co. enough!! I had a dental emergency and they went out of their way to get me in the same day. As soon as I arrived Dentist Allie, Monica, and the rest of the staff made me feel completely taken care of and wanted to help. Everyone was warm, compassionate, and genuinely attentive, not just focused on fixing the issue but making sure I felt okay throughout the whole process, and even held my hand when my pain was too much. What really impressed me about the quality of care was that they followed up multiple times afterward just to check in.  I'm so grateful to be in such good hands every time I go, and 10/10 recommend to anyone looking for a dental office that truly cares about their patients. Thank you!
 ---

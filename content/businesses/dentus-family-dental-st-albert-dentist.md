@@ -24,40 +24,35 @@ photos:
   - "/photos/dentus-family-dental-st-albert-dentist-g1.jpg"
   - "/photos/dentus-family-dental-st-albert-dentist-g2.jpg"
 rating: 4.9
-review_count: 508
+review_count: 528
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Rebeca King"
+  - name: "Story Plummer"
     rating: 5
-    date: "2026-04-08"
     comment: |
-      I had a really positive experience at this clinic today. The receptionist Sasha was kind, welcoming, and very helpful right from the start. She was able to get in me right away and expressed empathy for the pain I was dealing with. The clinic itself was clean, comfortable, and had a really nice atmosphere.
+      I had a great experience at this dental clinic! Everyone was so friendly, welcoming, and professional from the moment I walked in. The staff made me feel comfortable and took the time to explain everything clearly. The clinic was clean, organized, and the whole appointment went smoothly. They are great with younger kids, and have a nice play area where the kids can hangout while parents are getting checked out! I would definitely recommend this dental clinic to anyone looking for great care and a positive experience!
+  - name: "Colleen Steger"
+    rating: 5
+    comment: |
+      The main dentist is amazing at her job. She is so smart and empathetic for each individual situation. As well, the hygienists do a very good job and after having braces for 3 years they have really helped me maintain my teeth. Booking is very easy and hassle free if you need to move your appointment. They also have old nintendo games in the waiting room, which is awesome. Definitely recommend this dental clinic!!
+  - name: "Chantal Gendron"
+    rating: 5
+    comment: |
+      Absolutely wonderful experience from start to finish! The front desk staff were fantastic, the hygienist was great, and the dentist was excellent. Everyone was incredibly friendly, welcoming, and professional.
       
-      The hygienist was incredibly sweet and took the time to explain everything clearly, which made me feel at ease. The dentist, Dr.Ramneet, was also very kind and gentle, and walked me through the entire process so I always knew what to expect.
+      The clinic itself is clean, comfortable, and has such a welcoming environment. I felt safe and well taken care of throughout my entire visit. It’s clear that the whole team genuinely cares about their patients.
       
-      Overall, everything felt seamless and comfortable. I’d definitely recommend this clinic to anyone looking for a caring and professional dental experience.
+      Highly recommend this clinic to anyone looking for a friendly, professional, and comfortable dental experience!
+  - name: "Jason Hayes"
+    rating: 5
+    comment: |
+      Great clinic, fantastic staff. Well organized and  they always keep me on schedule with friendly reminders. Most flexible clinic I’ve been to; being an out of town shift worker it’s awesome to have a Dentist they can squeeze you in short notice or call you in early if they have an opening. I highly recommend them!
   - name: "Beth Peters"
     rating: 5
-    date: "2026-07-11"
     comment: |
       We’ve been coming to this clinic for over a decade and wouldn’t go anywhere else. They go above and beyond to make sure their patients are comfortable, well informed and well cared for, from the smallest kiddos to the elderly. The atmosphere is welcoming and friendly and the clinic is always spotless. Their hours are accommodating for a busy working family. Dr. Ramneet is thorough and talented - if you need a root canal, have no fear! Can’t say enough good things about this place, check them out, you’ll be glad you did!
-  - name: "Michael C"
-    rating: 5
-    date: "2026-06-26"
-    comment: |
-      It’s always a pleasure coming in to Dentus Family Dental, super professional and friendly staff.  Baneen did an excellent job cleaning my teeth, she was genuinely good natured, kind and thorough, which I appreciated.  Dr. Manghera is also excellent, I appreciate her calm demeanour, thoroughness, professionalism and sense of humour.  Definitely recommend this dental clinic.
-  - name: "Morgan Beyer"
-    rating: 5
-    date: "2026-08-27"
-    comment: |
-      Best dentist experience ever! I absolutely hate going to the dentist from past experiences. But they were so lovely, patient and gentle. I love how they took the time to explain everything to me. The ladies at this clinic are amazing!
-  - name: "Jason Peters"
-    rating: 5
-    date: "2026-08-08"
-    comment: |
-      Very welcoming and knowledgeable people here. They went above and beyond for me today when I went in for a typical cleaning. I had a chipped tooth that was causing slight discomfort and they found time in their day and took care of it the same day! Thanks again Dentus!
 ---

@@ -18,8 +18,8 @@ hours:
   saturday: "10:00 AM–6:00 PM"
   sunday: "10:00 AM–5:00 PM"
 photos: ["/photos/delta-walk-in-and-family-medical-clinic-1.jpg", "/photos/delta-walk-in-and-family-medical-clinic-2.jpg", "/photos/delta-walk-in-and-family-medical-clinic-3.jpg"]
-rating: 3.8
-review_count: 311
+rating: 3.9
+review_count: 324
 price_range: "$$"
 amenities:
 
@@ -27,6 +27,50 @@ tags: ["edmonton", "walk-in-clinic"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Olla"
+    rating: 5
+    comment: |
+      I was so worried ☹️😫 😟 when I went in today. ( I thought they were going to Roast me ) .
+      
+      I didn't have a family doctor ( in Edmonton ), cause we moved from somewhere else. And I didn't bother to look for one.
+      
+      I called first. They said they take walk ins , I think they said they close at 8pm .
+      ( And by THAT I WAS SO RELIEVED 😌😅 )
+      
+      From the Reception area until the Family Physician ( Dr A Emara ). I was treated well.
+      
+      They spoke to me like a person. They interaction was discreet.
+      
+      ( PS: I was so glad I received that type of medical care - cause I was so worried 😟 😫).
+      
+      I got medicine, I paid and I went home .😅Even when I paid for the medicine the gentleman at the counter was polite.
+      
+      - his body language
+      - and aura was awesome 😎
+      
+      ( That was my experience ).
+  - name: "Amanda Israel"
+    rating: 5
+    comment: |
+      I would like to express my sincere appreciation to Dr. Omotosho and his wonderful team, Melissa, Kidding, and everyone who made my experience so special.
+      
+      From the moment I received their care, I felt welcomed, respected, and genuinely cared for. Their kindness, compassion, thoughtfulness, and professionalism truly stood out. They went above and beyond to make me feel comfortable and supported throughout my medical review.
+      
+      A special thank you to Dr. Omotosho for his exceptional care and to the entire team for their patience, warm smiles, and understanding.
+      
+      It is not every day that you come across people who make you feel this valued and cared for. I am truly grateful for each of you.
+      
+      Thank you for being such beautiful souls and for making a difference through the care you provide. God bless you all!
+  - name: "Melissa St-Jacques"
+    rating: 5
+    comment: |
+      If you're looking for a good doctor who takes the time to listen to you and pays attention to you're needs, I highly recommend Dr. Tark Roslan. I deal with CPTSD and am VERY picky about my medical team but Dr. Roslan always makes my experience comfortable. He truely listens and takes good care of you.
+      
+      The office works hand-in-hand with the attached Pharmacy and their staff is also amazing! I know the entire Pharmacy staff by first name, and they are also very helpful, taking the time to answer any questions you may have without making you feel like they're rushing. I have never had to wait more than 10 minutes for my prescriptions and I have a few, LOL!
+      
+      This is probably the BEST office I've ever been to!
+      
+      Thank you everyone at Delta Medical & Pharmacy ❤️
   - name: "Becca Johnson-Choma"
     rating: 1
     comment: |
@@ -34,23 +78,8 @@ reviews:
       My room mate needed a new dr as she just moved here. As Dr.s are hard to find we now drive across town to see Dr. Omotoso his first app was good .very attentive..gave him a week to read her extensive history.which he never did so when asking for refills  another week later it has been 6 weeks of him NOT returning faxes to the PHarmacy and then only giving 30 days at a time with out refills for meds she has been on for YEARs and questioning why she needs them..hence the extensive history provided.he never read....just last night they spoke and he said he would fax in what she needed....a call to the pharmacy tonight has resulted in no fax from him. So then sent him ANOTHER REQUEST. As she is now OUT of PTSD meds
       HE WILL BE FIRED  We are finding.g another Dr.If she goes into re  occurring episodes and has to go to the ER he should be HELD RESPONSIBLE
       Note added....he did not send in the fax and wants to see her this week...nope. fired...4 in-person app and 2 phone appointments..ridiculous
-  - name: "Glen Robbins"
+  - name: "Domenic Minichiello"
     rating: 5
     comment: |
-      Absolutely amazing staff, polite and respectful. I am under the care of Dr. Adebayo Osomoto , he takes time to do a thorough check up and recommend the perfect treatment for your illness/problem. Although a bit too far from my home, I have no problem attending this clinic. It is worth the drive.
-  - name: "ANURUDDA PILAPITIYA"
-    rating: 1
-    comment: |
-      Pharmacy Service !!
-      We would like to share my disappointment regarding the service we received at the reception. The lady who was receiving the fax was very rude, arrogant, and impolite. As a regular customer, I felt extremely embarrassed and disappointed by the way I was treated.
-      
-      This level of customer service is unacceptable. I expected to be treated with respect and professionalism, but unfortunately, my experience was the opposite. I hope this matter can be addressed soon.
-  - name: "Monica Delorme"
-    rating: 5
-    comment: |
-      I am so grateful that there was a Centre open later than 7 pm. I really appreciated being seen within less than an hour. I felt heard and given great care. It was wonderful that a Pharmacy was attached that could get my medication, right there. The Dr, the Receptionist and the Pharmacy team were really great. Thank you!!
-  - name: "Irah Rebadona"
-    rating: 2
-    comment: |
-      They’re usually great before but they made me wait for 30 minutes for a med pick up and ask me to pay 50 bucks for a box of needles that usually comes in w my medicine for free.
+      All the doctors I have seen are amazing and caring.  Staff is always smiling even when they are always so busy.  I’m so happy I found this clinic.
 ---

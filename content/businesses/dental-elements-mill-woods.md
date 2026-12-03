@@ -22,10 +22,6 @@ reviews:
     rating: 5
     comment: |
       Who knew going to the dentist could be such an enjoyable and relaxing experience.  From the moment you walk in the door you are greeted with friendly faces.  My hygienist is very caring and has never caused me any pain.  Dr Layton is terrific and makes you feel at ease with his caring and knowledgeable manner.  I would highly recommend Dental Elements.  You won’t regret it.
-  - name: "natalie ruhl"
-    rating: 5
-    comment: |
-      I have been going to this office for quite a few years. It is a lovely office with large windows and the parking is easily accessible and free. The front desk staff are friendly and kind. The hygienists are experienced and thorough. Dr. Layton is a rare dentist whose work is excellent and genuinely enjoys his job. I would recommend this office to any prospective client!
   - name: "Julianne Van Halst"
     rating: 5
     comment: |
@@ -34,6 +30,10 @@ reviews:
     rating: 5
     comment: |
       Great experience at Dental Elements!  Dr. Layton and his team were very professional and made my appointment enjoyable and comfortable.  Office was a great space, modern and well setup.  Will definitely be returning for my regular check ups and dental work!
+  - name: "natalie ruhl"
+    rating: 5
+    comment: |
+      I have been going to this office for quite a few years. It is a lovely office with large windows and the parking is easily accessible and free. The front desk staff are friendly and kind. The hygienists are experienced and thorough. Dr. Layton is a rare dentist whose work is excellent and genuinely enjoys his job. I would recommend this office to any prospective client!
 hours:
   monday: "8:00 AM–4:00 PM"
   tuesday: "8:00 AM–4:00 PM"

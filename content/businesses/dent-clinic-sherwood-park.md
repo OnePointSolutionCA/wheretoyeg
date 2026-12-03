@@ -45,4 +45,30 @@ tags: ["sherwood park", "dent repair", "hail damage", "paintless dent repair", "
 featured: true
 active: true
 date_listed: "2026-11-23"
+reviews:
+  - name: "Natasha Lyttle"
+    rating: 5
+    comment: |
+      I couldn't be happier with my experience at Dent Clinic. Brendan did an amazing job fixing the hail damage on my Yukon and made the entire process incredibly easy. From the estimate and insurance claim to organizing a rental vehicle, everything was handled professionally and efficiently.
+      
+      The quality was outstanding, and my Yukon looks brand new again! Excellent workmanship and exceptional customer service from start to finish.
+      
+      I highly recommend Brendan and the team at Dent Clinic!
+  - name: "Vincent Meier"
+    rating: 5
+    comment: |
+      These guys are great!! I screwed up and got the appointment date wrong. I came in 3 days late. They were able to aaccommodate me and get the hood repair done in 45 minutes. They kept to their quote price and I cannot even tell where the hood dent was. I would recommend the Dent Clinic to anyone with small dinges or hail damage!! Good jod guys from customer service to the actual work!!
+  - name: "Zaid Ali"
+    rating: 5
+    comment: |
+      I have used these guys a few times for PDR and they do a exceptional job. Matteo is very efficient and has helped me out a few times when I am in a pinch and need a dent fixed quickly. He even went above and beyond and had the dented area polished and it looks like nothing ever happen. Highly recommend these folks!
+  - name: "andy cogs"
+    rating: 5
+    comment: |
+      After much reading through reviews I had decided to go with Dent Clinic Edmonton .Had bad hail damage on my 2011 mustang GT/CS .Anybody that knows me knows what this car means to me so handing it off into someone else’s hands is a huge deal. That being said
+      Mateo & Brendan addressed every concern I had  Mateo with the organization of my car having to go to the body shop for paint and body work to Brendan being an absolute master at his craft if you are in need of any paintless bent repair I would 1000% recommend these fellas you will not be disappointed. My car is with FIX IT AUTO at this moment for there side of the repairs. I will leave reviews on how they did once it’s done. Thx again Mateo & Brendan on an awesome and amazing job . Well done.
+  - name: "Ally Chadbourn"
+    rating: 5
+    comment: |
+      Edited to add before and after photos!!: Had 3 sharp dents in my passenger rear side door that they said they could fix for a good price but it would only be 80% better. That I might see a wobble still. Took the chance and wow am I glad I did! I can't see any hint of the dents or a wobble in the door at all. I've tried looking at it in different lights but it looks perfect to me. Very happy I decided to give them a shot! Recommended immediately to all my friends. Thanks again for the excellent quality of work. The staff was exceptionally friendly and easy to work with!
 ---

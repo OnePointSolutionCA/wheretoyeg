@@ -24,16 +24,31 @@ photos:
   - "/photos/delaney-veterinary-services-g1.jpg"
   - "/photos/delaney-veterinary-services-g2.jpg"
 rating: 4.9
-review_count: 149
+review_count: 151
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Diane Priebe"
+    rating: 5
+    comment: |
+      Our little pony just spent eight days at Delaney vet, and I am so impressed with everyone who works there. From the front office (Emma and Amanda), to the vet (Dr. Nakisa Van Bergen), to the vet techs and barn staff (Faith and Sammy), they are all such caring, compassionate, and competent people. Our pony was so well cared for in every way, and I have only good things to say about this vet clinic. Very highly recommend.
+  - name: "Kelly and Laurie Gordon"
+    rating: 5
+    comment: |
+      Dr. Lana and Dr Ryan and their team are such a blessing to have near us.  Their expertise and “bedside manner” are very comforting when our equine family members need their help.  The facility is beautiful.  The staff are pleasant and knowledgeable and we are so fortunate to have them here when needed!  Thank you Team Delaney😀.
+  - name: "Tara Duke"
+    rating: 5
+    comment: |
+      Very happy with my visit to Delaney Vet Clinic.  The staff were kind and very helpful.  Even with my questions after the visit, they have been patient and understanding.  And get back to me in a reasonable timeframe.  Great, well run, professional clinic.
+  - name: "Amber Babb"
+    rating: 5
+    comment: |
+      Delaynes goes the extra mile. I needed them for a few emergencies and Dr. Lana was able to provide advice and help out right away. For horse care, they are one of my first calls. Thank you!
   - name: "Christa Wilton"
     rating: 5
-    date: "2026-03-25"
     comment: |
       I can’t say enough good things about Dr. Ryan and Delaneys in general. He is incredibly knowledgeable, patient, and genuinely cares about both his animals and their owners. I especially love how he is never too busy to answer questions—even when they might seem silly. He takes the time to explain everything clearly, which makes a huge difference.
       
@@ -46,24 +61,4 @@ reviews:
       We actually drive 45 minutes to see him, and he is absolutely worth it. He takes his time at every visit and has even come in on his days off when needed. That kind of dedication is rare and deeply appreciated.
       
       We feel very lucky to have him caring for our horse and would highly recommend him to anyone looking for a compassionate, committed, and trustworthy veterinarian.
-  - name: "Tara Duke"
-    rating: 5
-    date: "2026-06-12"
-    comment: |
-      Very happy with my visit to Delaney Vet Clinic.  The staff were kind and very helpful.  Even with my questions after the visit, they have been patient and understanding.  And get back to me in a reasonable timeframe.  Great, well run, professional clinic.
-  - name: "Amber Babb"
-    rating: 5
-    date: "2026-06-03"
-    comment: |
-      Delaynes goes the extra mile. I needed them for a few emergencies and Dr. Lana was able to provide advice and help out right away. For horse care, they are one of my first calls. Thank you!
-  - name: "Kelly and Laurie Gordon"
-    rating: 5
-    date: "2023-11-28"
-    comment: |
-      Dr. Lana and Dr Ryan and their team are such a blessing to have near us.  Their expertise and “bedside manner” are very comforting when our equine family members need their help.  The facility is beautiful.  The staff are pleasant and knowledgeable and we are so fortunate to have them here when needed!  Thank you Team Delaney😀.
-  - name: "Maryanne King"
-    rating: 5
-    date: "2026-04-24"
-    comment: |
-      Absolutely stellar care for my horse. The vets follow up so quickly with treatment plans and recommendations and take the time to call to check in over the phone if you’re an out of town client. Super pleased with their thoughtfulness and thorough approach to each equine they handle. Thank you Delaney!
 ---

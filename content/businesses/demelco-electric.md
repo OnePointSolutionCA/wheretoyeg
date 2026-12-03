@@ -24,35 +24,40 @@ photos:
   - "/photos/demelco-electric-g1.jpg"
   - "/photos/demelco-electric-g2.jpg"
 rating: 5.0
-review_count: 39
+review_count: 48
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Drew Bennett"
+  - name: "Kenny Dai"
     rating: 5
-    date: "2026-08-28"
     comment: |
-      I had Demelco come and replace all my plugs and switches to address the aluminum wiring I had in my residence.  Tyler was the project lead and he was nothing less than fabulous to work with.  Personable, responded to my questions on txt messages in the evening and made me feel very comfortable that I made the right choice using Demelco Electric.  They came and did all the work in one day and even arranged an electrical inspection with the City of St. Albert.  Thank you so much for the great work and I would recommend Demelco Electric to anyone looking for a solid team of people to support your next project.   5 Stars!!
-  - name: "Dean Junkin"
+      After deciding to switch to an EV, having the right charging setup in our garage became a priority. That's when I found Tyler from Demelco Electric, and WOW — what a great find!
+      
+      Tyler is incredibly knowledgeable, thoughtful, and detail-oriented. It's not every day you come across a tradesperson who takes so much pride in doing things properly and keeping the work clean and professional.
+      
+      Unlike some electricians who provide a quote without even visiting the property, Tyler took the time to come out, assess the available locations, check the electrical load capacity, and understand our setup. We have a finished basement, and some electricians suggested running the installation from outside. Tyler explained that this would look quite unattractive and that there was a much better way to do it.
+      
+      What impressed me most was his attention to detail. He visited twice before the installation, took measurements, and carefully considered the options. On installation day, he checked everything again and found an even better way to complete the job.
+      
+      Tyler isn't the cheapest, but in my opinion, quality workmanship is worth paying for. He's the kind of professional you want working on your home. He also takes on renovation projects, so if you have something planned, I'd highly recommend talking to him and checking out his work. As you can see in the photos, the quality of his workmanship is exceptionally clean and professional.
+      
+      Overall, a wonderful experience. Highly recommended!
+  - name: "Liam Grant"
     rating: 5
-    date: "2026-07-26"
     comment: |
-      I like to stay local when I can. Tyler didn't let us down. From the first contact Tyler was accommodating with a quick appointment and assessment. Quote was the next morning and the work completed within a week while he organized with Fortis for a new meter and the City for the inspection and permitting process. Our job included the replacement of an old Fed Pioneer panel and a sub panel. Work was done professionally and well organized. Tyler communicated the process and progress throughout the job. Highly recommend this company for your electrical needs.
-  - name: "Megan Steel"
+      Got Tyler from Demelco in to install an EV charger in the garage. Throughout the entire process, I was very impressed with how professional, knowledgeable, and helpful he was. The quality of work is unmatched. Could not be any more impressed! Will only be using this company from now on.
+  - name: "Celeste"
     rating: 5
-    date: "2026-09-01"
     comment: |
-      I booked Tyler and crew after many recommendations from others about the fabulous work they've had done by them, and they definitely lived up to the hype. Tyler had great communication, was really responsive, and was very patient with all of my questions. They did a fairly big job of updating all of the electrical in my home with new plugs, switches, lights, and panel upgrades. They ran into a couple of unforeseen snafus and stayed well over the estimated time to make sure the job was done well. Pricing was also really fair and what I was charged was true to the quote given. Can't recommend enough, and would definitely book again for any future needs.
-  - name: "DP Jones"
+      Always a pleasure working with Tyler and the crew! Super personable, responsive and respectful! Did a great job helping finishing our garage! From lighting to outlets, to making sure our heat pump didn’t overload our breaker! Thanks so much :)
+  - name: "Ryan Short"
     rating: 5
-    date: "2026-08-24"
     comment: |
-      Demelco were excellent! I needed some wiring done ASAP, and Tyler came out to take a look the same day, provided a quote, and was in and finished the job within 48 hours. Exceptional work, really good guy, and I will definitely request their help again for all future work. Cheers!
-  - name: "Nolan Losness"
+      Tyler at Demelco Developments was absolutely amazing! I needed my hot tub hooked up quickly to beat the freezing overnight temperatures, and he showed up and got it done the very next day!!  I now have a go-to electrician that I know I can depend on.  And very reasonably priced I must say!  I will recommend Tyler to everyone in need of electrical help.
+  - name: "Bryan Allan"
     rating: 5
-    date: "2026-07-24"
     comment: |
-      We had an electrical issue with our older house. I searched local electricians in St. Albert and called Demelco. I called in the morning, expecting an answering machine. An electrician answered and spoke with me to assess the issue. He advised me that I would be called back shortly after the days work had been organized. Not long after I received a call from Tyler stating that he would have an electrician at my house around lunch. The electrician arrived on time, diagnosed the issue, fixed it and the other issues that could have cropped up later due to the issue. The price was extremely competative and the professionalism was unmatched. These men demonstrate red seal quality in their work and professionalism.
+      Excellent experience from start to finish! They responded quickly, were professional, and completed the work in a timely manner. They also went above and beyond by returning to work with the inspector to ensure everything was done properly and up to code. Great service, quality workmanship, and outstanding customer service. Highly recommend!
 ---

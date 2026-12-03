@@ -23,36 +23,39 @@ hours:
 photos:
   - "/photos/detail-bros-g1.jpg"
 rating: 4.9
-review_count: 62
+review_count: 68
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "detailing"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Michael Burant"
+    rating: 5
+    comment: |
+      ⭐⭐⭐⭐⭐
+      
+      Absolutely amazing service! I’m extremely happy with the vehicle detailing. They did an incredible job and the vehicle looks fantastic — you can really tell they take pride in their work and pay attention to every detail.
+      
+      I’m very impressed with the results and would definitely recommend them to anyone looking to have their vehicle detailed. I’ll absolutely be back. Thank you for the amazing job!
+  - name: "Cameron Armstrong"
+    rating: 5
+    comment: |
+      Absolutely amazing experience! The team did an incredible job cleaning my car. The attention to detail was outstanding, and my vehicle looks better than it ever has. Every surface was spotless, inside and out, and the owners take pride in their work! Professional, friendly, and well worth it. I would highly recommend them to anyone looking for a top-quality car detail.
   - name: "Adnan Shaben"
     rating: 5
-    date: "2026-08-21"
     comment: |
       I had an excellent experience. Their mobile service came to my house and did a full deep clean of my car. It turned out beautifully I've never seen the pain so clean. The interior was great too and they even got the salt stains out of my carpet.
-  - name: "Ally Saad"
+  - name: "Conan Bilan"
     rating: 5
-    date: "2026-07-15"
     comment: |
-      Incredible work on my old Toyota. These guys are super professional and went above and beyond to work around my busy schedule. will be back again!
-  - name: "Sibghat Ullah"
+      Had them refinish our headlights and it was quick and easy. The lights turned out great and it didn’t take long at all!
+  - name: "Stephannie Zawadiuk"
     rating: 5
-    date: "2024-06-08"
     comment: |
-      I recently had my truck detailed by YEG Mobile Car Detailing and I couldn’t be happier with the results! The work they did shows how professional, thorough, and detail-oriented they are. After they finished the work my truck looks and feels brand new, both inside and out. The exterior shines brilliantly, and the interior is spotless. The attention to detail was impressive, and the customer service was top-notch from start to finish. I highly recommend them for anyone looking to give their car a pristine makeover. Fantastic job!
-  - name: "Sanna C"
-    rating: 5
-    date: "2026-06-03"
-    comment: |
-      Detail Bros did an amazing job cleaning my cars. I just had two cars detailed by them and both cars look incredible. One of my cars interiors was very dirty and they made it look brand new. It had stains and dirt everywhere and its so clean! Plus, they went above and beyond and helped me get both me and my vehicles home. I sincerely appreciate everything and highly recommend taking you vehicles to them! They are professional, incredibly nice and really good at detailing cars.
-  - name: "Ayesha Amir"
-    rating: 5
-    date: "2026-07-07"
-    comment: |
-      This place is amazing at detailing!! the owner is very nice and does great work! i got my car detailed recently and it was very impressive work. would definitely recommend and come back again. :)
+      I had my car in for detailing yesterday. They did an amazing job, it had been about 3 years since I've had it detailed so it was dirty. They got staining off the headliner as well. It looks like it came from the dealership!
+      
+      I would 💯 recommend Detail Bros for car cleaning. They're very reasonably priced and very professional.
+      
+      Thank you again!
 ---

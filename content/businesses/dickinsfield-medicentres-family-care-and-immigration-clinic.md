@@ -13,55 +13,63 @@ google_maps_url: "https://maps.google.com/?cid=5927758472086861914&g_mp=Cidnb29n
 latitude: 53.606829
 longitude: -113.483562
 hours:
-  monday: "9:00 AM–5:00 PM"
+  monday: "9:00 AM–4:00 PM"
   tuesday: "9:00 AM–5:00 PM"
   wednesday: "9:00 AM–5:00 PM"
   thursday: "9:00 AM–5:00 PM"
   friday: "9:00 AM–5:00 PM"
-  saturday: "9:00 AM–1:00 PM"
+  saturday: "9:00 AM–5:00 PM"
   sunday: "Closed"
 photos:
   - "/photos/dickinsfield-medicentres-family-care-and-immigration-clinic-g1.jpg"
   - "/photos/dickinsfield-medicentres-family-care-and-immigration-clinic-g2.jpg"
 rating: 4.9
-review_count: 359
+review_count: 385
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "walk-in-clinics"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "FUSION WORLD RENTALS St. Albert"
+    rating: 5
+    comment: |
+      An Exceptional Doctor – Dr. Ian Johnston
+      
+      I feel truly fortunate and grateful to have had Dr. Ian Johnston as my doctor for so many years.
+      
+      He is an exceptional physician who combines remarkable knowledge, intelligence, precision, and professionalism with something equally valuable: genuine kindness and humanity.
+      
+      Dr. Johnston always takes the time to listen, explain, and address every concern with patience and calmness.
+      He never makes you feel rushed, and his thoughtful, thorough approach inspires tremendous trust and confidence.
+      
+      It is rare to find a doctor who is not only outstanding in his profession but also such a wonderful human being.
+      
+      I sincerely believe that having crossed paths with Dr. Johnston has been a blessing in my life.
+      
+      Thank you, Dr. Johnston, for your dedication, compassion, and exceptional care throughout all these years. I am deeply grateful.
+      
+      With heartfelt appreciation,
+      Guadalupe Álvarez 🇲🇽
+  - name: "david wang"
+    rating: 5
+    comment: |
+      Dr. LAN JOHNSTONE IS VERY GOOD PHYSICIAN WHO IS MY FAMILY DOCTOR.FOR MANy YEARS. I HAVE FLLOWED HIM TRANSFERRED FROM ST. Albert  to the clinic . Your clinic has several very good  doctors  and services us pretty well.
   - name: "Geethu Samaran"
     rating: 5
-    date: "2026-07-12"
     comment: |
       Dr. Brox has been outstanding from my very first visit. I was initially unsure about choosing a family doctor and thought I would be more comfortable with an Indian physician, but Dr. Brox has exceeded every expectation. He is kind, patient, knowledgeable, and always takes the time to listen and explain everything clearly.
       
       After experiencing a miscarriage, this pregnancy has been filled with understandable worries. Dr. Brox has been incredibly reassuring at every appointment, making me feel heard, cared for, and confident throughout my pregnancy. His compassionate approach has meant so much to me as we prepare to welcome our first child.
       
       The entire clinic team is also and highly recommend him to anyone looking for exceptional care.
-  - name: "Trang Truong"
-    rating: 5
-    date: "2026-09-03"
+  - name: "Jan Carrola"
+    rating: 2
     comment: |
-      I’m very happy with the service I received at Dr. Brox’s office. The staff was very kind, friendly, and welcoming. Dr. Brox was very helpful, professional, and took the time to make sure I was well taken care of. I truly appreciate the excellent care and service. Thank you to the whole team for making
-  - name: "Angela Wywal"
+      He’s good but takes to long to see.
+      Went out to the reception desk to tell them that I’m opening the door because we get claustrophobic and the room is quite warm to pass by him talking with two women. He should make his meetings outside of the appointments. We were kind enough to come here early, so we don’t keep him waiting, and yet we’ve been waiting for 35 minutes. My mom is sitting on a wheelchair, very uncomfortable, and when I make an appointment, I’d be expected to see maybe 10 minutes late, but not a half an hour late, especially when his girl said, oh, he’s still with a patient. No, he’s not. The door is open where he’s there talking with two women. Nurses or whatever they are
+  - name: "Rob R"
     rating: 5
-    date: "2026-07-10"
     comment: |
-      The most amazing clinic ever. I was incredibly impressed with how clean the clinic was when I walked in and the staff were exceptional. The RN Lorna, went above and beyond for me when I was feeling a little faint, and Dr. Cronje was fantastic - best looking stitches ever!! Both Lorna and Dr. Cronje made the urgent care visit a great experience by helping me stay calm with their great humor and professionalism.
-  - name: "Ian Macdonald"
-    rating: 5
-    date: "2026-07-29"
-    comment: |
-      To whom it may concern,
-      I had a 9am appt with Dr. BROX today he gets 10 out of 10 from myself Debbie Macrae.
-      Also his staff (Cherry) also is amazing thank you again for your excellent service from you both...
-      Thank you again,
-      Debbie Macrae
-  - name: "Frank Stachow"
-    rating: 5
-    date: "2026-08-20"
-    comment: |
-      Dr.Johnston does a great job of explaining his diagnosis. You feel confident that he always has your best interests in mind and you leave informed and satisfied that he has treated your concerns satisfactorily. I’ve had the pleasure of being in his care for many years .
+      I had a Doctors appointment scheduled to discuss test results. In the meantime several health issues arose. Without hesitation Dr. Bronx reviewed the test results and then dealt with the other issues, writing a prescription for one issue and sending me for an xray for the other. All in all I was very pleased with my visit. The clinic seems to be new or recently renovated and business is picking up. There was a long wait to see the Doctor however he explained that he was having a crazy day. Dr. Bronx is a fairly new Doctor and still accepting new patients.
 ---

@@ -32,22 +32,14 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Barbara Casault"
     rating: 5
-    date: "2024-11-15"
     comment: |
       Wonderful company to do business with!  All steps from design to contract finalization was handled professionally.  The staff were ver knowledgable and friendly.  Progress reports during the reno period were given weekly and any issues were dealt with quickly and efficiently.  The quality of workmanship was top notch!  Great renovation experience!
-  - name: "Lisa Lavin"
-    rating: 5
-    date: "2024-10-24"
-    comment: |
-      We have worked with Diamond Contracting and Revolving Rooms for over 15 years.  Every interaction we've had with Kendall and Sheldon and their team has been 5 stars. We've  basically had our whole home renovated with this team and each project was done within budget and on time. The level of professionalism and attention to detail is incredible.  We are so happy with the results and can't say enough amazing things about this group.
   - name: "Andrea Mielke"
     rating: 5
-    date: "2024-05-08"
     comment: |
       Our renovation experience with Diamond Contracting and Revolving Rooms was amazing. We did a full renovation of our main floor. It exceeded our expectations and was completed ahead of schedule! Every person that they had working in our home was professional and skilled in their various areas of expertise. Our family lived in our home during the renovation, and Diamond made sure to keep it as clean and safe as possible. The team had great communication and were all great to be around. We really appreciated the quality of their work and their  attention to detail. We highly recommend Diamond Contracting.
   - name: "Karen D"
     rating: 5
-    date: "2024-10-24"
     comment: |
       Our experience with Diamond Contracting was flawless from start to finish. Our renovation process was a rather lengthy one. Most time was spent trying to find the right contractor/designer. After talking with three reputable contractors and four distinguished designers, we decided that Diamond was the best fit for us for many reasons.
       
@@ -65,7 +57,10 @@ reviews:
       If every house could be Diamond house, it would enhance the beauty of this world!
   - name: "Allyson Cruickshank"
     rating: 5
-    date: "2024-10-23"
     comment: |
       Hands down the best renovation company in Edmonton! Before we decided to renovate our house, we researched and interviewed many different companies. We knew our renovation would be a huge undertaking and wanted it done smoothly and correctly. I can say that from start to finish, the whole experience was first class. There wasn't a day that someone wasn't working on our house. They kept the worksite and our home impeccably clean. The transition between trades was seamless and the end result was beyond our expectations. We have people ringing our doorbell to ask about our renovation. We couldn't be happier. Thank you to Kendall, Sheldon and the whole team for making a daunting renovation a fun and easy process. The quality and attention to detail is outstanding. We highly recommend them.
+  - name: "Véronique Fournier"
+    rating: 5
+    comment: |
+      We custom-built our dream home in 2023 and had left the basement walkout unfinished as we were unsure of what we wanted to with the space. After a lot of research, we decided to move forward with Diamond Contracting. From the very start, we were blown away by the quality of the process and of their work. The owner herself was involved in the process, and the entire team was extremely knowledgeable, professional and took great care of our home. Everything was on time and on budget, to the exact cent and date. We had weekly updates on the construction schedule and progress, with direct access to the project manager at all times. The craftsmanship of the work was impeccable, and we barely noticed the crew the entire time they were in our home. If you are looking for a renovation and want to make sure you are getting the best service out there, I highly recommend you contact Diamond Contracting. We were so pleased with their work that we have partnered with them for the remaining customizations we still wanted to do in our home.
 ---

@@ -5,8 +5,8 @@ category: "medical"
 subcategory: "dentists"
 neighborhood: "Spruce Grove"
 address: "4620 48 St #203, Stony Plain, AB T7Z 1L4"
-rating: 5
-review_count: 464
+rating: 4.9
+review_count: 479
 tier: "featured"
 phone: "(780) 591-0550"
 website: "http://www.dentistryonfifth.ca/"
@@ -14,32 +14,28 @@ google_maps: "https://maps.google.com/?cid=4364670014455838039&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/dentistry-on-fifth.jpg"
 reviews:
-  - name: "Rose Roger"
+  - name: "Nolan Hoddinott"
     rating: 5
     comment: |
-      Hello, if you really want a very good dentist, I recommend that you come here. Very warm welcoming, And everyone is very Happy to make you comfortable as possible. The dentist he’s very very nice. He makes you feel comfortable and he tells it to you like it is no beating around the bush. He gives you the opportunity to make up your own mind. He doesn’t tell you that you have to have it one way. I really appreciate that.
-  - name: "Chelsea Lambert"
+      My experience, from the onset, was excellent and the outcome was even better!  From being able to get an appointment on the same day that I called to the last of three appointments I was completely satisfied! Both the Dental Hygienist and the Doctor were great to deal with and explained my options for the tooth repair. They took great care of me at each visit. The administrative staff were also great to deal and answered all my questions!  Thank You!
+  - name: "BeckyB"
     rating: 5
     comment: |
-      Amazing experience from the front desk, the sweetest dental assistant, to the dentist who worked on my teeth. Thank you so much for being careful and making sure I was comfortable the whole time. 🙌🏻
-  - name: "Kayla Lovli"
+      I had to go in for a tooth extraction yesterday, and I had been absolutely dreading it. I was incredibly anxious and had worked myself up quite a bit before going in, but from the moment I walked through the door at Dentistry on 5th, I was made to feel comfortable and cared for. The clinic is exceptionally clean, welcoming, and inviting, and every single person I dealt with was so kind and pleasant. From the beautiful ladies at the front desk, to the dental assistants, to Dr. Cory himself, everyone went out of their way to put me at ease. They took the time to calm my nerves, answered every question I had, explained everything clearly, and treated me with so much kindness, patience, compassion, and respect. I never felt rushed or dismissed, and honestly, the anxiety I had going in disappeared so quickly because of the way they cared for me. What I had built up in my mind to be a horrible experience ended up being so much easier than I ever expected, and I left feeling incredibly relieved and genuinely grateful for how well I was treated. If you’re someone who gets anxious about dental work, I truly cannot recommend Dentistry on 5th enough. Dr. Cory and the entire team made me feel like I was in such good hands from start to finish, and I’m so thankful for the care they gave me. Definitely a 5-star experience. ⭐️⭐️⭐️⭐️⭐️
+  - name: "Mama Llama"
     rating: 5
     comment: |
-      Cass was my hygienist recently and she was awesome! Very knowledgeable with information and provided plenty of options for my dental needs. Personable, professional, just loved her!
-  - name: "T Mac"
+      Love this dental clinic....no shame felt, despite being years between visits. Explain everything in ways that are easy to understand and helpful with referrals when necessary. Dr. Cory is fantastic, really appreciate every aspect of my visit, from the friendly greeting by the receptionists upon entry to the calm and peaceful waiting room, to the wonderful staff in the back. 10/10, highly recommend!!!
+  - name: "sha Sha"
     rating: 5
     comment: |
-      My very first dentist trip as a child is a solid horror story. Ever since then, I have seen a dentist a handful of times in my life because I’m absolutely traumatized. However, for the first time in years and the FIRST time ever in my life, I left the dentist with a really good feeling. As bad as it was, the condition of my mouth, I was invited back into one of the most welcoming spaces I’ve ever been in, in my life. I’m old.
-      The team was so kind and gentle. Very quick, very patient with me. I will strongly recommend Dr. Dejong and all of his amazing team. I woke up with the kindest angel in front of me. She made sure I was okay and they pampered me really, who am I kidding I’m a mom and it felt like pampering. They will tell you they were “just doing my job”, I felt pampered.
-      Worth every penny. Even pricing was good. There were affordability options available. Which honestly is a bonus. I can’t complain about one thing.
-      I had some extractions and I was absolutely terrified. I knew I had it coming. It has been a couple months now since my visit. I’m going to be going back to finish up treatment here pretty soon. The way Dr. Dejong  did my extractions went perfectly, and the healing process was the best healing I’ve ever had. From any dentist visit. It was painless. The next day, I had no pain from the extraction. It was crazy. I didn’t even need any down time. I woke up the next day as if nothing happened. It was crazy. I don’t know what he did different than all the other dentists I had in my life, but it was incredible. I honestly can’t wait to go back to see the team again. I’m so happy with everything.
-      Oh wow, the technology dentists use today blew my mind. They have some of the best and most advanced equipment making the job quicker and easier. I felt like I was getting extractions in 3020.
-      Even their office is so nice and clean. The front desk ladies are fabulous. They were so warm and welcome. I was thrown off by the environment it wasn’t a cold feeling in there. Normally dentist offices feel some kind of ambiance, usually cold, short. I do not like the dentist office okay? But I love this one.
-      Thank you everyone, I want to name drop my angel, and I cannot for the life of me remember this gorgeous angels name. She was so amazing. Thank you for being with me. You guys are so amazing. The healing went perfect, the next day I should have called to let you know my life never skipped a beat. Zero down time. I feel like this was the appointment that literally took the trauma away. Thank you Dr. Dejong. Thank you angel.
-  - name: "Carrie Kause"
+      ⭐⭐⭐⭐⭐
+      
+      I had my very first root canal, and I couldn't have asked for a better experience! The dentist and staff were absolutely wonderful. They made the whole process so easy and comfortable from start to finish. Everyone was friendly, caring, and professional. Highly recommend!
+  - name: "Wendi Weir"
     rating: 5
     comment: |
-      Dr. Cory and staff are so caring, supportive and friendly. Each room is spacious and private. Highly recommend them!
+      We recently moved to Stony Plain and thus had to find all new providers to take care of our health needs. My visit this week to Dentistry on Fifth exceeded the results my research had provided when looking for a new dentist. So very thorough and gentle and explained everything throughout my appointment. All the staff that I have met so far have been both friendly and professional at the same time. I look forward to many years of having my dental care needs looked after.
 hours:
   monday: "9:00 AM–5:30 PM"
   tuesday: "8:00 AM–5:00 PM"
