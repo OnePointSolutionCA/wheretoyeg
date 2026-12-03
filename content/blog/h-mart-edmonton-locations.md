@@ -3,14 +3,13 @@ title: "H Mart Edmonton: Both Locations, Hours and What to Buy"
 seoTitle: "H Mart Edmonton Locations, Hours & What to Buy (2026)"
 slug: "h-mart-edmonton-locations"
 description: "H Mart in Edmonton has two stores: Calgary Trail South and 112 Street by the University of Alberta. Addresses, phone numbers, hours and what shoppers buy there."
-publishedDate: "2026-12-02"
-draft: true
+publishedDate: "2026-12-03"
 tags: ["grocery", "korean", "asian", "shopping", "guides"]
 ---
 
 H Mart has two stores in Edmonton: **H Mart Edmonton South** at #570, 3803 Calgary Trail NW, and **H Mart Edmonton UA** at 8225 112 Street NW, near the University of Alberta. Both are open every day from 9:00 AM to 9:30 PM. H Mart is a Korean supermarket, and both stores sell Korean and other Asian groceries, fresh produce, snacks and hot food you can eat in the store.
 
-The addresses, phone numbers and hours below come from H Mart Alberta's own website (ab.hmart.ca) and our listings, checked in November 2026. Hours can change on holidays, so call ahead on those days.
+The addresses, phone numbers and hours below come from H Mart Alberta's own website (ab.hmart.ca) and our listings, checked in December 2026. Hours can change on holidays, so call ahead on those days.
 
 ## Where are the H Mart stores in Edmonton?
 
