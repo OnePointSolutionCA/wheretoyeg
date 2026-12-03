@@ -23,6 +23,7 @@ subcategories:
   - { name: "Insurance", slug: "insurance" }
   - { name: "Driving Schools", slug: "driving-school" }
   - { name: "Pet Grooming", slug: "pet-grooming" }
+  - { name: "Pet Services", slug: "pet-services" }
   - { name: "Mortgage Brokers", slug: "mortgage" }
   - { name: "Printing", slug: "printing" }
   - { name: "Tutoring", slug: "tutoring" }

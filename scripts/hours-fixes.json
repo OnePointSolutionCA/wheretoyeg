@@ -317,5 +317,43 @@
       "why": "Same closing time as the other days, typed as AM instead of PM on Google",
       "checked": "2026-11-03"
     }
+  },
+  "gentlemens-cleaning-company": {
+    "monday": {
+      "google": "Closed",
+      "use": "Open 24 hours",
+      "why": "Owner (Petro Fedorenko, cleaning@gentlemenservice.com) wrote 2026-12-03: open 24/7, Monday to Sunday, with 24/7 customer support; Google shows only Sunday",
+      "checked": "2026-12-03"
+    },
+    "tuesday": {
+      "google": "Closed",
+      "use": "Open 24 hours",
+      "why": "Owner (Petro Fedorenko, cleaning@gentlemenservice.com) wrote 2026-12-03: open 24/7, Monday to Sunday, with 24/7 customer support; Google shows only Sunday",
+      "checked": "2026-12-03"
+    },
+    "wednesday": {
+      "google": "Closed",
+      "use": "Open 24 hours",
+      "why": "Owner (Petro Fedorenko, cleaning@gentlemenservice.com) wrote 2026-12-03: open 24/7, Monday to Sunday, with 24/7 customer support; Google shows only Sunday",
+      "checked": "2026-12-03"
+    },
+    "thursday": {
+      "google": "Closed",
+      "use": "Open 24 hours",
+      "why": "Owner (Petro Fedorenko, cleaning@gentlemenservice.com) wrote 2026-12-03: open 24/7, Monday to Sunday, with 24/7 customer support; Google shows only Sunday",
+      "checked": "2026-12-03"
+    },
+    "friday": {
+      "google": "Closed",
+      "use": "Open 24 hours",
+      "why": "Owner (Petro Fedorenko, cleaning@gentlemenservice.com) wrote 2026-12-03: open 24/7, Monday to Sunday, with 24/7 customer support; Google shows only Sunday",
+      "checked": "2026-12-03"
+    },
+    "saturday": {
+      "google": "Closed",
+      "use": "Open 24 hours",
+      "why": "Owner (Petro Fedorenko, cleaning@gentlemenservice.com) wrote 2026-12-03: open 24/7, Monday to Sunday, with 24/7 customer support; Google shows only Sunday",
+      "checked": "2026-12-03"
+    }
   }
 }

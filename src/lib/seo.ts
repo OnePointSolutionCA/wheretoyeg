@@ -205,7 +205,7 @@ const SUB_TYPE: Record<string, Record<string, string>> = {
   "professional-services": {
     legal: "law office", "marketing-web": "marketing agency", accounting: "accounting firm", "financial-advisors": "financial advisor",
     immigration: "immigration consultant", notaries: "notary", "real-estate": "real estate agent", insurance: "insurance broker",
-    childcare: "daycare", "driving-school": "driving school", "pet-grooming": "pet groomer", mortgage: "mortgage broker",
+    childcare: "daycare", "driving-school": "driving school", "pet-grooming": "pet groomer", "pet-services": "pet sitting and dog walking service", mortgage: "mortgage broker",
     printing: "print shop", tutoring: "tutoring service", "security-services": "security company",
     "first-aid-training": "first aid and CPR training centre", "clothing-gifts": "clothing and gift shop",
     taxi: "taxi company", "property-management": "property management company", "phone-repair": "phone and computer repair shop", "electronics-cameras": "electronics and camera store", staffing: "staffing agency",
@@ -298,7 +298,7 @@ export const SUB_HEADING: Record<string, Record<string, string>> = {
   "professional-services": {
     legal: "Lawyers", "marketing-web": "Marketing Agencies", accounting: "Accountants", "financial-advisors": "Financial Advisors",
     immigration: "Immigration Consultants", notaries: "Notaries", "real-estate": "Real Estate Agents", insurance: "Insurance Brokers", childcare: "Daycares",
-    "driving-school": "Driving Schools", "pet-grooming": "Pet Groomers", mortgage: "Mortgage Brokers", printing: "Print Shops", tutoring: "Tutors",
+    "driving-school": "Driving Schools", "pet-grooming": "Pet Groomers", "pet-services": "Pet Sitters & Dog Walkers", mortgage: "Mortgage Brokers", printing: "Print Shops", tutoring: "Tutors",
     "security-services": "Security Companies", "first-aid-training": "First Aid & CPR Courses",
     "clothing-gifts": "Clothing & Gift Shops", taxi: "Taxi Companies",
     "property-management": "Property Managers", "phone-repair": "Phone & Computer Repair Shops", "electronics-cameras": "Electronics & Camera Stores", staffing: "Staffing Agencies",
