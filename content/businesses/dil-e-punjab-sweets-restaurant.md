@@ -24,7 +24,7 @@ photos:
   - "/photos/dil-e-punjab-sweets-restaurant-g1.jpg"
   - "/photos/dil-e-punjab-sweets-restaurant-g2.jpg"
 rating: 4.3
-review_count: 792
+review_count: 804
 price_range: "$$"
 amenities:
   - "Takeout"
@@ -33,29 +33,28 @@ tags: ["edmonton", "pakistani"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Fatimah A"
+    rating: 3
+    comment: |
+      After looking at the reviews and had family members highly recommend this place I ordered fish pakora and Samosas and was abit disappointed with what I received. The fish was over fried to the point it had gone hard and no taste or flavour was left in it. The samosa seemed to have been packed right out of the oil into the paper bags. You guys should change your packaging for samosas as it crumbles and breaks when they're just dumped in a bag.
   - name: "Matthew Hibbs"
     rating: 5
-    date: "2026-05-09"
     comment: |
       I had an amazing experience at Del-e-Punjab Sweets and Restaurant. You can really tell the owner has 27 years of experience  everything was done professionally and with care. All the sweets were made fresh and tasted incredible, just like authentic homemade Punjabi sweets should. The food was absolutely amazing as well, full of flavor and generous portions. The staff were friendly, the restaurant was clean, and the overall atmosphere was welcoming. Definitely one of the best places for authentic Indian food and fresh sweets. Highly recommend to anyone looking for quality food and great service!
+  - name: "Dan C"
+    rating: 4
+    comment: |
+      Was looking for a good samosas, i asked some co-workers who pointed out to Walmart (I mean, those are not bad but i was looking for a better experience) so decided to see if there was a subreddit about it n true enough... found some really good suggestions, even for my area so decided to try here today. Samosas were what I wanted, quality n good price too, not Walmart price but you get what you pay for, as they say. Also bought some assorted sweets and wow, fantastic choices the owner (I assume he was the owner) made with the selection. Thank you very much, I'll definitely be coming back for more now, samosas and sweets.
+  - name: "Ranjit singh gill"
+    rating: 5
+    comment: |
+      We recently had catering for 30 people from this restaurant, and everything was excellent! The food was fresh, delicious, and full of flavor. Everyone at our event really enjoyed the meal, and we received lots of compliments from our guests.
+      
+      The portions were generous, everything was prepared and presented very well, and the service was friendly and professional. They made catering for a group of 30 so easy and stress-free.
+      
+      I would definitely recommend this restaurant for catering or a great meal. We will absolutely be ordering from them again! Highly recommended! 👏
   - name: "Ryan199403"
     rating: 5
-    date: "2026-07-28"
     comment: |
       The Mango Lassi was really good my first time trying it. ! thank you ! and as always the Samosas are great. see you next time.
-  - name: "Lei Ann"
-    rating: 4
-    date: "2026-08-01"
-    comment: |
-      A bit of a drive for us but had to go and try their sweets, authentic and freshly made, they are my go-to now for desi snacks and mithai 😌
-  - name: "Rafia Qazi"
-    rating: 5
-    date: "2026-06-17"
-    comment: |
-      I almost go there in every 2 weeks to buy something. Thier fish, samosas and sweets are very good. Loved the milk cake. Also prices are affordable.
-  - name: "Serena Wagner"
-    rating: 5
-    date: "2026-07-29"
-    comment: |
-      Omg this place has the Holy Grail of samosas, and believe me I’ve tried them all. The filling and wrapping are both outstanding. Even though it’s deep in Millwoods, it’s worth a drive if you’re craving good samosas and only the best will do.
 ---

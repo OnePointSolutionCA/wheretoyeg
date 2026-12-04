@@ -24,7 +24,7 @@ photos:
   - "/photos/dolar-drug-marts-g1.jpg"
   - "/photos/dolar-drug-marts-g2.jpg"
 rating: 4.8
-review_count: 93
+review_count: 99
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -32,25 +32,25 @@ tags: ["edmonton", "pharmacies"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Katelyn Perrier"
+    rating: 5
+    comment: |
+      When I originally switched from shoppers drug Mart to Dolar Drugs, it was more about the price than anything else. Their prices were so much better. The longer I have been with them, I realized that their prices come second to the absolutely exceptional customer service. If you want to be treated like a real person and not just like a number, this is the place to go. They care, and they go above and beyond to make sure you have what you need.
+      Highly highly highly recommend switching to this pharmacy.
+  - name: "Dianne Daniels"
+    rating: 5
+    comment: |
+      Been coming here for over 50 yrs.Best in the city. Family owned and operated. Best prescription prices and they also deliver. Great advice to all your questions
+  - name: "L McR"
+    rating: 5
+    comment: |
+      No one beats the compassionate and welcoming staff at Dolar Drugs. We’ve been going to Dolar Drugs for over 25 years. Thank you to everyone there for their service.
   - name: "Lynda Sauve"
     rating: 5
-    date: "2026-08-07"
     comment: |
       I've been getting my meds here since 2006. Staff are awesome and they deliver. Never had a problem yet.
-  - name: "Laurie Crawford"
+  - name: "Manfred Metz"
     rating: 5
-    date: "2025-07-04"
     comment: |
-      Dolar Drug Mart is AMAZING. They are so accommodating and extremely pleasant to deal with. Any questions you have for the pharmacy staff they’ll have an answer for. I recently had some issues with my mom’s bubble pack and they were able to provide options that I would never have thought of (mom has dementia). I moved my mom’s medication prescription to Dolar Drugs because their bubble packs are easier to use than the other drug store my mom was using. They deliver for free whether it’s monthly or weekly.  The lady that drops off the medication is very friendly and if my mom isn’t home when they come, they will come back at a later time. Just sooooo accommodating.
-      WOULD DEFINITELY RECOMMEND THEM ESPECIALLY FOR SENIORS
-  - name: "Annette Stevenson"
-    rating: 5
-    date: "2026-02-17"
-    comment: |
-      They are absolutely wonderful here. So helpful and friendly. I highly recommend them!
-  - name: "Jamie Mulligan"
-    rating: 5
-    date: "2025-10-16"
-    comment: |
-      Great staff, always friendly. Open very convenient hours. They sell everything I ever need from a drug store and more. Pharmacy workers r knowledgeable and helpful. There is a machine to check ur blood pressure.
+      Everyone at Dolar Drugs is Exceptional. Thanks Jamie,  You had a great teacher
 ---

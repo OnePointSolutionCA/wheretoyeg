@@ -22,7 +22,7 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 4.9
-review_count: 52
+review_count: 54
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "mechanics"]
@@ -31,30 +31,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Jordan Browne"
     rating: 5
-    date: "2026-08-18"
     comment: |
       Took my 2017 GMC 6.2L to Doug at DnD Drive Line for an 8-speed transmission fluid service. Absolutely incredible service. The truck shifts better than the day I bought it brand new off the dealer lot. If you have a GM truck with the 8-speed, trust Doug and his team to do it right. Phenomenal local shop!"
-  - name: "Wade P"
+  - name: "Dan Biancolin"
     rating: 5
-    date: "2026-03-17"
     comment: |
-      I just had a new transmission put in my truck here, super fair pricing and great work highly recommended this shop. Doug was great help if I have any more issues I will 100% be coming back!
+      Needed a quick U joint repair and Doug was able to do it in the same day at a great price. Friendly and down to earth service with no annoying upsell. He just did the job I needed.
+  - name: "Jailyn Needoba"
+    rating: 5
+    comment: |
+      I brought my 2017 Ford Fusion in for a diagnosis as my partner has put over a thousand dollars in parts trying to figure out this "clunk" noise. They gave us a heads up that it could be something in my transmission, it could keep sounding the same for the rest of its life on the road, or it could get worse. If it does get louder we will 100% be back again to DND! Thank you for reassuring us that my car is safe and that there is no cause for concern at this time!
   - name: "Alyssa Monks"
     rating: 5
-    date: "2025-07-09"
     comment: |
       Doug and this team have been looking after my whole family and our 8-10 vehicles for a couple of decades now. They do a fantastic job and always go the extra mile. They are trustworthy and knowledgeable and always take the time to explain what is going on. Doug also takes the time to weigh in on the reliability of new vehicles I am considering purchasing to save me grief in the future. I strongly recommend this team for all automotive repair and maintenance needs.
-  - name: "Kevin Kreklau"
+  - name: "Wade P"
     rating: 5
-    date: "2025-01-16"
     comment: |
-      I would highly recommend Doug and his team if you have any vehicle issues.  He is trustworthy, fair and their service is always quality.  We had an issue with my son’s van and were quoted over $6000 at another shop for what seemed to be a laundry list of extras.  Doug was honest and fair and we got all of the repairs we needed for around $2000
-      I won’t take my vehicles anywhere but DND now
-      
-      Thanks Doug!!
-  - name: "Bailey Stjean"
-    rating: 5
-    date: "2024-11-30"
-    comment: |
-      About a week ago my car was stalling randomly. I called DND to see when I could get in and he told me that he didn’t want me to risk getting stuck on the highway so I should head in right away. He checked out the car that day and made arrangements for me to come in as early as he could see me. He was so fair about prices and nonjudgmental. He saved me thousands in comparison to what another company was going to charge me. My car is doing so much better now and I’m so grateful. I will always book back here. Thank you Dean for your professionalism and honesty.
+      I just had a new transmission put in my truck here, super fair pricing and great work highly recommended this shop. Doug was great help if I have any more issues I will 100% be coming back!
 ---

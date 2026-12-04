@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/divine-creations-catering-ltd-1.jpg", "/photos/divine-creations-catering-ltd-2.jpg", "/photos/divine-creations-catering-ltd-3.jpg"]
 rating: 4.7
-review_count: 69
+review_count: 73
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -30,32 +30,38 @@ tags: ["edmonton", "event-catering"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Koreen Wegner"
+    rating: 5
+    comment: |
+      **Absolutely outstanding catering and service\!**
+      
+      We recently hosted a very special retirement celebration for my business partner of 22 years, and I honestly cannot say enough wonderful things about the catering and service we received!
+      
+      The food was absolutely incredible!  Everything was beautifully prepared, delicious, and presented so elegantly. We received so many compliments from our guests throughout the evening. It was exactly what I had envisioned for this celebration, and I couldn’t have been happier.
+      
+      But I especially want to recognize Anna, who stayed throughout the evening to take care of everything. She was AMAZING! She quietly made sure the food was always beautifully presented, kept everything replenished, and was constantly checking that everything was running smoothly. She was so attentive, professional, and genuinely lovely to have there.
+      
+      As someone who was hosting such an important event, I cannot tell you how wonderful it was to know that I didn’t have to worry about a single thing when it came to the food and service. Anna just took care of it all!
+      
+      The entire evening was absolutely perfect, and the catering was such a big part of making it that way.
+      
+      I would recommend them without hesitation and will absolutely be using their services again!
+  - name: "Denise Eckert"
+    rating: 5
+    comment: |
+      I had recently hired Divine Creations Catering to provide a luncheon at my in-laws church following my father-in-law's passing. The food freshness, quality, variety and presentation was exceptional. Joakim was very helpful with the ordering process and very accommodating to our guests who have peanut and tree nut allergies. I very much appreciated the ease with which the entire process took place. For those seeking high quality, fairly priced, fresh and tasty catering in the Edmonton area, I highly recommend Divine! They will not disappoint.
   - name: "Colette Foisy-Doll"
     rating: 5
     comment: |
       Excellent service. Our event was booked within about 60 minutes Online.   Prompt to reply when I submitted the online booking for the Christmas turkey dinner lunch luncheon. The turkey was delicious, salad, fresh, stuffing/mashed potatoes great, I’ve been roasted vegetables excellent.  I would recommend if you were ordering mashed potatoes to allow for more than 5 ounces per person and order additional gravy.  Delivery was prompt and on time and very courteous.  I would definitely order this caterer again.
-  - name: "Sheila Aaldyk"
+  - name: "Caitlin Korobko"
     rating: 5
     comment: |
-      We recently chose to use Divine Creations Catering Ltd. for our Mother's Celebration of Life. Joakim was quick to reply with a response and a reasonable quote.  He directed me to the menu on their website and provided answers to all of my questions. On the day of the service, he was puntual and very efficient. The amount of food, selection of desserts and the variety and presentation of sandwiches was very appealing and very tasty.  Several of the people attending commented on the food and how good it was.  I am very pleased with our choice to go with Divine Creations Catering Ltd. and would recommend them to anyone.
-  - name: "Sarah Woodland"
-    rating: 5
-    comment: |
-      We have used Divine on several of occasions to cater for parties at different venues (normally 80-100 people). They are great to deal with and the food choices are always excellent and you know you will always get exactly what you order. They are great to deal with in terms of building a menu and providing quotes. They provide chafers to keep the food warm and deliver exactly on time as requested. There is no pressure if you want to supply your own drinks and plates etc you are welcome to do that. I also appreciated last time that they picked up last minute I had forgotten some gluten free deserts and threw in a plate of GF cakes for free- considerate touches like this mean I will for sure use them again.
-  - name: "Carolyn"
-    rating: 1
-    comment: |
-      I want to respond to the explanation provided by Divine Catering regarding the concerns raised about the food served at our family’s funeral reception.
+      We couldn’t have been happier with our catering experience! From start to finish, they were an absolute pleasure to work with. They answered every question we had quickly, were organized and professional, and made the whole process so easy.
       
-      While the response explains preparation standards, portioning practices, and internal checks, it does not change the actual experience we had at the event. The explanation about procedures is difficult to reconcile with the quality of the food that was served.
+      On our wedding day, everything arrived right on time, and the food was absolutely delicious. Our guests had so many great things to say, and everything was fresh, hot, and perfectly prepared.
       
-      Personally, I had one small square of an egg salad sandwich and a few olives. The egg salad sandwich was dry, tasteless, and unappetizing, and the olives were dry. Those were the only items I attempted to eat because nothing else looked appealing. Even the desert squares were dried out. I ended up going out later to get something else to eat.
-      
-      Reading a long response focused on defending processes rather than acknowledging the concerns raised is frustrating. If the food had truly been checked and confirmed to meet the standards described, it is hard to understand how it could have been sent out in the condition we experienced.
-      
-      It is entirely possible that others have had positive experiences with Divine Catering over the years, and that is good to hear. However, that was not the experience at this memorial gathering. In a situation as sensitive as a funeral reception, a sincere acknowledgment and apology would have gone much further than a lengthy explanation defending the quality of food that, unfortunately, was not present at this event.
-      
-      Had accountability been taken for the situation, I likely would not have taken the time to write this review and would have added several more stars. When the quality of a service does not meet expectations, it can go a long way when a business acknowledges it and considers offering something like a discount or refund. In my own business, when I feel I have not met my own standards on a given day, I take responsibility and make it right for the client. That kind of accountability builds trust and prevents situations like this from turning into negative reviews.
+      We highly recommend them to anyone looking for reliable, friendly, and amazing catering. Thank you for helping make our wedding day so special!
   - name: "Sandra Mattar"
     rating: 5
     comment: |

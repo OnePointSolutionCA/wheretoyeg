@@ -24,41 +24,40 @@ photos:
   - "/photos/divine-spine-spruce-grove-g1.jpg"
   - "/photos/divine-spine-spruce-grove-g2.jpg"
 rating: 4.8
-review_count: 211
+review_count: 213
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "chiropractors"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "RAMAN Gill"
+  - name: "Nikkia Burns"
     rating: 5
-    date: "2026-04-09"
     comment: |
-      I have excellent experience With Divine Spine team. DR Marshal is incredibly knowledgeable Chiropractor, and genuinely cares about their clients. The front desk staff is also amazing very friendly, and very accommodating with scheduling. I truly appreciate the whole team and would highly recommend them
-  - name: "Kim McGill"
-    rating: 5
-    date: "2026-04-29"
-    comment: |
-      Thinking about it? Why not.
-      I am walking proof that a cracked back and spinal injury will not keep me down. Dr. Marshall is always available to keep me upright and aligned, free from immobility, meds, and massive pain overload. My job is to reduce inflammation and body strengthen while I’m in less discomfort.
+      I cannot say enough good things about Divine Spine! My job has caused me to develop significant forward head posture, which was leading to excruciating pain by the end of the day. Since starting consistent visits at Divine Spine, I have noticed such a huge difference—not only in how I feel, but in my posture as well.
       
-      Without a doubt, I will continue periodic sessions with Dr. Marshall for a greater quality of life. Huge thanks to him and his staff for always making me feel welcome - Kim McGill
-  - name: "Harry Grundke"
+      What really amazed me was being able to see the changes for myself through before and after Xrays. Seeing the actual improvement in my alignment made me realize just how much progress I have made. I am no longer ending my workdays in unbearable pain, and I feel so much better overall.
+      
+      The team at Divine Spine is amazing, caring, and genuinely invested in helping their patients improve. I am so grateful for the progress I have made and that they continue to help correct my posture and keep me moving in the right direction.
+      
+      I absolutely love this place and highly recommend Divine Spine to anyone struggling with posture, pain, or alignment issues! ❤️
+  - name: "carmen lalonde"
     rating: 5
-    date: "2026-04-17"
     comment: |
-      Suffered with left leg siatic pain for years. Tried so many therapies with no relief. With Divine spine I noticed a big change after 3 sessions. Now after 3 weeks the change is unbelievable. I can now do so much more and sleep with no pain. Wonderful results. Thank you Divine Spine.
+      I love walking into an environment when the receptionist is so lovely and laughing and fun to talk with. Very professional at the same time.
+      Had a first consultation with Dr Bach  very calm I needed that, I've been dealing with serious pain for 4 years and felt emotional, but I felt supported. He took x-rays which noone ever did. And now gonna start treatments which I feel very positive. Thku for ur kind support
+  - name: "Lori Conyers"
+    rating: 5
+    comment: |
+      The staff at Divine Spine are the best.  They are friendly, fun and professional. The ladies at the front desk are always ready to help and listen. They go out of their way to get me in if i have an emergency. Dr. Marshall who I have seen for about 4 years now, has helped my body keep moving and I have a considerable amount of less pain, and somedays none.   He always has a smile and remembers the crazy things I tell him. I will and do tell people, find a Divine Spine near you and make an appt. You won't regret it.
   - name: "Mike"
     rating: 5
-    date: "2026-04-20"
     comment: |
       If anybody wants a good chiropractor, I suggest that you go see Dr. Marshall at divine spine. I had sciatica really bad and And now I’m off my painkillers and Advil and I have no discomfort, no pain from my sciatica. I’m telling you this guy is a genius if anyone wants a good chiropractor. I suggested to go see Dr. Marshall at Divine spine. Thank you.
       
       If you have any other questions, I suggested you call Dr. Marshall he will accommodate you in any way to answer your question in person or by phone
-  - name: "Shirley Shimenosky"
+  - name: "RAMAN Gill"
     rating: 5
-    date: "2025-12-23"
     comment: |
-      Divine Spine, Spruce Grove, was able to make the pain go away.   After 2 1/2 years of physical therapy, from a car collision, I attended Divine Spine and they were able to make to spots , with pain, go away in just 3 sessions.   Since then I have been going and they have keep the pain away and if any new spots arise Divine Spine has been able to figure out the issue and take the pain away.   The front counter staff along with Dr Marshal and Dr Bach are friendly, professional, knowledgeable, and caring.
+      I have excellent experience With Divine Spine team. DR Marshal is incredibly knowledgeable Chiropractor, and genuinely cares about their clients. The front desk staff is also amazing very friendly, and very accommodating with scheduling. I truly appreciate the whole team and would highly recommend them
 ---

@@ -23,8 +23,8 @@ hours:
 photos:
   - "/photos/dominos-pizza-spruce-grove-g1.jpg"
   - "/photos/dominos-pizza-spruce-grove-g2.jpg"
-rating: 4.2
-review_count: 446
+rating: 4.3
+review_count: 457
 price_range: "$"
 amenities:
   - "Takeout"
@@ -36,17 +36,23 @@ date_listed: "2026-10-02"
 reviews:
   - name: "sophia gwynn"
     rating: 5
-    date: "2026-06-26"
     comment: |
       I came in to get my pizza and I wasn’t quite sure what I wanted yet, and the girl at the counter – I think her name was Kaelyn?? – was very patient with my questions and had answers that helped me make my decision. She made me feel so welcome and not rushed whatsoever. She was very put together and professional. Pizza was pretty good although the spinach left a juice that soaked in the crust, otherwise it was exactly what I was wanting/craving. Superb service 10/10, would come again!!! Side note; I suspect Kaelyn has autism but that’s okay.
-  - name: "Janelle Maw"
+  - name: "William Kuhn"
     rating: 5
-    date: "2026-04-11"
     comment: |
-      Ordered ahead to make sure the pizza arrived when everyone wanted to eat.  Dominoes got here early , even made small talk.  It was nice !  It's great to see that Dominoes staff aims to provide exceptional customer service.
-  - name: "Gramma Josie"
+      Today I ordered using the buy one pizza and get the 2nd for $1.   I ordered a medium BBQ Chicken and bacon Specialty pizza and got another of the same for $1.  Preparation and delivery were timely, and a thanks to our very courteous delivery driver.  The pizzas were still hot and delicious!  A great supper!
+  - name: "Bee"
     rating: 5
-    date: "2026-03-09"
     comment: |
-      I've never been in this location, but I get delivery all the time. Love that you can get pizzas without marinara (or pizza) sauce, that it always arrives in a timely manner, and I can watch the progress of the pizza on my phone. You should try it. I love it!
+      Great location! www asked if we could add changes after the pizza was made and she did so no problem! 10/10 would come again
+  - name: "Sam"
+    rating: 5
+    comment: |
+      I switched to Dominos and i’ll never go back. The food was amazing, and the service from the brunette young lady at the front counter was excellent. Very welcoming environment and patient front staff. Parking is a bit difficult with the delivery drivers cars, but not a deal breaker.
+  - name: "Pat Kuster"
+    rating: 5
+    comment: |
+      Great location,  plenty of free parking. Great prices for your dollar. Pizza was awesome
+      Had to order so waited for our pizza but order ahead of time just pick up your order!
 ---

@@ -24,36 +24,34 @@ photos:
   - "/photos/digitize-media-corp-g1.jpg"
   - "/photos/digitize-media-corp-g2.jpg"
 rating: 5.0
-review_count: 182
+review_count: 202
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "marketing-web"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Blush & Curls"
+    rating: 5
+    comment: |
+      We had an exceptional experience working with Digitize Media Corp! Their team helped us bring Blush & Curls to life with professional branding, creative design, and a strong brand identity. They understood our vision and transformed our ideas into a beautiful, cohesive brand that truly represents our business.
+      
+      The entire process was smooth, professional, and creative. Highly recommend Digitize Media Corp to anyone looking for branding and digital marketing services!
+  - name: "Kamel Farhat"
+    rating: 5
+    comment: |
+      Best career choice I've ever made is working with Danny and his team @ Digitize.
+      My business grew up insanely fast, can't handle enough jobs and inquiries with very low budget spent. I highly recommend them for business growth, very professional and affordable !!
+  - name: "Dr. Natalia Gardner"
+    rating: 5
+    comment: |
+      Digitize Media Corp delivers outstanding digital marketing, especially for paid ads. Professional, creative, and always on point with communication. They truly care about results. highly recommended for any business looking to grow online
+  - name: "Haris Khan"
+    rating: 5
+    comment: |
+      I had a fantastic experience working with Danny and the team! They did an incredible job bringing my vision to life, and I couldn’t be happier with how my portfolio website turned out. Highly recommend!
   - name: "Arvind Kumar"
     rating: 5
-    date: "2026-07-02"
     comment: |
       Digitize Media has been a game-changer for our business. Their team knows digital marketing inside and out, and they've helped us improve our online presence through effective SEO, website development, and social media strategies. They're friendly, responsive, and always focused on delivering results. Highly recommended!
-  - name: "charbel elrahi"
-    rating: 5
-    date: "2026-06-15"
-    comment: |
-      Digitze Media delivered excellent service and demonstrated a strong understanding of digital marketing. Their team was professional, responsive, and focused on achieving real results. Communication was clear throughout the process, and their creative approach helped improve our online presence. I would recommend Digitze Media to anyone looking for reliable and effective digital marketing support.
-  - name: "Nada Taliani"
-    rating: 5
-    date: "2026-04-07"
-    comment: |
-      Working with Digitize Media has been nothing short of excellent. Their professionalism, care and attention to detail, and expertise in marketing and media is exactly what I was looking for to promote my business. Thank you, Yehia and team, for all your time and hard work!
-  - name: "Crunchyz Restaurant Group LTD."
-    rating: 5
-    date: "2026-04-01"
-    comment: |
-      They designed our website; did a great job. Loved all the work. They were able to setup my site 2 have two different locations ordering platforms.
-  - name: "Ali Issa"
-    rating: 5
-    date: "2026-04-20"
-    comment: |
-      5 stars and well deserved. If you’re looking to hire a digital marketing company that truly understands what it takes, listens to your feedback, is well-staffed, and offers great pricing, give these guys a shot. You won’t be disappointed.
 ---

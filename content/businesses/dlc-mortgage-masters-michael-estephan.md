@@ -29,36 +29,26 @@ tags: ["edmonton", "mortgage"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Hanan Borhot"
+    rating: 5
+    comment: |
+      My experience with Michael was by far the best! He helped me throughout the entire process of purchasing my home and was always there to answer any questions I had. Even when my questions were outside his area of responsibility, he never hesitated to help and guide me in the right direction.
+      
+      Thank you again, Michael, for everything you have done for me. I truly appreciate all your help, dedication, and support. I would highly recommend him… You won't be disappointed!
+  - name: "Alex Tkachuk"
+    rating: 5
+    comment: |
+      Michael at DLC Mortgage Masters was excellent to work with. He was efficient, responsive, and explained everything clearly throughout the process. He was always ready to help and made the whole mortgage process much easier. He also helped me secure a very good rate. Great experience overall, highly recommend Michael!
+  - name: "Giulia Pinna"
+    rating: 5
+    comment: |
+      Michael made the entire process so easy and smooth! He was always communicative, responsive, and available whenever I had questions. I truly appreciated his support throughout the process!
   - name: "Bangay72 lacwasanu"
     rating: 5
-    date: "2026-05-16"
     comment: |
       I am a first time home buyer. With Michael’s dedication to help and his expertise with financing i was able to purchase mine. He is very professional and so approachable. Always there anytime for you to answer any question that rises during the whole process of buying. Guided and supported me with genuine care. Words cant express how grateful i am to him.He made my dream come true. I would definitely recommend michael.
-  - name: "Haneen Halabi"
-    rating: 5
-    date: "2026-07-29"
-    comment: |
-      Look no further! From start to finish, the entire process was smooth, professional, and stress-free. He was always available to answer my questions, explained everything clearly, and worked incredibly hard to get me the best mortgage possible. His knowledge, honesty, and dedication made me feel confident every step of the way. If you're looking for someone who truly cares about their clients and goes above and beyond, Michael is the person to call. Thank you for making such an important milestone so easy!
-  - name: "G M"
-    rating: 5
-    date: "2025-10-29"
-    comment: |
-      I am sharing this review because I would love for all home buyers to get a smooth experience like the one we had.
-      Michael helped securing a mortgage in a very efficient way. In addition he's very professional, knowledgeable, responsive, available to answer all questions with patience.
-      Throughout the process he was only focusing on solutions and was able to navigate all the challenges successfully.
-      His guidance and support helped us make the right decisions.
-      
-      I highly recommend his services.
-      
-      Thank you Michael.
-  - name: "Imane Hajahmed"
-    rating: 5
-    date: "2026-01-30"
-    comment: |
-      I couldn’t ask for more! I am extremely satisfied with Mike’s services. I contacted him without being sure my mortgage issue could be resolved, and he managed to fix it in a very short amount of time. I truly appreciated how quickly he responds to messages, always with professionalism and a positive attitude. The word thank you will never fully express how grateful I am.
   - name: "André-Michel McCauley"
     rating: 5
-    date: "2023-10-23"
     comment: |
       Mike has been an absolute savior in our home-buying journey. His understanding, patience, and kindness made the daunting mortgage application process feel manageable. He went above and beyond to answer all our questions and, in doing so, restored our faith in the entire process, making our dream of buying a house a reality.
       

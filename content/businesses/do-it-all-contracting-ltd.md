@@ -23,42 +23,38 @@ hours:
 photos:
   - "/photos/do-it-all-contracting-ltd-g2.jpg"
 rating: 5.0
-review_count: 73
+review_count: 75
 amenities: []
 tags: ["edmonton", "renovations"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Katherine Molina"
+  - name: "CUDOS 1"
     rating: 5
-    date: "2026-06-09"
     comment: |
-      We hired Do it all Contracting to finish our basement after reading their excellent reviews, and they absolutely lived up to the hype. We are beyond happy with the final result! From start to finish, the entire process was smooth and stress free. Joe kept us informed every step of the way, and everyone who worked on our basement was professional, respectful, and easy to talk to. I would highly recommend Do it all Contracting to anyone considering a renovation. They truly transformed our basement into a space we love.
+      We had to share the great experience we had with Joe and his team of professionals! We updated 2 bathrooms in our home and my vision for what I wanted was exactly what we got! I was so pleased with the different trades who showed up in a timely matter and did a great job where needed. Rakesh and Doug were excellent to talk with while they did the vast  majority of the work as well as bounce ideas off of throughout the whole project and Joe was excellent with communicating and checking in to make sure all was going well according to our plans.
+      We would highly recommend this company to anyone needing the job done right!
+      Thanks again Joe and team!
+      Dawn and Bob
   - name: "Lourdes Dias"
     rating: 5
-    date: "2023-12-01"
     comment: |
       Do It All Contracting, led by the incredible Joe and his team, transformed our basement project into an outstanding experience. Joe's reliability was a game-changer – he not only stuck to timelines, but also communicated any unexpected delays promptly, allowing us to plan seamlessly. His trustworthiness and transparent communication eliminated surprises, fostering a level of trust that made the entire process stress-free.
       
       What sets Joe apart is his genuine care beyond the project—he's not just a contractor, but someone who forges a genuine connection. We faced challenges from a previous contractor's negligence, and Joe not only rectified the issues with utmost professionalism but also showcased his high ethical standards. His commitment to our satisfaction goes above and beyond; even after completion, he promptly addressed queries and concerns, showcasing an unwavering dedication to his clients.
       
       Joe's personalized approach extends beyond his services; he actively seeks deals and referrals for his clients. His proactive efforts to secure cost-saving alternatives and material discounts underscored a commitment to budget adherence. Joe offered flexible payment terms tailored to our financial capabilities, exemplifying a client-centric ethos. Do It All Contracting is more than a construction company; it's a partner dedicated to exceeding expectations. Highly recommend Joe and his team for any project – they're not just contractors; they're exceptional partners in making your vision a reality.
-  - name: "David Evans"
+  - name: "Katherine Molina"
     rating: 5
-    date: "2025-08-23"
     comment: |
-      From the time we texted Do It All Contracting for an estimate Joe was very quick to respond requesting photos of our garage floor. We provided the photos and he provided his estimate and suggestions regarding cleaning up the ridges on the concrete stub walls as well as fitting the job into our short window for completion.
-      The team that completed the work were friendly and professional in the work they completed. The job was completed very well and looks amazing.
-      We would definitely recommend Joe and his team for any garage floor epoxy work you need completed.
+      We hired Do it all Contracting to finish our basement after reading their excellent reviews, and they absolutely lived up to the hype. We are beyond happy with the final result! From start to finish, the entire process was smooth and stress free. Joe kept us informed every step of the way, and everyone who worked on our basement was professional, respectful, and easy to talk to. I would highly recommend Do it all Contracting to anyone considering a renovation. They truly transformed our basement into a space we love.
   - name: "Kim Radosh"
     rating: 5
-    date: "2024-11-11"
     comment: |
       Joe and his team did an unbelievable renovation on my basement. My basement was not in usable condition and they stayed within the quote they gave me and went above and beyond. The quality was amazing and I would only use them for any future renovations. I would recommend them to anyone and they only took a little over a month to completly redo my basement from the studs.
       I can’t say enough good about Joe and his team!
   - name: "Mackenzie Carreiro"
     rating: 5
-    date: "2025-06-13"
     comment: |
       Do It All Contracting and Joe were both awesome to work with regarding the renovations. My Condo has certain rules to follow and Joe and his team followed them perfectly. They performed the work quickly and efficiently, even when running into a mold problem during the demolition process. Joe and his team dealt with that problem quickly and got my flooring done in time for my return from vacation.
       

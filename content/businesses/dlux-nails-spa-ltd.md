@@ -22,7 +22,7 @@ hours:
 photos:
   - "/photos/dlux-nails-spa-ltd-g1.jpg"
 rating: 4.9
-review_count: 439
+review_count: 455
 price_range: "$$$"
 amenities:
   - "Family Friendly"
@@ -31,9 +31,16 @@ tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Janka"
+    rating: 5
+    comment: |
+      It was amazing!! the staff is kind and very professional. they truly are artists and their work is outstanding, they did just exactly what I asked for
+  - name: "Thi Thi Chế"
+    rating: 5
+    comment: |
+      I love my new nails! Mimi did a fantastic job with the shape and the art. The salon is clean, and the staff is very nice. My manicure looks neat and has lasted a long time without chipping. Highly recommend!
   - name: "Elizabeth Bennett"
     rating: 5
-    date: "2026-06-12"
     comment: |
       Been here multiple times for pedis and my daughter gets her nails done here. Today I took my daughter my two sons and their two friends, 5 pedis and manicure. Everyone left happy. Love their work but the amazing staff make this place stand out.
       
@@ -43,19 +50,13 @@ reviews:
       
       Edit. Another great experience today. As always these women are the best, so kind and personable. My daughter and I both love are nails, was such a great experience. Great conversation and the most relaxing time. 10/10
       Also I broke two of my toenails when I stubbed my foot on my daughter’s bed frame. Cam fixed them up so perfectly you can’t even tell the two nails aren’t my real ones.
-  - name: "Julia Knight"
+  - name: "Len Warneboldt"
     rating: 5
-    date: "2026-07-08"
     comment: |
-      Dana is a delight! She has wonderful attention to detail and is a skilled artist. I recently moved to Beaumont from Vancouver and am so happy to have found D’Lux!
-  - name: "Mariposa Danta"
+      My husband got a mani/pedi and Mui was so good with him. I got my nails done with Dana and my pedi by Hong and both were excellent. My daughter got her mani with Kate. All of us had a great experience. The ladies are all very friendly and thorough. Highly recommend
+  - name: "Eunice Mae Salahub"
     rating: 5
-    date: "2026-01-24"
     comment: |
-      My inspo and the result. Got a problem with the silver V lining and a flared on my pinky nails but they are so lovely to fixed it again. The staffs are so sweet and lovely. Their massage chair during pedicure is soooo amazing! First time experience, so nice!
-  - name: "Liza Habibi"
-    rating: 5
-    date: "2026-07-23"
-    comment: |
-      Very great service and nice work and reasonable price! I have tried many places, but this one I like. Also she was fast.
+      My husband and I recently moved to Beaumont and were looking for a great local nail salon. We decided to try this place after seeing their impressive 4.9-star rating, and it didn’t disappoint! We both got pedicures, and I added nail polish just for extra $15.
+      Everything was fantastic and worth every penny. The staff was incredibly welcoming and accommodating. A huge shoutout to Cam and Muy, who were both so sweet and attentive. This has officially become our new go-to nail salon!
 ---

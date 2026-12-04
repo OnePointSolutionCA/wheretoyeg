@@ -24,7 +24,7 @@ photos:
   - "/photos/dollhouse-hair-boutique-barber-blonde-g1.jpg"
   - "/photos/dollhouse-hair-boutique-barber-blonde-g2.jpg"
 rating: 4.9
-review_count: 1696
+review_count: 1702
 amenities:
   - "Family Friendly"
   - "Wheelchair Accessible"
@@ -32,15 +32,31 @@ tags: ["edmonton", "kids-haircuts"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Janna Ehrenholz"
+  - name: "Deanne Davies"
     rating: 5
-    date: "2026-06-03"
     comment: |
-      Love getting my hair done here by Andrina! She listens to what I want, makes helpful suggestions, and checks in on how I'm feeling about it the whole way through. I like that we can chat a little and then I can stay quiet for while without being made to feel weird about not talking. And at the end, my hair looks so cool!
-      Plus, I love the artsy vibe and atmosphere of the salon. Definitely a unique place!
+      First appointment ever.. Walked into the Dollhouse  and immediately felt welcome,from the  front receptionist to everyone in the salon.
+      Kayla was my stylist we talked with a plan in mind ,she gave some fabulous suggestions.  I walked out  with exactly what I was looking for . My daughter  had an appointment with Kayla  too,she walked out with the greatest foxtail color and cut . She went above and beyond, as did watching the other stylists with their clients.   Highly recommend
+  - name: "Natalie Channon"
+    rating: 5
+    comment: |
+      it was my first time at this salon and i was super nervous, but kim was so lovely and did an amazing job!!! i really appreciate that she took the time to go over everything with me during the consult and gave advice on caring for my hair at home. she was SO quick and efficient with my long hair without making the appointment feel rushed at all. i left with a huge confidence boost and love how it turned out.
+      
+      salon is decorated super fun, environment was  friendly and i loved looking at all the art and taxidermy on the walls. super happy i booked an appointment, cannot say enough positive things about the experience and looking forward to coming back!!
+  - name: "Kayla Pruden"
+    rating: 5
+    comment: |
+      I had such a great experience here and had to leave a review. I booked with Kim and she was honestly amazing. She took a look at my inspo photo and absolutely delivered, I was so impressed with how it turned out.
+      
+      One thing that really stood out to me was that she gave me a quote before we even started. That’s never happened to me before at a salon, and I appreciated it so much. It made me feel comfortable and confident going into the appointment.
+      
+      I can be pretty non verbal during appointments, and in the past I’ve had stylists make me feel awkward for not being super chatty. Kim was the complete opposite. We talked when it felt natural, and there was zero pressure to fill the silence. It made the whole experience really relaxing.
+      
+      On top of that, the salon itself has such a great vibe, the art, the people, the overall atmosphere, it just feels like a place you want to be.
+      
+      This was my second visit (my first was just a shampoo and blow dry), and both times I felt genuinely taken care of. Highly recommend!
   - name: "Matthew Nguyen"
     rating: 5
-    date: "2026-02-15"
     comment: |
       Yo, I've never written a review in my life besides that one time I was dissing a bad teacher back in elementary but I just had to after the experience coming here.
       
@@ -53,22 +69,10 @@ reviews:
       It's been about a month and a half after the cut and it's still holding up really good, you need some styling products and you're ready to go, it's quite low maintenance. Immensely pleased with the outcome and I stopped hating the way I looked. Self confidence in real life was a huge issue for me before the cut but after this I'm doing way better! More compliments and admirers. W place, w experience, if this place was a food it'd be a wagyu steak, yummy.
       
       And sorry for procrastinating on the review, should've wrote this a while ago. Will def come again. I should apologize for the casual language but I think it's valuable to hear this tone of voice for people reading this!
-  - name: "Deanne Davies"
+  - name: "Hayley Coss"
     rating: 5
-    date: "2026-06-26"
     comment: |
-      First appointment ever.. Walked into the Dollhouse  and immediately felt welcome,from the  front receptionist to everyone in the salon.
-      Kayla was my stylist we talked with a plan in mind ,she gave some fabulous suggestions.  I walked out  with exactly what I was looking for . My daughter  had an appointment with Kayla  too,she walked out with the greatest foxtail color and cut . She went above and beyond, as did watching the other stylists with their clients.   Highly recommend
-  - name: "Natalie Channon"
-    rating: 5
-    date: "2026-08-05"
-    comment: |
-      it was my first time at this salon and i was super nervous, but kim was so lovely and did an amazing job!!! i really appreciate that she took the time to go over everything with me during the consult and gave advice on caring for my hair at home. she was SO quick and efficient with my long hair without making the appointment feel rushed at all. i left with a huge confidence boost and love how it turned out.
+      I had such a wonderful experience! Not only did Andrina do an amazing job trimming my bangs exactly how I wanted them, but she also made me feel completely comfortable the entire time. Somehow what was supposed to be a quick bang trim turned into an unexpected therapy session, and she listened with so much kindness, patience, and zero judgment.
       
-      salon is decorated super fun, environment was  friendly and i loved looking at all the art and taxidermy on the walls. super happy i booked an appointment, cannot say enough positive things about the experience and looking forward to coming back!!
-  - name: "Megan Atkinson"
-    rating: 5
-    date: "2026-06-07"
-    comment: |
-      As I new client and my first haircut at Dollhouse I was so impressed with the service at the salon. I was greeted very quickly coming into the salon, did not wait a minute over my appointment time and had so much fun gabbing with Lois. My hair feels amazing! I showed her many inspiring pics and we came up with the perfect cut! Thank you Lois!
+      It’s rare to find someone who’s not only talented at what they do but also has such a warm, welcoming energy. I walked in needing a trim and walked out with great bangs and feeling so much lighter. Thank you for making me feel heard and cared for, I can’t recommend Andrina enough!
 ---

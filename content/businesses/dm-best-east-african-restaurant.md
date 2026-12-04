@@ -30,13 +30,19 @@ tags: ["edmonton", "sudanese", "halal"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Medhanie Ghezehey"
+    rating: 5
+    comment: |
+      Delicious food,wide variety, true African cuisine and excellent staff members. I highly recommend it.
   - name: "Rasha"
     rating: 5
     comment: |
       If you want really good pasta and excellent goat meat, this is definitely the place
       Must try
-  - name: "Medhanie Ghezehey"
+  - name: "Jamie Brundston"
     rating: 5
     comment: |
-      Delicious food,wide variety, true African cuisine and excellent staff members. I highly recommend it.
+      ⭐⭐⭐⭐⭐
+      
+      Very tasty food! Thank you very much. We will definitely come again!
 ---

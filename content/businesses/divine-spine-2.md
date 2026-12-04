@@ -13,70 +13,47 @@ google_maps_url: "https://maps.google.com/?cid=2338286770278518459&g_mp=Cidnb29n
 latitude: 53.673061
 longitude: -113.638742
 hours:
-  monday: "4:00 PM–7:00 PM"
-  tuesday: "10:00 AM–12:00 PM, 4:00 PM–7:00 PM"
-  wednesday: "4:00 PM–7:00 PM"
-  thursday: "4:00 PM–7:00 PM"
-  friday: "10:00 AM–12:00 PM"
-  saturday: "10:00 AM–1:00 PM"
+  monday: "3:30 PM–7:00 PM"
+  tuesday: "10:00 AM–12:00 PM, 3:30 PM–7:00 PM"
+  wednesday: "3:30 PM–7:00 PM"
+  thursday: "10:00 AM–12:00 PM, 3:30 PM–7:00 PM"
+  friday: "Closed"
+  saturday: "10:00 AM–12:00 PM"
   sunday: "Closed"
 photos: []
-rating: 4.9
-review_count: 79
+rating: 4.8
+review_count: 283
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "chiropractors"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Ravi Singh"
+  - name: "Chris Byrne"
     rating: 5
-    date: "2026-06-06"
     comment: |
-      A Truly Exceptional Experience at Divine Spine Erin Ridge
-      
-      📍 Beautiful Clinic in a Great Location
-      I recently visited Divine Spine Erin Ridge at 1115 St Albert Trail #450, and I was immediately impressed. The clinic is located in a beautiful, modern plaza and offers a welcoming, professional atmosphere. From the elegant décor to the spotless facility, everything reflects attention to detail and a commitment to excellence.
-      
-      🌟 Charlene Makes You Feel Right at Home
-      One of the highlights of my visit was meeting Charlene, the Office Manager. From the moment I arrived, she greeted me with warmth and professionalism. She made the entire process seamless and genuinely made me feel like more than just another appointment on the schedule.
-      
-      👨‍⚕️ Dr. Gurshaan Ubhi Truly Cares
-      What stood out most about Dr. Ubhi was how much time he took to listen. He didn't rush through the appointment or jump straight into treatment. Instead, he carefully explained his assessment, answered all my questions, and made sure I understood the reasoning behind his recommendations.
-      
-      🩺 Professional, Thorough, and Patient-Focused
-      The best healthcare providers make you feel heard, and that's exactly what Dr. Ubhi does. His knowledge, attention to detail, and personalized approach gave me confidence that I was receiving care tailored specifically to my needs rather than a one-size-fits-all solution.
-      
-      💙 A Team That Lives Their Mission
-      The clinic's mission statement,
-      
-      "Our mission is to inspire and nurture the human spirit one adjustment at a time,"
-      
-      genuinely reflects the experience I had. Between Charlene's kindness and Dr. Ubhi's professionalism, it's clear that patient care is at the heart of everything they do.
-      
-      🏆 Highly Recommended
-      Finding healthcare providers who combine expertise, professionalism, and genuine compassion can be difficult, but that's exactly what I found at Divine Spine Erin Ridge. Thank you to Dr. Gurshaan Ubhi, Charlene, and the entire team for creating such a positive experience.
-      
-      ⭐ 5/5 Stars — I highly recommend Divine Spine Erin Ridge to anyone looking for exceptional chiropractic care in St. Albert.
-  - name: "Allan Singer"
+      Awesome never felt this great in a long time . The staff is awesome and you feel welcome here .  If your having back pain check out the treatment it may work for you like it did for me great job Shaan.
+  - name: "Cheryl Brodgesell"
     rating: 5
-    date: "2026-07-22"
     comment: |
-      For years, I walked around in pain every time I had to do any physical activity and I tried regular chiropractic, exercises, stretching and nothing helped. I seen this office on my Facebook and thought it probably a waste a time but I will give it a try. Well I’m here to tell you within a couple sessions I haven’t felt this good in years. Trust Dr Shaan in his treatment and I promise you will not be disappointed. Everything from the ladies at the front to the adjustments are top tier.
-  - name: "Ivy Mayordomo"
+      Dr. Sean of Divine Spine is awesome. He has helped me so much. I have severe damage to my spine and neck and scoliosis and without him would have no quality of life. The treatments are virtually painless and Dr. Sean is so friendly and pleasant that it’s more like visiting a friend. Abby, who runs the office is bubbly, organized, thoughtful and just all around delightful. Crystal fills in once in a while and she too is a gem. I have had nothing but positive, excellent experiences here in the two years I’ve been going. I highly recommend Divine Spine to anyone dealing with any kind of back or joint pain.
+  - name: "Jeni Brodgesell (Browncoat Jeni)"
     rating: 5
-    date: "2026-07-28"
     comment: |
-      Amazing experience! The front desk staff were so friendly and welcoming, making check-in quick and easy. The doctor was kind, professional, and took the time to listen and explain everything clearly. I felt well taken care of from start to finish. Highly recommend! :)
-  - name: "Debbie Coulter"
+      Dr. Sean at Divine Spine St. Albert has been helping me manage chronic migraines and fibromyalgia pain for the last 2 years. The method he uses is far more gentle and effective than the ‘bend and crack’ chiropractors. At Divine Spine, I never experience much pain after the appointment, only relief. This is the first place that has actually helped ease my migraines and prevent further ones. The method they use is gentle enough for fibromyalgia but makes a huge difference in the stiffness and daily pain that comes from the condition.
+      Dr. Sean always listens to your concerns and knows a way to help. He and the front desk staff are wonderfully kind, the office does regular giveaways and goodies throughout the year, and the waiting area is comfortable and has a drink station stocked with tasty treats.
+      On Thursdays, Paddy the dog is there to enthusiastically greet you and lead you to your appointment! There are no animals on-site during the rest of the week and the office is always clean.
+      Make a consult appointment for yourself, it’s worth it!
+  - name: "David Andrews"
+    rating: 4
+    comment: |
+      Had no expectations as most things ive tried haven't worked for "me". Typical chiro,  physio, massage. Just wanted relief without the side effects of more pills.. been 3 weeks. My low back pain is less. I wish there was a magic cure for ostio arthritis with bulging discs,  old work injury,  age,  degeneration....lots of cards stacked against me .  A lil better with every treatment. Care plan in place. X-rays and progress reports. So you can see the changes.. thanks dr Sean
+  - name: "T"
     rating: 5
-    date: "2025-12-10"
     comment: |
-      I have been to a few chiropractors, with lower back & neck issues, over the years. After suffering a rib injury from a  “cracking “ treatment I chose to never go back.
-      But after visiting Dr. Shaan at Divine Spine  I changed my mind. He took X-rays and explained to me why my back & neck were a problem, in a simple manner I could understand. Adjustments are gentle and effective. I have much more ease of movement & the initial pain has gone. I never feel rushed or ignored. Dr. Shaan is the best and Charlene at the front desk is such a lovely person. The office is clean & bright and I would recommend it.
-  - name: "Karen Brenneis"
-    rating: 5
-    date: "2026-06-11"
-    comment: |
-      I am at the halfway point of my shockwave treatment and having amazing results.  Dr. Shaan Ubhi is very knowledgeable and has been very supportive throughout my sessions and although I’m leaving this location to go to a location closer to home, I highly recommend not only this treatment (Shockwave) but this location for the wonderful staff and care they give to all that come to the office…I will miss them.
+      This was my first experience visiting a chiropractor and I am so glad I chose Divine Spine in St. Albert. I really like their computerized adjustments and the fact that they take the time to do a thorough assessment. After only a month of treatment I have already noticed a huge improvement.
+      
+      The clinic is clean, modern, and conveniently located. The staff are friendly and welcoming. Dr. Sean really knows what he is doing and he seems to genuinely care about his patients and their recovery.
+      
+      If you have been on the fence about seeing a chiropractor I highly recommend booking a consultation here.
 ---

@@ -32,7 +32,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Alannah Bieber"
     rating: 5
-    date: "2026-07-21"
     comment: |
       As a self-proclaimed Type A cuticle girl, I've always left nail appointments feeling a little disappointed—until I found Dil.
       
@@ -41,25 +40,21 @@ reviews:
       What I appreciated most was that she encouraged me to speak up if there was anything I wanted changed or adjusted. That level of care and professionalism made me feel completely at ease, and it showed in the final result. I left genuinely happy with my nails for the first time in a long time. I can't recommend Dil enough!
   - name: "Isabella Thorsen"
     rating: 5
-    date: "2026-03-15"
     comment: |
       I’m obsessed with my nails! Dil did an amazing job and was so careful and detailed with everything. I’m so happy with how they turned out and will definitely be coming back!
       
       Thank you Dil!
-  - name: "L Tran"
-    rating: 5
-    date: "2026-03-22"
-    comment: |
-      Absolutely obsessed with my nails! Dil was so professional and efficient, and the results speak for themselves. I’ve already received so many compliments—I won’t be going anywhere else from now on!
   - name: "Lucia"
     rating: 5
-    date: "2026-07-18"
     comment: |
       I had an amazing pedicure here. Dil was so careful and professional, and made my feet feel perfect. The space was clean and comfortable, and she paid attention to every little detail.
       I left feeling really relaxed and happy with the results. Highly recommend!
+  - name: "Meagan Smith"
+    rating: 5
+    comment: |
+      Highly recommend Dil Nail Bar! She is very meticulous with her approach to nails, and she freehands her art, which is incredible. I've been looking for a high quality nail tech for a while, and I've found that in Dil. She is so pleasant to chat with too, which made the appointment even better.
   - name: "Bailey Hutton"
     rating: 5
-    date: "2025-07-24"
     comment: |
       I would just like to say, I absolutely love these nails! I had such a bad experience at another salon that coming to see Dil was a breath of fresh air, she is detail oriented, and customer satisfaction is number one, she keeps conversation going the entire time! I 10/10 would recommend! I will definitely be booking with her again.
 ---

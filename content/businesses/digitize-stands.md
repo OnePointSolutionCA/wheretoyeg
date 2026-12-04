@@ -22,35 +22,34 @@ hours:
   sunday: "9:00 AM–5:00 PM"
 photos: []
 rating: 5.0
-review_count: 113
+review_count: 114
 amenities: []
 tags: ["edmonton", "marketing-web"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Suesan"
-    rating: 5
-    date: "2026-06-11"
-    comment: |
-      Using the digitize stand, cards, plates help with building my google reviews. I highly recommend businesses to invest in some digitized stands. The staff and sales team program the products for your business. Also follow the social media platforms @digitizestands. If you have a business call or message them today👍
   - name: "DDO Terkawi"
     rating: 5
-    date: "2026-08-19"
     comment: |
       Suesan helped me got me couple fobs and google stand she was very knowledgeable friendly highly recommend contact Suesan
-  - name: "Diamond Ch"
+  - name: "Serine Assaf"
     rating: 5
-    date: "2026-01-25"
     comment: |
-      excellent customer service very beneficial for my business, very pleasant to work with honest and dedicated ❤️ Susie is amazing thank u again
+      Splendid!!! They are very useful and have been getting me lots of reviews .
   - name: "Mariam Hajar"
     rating: 5
-    date: "2026-06-19"
     comment: |
       Suesan has great customer service and is very knowledgeable, I highly recommend ✔️
-  - name: "Zahrah Jomha"
+  - name: "Shani Mehar"
     rating: 5
-    date: "2026-03-16"
     comment: |
-      Excellent customer service Suesan we very knowledgeable about the google stands.highly recommended message her today
+      Suesan offered me her service...She was so nice... Hopefully I am gonna buy some more things from her.....🥰
+  - name: "heran fidel"
+    rating: 5
+    comment: |
+      I had an amazing experience working with Suesan! She provided the best customer service from start to finish and genuinely cared about helping my small home-based business grow. She guided me on how to promote my business on social media and made the entire process simple and stress-free.
+      
+      One of the best features she offers is creating an easy way for customers to instantly follow your Instagram page, leave Google reviews, and connect with your business with just one scan. It’s such a professional touch that makes a huge difference for any business owner.
+      
+      If you’re looking to get your business noticed, attract more customers, and build a stronger online presence, I highly recommend Suesan and DigitizeStands. Their service is worth every penny, and I’m so happy I chose them!
 ---

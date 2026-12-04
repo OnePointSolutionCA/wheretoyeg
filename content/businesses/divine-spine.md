@@ -24,39 +24,34 @@ photos:
   - "/photos/divine-spine-g1.jpg"
   - "/photos/divine-spine-g2.jpg"
 rating: 4.9
-review_count: 224
+review_count: 230
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "chiropractors"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "chris workun"
+    rating: 5
+    comment: |
+      The staff at Devine Spine are exceptional. Dr. Singh genuinely cares about his patients and takes the time to make sure you’re taken care of. One day, I went in with my neck completely locked up, and I walked out with almost all of my neck movement restored. I couldn’t believe the difference it made. I highly recommend Devine Spine and will absolutely continue going. Thank you to Dr. Singh and the entire team for the excellent care!
   - name: "Veronica Marshall"
     rating: 5
-    date: "2026-07-06"
     comment: |
       I have been receiving ongoing treatment for sciatica for a few months and have seen great improvement. Dr. Singh is very knowledgeable and personable. Sofia is very kind and accommodating with any appt changes as needed. Highly recommend Divine Spine Belmont.
-  - name: "Surefire Express"
-    rating: 5
-    date: "2026-05-26"
-    comment: |
-      I started treatment here for ongoing lower back pain that I've suffered with for years. Chrio, massages, acupuncture-nothing helped. I had 2 visits here and starting to feel improvement!! Each visit is better and I couldn't be more happy! It's literally life changing! I cannot say enough good things about Dr Singh! So caring and kind and genuine!!! And having Sophie at the front is just icing on the cake! So so happy!! Definitely recommend!!!!!!!  (Shelley Forsberg)
-  - name: "Tara Spence"
-    rating: 5
-    date: "2026-05-01"
-    comment: |
-      I can’t say enough about this place, it’s wonderful. From the lovely Sophia at the front desk, to the amazing Dr. Singh. Sophia is always smiling and tremendously helpful with sending reminders for your appointments. I’m so forgetful so when I get the text reminder it is amazingly helpful for me. Dr Singh is very professional yet absolutely still personable. He is very kind and offers a safe place to be vulnerable when you are in pain and just need to cry.  2 car accidents had wreaked havoc on my body and I was in a lot of pain. Discouraged I thought my body was just going to be a wreck forever. However I am slowly getting better with the help of Divine Spine North!! I am so happy I found this clinic and I would highly recommend everyone to visit.
   - name: "Chris D"
     rating: 5
-    date: "2026-06-09"
     comment: |
       Highly recommend Divine Spine! Sophia is fantastic—friendly, accommodating, and always welcoming. Dr. Singh takes the time to understand my back and pain issues, never makes me feel rushed, and focuses on delivering real results. Great care from a team that genuinely cares about their patients.
   - name: "Ambriel Pembroke"
     rating: 5
-    date: "2026-06-06"
     comment: |
       I am so glad and grateful for finding Dr. Singh at Divine Spine in the Belmont Plaza in north Edmonton. I was and am glad that treatments don’t involve any bone cracking.
       Dr. Singh is friendly, professional and very caring. His treatments and exercise recommendations have helped my neck and back pains noticeably.
       Sophia, who is the office assistant is always helpful and without fail, greets you with a smile.
       I can’t recommend Dr Singh and Sophia at Divine Spine enough!
+  - name: "Dale Federowich"
+    rating: 5
+    comment: |
+      I have never walked away feeling overwhelmed by the treatment and the service. Dr Singh is amazing he takes the time to listen to you. Then works his magic. I walk out feeling like a teenager again. Thank you Dr Singh and Sophia.
 ---
