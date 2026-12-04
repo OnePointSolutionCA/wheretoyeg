@@ -14,7 +14,7 @@ import { toListItem } from "@/lib/slim";
 import { areaSlug, areaTitle, placeLabel } from "@/lib/place";
 import {
   AREA_INTRO,
-  HUB_INDEX,
+  hubIndexed,
   byRank,
   isRedundantSubHub,
   hubCount,
@@ -71,7 +71,7 @@ export function areaHubMetadata({ category: c, sub, area, businesses }: HubProps
     title: { absolute: title },
     description,
     ...pageMeta({ path: canonical, title, description, image: `/photos/_hero/${c.slug}.jpg` }),
-    ...(n < HUB_INDEX ? { robots: { index: false, follow: true } } : {}),
+    ...(!hubIndexed(n, sub?.slug) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 

@@ -42,6 +42,8 @@ import { AreaHub, areaHubMetadata } from "@/components/AreaHub";
 import { itemListSchema } from "@/lib/schema-extra";
 import {
   HUB_MIN,
+  SUB_INDEX,
+  isThinListing,
   allHubs,
   areaFromSlug,
   byRank,
@@ -133,8 +135,8 @@ export async function generateMetadata({ params }: { params: { category: string;
         `top ${sub.name.toLowerCase()} Edmonton`,
       ],
       ...pageMeta({ path: `/${cat.slug}/${sub.slug}`, title, description: desc, image: `/photos/_hero/${cat.slug}.jpg` }),
-      // Pages with only one or two listings are too thin to index until more are added.
-      ...(count < 3 ? { robots: { index: false, follow: true } } : {}),
+      // Pages with only a few listings are too thin to index until more are added.
+      ...(count < SUB_INDEX ? { robots: { index: false, follow: true } } : {}),
     };
   }
   const hub = areaHub(cat.slug, params.slug);
@@ -214,6 +216,8 @@ export async function generateMetadata({ params }: { params: { category: string;
       `${placeLabel(b.neighborhood)} ${service.toLowerCase()}`,
     ],
     ...pageMeta({ path: canonicalPath, title, description: desc, image: b.photos?.[0] || b.logo || undefined }),
+    // Near empty listings stay live for visitors but out of Google until they get real details.
+    ...(isThinListing(b) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 

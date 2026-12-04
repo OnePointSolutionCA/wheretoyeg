@@ -14,6 +14,7 @@ Edmonton's halal food scene has quietly become one of the strongest in Canada. F
 - All [halal restaurants in Edmonton](/halal-restaurants) filtered in one place
 - The [Halal Foodie Tour collection](/collections/halal-foodie-tour) with our top-rated picks
 - The [Middle Eastern Favourites collection](/collections/middle-eastern-favourites) for Lebanese, Palestinian, Syrian, and Afghan food
+- Our guide to [halal sushi in Edmonton](/blog/halal-sushi-edmonton) and what to order
 
 ## Shawarma
 

@@ -33,6 +33,8 @@ If the first visit is a 5-minute adjustment with no history or exam, walk out.
 
 **[Oxford Chiropractic & Wellness](/medical/chiropractors)** at 15152 127 St NW is a northwest Edmonton family clinic. Adjustments, sports injury care, prenatal chiropractic, and massage therapy on-site. Direct billing to most insurers, and evening hours through the week.
 
+**[Beaumaris Health Centre](/medical/beaumaris-health-centre)** at 14074 127 St NW in north Edmonton offers chiropractic, physiotherapy and massage therapy, plus acupuncture, spinal decompression, shockwave therapy and custom orthotics. They also treat work injuries (WCB) and car accident injuries.
+
 ## Cost + insurance
 
 - **Initial exam:** typically $80 to $130

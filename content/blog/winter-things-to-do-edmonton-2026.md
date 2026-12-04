@@ -72,4 +72,6 @@ Shopping for gifts in November and December? See our guide to [Christmas markets
 
 ## Keep exploring
 
-Browse all [things to do in Edmonton](/activities-fun). For spring and summer, see the [fun things to do guide](/blog/fun-things-to-do-edmonton-2026), and for the weeks before the snow, our [fall things to do in Edmonton](/blog/fall-things-to-do-edmonton-2026) guide.
+Browse all [things to do in Edmonton](/activities-fun). For spring and summer, see the [fun things to do guide](/blog/fun-things-to-do-edmonton-2026), and for the weeks before the snow, our [fall things to do in Edmonton](/blog/fall-things-to-do-edmonton-2026) guide. Planning December 31? See [New Year's Eve in Edmonton](/blog/new-years-eve-edmonton-2026) for family events and fireworks.
+
+Want a night away from the city? [Secret Sanctuary Retreat](/activities-fun/secret-sanctuary-retreat) is a family run glamping and wellness retreat on 80 acres of forest near Pigeon Lake, just over an hour southwest of Edmonton.

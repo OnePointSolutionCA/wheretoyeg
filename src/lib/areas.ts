@@ -1,7 +1,8 @@
 /**
  * Area hubs: one page per category (or subcategory) per neighborhood or nearby town,
  * e.g. /restaurants/sherwood-park and /medical/dentists/st-albert.
- * Pages exist from HUB_MIN listings and are indexed from HUB_INDEX listings.
+ * Pages exist from HUB_MIN listings and are indexed from HUB_INDEX listings
+ * (SUB_HUB_INDEX for subcategory hubs, which overlap their subcategory page more).
  */
 
 import type { Business } from "./types";
@@ -10,7 +11,33 @@ import { SITE } from "./site";
 import { areaSlug } from "./place";
 
 export const HUB_MIN = 3;
-export const HUB_INDEX = 5;
+// Raised 2026-12-03: Search Console showed 6 listing hubs as "Crawled, not indexed".
+export const HUB_INDEX = 8;
+export const SUB_HUB_INDEX = 10;
+/** Subcategory pages (e.g. /auto-repair/windshield) are indexed from this many listings. */
+export const SUB_INDEX = 5;
+
+export function hubIndexed(count: number, sub?: string): boolean {
+  return count >= (sub ? SUB_HUB_INDEX : HUB_INDEX);
+}
+
+/**
+ * Listings with almost nothing unique on the page (auto written description and at least two of:
+ * no photos, under 2 review quotes, no hours, under 5 Google reviews). Kept live for visitors,
+ * but noindexed and left out of the sitemap until they get real details. Paid listings never count.
+ */
+export function isThinListing(b: Business): boolean {
+  if (b.tier === "premium") return false;
+  const written = !b.generatedDescription && (b.description ?? "").trim().length >= 80;
+  if (written) return false;
+  const gaps = [
+    !(b.photos?.length),
+    (b.reviews?.length ?? 0) < 2,
+    !b.hours || Object.keys(b.hours).length === 0,
+    (Number(b.review_count) || 0) < 5,
+  ].filter(Boolean).length;
+  return gaps >= 2;
+}
 
 /** Short, factual intro for each area. Shown on neighborhood pages and area hubs. */
 export const AREA_INTRO: Record<string, string> = {

@@ -48,4 +48,4 @@ Start simple:
 - **Izakaya dinner for two (food + drinks):** $80 to 140
 - **Ramen bowl:** $16 to 22
 
-Browse all Japanese and sushi spots on [WhereToYEG](/restaurants).
+Browse all Japanese and sushi spots on [WhereToYEG](/restaurants). Looking for halal options? See our guide to [halal sushi in Edmonton](/blog/halal-sushi-edmonton).

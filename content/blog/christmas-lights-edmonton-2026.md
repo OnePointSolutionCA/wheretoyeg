@@ -82,4 +82,4 @@ Candy Cane Lane is free, with a food bank donation encouraged. The Legislature's
 
 ## What else is on in Edmonton this winter?
 
-Still shopping? Our guide to [Christmas markets in Edmonton 2026](/blog/christmas-markets-edmonton-2026) has confirmed dates for late November and December. For skating, museums and indoor plans, see [winter things to do in Edmonton](/blog/winter-things-to-do-edmonton-2026), or browse every [activity in Edmonton](/activities-fun) on WhereToYEG.
+Still shopping? Our guide to [Christmas markets in Edmonton 2026](/blog/christmas-markets-edmonton-2026) has confirmed dates for late November and December. For skating, museums and indoor plans, see [winter things to do in Edmonton](/blog/winter-things-to-do-edmonton-2026), or browse every [activity in Edmonton](/activities-fun) on WhereToYEG. Ringing in 2027? See [New Year's Eve in Edmonton](/blog/new-years-eve-edmonton-2026).

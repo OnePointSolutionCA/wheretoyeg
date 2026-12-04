@@ -27,6 +27,8 @@ Finding an honest mechanic in Edmonton is like finding an honest dentist, hard, 
 
 **[Tichi Auto Repair](/auto-repair/tichi-auto-repair):** Neighborhood shop with a strong walk-in following. Diagnostics and general repair.
 
+**[Full Service Automotive](/auto-repair/full-service-automotive):** Family owned shop on Provincial Avenue in Sherwood Park. Maintenance and oil changes, brakes, suspension, alignments, tires, diagnostics and more.
+
 Browse all [Edmonton auto repair shops](/auto-repair).
 
 ## What you should pay
@@ -85,5 +87,6 @@ Skip the fancy "winterization packages" for $300. Cover those five things and yo
 
 ## Related reading
 
+- [How to find a mechanic you can trust in Edmonton](/blog/auto-repair-shops-edmonton-guide)
 - Browse all [Edmonton auto repair](/auto-repair)
 - Filter [collision repair specialists](/auto-repair)

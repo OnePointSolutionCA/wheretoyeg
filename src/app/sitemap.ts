@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 import { getBusinesses, getCategories } from "@/lib/content";
 import { getBlogPosts } from "@/lib/blog";
 import { COLLECTIONS } from "@/lib/collections";
-import { HUB_INDEX, allHubs, duplicateCanonicals, hubHref, isRedundantSubHub } from "@/lib/areas";
+import { HUB_MIN, SUB_INDEX, allHubs, duplicateCanonicals, hubHref, hubIndexed, isRedundantSubHub, isThinListing } from "@/lib/areas";
 import { areaSlug } from "@/lib/place";
 import type { Business } from "@/lib/types";
 import { NEIGHBORHOOD_MIN } from "@/lib/neighborhoods";
@@ -11,7 +11,7 @@ import { NEIGHBORHOOD_MIN } from "@/lib/neighborhoods";
 const toSlug = areaSlug;
 
 /** Subcategory pages with fewer listings than this are noindexed, so they stay out of the sitemap too. */
-const SUB_MIN = 3;
+const SUB_MIN = SUB_INDEX;
 
 /** Last real copy change on the plain static pages (about, contact, legal). Bump it when one of them changes. */
 const STATIC_LASTMOD = "2026-10-04";
@@ -54,7 +54,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const subCounts = new Map<string, number>();
   for (const b of businesses) subCounts.set(`${b.category}/${b.subcategory}`, (subCounts.get(`${b.category}/${b.subcategory}`) ?? 0) + 1);
   const dups = duplicateCanonicals();
-  const hubs = allHubs(HUB_INDEX).filter((h) => !(h.sub && isRedundantSubHub(h.category, h.sub, h.area)));
+  const hubs = allHubs(HUB_MIN).filter(
+    (h) => hubIndexed(h.count, h.sub) && !(h.sub && isRedundantSubHub(h.category, h.sub, h.area)),
+  );
 
   // A listing changes when it is added; the daily refresh does not write a date of its own.
   const listed = new Map<Business, string | undefined>(businesses.map((b) => [b, day(b.date_listed, today)]));
@@ -104,7 +106,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ),
     ),
     ...businesses
-      .filter((b) => !dups.has(b.slug))
+      .filter((b) => !dups.has(b.slug) && !isThinListing(b))
       .map((b) => entry(`/${b.category}/${b.slug}`, 0.6, listed.get(b))),
     ...SITE.neighborhoods
       .filter((n) => businesses.filter((b) => b.neighborhood === n).length >= NEIGHBORHOOD_MIN)
