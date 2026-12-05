@@ -21,7 +21,7 @@ hours:
   sunday: "12:00 PM–10:00 PM"
 photos: ["/photos/dream-tea-house-1.jpg", "/photos/dream-tea-house-2.jpg", "/photos/dream-tea-house-3.jpg"]
 rating: 4.3
-review_count: 758
+review_count: 766
 price_range: "$"
 amenities:
   - "Bubble Tea"
@@ -30,26 +30,26 @@ amenities:
 tags: ["bubble tea", "boba", "tea", "whyte ave", "old strathcona"]
 active: true
 reviews:
+  - name: "Viktoriya Finkbeiner"
+    rating: 5
+    comment: |
+      The soft serve matcha ice cream was so delicious! I highly recommend strawberry, and Uber was subtle and delicious. The ladies working there were also very sweet and friendly! Can't wait to go back 🥰
+  - name: "Michael (IG mike.slikes)"
+    rating: 5
+    comment: |
+      Love their matcha soft serve, big portions, enough to share with 2. The only downside is sold out fast, cannot get a dessert after dinner.
   - name: "Ameerah"
     rating: 5
     comment: |
       Dream Tea honestly has one of the cutest and coziest atmospheres. The place is so clean, calm, and aesthetic, and I love all the plants and warm lighting throughout the shop. The menu also has so many options, especially if you like matcha and bubble tea.
       
       I got the Taro + Coconut Dream Bubble Tea, and it was really good. The drink was flavorful, refreshing, creamy, and not overly sweet. Overall, it’s definitely one of the nicer bubble tea spots in Edmonton if you want good drinks and a relaxing vibe.
-  - name: "Amy Holden"
+  - name: "Katia Endo"
     rating: 5
     comment: |
-      I have been ordering Lucky Star Bubbletea for years and years -it's consistent and delicious.  The dining area is so inviting, easy music playing, and the staff are amazing here. There is literally no reason not to come here when looking for a tasty treat!
-  - name: "Selah Lutz"
-    rating: 5
+      I went for the buy one get one parfait matcha and loved it! Another day, I also tried the slushes and they are very good. Absolutely worth it!
+  - name: "Ishraq Zaman"
+    rating: 1
     comment: |
-      Amazing matcha!!!! I got the matcha cloud and it was so creamy an delicious! Price was 7.50 and it’s a pretty good portion for price point. Super cute cafe and would recommend to any matcha lover
-  - name: "Jaclyn Bell"
-    rating: 4
-    comment: |
-      Matcha soft serve ice cream is a unique treat! It’s a bit bitter and a seems bit small for $7.
-  - name: "Amanda Tran"
-    rating: 5
-    comment: |
-      Love their new menu items! Their menu is very creative compared to other bubble tea places in town. Good for groups since there are lots of seatings inside and even free board games.
+      Five star for their drinks, going there for a while. One star for their choice of staws in recent times, used to be a straw you could actually use to drink. Whoever made the choice, question for you ! Did you try drinking anything with that straw? The cup is plastic, lid is plastic, what are you trying to achieve with this ridiculously designed paper straw, a jawline? Are we supposed to drink air with this straw !
 ---

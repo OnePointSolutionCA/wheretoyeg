@@ -19,8 +19,8 @@ hours:
   saturday: "Closed"
   sunday: "Closed"
 photos: ["/photos/dr-rsharon-1.jpg", "/photos/dr-rsharon-2.jpg", "/photos/dr-rsharon-3.jpg"]
-rating: 4.5
-review_count: 39
+rating: 4.3
+review_count: 42
 price_range: "$$"
 amenities:
 
@@ -28,10 +28,24 @@ tags: ["edmonton", "pediatricians"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Tom Saba"
+  - name: "Jean Calmita"
     rating: 5
     comment: |
-      Dr Sharon was the best doctor for my kids.  He tried to help an all ways to get the best result from his patents
+      Huge thanks to Dr. Sharon for always going the extra mile and making every effort to help his patients. His dedication and genuine care are truly appreciated. The staff are also amazing- friendly, accommodating, and very responsive. Highly recommended!
+  - name: "L C"
+    rating: 1
+    comment: |
+      he absolutely refuses to refer my autistic son to the hospital for blood work. The Alberta precision lab is unable to do his blood work because they cannot find a vein and told me themselves that I need to take him to a hospital to do it under ultrasound. Feeling super frustrated that this doctor thinks it’s more beneficial to traumatize my autistic son, forcing him to get poked and brought it out when they can’t find a thing they just simply referred us to a clinic that would be able to do his blood work appropriately. Very disappointed in myself for switching to him as a paediatrician currently, many people suggested him in the autism communities saying he was wonderful with autistic children, but he doesn’t seem to give a damn about autistic children and their needs
+  - name: "Sara Delaval"
+    rating: 1
+    comment: |
+      Wish I could say good things about this clinic but just can’t! The doctor was amazing and I’mVERY VERY sad to loose her.
+      
+      The reception just doesn’t no how to answer phones and when they do finally pick up they have no clue what they are doing. October they had to reschedule a appointment we waited months for, then I emailed them to confirm my appointment next day as they refused to answer the phone and I have it in writing yes your appointment confirmed for tomorrow see you then! For them to call me a hours later saying I missed my appointment!
+      
+      You haven’t failed me you have failed my son who has absolutely no supports!
+      
+      I requested a referral to a new clinic this one needs to be investigated. My autistic sons been off his meds and crashing for months and they best they can do is book you 6 months out and likely cancel it.
   - name: "Jessica Kozlov"
     rating: 5
     comment: |
@@ -44,13 +58,4 @@ reviews:
       He is very good with kids of any age and very knowledgeable. I would recommend him to anyone.
       That’s why I find it so sad, that my only concern I have is the lady working the phone making appointments. She has no patience, calls you not by name, just mom or dad, which I find really rude and has no compassion whatsoever. I do believe working with your Patients parents over the phone should be professional and you should also have some compassion and common sense, which unfortunately she does not have. It always feels like she wants to rush and it feels uncomfortable
       As for her I give only 1 star.⭐️
-  - name: "Katrina Jurisic"
-    rating: 5
-    comment: |
-      Grateful for the whole team of wonderful humans who take care of our most important humans!
-      Dr Champagne and Dr Catena have both provided care for our littles and have both always been wonderful. The front end staff are always lovely and courteous. Thank you so much for the consistent, outstanding care.
-  - name: "Lacey"
-    rating: 5
-    comment: |
-      I've been taking my children to see Dr.Sharon for years! He is really incredible, always listens to my concerns, is extremely attentive during in person or phone appointments, reassures me as necessary and is always so quick to get us in or call back. He gives the best possible care to all of his patients, and I couldn't be happier with him and the team.
 ---

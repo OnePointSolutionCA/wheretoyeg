@@ -11,16 +11,16 @@ phone: "(780) 868-2428"
 website: "https://www.doubleclean.ca/?utm_source=GMBlisting&utm_medium=organic"
 google_maps_url: "https://maps.google.com/?cid=626205043302439895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
   sunday: "Open 24 hours"
 photos: ["/photos/double-clean-inc-1.jpg", "/photos/double-clean-inc-2.jpg", "/photos/double-clean-inc-3.jpg"]
-rating: 4.6
-review_count: 212
+rating: 4.7
+review_count: 223
 price_range: "$$"
 amenities:
 
@@ -28,44 +28,35 @@ tags: ["edmonton", "commercial"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Jaye"
+  - name: "Bradey Goldmen"
     rating: 5
     comment: |
-      I've had nothing but positive experiences with Double Clean. The owner, Mona, has been a doll to work with – she always responds as soon as she's able, and is helpful and kind.
-      
-      The ladies that I've had at my house to clean are lovely and sweet, and do a terrific job.
-      
-      I highly recommend Double Clean.
-  - name: "Culfidant"
+      We had an amazing experience with Double Clean! The booking process with Mona was smooth, easy, and professional from start to finish. Mona was very helpful, responsive, and accommodating, and the cleaning team did an excellent job. The entire team was professional, reliable, and friendly. We highly recommend Double Clean for anyone looking for quality cleaning services. Thank you, Mona and the team, for the great experience!
+  - name: "Ameer Ramzy"
     rating: 5
     comment: |
-      We recently had a rental property in Sherwood Park, AB where the previous tenants arranged carpet cleaning services through Double Cleaning prior to moving out. Overall, the cleaning work was completed to a high standard overall.
+      I would like to express my sincere thanks and appreciation to Mona and the entire Double Clean team for the excellent cleaning service they provided at my home.
       
-      After the new tenants moved in, they raised a concern regarding some residual pet fur in a few areas. We contacted Double Cleaning, and their representative, Jon, responded promptly and professionally. He took the concern seriously and worked diligently to coordinate a follow-up visit.
+      I was very impressed with the quality of the work, attention to detail, professionalism, and friendly service. The whole team was respectful, helpful, and did an amazing job. The service exceeded my expectations.
       
-      The first attempt to access the property was unfortunately unsuccessful due to a communication issue. However, after further coordination, Jon and his team quickly arranged a return visit and addressed the specific areas identified by the new tenants.
+      Thank you so much to Mona and everyone on the team for your hard work and for providing such a great experience. I would definitely be happy to use your services again and highly recommend Double Clean to others.
       
-      We were very impressed with the professionalism, responsiveness, and customer care demonstrated throughout the entire process. The matter was handled efficiently and without any complications, and the follow-up work was completed to our satisfaction.
-      
-      Based on our experience, we would have no hesitation in recommending Double Cleaning to others. Thank you again, Jon, for the excellent workmanship and outstanding support throughout the process. Keep up the great work!
-      
-      Sincerely, Tom from X Roar Community
-  - name: "HCD Real Estate Management"
+      Thank you again for the wonderful service! 🌷
+  - name: "Sahil Setia"
     rating: 5
     comment: |
-      Excellent service from start to finish! Communication was fantastic—Mona responded very quickly, were easy to reach, and made the entire booking process simple and stress-free. She clearly understood what I needed and scheduled the cleaning right away.
-      
-      The cleaning team was professional, friendly, punctual, and did an outstanding job. They paid attention to detail, worked efficiently, and left everything spotless.
-      
-      I highly recommend this company to anyone looking for reliable, professional cleaners with great communication and exceptional results. I'll definitely be using their services again!
-  - name: "Ethan Duret"
+      I enjoyed the deep cleaning service. They did a great job cleaning my blinds and windows, the washroom, and the kitchen area, which were hard to reach. The sofa cleaning was also fantastic; the person who cleaned it was amazing. A few things were missed for deep cleaning, but after speaking with Sahil (the owner), he ensured everything was done perfectly and the remaining items were cleaned as well before they left. Overall, the service was excellent, and the owner personally checks the work to ensure customer satisfaction. Would recommend others to consider them since they understand your requirements and make sure they complete it 100%.
+  - name: "Thomas Brosh"
     rating: 5
     comment: |
-      I had a great experience with Double Clean Inc. From the initial booking to the completed service, everything was professional and well organized. The team arrived on time, paid attention to the details, and left the space looking spotless. They were friendly, efficient, and clearly take pride in the quality of their work.
+      I had a huge cleaning job at my rental property, and the cleaners at Double Clean (Sofia and her team) stepped up to the plate.
       
-      It's hard to find a cleaning company that's both reliable and consistent, but Double Clean delivered exactly what they promised. I would definitely recommend them to anyone looking for residential or commercial cleaning services in Edmonton, and I'll be using them again in the future.
-  - name: "Shane Maze"
+      It was a challenge, but they got it done and I am so relieved and happy! They did an exceptionally good job. On top of that, they are super sweet and kind! I highly recommend Double Clean!
+      
+      My only feedback is that they send a lot of emails texts/phone calls from different people for one job. But other than that, it was perfect.
+  - name: "Al Sauve"
     rating: 5
     comment: |
-      I was referred to this company and within minutes of contacting them, I received a response with a time and date for a move out clean. The staff were super friendly and did a fantastic job with their attention to detail leaving the house smelling so good and as clean as I’ve ever seen the house. I’d recommend them and plan on using them again.
+      We were in need of a “deep clean” for our son’s house, top to bottom. He has just had major surgery and we want him to return to as much of a germ-free environment as possible. The staff at Double Clean arranged the job on short notice and carried it out promptly, and flawlessly. Excellent service all around and I highly recommend this company.
+      Al from Calgary.
 ---

@@ -31,29 +31,24 @@ tags: ["edmonton", "eye-care"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Vironica Nalayog"
+  - name: "Jodie eljoke"
     rating: 5
-    date: "2026-05-23"
     comment: |
-      Dr afzal fahad is great, very helpful and informative, we had a great service with him, all the staff are great and so approachable.
-  - name: "James Bond"
+      Always the best care,  everyone is super friendly. Definitely recommend the Spruce Grove location . I can not thank them enough!
+  - name: "Jennifer Jamieson"
     rating: 5
-    date: "2026-05-19"
     comment: |
-      Friendly staff, willing to take a bit longer to answer any question you have
+      Professional and personal. Efficient and direct billed. Always love going here.
   - name: "joy wedderburn"
     rating: 5
-    date: "2025-05-26"
     comment: |
       Excellent customer service. Knowledge of product and pricing.  Very caring and concerned team members.
+  - name: "Vironica Nalayog"
+    rating: 5
+    comment: |
+      Dr afzal fahad is great, very helpful and informative, we had a great service with him, all the staff are great and so approachable.
   - name: "Rebecca Virtue"
     rating: 5
-    date: "2025-11-30"
     comment: |
       Dr. Shewchuk and Sabrina were very helpful as I was trying out contacts for the first time!  Dr. Shewchuk spent a lot of time in order to make sure that I had the best contacts as possible for my eyes!  Thank you
-  - name: "Serge Poirier"
-    rating: 5
-    date: "2026-05-24"
-    comment: |
-      Great service, great place. I recommend Dr Afzal Fahad
 ---

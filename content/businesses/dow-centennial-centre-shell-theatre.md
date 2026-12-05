@@ -24,7 +24,7 @@ photos:
   - "/photos/dow-centennial-centre-shell-theatre-g1.jpg"
   - "/photos/dow-centennial-centre-shell-theatre-g2.jpg"
 rating: 4.7
-review_count: 336
+review_count: 340
 amenities:
   - "Family Friendly"
   - "Wheelchair Accessible"
@@ -32,29 +32,24 @@ tags: ["edmonton", "outdoor"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Ila Hunt"
-    rating: 5
-    date: "2023-11-26"
-    comment: |
-      The space is amazing! Went to finger eleven tonight and everything sounded amazing! The only thing I would say as a negative is they need to get their shows on ticketmaster! I previously bought finger eleven tickets in red deer and just stumbled on a flyer that they would be in the DOW!
   - name: "Kirk Dewhurst"
     rating: 5
-    date: "2022-05-05"
     comment: |
       Great theatre in Fort Saskatchewan that is comfortable with excellent sight lines. My wife and I were here years ago to see a comedian and we really enjoyed ourselves.  There is lots of parking and easy access to the theatre.  This is a great facility and what ever show you would come to see here you will be comfortable.
-  - name: "Oksana Mielczarek"
+  - name: "Ila Hunt"
     rating: 5
-    date: "2026-05-11"
     comment: |
-      Nice place to host events. Went for Ukrainian dance festival. 💃
-  - name: "Ash"
+      The space is amazing! Went to finger eleven tonight and everything sounded amazing! The only thing I would say as a negative is they need to get their shows on ticketmaster! I previously bought finger eleven tickets in red deer and just stumbled on a flyer that they would be in the DOW!
+  - name: "Sabrina Small"
     rating: 5
-    date: "2026-02-07"
     comment: |
-      Went for my kids Christmas concert sat way way in the farthest top seat away from the stage and still was able to see and hear everything perfectly! Was comfortable, perfect temperature all around great experience..
-  - name: "Blaine Shier"
+      It was a cozy theatre and the balcony seating had a great view of the Classified concert. Very friendly staff and decent drink pricing for a concert venue. Also, my husband can't wait to go back to use his reusable adult sippy cup haha.
+  - name: "Jani Galarneau"
+    rating: 5
+    comment: |
+      Our show Throwback Childhood Memories was a big success.  The staff and volunteers are amazing.  Thanks Fort Saskatchewan  for supporting the arts.
+  - name: "Sudip Barua"
     rating: 4
-    date: "2026-03-21"
     comment: |
-      Great venue. Seating okay with not bad leg room if you’re tall. Just make sure not to sit in row k.
+      Free public parking available. Big Stage, lighting, sound system and seating arrangements are good.
 ---

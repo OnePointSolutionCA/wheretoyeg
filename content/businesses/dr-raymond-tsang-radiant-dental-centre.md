@@ -6,7 +6,7 @@ subcategory: "dentists"
 neighborhood: "Sherwood Park"
 address: "Park Place Professional Centre, 2018 Sherwood Dr Ste 212, Sherwood Park, AB T8A 5V3"
 rating: 4.9
-review_count: 84
+review_count: 85
 tier: "featured"
 phone: "(780) 467-6666"
 website: "https://radiantdentalcentre.com/"
@@ -20,14 +20,6 @@ reviews:
       After a bad experience at another dental office I was referred to Dr Tsang, and I am so grateful they did! I was treated with care and respect & the team made sure I was well informed along the way. The staff at every step of the way was amazing and so friendly and welcoming.
       
       After being told by another dental practice I had a mouth full of cavities and needed to do 4 rounds of fillings - Dr Tsang let me know I actually only needed 1 filling and I really appreciate the integrity shown here. He also walked me through all my x rays and explained all rationale for the decision/next steps.
-  - name: "Maureen Ellis"
-    rating: 5
-    comment: |
-      Best dentist & hygenist I've ever had!  Professional yet friendly and gentle in technique.  Highly recommend.  5 stars!
-  - name: "Lisa Letwin"
-    rating: 5
-    comment: |
-      I appreciate the level of care and calm that I feel when I visit Radiant Dental. Thank you, Dr. Tsang, for creating a safe and comfortable experience!
   - name: "Mark"
     rating: 5
     comment: |
@@ -40,10 +32,18 @@ reviews:
       Dr. Tsang was very meticulous in replacing the filling with resin, reforming the tooth surface, and adjusting the bite.  He showed me the finished work and I could see in the mirror that my repaired molar looked perfect and brand-new!
       I am so glad that my tooth was saved and that I didn’t have to have a more involved dental procedure like a root canal and crown.
       Everyone at the office, the receptionist, dental assistant, and Dr. Tsang, all made me feel comfortable, and I appreciate their courtesy and professionalism.
+  - name: "Lisa Letwin"
+    rating: 5
+    comment: |
+      I appreciate the level of care and calm that I feel when I visit Radiant Dental. Thank you, Dr. Tsang, for creating a safe and comfortable experience!
   - name: "Jack Brown"
     rating: 5
     comment: |
       The most thoughtful and pleasant office I have ever been in. Dr. Tsang is very knowledgeable and the staff are  more then willing to go the extra mile for your comfort. Thoroughly explains everything in terms I can understand. I would highly recommend this office.
+  - name: "Maureen Ellis"
+    rating: 5
+    comment: |
+      Best dentist & hygenist I've ever had!  Professional yet friendly and gentle in technique.  Highly recommend.  5 stars!
 hours:
   monday: "12:00 PM–8:00 PM"
   tuesday: "8:00 AM–4:00 PM"

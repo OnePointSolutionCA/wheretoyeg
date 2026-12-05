@@ -20,7 +20,7 @@ hours:
   sunday: "11:00 AM–6:00 PM"
 photos: ["/photos/dragons-tale-1.jpg", "/photos/dragons-tale-2.jpg", "/photos/dragons-tale-3.jpg"]
 rating: 3.9
-review_count: 351
+review_count: 353
 price_range: "$$"
 amenities:
 
@@ -58,17 +58,6 @@ reviews:
       The greens fees were high for what the course offered, especially considering the putter I was originally provided from the pro shop.
       
       OK overall.
-  - name: "Rayne Tatyana"
-    rating: 5
-    comment: |
-      Such a cool vibe! I love the theme throughout the course. Glow in the dark!
-      
-      They also have a mirror maze we didn't check out but definitely will be back to do so.
-  - name: "Tucandroll"
-    rating: 5
-    comment: |
-      It's a fun mini golf. The dragon adventure theme is really cool. It's dark with the glow of black light and neon.
-      If it is busy know it can take an hour to get though. Some holes have neat features that can slow the game. They are definitely fun but during busy days they become a bottle neck for groups.
   - name: "J Roberts"
     rating: 4
     comment: |
@@ -79,6 +68,16 @@ reviews:
       The blacklight aspect really enhances the experience.
       The staff was friendly and helpful.
       The mirror maze, while very easy, is super fun for little kids and we enjoyed our brief go through there too.
+  - name: "MISTER L"
+    rating: 5
+    comment: |
+      Great little mini golf course. The holes are generally short and a bit simplistic but the artwork and care taken to decorate and design the course is fantastic. The blacklight feature is great! The littles were thrilled with the course overall and the two holes with the elevator/plinko feature were a huge hit!!
+  - name: "Shane Zacharias"
+    rating: 5
+    comment: |
+      We drove up from Red Deer to take our 4 year old to some mini golf and rides for the day. As we started our day at the mini golf our neighbor called and informed us our car at home was hit and run in front our house. No one was hurt, life goes on. BUT the attendant overheard and went above and beyond to be kind and make sure we had a great time with our boy at the mini golf and maze.
+      
+      We had a blast and they did a wonderful job helping us turn the day back to fun after a rough start. Big shout out to the attendant at 11am July 11, thank you for helping us brighten the day back up and choosing such wonderful kindness!!!
   - name: "Liam Lind"
     rating: 5
     comment: |

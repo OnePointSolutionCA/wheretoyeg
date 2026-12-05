@@ -6,7 +6,7 @@ subcategory: "dentists"
 neighborhood: "Mill Woods"
 address: "2943 66 St NW, Edmonton, AB T6K 4C1"
 rating: 4.9
-review_count: 530
+review_count: 537
 tier: "featured"
 phone: "(780) 463-8803"
 website: "https://edmontonsmiles.net/"
@@ -16,26 +16,27 @@ photos:
   - "/photos/dr-molly-rodgers-dental-and-associates-g1.jpg"
   - "/photos/dr-molly-rodgers-dental-and-associates-g3.jpg"
 reviews:
-  - name: "Sterling"
+  - name: "Jlne"
     rating: 5
     comment: |
-      I went for a follow up cavity filling, and will need to go back for a couple more appointments. The team is really good and efficient. They accommodate the needs and disabilities of the patients. Going in for fillings is really good, they numb you up well so you don't even feel the needle numbing agent. The dentist lets you know what they are doing before they do something so you don't startle. They also do direct billing if you are on AISH  or status or work insurance.
-  - name: "Stellar Sterling"
+      I had the worst toothache which another dentist discounted and sent me home…just got worse. Dr Molly Rodgers got me in first thing in  the AM after calling later the. night prior. They got me right in assessed the situation and helped me.  Dr Zafar was AMAZING….he was kind, has a good sense of humour, listens and treats you with respect. Also explained and showed me my tooth so I could see the issue and explained clearly procedure being done…went over follow-up etc.  He’s my new Dentist!!
+  - name: "Dianna Howe"
     rating: 5
     comment: |
-      Got some work done on my teeth, while going in not really expecting more than a consultation. Numbing process was excellent as well. I still have to back for more work in a couple days but from what I already experienced, i enjoyed my appointment. Friendly staff , attentive and gentle.
-  - name: "Noelle Bertrand"
+      The team made me feel very comfortable. I had an easy time chatting with them. I got in quickly. Dr. Zafar checked in with me multiple times to make sure I was doing ok, which I appreciated. I would recommend this place to others.
+  - name: "Wally Bonies"
     rating: 5
     comment: |
-      My 5 year old son had his first cleaning today. The staff was absolutely excellent! Made him feel comfortable, explained everything she was doing to him and very gentle. Would definitely recommend!
-  - name: "Stuie"
+      I was extremely nervous about my appointment. The staff were excellent in making me comfortable and at ease with my procedure. I had some extraction done, i felt absolutely no pain and was continously asked if i was comfortable. The girl at the front desk also was great handling my billing. She put through all the necessary paperwork with the insurance company and to add she went beyond her duty in billing charges normally put through by myself.
+      Thank you to all the staff from the doctors, assistance and receptionist.
+  - name: "Aarica Spicer"
     rating: 5
     comment: |
-      I just had a tooth pulled by Dr Nguyen. The experience was not bad at all. Dr Nguyen took the time and care to make this a surprising painless visit. I feel the doctors and staff have a real human touch...thank you!
-  - name: "praveen sankar"
+      The front desk lady is one of the kindest I’ve ever met! Dr. Rodgers is great, always so helpful and explaining everything and advocating for all my children.
+  - name: "Glenda Jorritsma"
     rating: 5
     comment: |
-      Dr. Ahmed & his assistant was excellent with my 10-year-old daughter. Her baby tooth was not falling out, and the adult tooth had already come in behind it. Dr. Ahmed did an X-ray, explained everything clearly, and removed the tooth very easily. She only had very light pain and felt comfortable during the whole process. We are very happy with the treatment and care. Highly recommend
+      Dr Molly and assistants rock!! Have had trama with dentist in the past, but the team here listens to concerns and develops an action plan to those needs. Organized and clean❤️
 hours:
   monday: "7:00 AM–2:30 PM"
   tuesday: "7:00 AM–2:30 PM"

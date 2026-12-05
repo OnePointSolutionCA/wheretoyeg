@@ -28,10 +28,6 @@ tags: ["edmonton", "transmission"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Jane Dadson"
-    rating: 5
-    comment: |
-      Awesome place to have my car worked on.  Mike and crew are exceptional, professional and put the needs of the customer first above all else.  Definitely the best place to have my car repaired and I will never go anywhere else.  Thank you Dot for all you do!  Bless you! :)
   - name: "Shannon Iannone"
     rating: 5
     comment: |
@@ -40,6 +36,18 @@ reviews:
       They got my truck in right away and started working on it immediately, trying everything they could to fix it without pulling the whole transmission. When it turned out that it needed a new torque converter, flex plate, flywheel and bolts, they showed me exactly what was wrong and kept me updated every time something changed.
       
       Everyone there was friendly, professional, and genuinely caring — they never made me feel like a burden, even though I was stranded far from home. I’m so grateful for their honesty and help. I’d highly recommend DOT Transmission to anyone needing transmission work or a trustworthy mechanic in Edmonton!
+  - name: "Corey Bingham"
+    rating: 5
+    comment: |
+      DOT Transmission helped us out of a difficult situation with excellent service, knowledgeable timelines and good communication. Rob was organized and explained the timelines for possible outcomes of the diagnosis of the breakdown.
+      They got our class C Mercedes in quickly and had it fixed the same day.
+      Without their help it would have been a significant issue for us.
+      I recommend their service to others needing a reputable transmission/auto shop.
+      Thank you to everyone at DOT!!
+  - name: "Jane Dadson"
+    rating: 5
+    comment: |
+      Awesome place to have my car worked on.  Mike and crew are exceptional, professional and put the needs of the customer first above all else.  Definitely the best place to have my car repaired and I will never go anywhere else.  Thank you Dot for all you do!  Bless you! :)
   - name: "Nelson - MSO"
     rating: 5
     comment: |
@@ -56,8 +64,4 @@ reviews:
       Their staff was respectful and clear when explaining the problem and the solution. No pressure, no scare tactics — just straightforward service from professionals who know their craft. My vehicle is now running smoothly, and I feel confident in the repair.
       
       I really appreciate businesses like this that put the customer first. Highly recommended if you're looking for reliable transmission service!
-  - name: "Evelyn Ewans"
-    rating: 5
-    comment: |
-      Excellent service! The team diagnosed and repaired my car’s transmission quickly and professionally. They kept me updated throughout the process, and the price was fair. My car drives perfectly now ,highly recommend this shop for any mechanical or transmission work!
 ---

@@ -24,43 +24,53 @@ photos:
   - "/photos/drain-rooter-edmonton-g1.jpg"
   - "/photos/drain-rooter-edmonton-g2.jpg"
 rating: 4.7
-review_count: 441
+review_count: 446
 amenities: []
 tags: ["edmonton", "drain-cleaning"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Katherine Walker"
+    rating: 1
+    comment: |
+      Really upset with the new management at this company. Guy answering the phone is extremely combative and talks over you. I tried to explain that we had them out 2 days previous for a sewer back up in the basement. I suggested tree roots as the issue as that was the problem last year and the same guys had come and cleared them with no issues using a toilet pipe since there is no main stack access. At no point did they say that a toilet pipe is a bad access or that it causes issues with removal of clogs. We know we have root ingress into our clay pipe. This exact company cleared it before and suggested yearly root removal. They also quoted a main line replacement when asked at $15,500. THE PLUMBERS are great. I had another company come to quote the main line replacement as I always get 3 quotes and their camera showed this clog at 50 feet out into my line and minor ones past that. (Picture attached) when I called Drain Rooter back about it, The "Manager" got very upset and aggressive that I had asked another company to quote me for the replacement and tried to tell me that they extend 120' EVERY time so what I was saying could not be possible. (this would have put them almost 40 feet into the city side if they had done so) and that IF they somehow hadn't done the full distance, a toilet access through the open pipe with the toilet removed was a bad option and you need to have a 4" clear out accessible to ever have had it done. He even denied them having done it this exact way the first time, last year. When I asked why he was being so confrontational and not letting me speak, he hung up on me and sends my calls directly to voicemail. I will NEVER use this company again due to their rude and aggressive manager and failure to honor their work that they charged me $577.50 for!  They cleared toilet paper in the first misaligned section of the pipe and didn't go past it and the camera footage clearly shows that. Their manager lies, is extremely rude and aggressive and doesn't honor their work. The guys were here maybe 10 minutes, its a quick thing to finish the job I paid for, but their manager would rather yell over you and hang up than honor their work. Definitely will go somewhere else, ANYWHERE ELSE, for my main line replacement. Extremely upset with this company. The guys at my house were nice, the manager is awful. $577.50 and my pipe is STILL clogged.
+  - name: "Roger E"
+    rating: 5
+    comment: |
+      Rick did an awesome job of clearing the clog from my kitchen sink! He arrived early - wow! - and worked very efficiently. He was also very careful not to make a mess and cleaned up well after he was done. The quality of the work was perfect and the price was extremely reasonable, especially considering the emergency nature of the visit. Thanks very much for saving the day!
+  - name: "Jeremy Uitvlugt"
+    rating: 5
+    comment: |
+      Had a problem with the basement drain overflowing, called & they got here within an hour!! Amazing!!! Very thorough work, checked the drains with camera & snake. Even did the upstairs sink to make sure everything was flowing properly & stuck around to make sure everything was working. Very thankful for the great work & quick response. THANK YOU!!!!
+  - name: "Sean Murphy"
+    rating: 1
+    comment: |
+      I hate giving bad reviews but I feel compelled on this occasion.
+      
+      I would give zero if it was an option.
+      
+      They came out, changed $600, smelled strongly of cannabis and were here 10minutes.
+      
+      They completely missed the issue that was causing the blockage and so it happened again.
+      
+      Mr Router came this time, incredibly professional took the time to fully solve the issue .
+      
+      I called to discuss options for recompense I was told tough luck drainage clearance isn't warrantied.
+      
+      Avoid.
+      
+      Terrible company and awful service.
+      
+      ***** Update... The company are now telling bold face lies!!! This service was 2.5WEEKS ago (November 1st So to say it was a year ago is completely insane and tells a story in an of itself.
+      
+      I am absolutely frustrated but would not stoop so low as to lie in a review! I called the owner yesterday. He was immediately combative and did not even take a breath to understand the issue, just Deny deny deny.
+      
+      Everything I have said is 100% true and unfortunate.
   - name: "Dana Armitstead"
     rating: 5
-    date: "2026-07-13"
     comment: |
       I met Rick many years ago when he came to clean my drain which I had someone come do every year.
       Rick came once and I never had to call him again because he fixed it and gave me advice on how to keep it clear.
       I call Rick whenever I need help and he’s there to do the job and get it done right!
       Thank you Rick for your recent visit to fix my hot water tank!  I truly appreciate your expertise and prompt and fantastic service!  I am grateful I can count on you.
-  - name: "Tammy P"
-    rating: 5
-    date: "2026-07-06"
-    comment: |
-      Rick and Ryan saved the day... on a Sunday no less! We reached out to this company with a plugged plumbing line and their expert service team arrived within less than an hour. The service was outstanding. They were fast, polite, and gave us great advise. Thank you guys for being amazing! They left the area cleaner than it was before. We will not hesitate to call them again should we need their services in the future. Words are not enough to express our gratitude. Many blessings to you both. P.S. give these guys a raise! ;)
-  - name: "Alexandra Craig"
-    rating: 5
-    date: "2026-06-20"
-    comment: |
-      We are so thankful that we found Rick. After dealing with other plumbing companies who tried to overcharge us for work we didn't need, Rick identified a much smaller issue as the root of our problems and saved us hundreds of dollars in the process. He was so quick to diagnose our problem and we felt he was the first person to be honest and transparent with the repairs needed. He even came back free of charge on 2 separate occasions to make some tweaks since our house is old and temperamental. In a World where it can be hard to find a plumber you trust, Rick restored our faith! Thank you Drain Rooter- will never call anyone else!
-  - name: "Nelson Joseph"
-    rating: 5
-    date: "2026-05-05"
-    comment: |
-      Rick and crew were awesome. Came in with equipment, Nose to the grindstone, and got the job done. Clean up was Phenomenal. Price was very reasonable. Communication and Politeness, was 100%. Will difinitey call again, Highly recommend
-  - name: "Sandra Loutan"
-    rating: 5
-    date: "2026-07-10"
-    comment: |
-      A huge thank you to Rick and the team!  We have had root issues for a few years now! We would get them removed once a year. The last 9 months we have had a blockage four times. We knew it was time to replace the sewer line.
-      We had hoped our insurance would help cover but our endorsement was for ‘inside’ … if you need the line replaced you need ‘service line,’ just FYI!!
-      Rick was able to give us a quote us a good price, when I called on Wednesday saying the blockage was impacting toilet flushing he came out on Thursday to clear and today they came and gave us the new line!
-      You never know how much you need indoor plumbing until you can’t flush the toilet,
-      Shower or do dishes!
-      Thank you so much!
 ---

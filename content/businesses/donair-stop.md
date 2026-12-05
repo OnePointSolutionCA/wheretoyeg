@@ -24,7 +24,7 @@ photos:
   - "/photos/donair-stop-g1.jpg"
   - "/photos/donair-stop-g2.jpg"
 rating: 4.4
-review_count: 564
+review_count: 582
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -38,27 +38,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Christine Rodgers"
     rating: 4
-    date: "2026-08-19"
     comment: |
       Had a donair rice bowl last recently. I was very concerned about cross contamination being celiac. I can confirm on the day I had the bowl there was absolutely no issues for me. There was enough for lunch and supper. The donair meat was also excellent. Thank you Donair Stop for being a place I can count on!
+  - name: "Julianne"
+    rating: 5
+    comment: |
+      This is probably my favourite donair in the city! The crispiness on the beef and the generous toppings are perfect. Not only that, but service is always so friendly! Every time it tastes better than I remember!!
+  - name: "Morgan Pomroy"
+    rating: 5
+    comment: |
+      The donairs were soooo yummy, but the service was standout. The man helping us was such a delight and he even gave me a few little meat scraps to take to my dog! Definitely worth a try if you’re a donair fan. Also they have sports playing to that’s a plus!
   - name: "Taylor Somerville"
     rating: 5
-    date: "2026-04-18"
     comment: |
       This is the very best place for a donairs! And today I tried donair dippers because Maher recommend them and holy cow I didn’t think this could be this good and not greasy at all! This place is sometime else and really Maher makes this so special. He is so welcoming, this restaurant is so clean and make sure to ask to try the pickles too! By far the best donair and I would drive to go to the this place everytime! Go see Maher on  Friday or Saturday after 8pm and they are open late too!
-  - name: "Eric Wick"
+  - name: "D Ja"
     rating: 5
-    date: "2026-04-07"
     comment: |
-      The restaurant is super clean, the 2 gentlemen that were on staff. So polite and awesome to deal with. There donair meat is so amazing. Had a poutine with my meal so 😋. Very much recommend.
-  - name: "Serena Jones"
-    rating: 5
-    date: "2026-06-14"
-    comment: |
-      Probably the best tasting donair meat I’ve ever had.  The guys that work there are so friendly.  They remember everyone and give you a little sample of meat while waiting for your donair to be prepared.  I’ve also had some great sides.  Mac and cheese bites are great and so are the donair dippers.  Next time I’ll try their burgers and fries because we coworkers rave about them.  Just wish they had a west end location.
-  - name: "Sincere Williams"
-    rating: 5
-    date: "2026-05-17"
-    comment: |
-      Went to Donair Stop with two friends who were dying to try a fresh and delicious donair. We each had mixed donairs. I also tried the mushroom poppers and they we're on point! Will continue to support this location without a doubt. The chef was awesome and joked with us and made us feel welcome. Excellent customer service 👌🏾👏🏾💯
+      Went here on a whim as it’s close-ish to my office. Gotta say they make a great donair. Thick cut meat, very tasty, it’s unique meat. Not like most places. Fried crispy. Well made with lots of toppings. Darn fine meat rocket. I’ll be back for sure.
 ---

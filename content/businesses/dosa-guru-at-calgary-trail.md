@@ -24,7 +24,7 @@ photos:
   - "/photos/dosa-guru-at-calgary-trail-g1.jpg"
   - "/photos/dosa-guru-at-calgary-trail-g2.jpg"
 rating: 4.9
-review_count: 4276
+review_count: 4522
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -36,41 +36,37 @@ tags: ["edmonton", "vegan"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "IR B"
+  - name: "AR Saif (Dr Saif)"
     rating: 5
-    date: "2026-06-09"
     comment: |
-      The food was by far one of the best I've tried in Edmonton. Mysore masala the classic was good and jinni dosa was something new I tried but was phenomenal.
-      Staff was amazing with their service and recommendations.
-      Ambiance inside is realmy amazing. Did a great job at designing the place.
-      Clean and hygienic restarant, clean washrooms and halls which tells me the kitchen is handled with proper hygiene.
+      One of the best places in Edmonton to explore authentic Indian vegetarian cuisine!
+      
+      Dosa Guru has an impressive variety of dishes, especially their dosas, which are clearly the stars of the menu. From traditional masala dosa to more creative combinations, there’s something for almost every taste. The crispy texture, rich fillings, and flavourful accompaniments like sambar and coconut chutney make South Indian food such a wonderful experience.
+      
+      What makes this place particularly appealing is the extensive menu, generous portions, and reasonable pricing. It’s refreshing to find a restaurant offering such a wide selection of vegetarian dishes without compromising on flavour.
+      
+      The friendly staff and welcoming atmosphere are another big plus. Good food always tastes better when accompanied by warm hospitality!
+      
+      For anyone who enjoys Indian cuisine, especially the distinctive flavours of South India, Dosa Guru is definitely worth checking out. Even if you’re unfamiliar with dosas, this is a great place to start exploring.
+      
+      A wonderful addition to Edmonton’s diverse food scene. Definitely recommended for dosa lovers and anyone looking for delicious vegetarian food!
+  - name: "Bala Aj"
+    rating: 5
+    comment: |
+      Incredible Food & Outstanding Service!
+      We had a wonderful dinner at Dosa Guru on September 9th around 5:30 PM. The food is absolutely delicious, highly recommend it for the authentic taste! Beyond the great food, the service was exceptional. All the waitresses were incredibly attentive, welcoming and on top of everything throughout our meal. It is easy to see why so many families regularly patronize this restaurant for dinner. We will definitely be back!
   - name: "Rob & Steph"
     rating: 5
-    date: "2026-08-14"
     comment: |
       Dinner time ... Busy restaurant, but we were able to get 1 of the two last unoccupied tables.  The food was delicious.  It was all vegetarian but everything was very tasty and not too spicy hot.  Prices are a tad high, but the food quality makes it worth it.  Clean environment; friendly staff; lots of free parking.  Will return to try different dishes.
-  - name: "Rio"
-    rating: 5
-    date: "2026-02-12"
+  - name: "iseefotography"
+    rating: 3
     comment: |
-      If you love South Indian food, you HAVE to try Dosa Guru!
+      Dosa Guru has a modern setup and a clean, welcoming atmosphere, but the overall experience doesn’t fully match the hype. The menu is extensive, and we tried a variety of items: the Oreo shake was just okay, pav bhaji was the best dish of the visit, samosa channa chaat wasn’t great, and the dosa was fine but not exceptional.Walk‑ins usually face a 10–20 minute wait, so reserving ahead is the safer option. The biggest drawback is the pricing — it’s overpriced for the portions and overall quality, making it feel more like a one‑time visit rather than a place you’d return to regularly.
       
-      The food is super authentic, full of flavor, and honestly just so delicious. Everything tasted fresh and perfectly made. You can really tell they care about quality.
-      
-      The staff is very welcoming and friendly, and the service was smooth and quick. The place itself is clean, well-maintained, and has a nice vibe to sit and enjoy your meal.
-      
-      Definitely coming back for more! 🙌
-  - name: "Chantal Nagi"
+      Overall, decent food and a nice concept, but too expensive for the value offered.
+  - name: "Guru Prasad Dwivedi"
     rating: 5
-    date: "2026-06-21"
     comment: |
-      Had an amazing experience at Dosa Guru! We ordered three dosas, the Paneer Bhurji Dosa, Madras Dosa, and Mysore Dosa. A few minutes after placing our order, we asked the server if it would be possible to change the Paneer Bhurji Dosa to the Bombay Dosa with Chinese-style flavors. The staff were incredibly kind and accommodating, and they happily replaced the order for us. The dosas were absolutely delicious, unique style, bahut vadia! Everything was fresh, flavorful, and cooked perfectly. The Bombay Chinese-style Dosa was especially amazing and packed with great taste. The restaurant was very busy when we arrived, and there was a wait of about 15–20 minutes for seating, but the place was packed for a reason. The food is definitely worth the wait! Excellent service, amazing food, and a great atmosphere. We loved everything and will definitely be back!
-  - name: "Kavita Upadhyay"
-    rating: 5
-    date: "2026-03-22"
-    comment: |
-      Lovely place with great hospitality and supper yummmmmyyy foood.. for a South Indian restaurant to have such delicious dahi poori .
-      The podi idli had great taste.. the masala
-      The dosas were all very delicious.. their sambar is lip smacking good .
-      Definitely worth visit
+      A great pure vegetarian restaurant with a wide variety of delicious dosas. They also serve tasty vada, idli, and coffee. The staff is very helpful, friendly, and cooperative. Service is quick and efficient, which makes the overall dining experience even better. Definitely a good place to enjoy South Indian food!
 ---

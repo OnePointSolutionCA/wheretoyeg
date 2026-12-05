@@ -6,35 +6,34 @@ subcategory: "dentists"
 neighborhood: "Sherwood Park"
 address: "390 Baseline Rd #236, Sherwood Park, AB T8H 1X1"
 rating: 5
-review_count: 246
+review_count: 252
 tier: "featured"
 phone: "(780) 467-7771"
 website: "http://www.familydentistsherwoodpark.com/"
 google_maps: "https://maps.google.com/?cid=2898616066285180663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 reviews:
+  - name: "rick dahl"
+    rating: 5
+    comment: |
+      On Oct 01, 2026 I was at lunch when a crown came loose. As I was leaving the next morning for vacation so headed over to see Dr Lamothe right away. She had me come in at the end of the day and went to work on my tooth. Turns out the tooth was broken just below the crown. Dr Lamothe and two of her staff stayed past closing to work on my tooth. It was a full extraction, roots and all. Can’t thank them enough for staying late and enabling me to head out on a great vacation. Truly exceptional patient care. Thanks Renee
   - name: "Mahdi Kashani"
     rating: 5
     comment: |
       I had a very positive experience with Dr. Reneé. From the moment I became their client, they have been welcoming and organized, and I have had a very positive experience. From the moment I became their client, they have been welcoming, organized, and professional, making the entire visit smooth and comfortable.
-  - name: "Tara Machuik"
+  - name: "Patricia Thirlwell"
     rating: 5
     comment: |
-      I highly recommend this dental office!
-      I contacted them for a long overdue visit after a terrible experience at another office in Sherwood Park that left me with an anxiety issue and 2 of my kids refusing to go back.
-      Everyone at Family Dentistry was empathetic, compassionate, patient and respectful with all of my concerns. My experience was absolutely stellar, no comparison whatsoever to the previous office.
-      I will definitely be a permanent patient.
-  - name: "rdgalloway"
+      I'm always very pleased with Dr. Lamothe's and her staff's knowledge and attention to detail.
+  - name: "Terry Owen"
     rating: 5
     comment: |
-      I had 4 teeth filled by Dr Lamothe.   It was almost totally pain free.  The staff were fantastic - thoughtful, caring and joyful.  A pleasure to be around.
-  - name: "Daniel Wilkin"
+      Great service from the whole staff. Patience and super talent completed my difficult filling
+      Thank you all
+      Terry
+  - name: "Harold Niebergall"
     rating: 5
     comment: |
-      Incredible. Dr. Lamothe is awesome and obviously creates a good atmosphere because the incredible hygienist have been there for years. Have been going here twice a year for well over a decade and would trust no one else with my dentistry.
-  - name: "Peggy Konkolus"
-    rating: 5
-    comment: |
-      Dr. Lamothe and everyone else at Family Dentistry are amazing! Highly recommend!
+      Always courteous, helpful, friendly and explain anything that is being done is in detail.  Really appreciate their caring attitude.
 hours:
   monday: "7:30 AM–4:00 PM"
   tuesday: "7:30 AM–4:00 PM"
