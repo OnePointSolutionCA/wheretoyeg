@@ -2658,5 +2658,95 @@
     "source": "/grocery-markets/h-mart-edmonton",
     "destination": "/grocery-markets/h-mart-2",
     "permanent": true
+  },
+  {
+    "source": "/professional-services/benchmark-mortgages",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/kelli-flynn-mortgages",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/henry-gill-dominion-lending-centres",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/on-the-mark-mortgages",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/collin-bruce-mortgage-team",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/legacy-mortgage-group",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/nextdoor-mortgages-dlc-brokers-for-life",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/jason-scott---tmg-the-mortgage-group---edmonton-mortgage-bro",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/lendramp-mortgages-sean-rampersaud-radika-rampersaud",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/cheryl-wilkes-mortgages",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/true-north-mortgage",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/the-mortgage-force-team-edmonton-dominion-lending-centres-mo",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/naveen-kumar-sharma-legacy-mortgage-group",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/dlc-mortgage-masters-michael-estephan",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/dominion-lending-mortgage-pros",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/edmonton-mortgage-broker-mortgage-girl",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/adam-got-me-a-mortgage",
+    "destination": "/professional-services",
+    "permanent": true
+  },
+  {
+    "source": "/professional-services/mortgage",
+    "destination": "/professional-services",
+    "permanent": true
   }
 ]

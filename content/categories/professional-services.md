@@ -4,7 +4,7 @@ slug: "professional-services"
 description: "Lawyers, accountants, marketing agencies, notaries and other professional services in Edmonton."
 icon: "briefcase"
 seo_title: "Edmonton Lawyers, Accountants & Professional Services"
-seo_description: "Find lawyers, accountants, immigration consultants, notaries, realtors, mortgage brokers and more in Edmonton, ranked by Google rating and reviews."
+seo_description: "Find lawyers, accountants, immigration consultants, notaries, realtors and more in Edmonton, ranked by Google rating and reviews."
 seo_keywords:
   - "lawyer Edmonton"
   - "accountant Edmonton"
@@ -24,7 +24,6 @@ subcategories:
   - { name: "Driving Schools", slug: "driving-school" }
   - { name: "Pet Grooming", slug: "pet-grooming" }
   - { name: "Pet Services", slug: "pet-services" }
-  - { name: "Mortgage Brokers", slug: "mortgage" }
   - { name: "Printing", slug: "printing" }
   - { name: "Tutoring", slug: "tutoring" }
   - { name: "Security Services", slug: "security-services" }
@@ -37,4 +36,4 @@ subcategories:
   - { name: "Staffing Agencies", slug: "staffing" }
   - { name: "Electronics & Camera Stores", slug: "electronics-cameras" }
 ---
-From a notary for a quick signature to an accountant at tax time, find local professionals here. Compare Edmonton law offices, accountants, immigration consultants, realtors, mortgage brokers and more by Google rating and review count.
+From a notary for a quick signature to an accountant at tax time, find local professionals here. Compare Edmonton law offices, accountants, immigration consultants, realtors and more by Google rating and review count.

@@ -27,7 +27,7 @@ rating: 5.0
 review_count: 118
 amenities: []
 tags: ["edmonton", "mortgage"]
-active: true
+active: false
 date_listed: "2026-10-02"
 reviews:
   - name: "Jasmehak Kaur"

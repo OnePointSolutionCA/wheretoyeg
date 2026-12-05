@@ -28,7 +28,7 @@ review_count: 428
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "mortgage"]
-active: true
+active: false
 date_listed: "2026-10-02"
 reviews:
   - name: "Rah K"

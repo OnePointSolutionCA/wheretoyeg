@@ -27,7 +27,7 @@ price_range: "$$"
 amenities:
 
 tags: ["edmonton", "mortgage"]
-active: true
+active: false
 date_listed: "2026-08-30"
 reviews:
   - name: "John Bowers"

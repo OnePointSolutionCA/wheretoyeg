@@ -26,7 +26,7 @@ review_count: 48
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "mortgage"]
-active: true
+active: false
 date_listed: "2026-10-02"
 reviews:
   - name: "Hanan Borhot"

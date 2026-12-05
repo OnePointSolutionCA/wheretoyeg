@@ -27,7 +27,7 @@ rating: 4.9
 review_count: 306
 amenities: []
 tags: ["edmonton", "mortgage"]
-active: true
+active: false
 date_listed: "2026-10-02"
 reviews:
   - name: "Hassan Memon"
