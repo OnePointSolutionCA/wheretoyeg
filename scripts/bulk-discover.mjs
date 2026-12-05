@@ -122,7 +122,6 @@ const W5 = [
   ["immigration consultant edmonton", "professional-services", "immigration", 4, []],
   ["financial advisor edmonton", "professional-services", "financial-advisors", 3, []],
   ["notary public edmonton", "professional-services", "notaries", 3, []],
-  ["mortgage broker edmonton", "professional-services", "mortgage", 3, []],
   ["tax accountant edmonton", "professional-services", "accounting", 3, []],
   ["web designer edmonton", "professional-services", "marketing-web", 3, []],
   ["family lawyer edmonton", "professional-services", "legal", 3, []],

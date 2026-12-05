@@ -97,7 +97,7 @@ const EDMONTON = [
   ["lawyer", "professional-services", "legal", 1], ["marketing agency", "professional-services", "marketing-web", 1], ["accountant", "professional-services", "accounting", 1],
   ["financial advisor", "professional-services", "financial-advisors", 1], ["immigration consultant", "professional-services", "immigration", 1], ["notary public", "professional-services", "notaries", 1],
   ["real estate agent", "professional-services", "real-estate", 1], ["insurance broker", "professional-services", "insurance", 1], ["daycare", "professional-services", "childcare", 2],
-  ["driving school", "professional-services", "driving-school", 1], ["dog grooming", "professional-services", "pet-grooming", 1], ["mortgage broker", "professional-services", "mortgage", 1],
+  ["driving school", "professional-services", "driving-school", 1], ["dog grooming", "professional-services", "pet-grooming", 1],
   ["print shop", "professional-services", "printing", 1], ["tutoring centre", "professional-services", "tutoring", 1],
   // photographers, catering, activities
   ["wedding photographer", "photographers", "wedding", 1], ["family photographer", "photographers", "family", 1], ["headshot photographer", "photographers", "portraits", 1],
