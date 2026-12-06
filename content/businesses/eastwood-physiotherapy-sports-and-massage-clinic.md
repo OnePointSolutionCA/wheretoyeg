@@ -24,43 +24,45 @@ photos:
   - "/photos/eastwood-physiotherapy-sports-and-massage-clinic-g1.jpg"
   - "/photos/eastwood-physiotherapy-sports-and-massage-clinic-g2.jpg"
 rating: 4.8
-review_count: 215
+review_count: 223
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Richa Patel"
+  - name: "Eunice De Guzman"
     rating: 5
-    date: "2026-06-17"
     comment: |
-      I had an amazing experience with Paul, my physiotherapist. He helped me recover from golfer’s elbow in just few sittings, which felt unbelievable after struggling with the pain for so long. His approach is professional, knowledgeable, and genuinely caring. I strongly recommend Paul to anyone looking for real results.
+      a big shoutout to Pranjali, Ate Lutchie, and Dimpi for making my experience at eastwood physiotherapy clinic amazing! ❤️
       
-      A big shoutout as well to Lucci at the reception — always welcoming, kind, and super efficient. She makes every visit smooth and pleasant.
-  - name: "Patrick Murray"
+      ate Lutchie for the warm welcome, handling paperwork and medical reports, and patiently answering all my questions + assisting me with the documents I needed. Pranjali, my physiotherapist, for checking on my recovery, guiding me through my treatment plan, and making sure I get the right care. Dimpi for her hands-on assistance with the therapy equipment and knowing exactly where to focus the treatment. you can really tell they know their work!
+      
+      from my first phone inquiry to walking through the door, the whole experience has been great. even after just two sessions, I already feel welcomed, supported, and well taken care of. I also appreciate how they focus on both recovery and preventing future injuries.
+      
+      I still have more appointments ahead, but i’m already so happy with the service.
+      
+      highly recommend eastwood physiotherapy! ❤️💯
+  - name: "Farah Ayaad"
     rating: 5
-    date: "2026-05-02"
     comment: |
-      From the moment I walked through the door, the team at Eastwood Physiotherapy made me feel genuinely cared for. The front staff are warm and welcoming, and the clinic itself is clean, comfortable, and professional. Booking appointments was easy, and they were always respectful of my time — I never felt rushed or like just another number on a schedule.
-      My physiotherapist took the time to truly understand what I was going through, explained everything clearly, and built a treatment plan that actually worked. The progress I've made has been incredible, and I credit so much of that to the skill and dedication of the staff here. If you're looking for a physiotherapy clinic that combines real expertise with genuine compassion, Eastwood Physiotherapy is the place to go. Highly recommend
+      Asma is hands down the best massage therapist in Edmonton! Every session comes with a therapy conversation and a comedy show! She has an incredible ability to identify pain points and potential root causes that others often miss. She is knowledgeable, compassionate, respectful, and full of personality. Highly recommend!!!
   - name: "Suna Mohammed"
     rating: 5
-    date: "2026-06-13"
     comment: |
       I’ve had a great experience at Eastwood Physiotherapy Asma is very kind caring and professional. She’s sweet kind She always makes me feel comfortable during my massage sessions and provides excellent care
       
       My physiotherapist is very understanding and helpful. Since starting my physical therapy I’ve been feeling much better and seeing good progress.
       
       The front desk staff are always welcoming friendly and respectful of your time. I highly recommend Eastwood Physiotherapy to anyone looking for quality care and great service.
-  - name: "samira khudoidod"
+  - name: "Richa Patel"
     rating: 5
-    date: "2026-02-21"
     comment: |
-      The overall experience I have had at this clinic so far has been amazing. The front desk lady Lutchie was very friendly and kind. My physiotherapist Pranjali, and her assistant Dinpee gave me the best care I could have and I am seeing results after just 2 sessions for my shoulder. They are truly amazing. I recommend this clinic to anyone needing relief with muscle and joint pain. Thank you so much to the staff here.
-  - name: "marco flores"
+      I had an amazing experience with Paul, my physiotherapist. He helped me recover from golfer’s elbow in just few sittings, which felt unbelievable after struggling with the pain for so long. His approach is professional, knowledgeable, and genuinely caring. I strongly recommend Paul to anyone looking for real results.
+      
+      A big shoutout as well to Lucci at the reception — always welcoming, kind, and super efficient. She makes every visit smooth and pleasant.
+  - name: "Nicole Reeves"
     rating: 5
-    date: "2026-04-12"
     comment: |
-      This physiotherapy clinic is  awesome. They helped me from my day one of my session of sports injury. Great job team. Very accomodating staff. Surely recommed to everyone.
+      Asma was a wonderful massage therapist, very professional and knowledgeable to help me with a prenatal massage. I was so relaxed and feel great. Cannot recommend her enough! Thank you, Asma!
 ---

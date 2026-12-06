@@ -13,6 +13,13 @@ google_maps: "https://maps.google.com/?cid=1306295560048829890&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/dynamic-mobile-auto-solutions-ltd.jpg"
 reviews:
+  - name: "Billy Harach"
+    rating: 5
+    comment: |
+      ⭐⭐⭐⭐⭐ 5 Stars Plus!
+      Our car needed auto body work, and we are so glad we chose Dynamic Mobile Auto Solutions. From start to finish, Chris was absolutely awesome to work with. He worked closely with us and our insurance company, making the entire process transparent and stress-free. He was professional, knowledgeable, and always kept us informed. Chris is truly someone you can trust.
+      When we picked up our car, all we could say was “WOW!” It looked like it had just come out of the showroom. Chris also arranged to have it professionally detailed before pickup, and they did an awesome job as well.
+      Thank you, Chris and Dynamic Mobile Auto Solutions, for the outstanding service and beautiful workmanship. We highly recommend you! ☺️☺️
   - name: "Jared Novak"
     rating: 5
     comment: |
@@ -21,14 +28,10 @@ reviews:
     rating: 5
     comment: |
       Chris fixed my car for a price that was much lower than any shop I’ve been to, and the job was perfectly done in a timely matter!! Would 100% recommend this shop to everyone I know.
-  - name: "Trudy Patricia Antoniuk"
+  - name: "Bruce Schultheis"
     rating: 5
     comment: |
-      Absolutely amazing job done on my SUV. Chris is SO friendly and knows his trade. I'd DEFINITELY recommend him to everyone
-  - name: "Ryan Doiron"
-    rating: 5
-    comment: |
-      UGH!!! ....... I slid into the back of a 5 ton truck with a power tailgate  and it crunched the front of my work truck. I can't be without my work truck, its my livelihood. I called Dynamic and they were able to do an estimate with pictures of my truck, he ordered the parts and had it back on the road in less than a week! The estimate was almost bang on, he discovered one small thing that was not seen in the pictures which I was totally fine with, He called right away to advise me of it. The work was perfect my truck looks better than before. I will highly recommend Dynamic Mobile Auto Solutions for fast service, well priced, great communication and perfect work. Who says you cant have it all?
+      We had a great experience dealing with Chris.  He is honest and professional and did outstanding work to repair some dents and scratches on our car.  The price was extremely reasonable and I would highly recommend him.
   - name: "Delon Ragobeer"
     rating: 5
     comment: |

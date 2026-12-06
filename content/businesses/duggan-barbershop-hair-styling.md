@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/duggan-barbershop-hair-styling-1.jpg", "/photos/duggan-barbershop-hair-styling-2.jpg", "/photos/duggan-barbershop-hair-styling-3.jpg"]
 rating: 4.8
-review_count: 868
+review_count: 875
 price_range: "$$"
 amenities:
 
@@ -28,28 +28,26 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Ghulam Murtaza"
+  - name: "ESMERALDA CASEPE"
     rating: 5
     comment: |
-      I had a very good experience at Duggan Barbershop & Hair Styling in Edmonton. Fadi provided excellent service for my hair and beard, and he also did a great haircut for my son. His work was precise, professional, and well done.
-      
-      The environment was clean and welcoming, and the service met a high standard. I would confidently recommend Fadi and Duggan Barbershop and look forward to returning in the future.
-  - name: "Ernie Sibal Reyes"
+      As a first-time client at Duggan Barbershop & Hair Styling , I was incredibly impressed. From the moment I walked in, the friendly atmosphere put me at ease. My stylist, Michelle, was not only skilled but took time to understand what I wanted. I love my new haircut and will surely come back for my next haircut!
+  - name: "Dawn Hope “Don Tv” Cutanda"
     rating: 5
     comment: |
-      Amazing experience at Duggan Barbershop! Michelle did an incredible job! She listened carefully, gave helpful suggestions, and absolutely nailed the cut. You can tell she really cares about her work with the level of detail she puts in. Super friendly, professional, and talented. I walked out feeling fresh and confident. Can’t wait to come back—highly recommend!
+      Michelle did an excellent job on my haircut and paid attention to the details. Very friendly, professional, and took her time to make sure everything looked good. I’m really happy with the result and will definitely come back again. Highly recommended!
+  - name: "Patti W"
+    rating: 5
+    comment: |
+      I liked this place and will be back.  I had Michelle as my stylist.  I liked the fact that it was quick to get in and quick to get out, my haircut was done how I liked it and the stylist was friendly and did a great job.  I appreciate the efficiency as I don’t like lingering for hours in a chair for a haircut.  For reference I have long hair past my shoulders and got a a couple inches taken off with some layered bangs.  I hope to be back here regularly!
   - name: "T R"
     rating: 5
     comment: |
       After my youngest son gave my daughter a bit of a hair trim. We decided to come to Duggan barbershop and wow did they ever do amazing!
       I’ll admit I was a bit nervous because it was a big haircut for my daughter but it came out fantastic!! She loves it and she says she feels “like a beautiful princess”!
       Thank you so much!
-  - name: "Fraser Paquette"
+  - name: "RK Mabalot"
     rating: 5
     comment: |
-      I've been going to see Fady for many years -- his shop is top notch. Best haircuts in the city, very consistent, and very friendly. Very good value. There's always a number of barbers working so you never have to wait long to get in. Recommended to anyone!
-  - name: "Greg McLean"
-    rating: 5
-    comment: |
-      The barbers at Duggan Hairstyling Barber Shop are friendly, courteous, professional and sociable and a pleasure to visit when the time comes to get the periodical haircut or styling. The atmosphere is relaxed and comfortable and welcoming.
+      Michelle is awesome! She did my haircut and she was amazing, very professional and truly an expert stylist! I will definitely be her regular client from now on!
 ---

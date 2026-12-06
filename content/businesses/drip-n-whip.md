@@ -21,7 +21,7 @@ hours:
 photos:
   - "/photos/drip-n-whip-3.jpg"
 rating: 4.9
-review_count: 175
+review_count: 178
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -31,26 +31,28 @@ tags: ["edmonton", "desserts"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Nicole Dim (Nikki)"
+    rating: 2
+    comment: |
+      I ordered the strawberry croffle and mini pancakes Ferrero & Coffee. The sauces and toppings were overly generous but it was also EXTREMELY sweet.  I couldn’t finish and only had a few bites.  The toppings were too much, I wonder if that’s a normal serving.
+      
+      The lady at the counter was nice though.
   - name: "Mariana Aragão"
     rating: 5
     comment: |
       I wish I could have this at every single part of town. Amazing ice cream, amazing service and you definitely won a customer! I had the Dubai and the Ferrero 10/10
       
       Thank you!
-  - name: "Carla Randell"
+  - name: "Andre S"
     rating: 5
     comment: |
-      Amazing service , decent priced and filled the cups right up with chocolate and strawberries, 100% recommend
-  - name: "Kanika Bishnoi"
-    rating: 5
-    comment: |
-      Absolutely loved the healthy fruit cups at Whip N Drip. Fresh fruits, generous portions, and very good pricing. This is their new location in the Premium Outlet. Highly recommend—must try!
+      Awesome new dessert place at the outlet mall in Nisku/Leduc. And amazing owner Ed is super friendly too:)
   - name: "Ma Patricia Macale"
     rating: 5
     comment: |
       Very nice owner and welcoming,  friendly, please visit them at outlet mall good dessert lot of choices, will definitely come back.
-  - name: "Kate Calda"
+  - name: "Deepika Lehal"
     rating: 5
     comment: |
-      Amazing service and absolutely delicious food! I tried the spaghetti crepe specifically the dubai chocolate flavor is a must-try. They’ve just opened, and honestly, the quality and portions for the price is unbeatable. Highly recommend checking this place out!
+      Had such a wonderful experience here. One of the staff members who i’ve gotten to know over time was incredibly kind and welcoming his generosity truly stood out and made my day. The strawberries and cheesecake were fresh and delicious. Best Customer service….Highly recommend supporting this place🌻pls come and support such nice businesses
 ---

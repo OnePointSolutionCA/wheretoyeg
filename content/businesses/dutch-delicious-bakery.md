@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/dutch-delicious-bakery-1.jpg", "/photos/dutch-delicious-bakery-2.jpg", "/photos/dutch-delicious-bakery-3.jpg"]
 rating: 4.7
-review_count: 1048
+review_count: 1079
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -35,30 +35,22 @@ reviews:
     comment: |
       You have to check this place out,it doesn't disappoint! Delicious,  fun and satisfying! I loved being able to shop after lunch so many goodies! Best soup and sandwich I have ever had. The meatball soup tasted like my grandpa's soup. Such a memory!
       Apple 🍎 slice is a refreshing treat! 11/10 I have found a gem!
+  - name: "Elle R"
+    rating: 4
+    comment: |
+      Overall, a good experience. The sweet treats were good and best balanced with tea. The ordering system is outdated so can be inefficient, but it’s part of the charm. Be warned that parking can be tight especially during weekends.
   - name: "Kaylene Mabbitt"
     rating: 5
     comment: |
       Randomly stopped in this bakery this morning and it definitely did not disappoint! 🥰 Everything smelled amazing as soon as I walked in, and the pastries were absolutely incredible—so fluffy, buttery, fresh, and delicious. You can really taste the quality and care that goes into what they make. Such a wonderful treat and I’ll definitely be stopping by again. Highly recommend checking them out! 🥐✨ apologies for the not so great photo, but I couldn't wait to try it lol 😆
+  - name: "Geoff Berry"
+    rating: 1
+    comment: |
+      I hate to leave a bad review for such a great local institution but I they made me the worst fish and chips I have ever seen. Which I wouldn't normally review but I did mention it to the cook who also ran the till on the way out. He did apologize but still put it on the bill and my rule is bad things happen but unaddressed they get the review. It was 3/4 burnt passed the point of edible and came to the table after the other food was eaten. Late and burnt is not a good combo. The sandwich and soup have always been good but avoid the fish and chips.
   - name: "Anat Rabkin"
     rating: 4
     comment: |
       A nice and cheerful location. While the sweet treats have failed to blow us away (decent selection, and tasty, just not as WOW as we had been led to believe), the savory brunch options are delicious. They have a lot of sugar reduced cans of beverages to choose from, which is refreshing.
       
       The rest of the place is the Dutch-inspired stuff and I cannot comment on the joy those might bring to people from that part of the world
-  - name: "Eva-Joy Schönhaar"
-    rating: 5
-    comment: |
-      First time visiting Dutch Delicious today after hearing so much about it, and it did not disappoint!!! I was only able to stop in for a few minutes, but I'm looking forward to going back and sampling the sweet baked goods and coffee.
-      
-      Awesome Dutch bakery atmosphere, very friendly employees (special shout-out to Annemieke, who I chatted with at the baked goods counter), and good prices too! I will definitely be back. 😍🙌🏻🇳🇱
-      
-      UPDATE: I needed an emergency cake for my mom's birthday and contacted Dutch Delicious four hours before I needed the cake and they did it!!! Delicious (heehee) and exactly what I wanted. Also, their sausage rolls are AMAZING.
-      
-      Highly recommend!!!!
-  - name: "Curtis Mechanuck"
-    rating: 5
-    comment: |
-      Very cool spot in Edmonton. A great discovery!   Food was excellent, service was outstanding! Good value for the price.
-      
-      Employee named Parker was awesome!
 ---

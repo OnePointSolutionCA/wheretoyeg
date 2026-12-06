@@ -29,9 +29,16 @@ tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Ashley Boudot"
+    rating: 5
+    comment: |
+      I’ve been going to Katrina for a few months now and my nails have never been more beautiful. I came in days away from being proposed to and wanted my nails to look gorgeous for photos - she made that happen.
+      She educates you on nail health too and ensures you know how to take care of your nails between appointments so they can look their best.
+      Another amazing thing she offers is free touch ups and fixes for one week after your appointment- when I was moving and broke a nail right off, she got me in and got it fixed no problem.
+      She also designed nails for my trip to Italy and it was so fun seeing it come together. If you have an idea or want something specific she will take on the challenge and she’s blown me away each time!
+      Thank you, Katrina! Can’t get rid of me now 😜
   - name: "Carli Campeau"
     rating: 5
-    date: "2024-09-25"
     comment: |
       I recently had the pleasure of visiting Duchess Nails by Katrina, and I can't recommend it highly enough! The atmosphere of the salon is both comfortable and professional, making for a relaxing experience from start to finish.
       
@@ -42,12 +49,10 @@ reviews:
       Overall, Duchess Nails by Katrina is a gem. If you're looking for exceptional nail art and a relaxing pedicure, this is the place to go!
   - name: "Dana Miller"
     rating: 5
-    date: "2024-09-25"
     comment: |
       I have been going to Katrina at Duchess Nails YEG for years, and she never ceases to amaze me with her incredible talent and creativity. Whether it's nails or pedicures, Katrina's attention to detail and her eye for design are unmatched. Every time I leave her salon, my nails are transformed into beautiful works of art, and her pedicures are equally fantastic. She listens to my ideas and always brings them to life in ways that surpass my expectations. The salon atmosphere is welcoming, and Katrina's warm and friendly personality makes every visit a pleasure. I can't recommend her enough—if you're looking for stunning nails and expert pedicures, Katrina is the best in the business!
   - name: "Steph Langlois"
     rating: 5
-    date: "2025-12-05"
     comment: |
       Best professional pedicure I’ve ever had!
       Katrina is absolutely amazing, so warm and welcoming from the minute you come in. The space is so relaxing and I truly enjoyed being the only client there.
@@ -58,12 +63,6 @@ reviews:
       Thank you again Katrina, I can’t wait to come back again.
   - name: "Shannon Boyd"
     rating: 5
-    date: "2024-09-25"
     comment: |
       I have been going to Katrina for nails for several years. She's warm and inviting. Her shop is clean and beautifully designed. I always have a great experience
-  - name: "Sarah Morgan"
-    rating: 5
-    date: "2025-06-07"
-    comment: |
-      I love this place! Went in with no idea what I wanted like I do most times and Katrina never fails to impress me with her choices. Best place in the park to get your nails done :)
 ---

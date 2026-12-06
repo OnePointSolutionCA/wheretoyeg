@@ -28,24 +28,26 @@ tags: ["edmonton", "wedding-catering"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Natasha Larson"
-    rating: 5
-    comment: |
-      This is our first year using eagle's nest catering and it was the best catering we've had yet! The food was delicious and warm, and the staff were incredibly kind and punctual. Since we are a non-profit organization hosting a fundraiser, they were able to provide a generous discount to match our tight budget as well. 100% recommend!
   - name: "Heidi Schulz"
     rating: 5
     comment: |
       We celebrated my brother’s 60th Birthday at Yesterday’s Auto Gallery in Edmonton and it was a ‘Rockin’ night with our ‘cool cat’ family and friends. It was a perfect place to host his birthday. We had Eagle’s Nest Catering provide the food and birthday cake.  Everything was delicious, the catering staff were friendly and accommodating with all our requests to make it a perfect event! 🍔 🍗 🎂 🎸😎
-  - name: "Camille"
+  - name: "Natasha Larson"
     rating: 5
     comment: |
-      Lori and her staff created an absolute FEAST for the Edmonton & District Historical Society at their Annual General Meeting. As the organizer of many events for EDHS, I can highly recommend Eagle’s Nest Catering for the excellent food and the impeccable service. Thank you Lori!
+      This is our first year using eagle's nest catering and it was the best catering we've had yet! The food was delicious and warm, and the staff were incredibly kind and punctual. Since we are a non-profit organization hosting a fundraiser, they were able to provide a generous discount to match our tight budget as well. 100% recommend!
   - name: "Crystal Swartz"
     rating: 5
     comment: |
       This is the third year that we have had Eagle's Nest Catering host our company Christmas dinner.  We have had very good service regarding dietary restrictions.  Eagle's Nest also was so organized in accommodating a beautiful buffet in both our office and our warehouse.  The ladies are always so pleasant and very efficient.  As for the food, it is amazing.  We have spent three years looking forward to our turkey dinner cooked by the Eagle's Nest Team.  Thank you for all you do.  Merry Christmas!
-  - name: "R Midge"
+  - name: "Dylan"
+    rating: 1
+    comment: |
+      We had emails in agreement with Lori and had an entire plan. Menu. Etc. Within 10 hours of this correspondence and awaiting the formalization of contacts they filled the spot. Generally a poor faith business and unacceptable. This company sent an approval link which showed accepted.
+      
+      No information to me about the status. No reaching out to let us know the situation. Completely unprofessional.
+  - name: "Jocelyn Herbers"
     rating: 5
     comment: |
-      I tried to book with another catering company that had great reviews; however, upon trying to place an order with them, I found that they were not very accommodating. I decided to reach out to ENC to cater a breakfast meeting, and I am so glad I did! Lori was great and very accommodating, providing us with a fantastic breakfast. We received compliments from everyone who attended, and we will definitely be using ENC for future events.
+      We used Eagles Nest Catering for our wedding day and were blown away with their food and service! Lori was incredibly easy to communicate with throughout the process. They went above and beyond when it came to accommodating allergies. We received so many compliments about our food for our wedding and we’re glad we chose Eagles Nest Catering
 ---

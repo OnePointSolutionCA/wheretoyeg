@@ -24,7 +24,7 @@ photos:
   - "/photos/eager-beaver-moving-storage-g1.jpg"
   - "/photos/eager-beaver-moving-storage-g2.jpg"
 rating: 4.9
-review_count: 2849
+review_count: 2932
 price_range: "$$$$"
 amenities: []
 tags: ["edmonton", "moving"]
@@ -33,43 +33,40 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Michael Draper"
     rating: 5
-    date: "2026-07-10"
     comment: |
       Full disclosure, I sell real estate and I have referred Eager Beaver to many clients over the years based on their reviews and the relationships I have with their business development team. This review is based solely on my experience as a customer. Honestly, if I could give the 100 stars I would. The entire process with every person involved was excellent. Our move consisted of moving a 3 level home from Edmonton to Kelowna and the highlights for me were the constant communication, the “always willing to help” attitude from everyone and this was taken to a whole other level on moving day by Dustin and his team. Three of them came to my home and packed every square inch of that truck with all of our worldly belongings with care and precision and a huge smile on their face. I was the only person complaining about how sore and tired I was, I think they were going to run a marathon at the end of the day. A few days later Dustin and Damian arrive at our new home in Kelowna along with another local hard worker they hired for the day to help. Not only did they unload the truck with care, they also went to a rental suite my wife had been living in for the past few months leading up to the move and grabbed her whole apartment worth of belongings and brought those over too. Then it came to setting up all the furniture and again, they went above and beyond. Our bed had a piece that was broken and Dustin found a way to fix it as good as new for us. We were incredibly happy with every aspect of our experience with Eager Beaver and will not hesitate to recommend them in the future.
       
       Michael, Tracy and Colton Draper.
-  - name: "Elaine"
+  - name: "John Corkery"
     rating: 5
-    date: "2026-06-24"
     comment: |
-      Can’t say enough good things about this company. Very efficient , on time, respectful of our belongings. Easy to work with very personable staff.
-      Would highly recommend! Made moving so much easier! Don’t hesitate to call them.
-      Their actual cost came in under their estimate! Truly eager beaver staff!
-  - name: "Ryan Love"
+      We were moving only a few blocks from a semidetached condo to a house.  The move also included collecting some items from a third location en route.  The movers arrived on time and efficiently and carefully packed up and removed our items.  The move took longer than expected because of the weight and size of some items.  We were very pleased with the results.  I’ve used Eager Beaver before but for a much longer move and was also pleased with the job they did.  I’d recommend them to anyone.
+  - name: "Lynsey Romano"
     rating: 5
-    date: "2026-07-23"
     comment: |
-      We had a great experience with these guys! The team was professional, friendly, and efficient from start to finish. They handled our belongings with care and made the whole moving process stress-free. We would definitely recommend them to anyone looking for reliable movers. Thanks for the excellent service!
-  - name: "Allyssia Jackson"
+      I can’t say enough good things about Eager Beaver Moving. The whole move was FLAWLESS. There wasn’t a single chip, scuff, or dent on a wall or a piece of furniture. Everyone we dealt with was so kind and courteous, and they made it really clear what we needed to do ahead of time. They made the whole thing feel easy.
+      
+      The moving crew! They worked so hard, moved incredibly fast, and were genuinely positive the entire time. I kept thinking, how are they moving this quickly and still being this careful? They were such a pleasure to be around on a day that could’ve been really stressful. I’d hire them again in a heartbeat and recommend them to anyone who’s moving.
+  - name: "Brad & Heather"
     rating: 5
-    date: "2026-06-24"
     comment: |
-      My partner and I have used Eager Beaver three times now, and every experience has been excellent.
+      We had an outstanding experience with Eager Beaver Moving.
       
-      We were originally scheduled to move on a Friday, but after our home unexpectedly flooded, we had to move the date up by four days. The team was incredibly accommodating and made the whole process so much easier during an already stressful time.
+      Our move was a little unusual because we had a couple of weeks between selling our old house and taking possession of our new one. In addition to the move itself, Eager Beaver provided storage pods and secure storage for all of our belongings, making the entire transition seamless and stress-free.
       
-      The move was estimated at around three hours but ended up taking over six, entirely because we had accumulated so much more furniture and belongings since our last move. Despite the extra work, the crew never complained. They were kind, professional, personable, and knowledgeable from start to finish.
+      Nathan and his crew handled both our move out and move in, and they were fantastic from start to finish. We have a lot of vintage and mid-century modern furniture that we were nervous about moving, but everything was carefully wrapped in moving blankets and handled with exceptional care.
       
-      One thing that really stood out was hearing the crew check in with each other at one point during the move to make sure everyone was doing okay. It was such a small thing, but it showed genuine teamwork and respect among the staff.
+      The crew was also professional, friendly, punctual, incredibly hard-working, and they took great care with both our home and our belongings.
       
-      I truly couldn't have asked for a better experience. I never felt stressed because I knew we were in good hands. The service was absolutely worth it, and I would highly recommend Eager Beaver to anyone looking for a moving company.
-  - name: "Cory Mizera"
+      Moving is never easy, but they made a very stressful experience so much easier. We wouldn’t hesitate to recommend Eager Beaver to anyone looking for a professional, reliable moving company.
+  - name: "bob ma"
     rating: 5
-    date: "2026-03-19"
     comment: |
-      I couldn’t be more impressed with the Calgary branch of Eager Beaver Moving. From start to finish, the entire experience was absolutely outstanding. Chris, Chuck, and Tim demonstrated a level of professionalism that is truly exceptional. They were efficient, courteous, and clearly took great pride in their work.
+      We had a last minute move into our dream home.  Contacted Eager beaver and they sent us these three amazing gentlemen.
       
-      One of the most incredible parts of the move was how they managed to get my large safe down into the basement. The staircase design alone would have stopped most movers in their tracks, but not this team. They approached the challenge with confidence and skill, and somehow made what seemed impossible look easy, all without causing any damage along the way.
+      Kostya, Dima, and Artem came to our rescue and gave us what honestly was one of the most professional, efficient, easiest move Ive had in years!
       
-      It’s rare to come across a crew that combines such expertise with a positive attitude and genuine care for your belongings. Because of this experience, I’ll be recommending Eager Beaver Moving to every person I know whenever I hear that someone is planning a move. They really are the movers and shakers in their field.
+      They were careful when packing our sensitive items taking into account of what we needed in each room! All three of them were easy to communicate with and even gave us a walkthrough of all our moved rooms.
+      
+      If you are looking to move houses in the near future please give Kostya, Dima, and Artem a call!
 ---

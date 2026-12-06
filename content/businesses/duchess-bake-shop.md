@@ -12,16 +12,16 @@ phone: "(780) 488-4999"
 website: "https://duchessbakeshop.com"
 google_maps_url: "https://maps.google.com/?cid=6322710800857215222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "9:00 AM–6:00 PM"
-  tuesday: "9:00 AM–6:00 PM"
-  wednesday: "9:00 AM–6:00 PM"
-  thursday: "9:00 AM–6:00 PM"
-  friday: "9:00 AM–6:00 PM"
-  saturday: "9:00 AM–6:00 PM"
-  sunday: "9:00 AM–5:00 PM"
+  monday: "9:00 AM–5:00 PM"
+  tuesday: "9:00 AM–5:00 PM"
+  wednesday: "9:00 AM–5:00 PM"
+  thursday: "9:00 AM–5:00 PM"
+  friday: "9:00 AM–5:00 PM"
+  saturday: "9:00 AM–5:00 PM"
+  sunday: "9:00 AM–4:00 PM"
 photos: ["/photos/duchess-bake-shop-1.jpg", "/photos/duchess-bake-shop-2.jpg", "/photos/duchess-bake-shop-3.jpg"]
 rating: 4.6
-review_count: 3050
+review_count: 3057
 price_range: "$$$"
 amenities:
   - "Dine-In"
@@ -30,6 +30,12 @@ amenities:
 tags: ["bakery", "pastries", "macarons", "french", "croissants", "westmount"]
 active: true
 reviews:
+  - name: "Doodleworx Reviews!"
+    rating: 5
+    comment: |
+      Stopped by Duchess Bake Shop on a snowy, wet day for the first time and we were very impressed! I had the absolutely delicious chocolate cake and hot chocolate and my wife chose a coffee and a gingery cookie (that she loved). Very cute inside, lots of helpful staff and many delicious looking options. I think that I found my spot for my chocolate birthday cake! 😉
+      
+      We checked out the delightful shop attached and saw the baking class section beside it. Picked up a few items amidst all of the lovely baking merchandise. Reminded me of Paris. A lovely shop and we will definitely be back.
   - name: "Helga Helga"
     rating: 4
     comment: |
@@ -42,6 +48,10 @@ reviews:
       Would we come back specifically for the macarons? Probably not.
       
       We don’t want to lower the overall rating because the interior and atmosphere are genuinely outstanding, so we’re leaving 4 stars. But if we were rating the macarons alone, we’d probably give them 2 stars. We were just a little disappointed because our expectations were much higher for such price.
+  - name: "Kavin"
+    rating: 5
+    comment: |
+      Grabbed coffee and pastries with a couple of friends last Saturday morning and the almond croissant was flaky perfection, honestly worth the short wait in line. The little cafe has this cozy European vibe with the pale blue walls and old world bakery cases that just makes you want to linger. Staff behind the counter were moving fast but still took the time to explain which tarts were fresh that day. Parking near 124th Street was a bit tight but we just walked over from a nearby lot and it was no big deal.
   - name: "Carly"
     rating: 5
     comment: |
@@ -67,14 +77,4 @@ reviews:
       Coffee was excellent too, smooth, rich, and finished with lovely latte art. You can tell a lot of care goes into every detail, from the baking to the presentation to the service.
       
       Easily one of the best bakeries in Edmonton and always worth the visit. Highly recommend if you appreciate high-quality baking done right.
-  - name: "Abigail"
-    rating: 5
-    comment: |
-      Hands down one of the best bake shops in Edmonton! You got to try there macarons & oh my gosh their variety of small cakes, just try everything honestly. Such a good variety of yummy selections!!!
-      
-      I got served by such a sweetheart of a person, Jasmine - a kind smile, wonderful positive energy and just such genuine customer service. We need more humans like her in the world! Highly recommend this absolutely amazing establishment! Don’t get distracted, cause I did lol
-  - name: "Ada"
-    rating: 5
-    comment: |
-      Beautiful decor, everything is delicate and crispy. The eclair was flaky and crispy, while filled with cream, but not overwhelmingly salty. It was perfection itself
 ---

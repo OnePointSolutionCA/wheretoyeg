@@ -5,7 +5,7 @@ category: "restaurants"
 neighborhood: "Castle Downs"
 address: "6877 Ad Astra Blvd NW, Edmonton, AB T5E 4G6"
 rating: 4.8
-review_count: 629
+review_count: 669
 tier: "featured"
 phone: "(780) 250-3435"
 website: "https://eatanddip.ca/"
@@ -13,26 +13,32 @@ google_maps: "https://maps.google.com/?cid=3488021612537407131&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/eat-and-dip.jpg"
 reviews:
+  - name: "KB"
+    rating: 5
+    comment: |
+      We have been here many times over the years and this spot is always absolutely unreal!! We moved out of the city and still make the drive just to eat here. We ordered the crunchy chicken shawarma and the saj beef shawarma wraps and they were amazing. We have eaten lots of shawarma wraps and this has always been our #1 favourite. A must try if you haven’t yet!
   - name: "Patrick Paul Fabian"
     rating: 5
     comment: |
       The owner is very nice and hands on, he is also very nice to his employees, and the filipina server is also very nice and asked me if i want dipping sauce for my fries and gave me garlic sauce. I ordered the mushroom swiss burger and its so good and the price is very reasonable with the food. Overall the place is clean, the owner is nice and the food is good what else can I ask for. 5 star kudos.
-  - name: "Gerald S"
+  - name: "Akriti Thakur"
     rating: 5
     comment: |
-      Seen this place advertised on Tik Tok, let me tell you it lives up to its excellent reviews. The food here is prepared perfectly delicious by what I believe is the owner and his wife. They are both very friendly and truly care about the food they make for their customers. This is a must try 5/5 restaurant. I live an hour a way but already looking forward to the next meal here.
-  - name: "Emily H"
+      Eat and Dip deserves all the love! They were so kind to us and went above and beyond, and honestly, that means a lot. The food was amazing, but the service and the thoughtfulness made the experience even better. Thank you for being so accommodating and for making us feel so welcomed. Definitely a place I’d recommend to anyone! ❤️
+  - name: "Timothy Persad"
     rating: 4
     comment: |
-      I heard this place was popular, the 1st time I went they were out of shawarma at about 7:30. I came back the next day and got a regular crispy chicken shawarma wrap. It was an 8/10, very flavorful, cooked perfect and satisfying. I will definitely be back, the only thing I'll ask for is extra garlic sauce and for the large size. The Regular was decent but for most shawarma places the portions are massive, I do like that this actually felt like a regular size. I'm not too full and it was just enough for my appetite today.
-  - name: "Jennifer Christopherson"
+      Service here is solid, and the food comes out super hot and fresh, which is always a good sign.
+      
+      The fries are crispy, well-seasoned, and honestly really tasty. We ordered the famous crispy shawarma, but I wouldn't call it crispy. It's more like a toasted shawarma, and both of ours leaned more burnt than toasted. That said, the seasoning and flavor were great. The spicy garlic sauce has a good kick, but I actually preferred the regular garlic.
+      
+      The place itself is very clean and quiet, which makes it a nice spot for a quick lunch. The owner and staff are very friendly, and you can tell they care about their customers.
+      
+      Price-wise, it's a bit steep. We paid $45 for two shawarma fries and two drinks. Fifteen dollars for a shawarma feels high, especially for something that was slightly burnt. The location is also a bit out of the way for us, but if we happen to be in the area again, we'd return.
+  - name: "Cheyanne Doyle (Sky)"
     rating: 5
     comment: |
-      The spouse and I stopped in to try the crispy schwarma wrap and a small poutine. We split both. The hype is spot on. The poutine? Oof! Honestly the perfect fries/gravy and cheese mix! We were served by the famous owner (tik tok fame!) and he is so lovely, wonderful to talk too and the food he makes is top notch! We will be back! Follow their tik toks as they have weekly specials! I was very tempted to get the Ramadan plate but was there to try the crispy schwarma! Apologies for the weird angles the wraps blended into the tray cover. This was a large schwarma cut in half and a small poutine!
-  - name: "Nadine van Niekerk"
-    rating: 1
-    comment: |
-      We drove 25 minutes just to try this place, and it was a massive letdown. I ordered a crispy beef shawarma, but what I received was completely charred. There is a huge difference between 'crispy' and 'burnt  black to a crisp.' This was inedible and tasted like charcoal. A total waste of a long drive.
+      Eat and Dip is such a welcoming family-owned spot! Everyone was super friendly, and the customer service was excellent. The shawarma was delicious, and the garlic sauce was my favourite part. Everything we tried was so good. Highly recommend! ❤️
 hours:
   monday: "11:00 AM–11:00 PM"
   tuesday: "11:00 AM–11:00 PM"
