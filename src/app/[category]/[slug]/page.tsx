@@ -762,10 +762,13 @@ function listingFaq(b: Business): FaqEntry[] {
         : `${hours} Hours can change on holidays${b.phone ? `, so call ${b.phone} to check` : ""}.`,
     });
   }
-  if (b.address) {
+  // Service area listings ("Edmonton, AB", no street) get no "where is" answer.
+  if (b.address && /\d/.test(b.address)) {
+    const directions = b.google_maps_url ? " Tap Get directions on this page for a map" : "";
+    const takeout = b.amenities?.includes("Takeout") ? (directions ? ", or call ahead for takeout" : " Call ahead for takeout") : "";
     items.push({
       q: `Where is ${name} in Edmonton?`,
-      a: `${name} is at ${b.address}. Tap Get directions on this page for a map${b.amenities?.includes("Takeout") ? ", or call ahead for takeout" : ""}.`,
+      a: `${name} is at ${b.address}.${directions}${takeout}${directions || takeout ? "." : ""}`,
     });
   }
   return items;
