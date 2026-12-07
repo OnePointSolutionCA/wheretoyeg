@@ -152,10 +152,25 @@ export async function generateMetadata({ params }: { params: { category: string;
   const streetLine = (b.address ?? "").split(",")[0].trim();
   const branch = namePlaceCount(b) > 1 && streetLine ? streetLine : "";
   const Type = titleCase(type);
+  // A name that already holds its area (e.g. "Treehouse Indoor Playground-South Edmonton") must not repeat it.
+  const norm = (s: string) => ` ${s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()} `;
+  const areaCore = (b.neighborhood ?? "").trim();
+  const nameHasArea = place !== "Edmonton" && !!areaCore && norm(b.name).includes(norm(areaCore));
   const title = fitTitle(
     [
       ...(b.seo_title ? [b.seo_title] : []),
-      ...(branch
+      ...(nameHasArea && !branch
+      ? [
+          // Edmonton neighbourhoods keep the city (e.g. "Downtown Dental: Dentist in Edmonton").
+          ...(place === `${areaCore}, Edmonton` && !norm(b.name).includes(" edmonton ")
+            ? [`${b.name}: ${Type} in Edmonton | Reviews & Hours`, `${b.name}, Edmonton | Reviews & Hours`, `${b.name} | Edmonton Reviews`]
+            : []),
+          `${b.name}: ${Type} | Reviews & Hours`,
+          `${b.name} | Reviews & Hours`,
+          `${b.name} Reviews`,
+          b.name,
+        ]
+      : branch
       ? [
           `${b.name}, ${branch}, ${place} | Reviews & Hours`,
           `${b.name}, ${branch} | Reviews & Hours`,
