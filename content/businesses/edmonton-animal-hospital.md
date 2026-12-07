@@ -24,22 +24,36 @@ photos:
   - "/photos/edmonton-animal-hospital-g1.jpg"
   - "/photos/edmonton-animal-hospital-g2.jpg"
 rating: 4.4
-review_count: 462
+review_count: 473
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Kim Waters"
+    rating: 5
+    comment: |
+      Every pet, and every pet parent, needs a Dr. Basha in their life. This man LOVES animals and it shows.
+      
+      I've been taking my dog and cat to his clinic for approx. 4 years and he has never let us down. Eva (my dog) is 16 years old and still going strong. As a medium sized dog, I'm confident that some of her longevity can be attributed to Dr. Basha. He is acutely aware of her health concerns and checks on them at every visit even if we are just in for Librella; and he always takes extra time to ensure Eva leaves the vet having had a good experience despite the lifelong anxiety she has displayed when visiting vet clinics.
+      
+      My cat is much younger and easier to work with, but that doesn't stop Dr. Basha from giving him extra attention too. I'll never forget Dr. Basha bending down to pet Wall-E (my cat) while saying "I love fluffy kitty" in the classic pet parent voice. I really mean it when I say this man loves animals and will do everything he can to ensure they are comfortable, cared for, and safe; including working with you to ensure cost clarity and manageability.
+      
+      Thank you Dr. Basha for always being there to support myself and my pets in their health journey, for leading an excellent veterinary care team, and for your genuine love and care of animals. You make it easier to trust the process, whatever that is, when ones pet is in their most senior years, and when they are still young and rambunctious.
+  - name: "Lavanya Sankara Narayanan"
+    rating: 5
+    comment: |
+      We have been going through a very difficult time with our cat, and I don’t think I can fully express how grateful and thankful my partner and I are for this clinic. Everyone here has been consistently supportive, helpful, kind, and accommodating. They always made sure we had the opportunity to share all of our concerns about our cat with the doctor.
+      
+      The doctor himself is genuinely one of the sweetest and kindest individuals we have ever encountered. He went above and beyond to help us explore payment plan options for our cat’s treatment, and as students, this support has meant so much to us. He has truly been a blessing to our family during such a challenging time.I don’t know what exactly I can say to convince you guys to bring your pets here but I can assure you that you are going to leave feeling heard and your pet is in the best hands.
   - name: "Angela Hillert"
     rating: 5
-    date: "2026-06-24"
     comment: |
       This vet clinic is the best! Everytime I brought Max in, they treated him with care and he always liked the staff. Right up to the end when he crossed the Rainbow bridge. Their support during this hard time was phenomenal. They helped me a lot. I will definitely keep them as my vet and recommend them to anyone that needs their services.
       Thank you for everything and the support.
   - name: "Anita L"
     rating: 5
-    date: "2026-08-18"
     comment: |
       I want to recognize the exceptional care and client service I’ve received from my veterinarian, Dr. Basha and his veterinary technician, Dee who care for both of my dogs.
       
@@ -50,25 +64,8 @@ reviews:
       This experience really demonstrated what client-oriented veterinary care looks like: responsiveness, good communication, compassion, and attention to the details that make a stressful situation easier for the client.
       
       I am extremely grateful for the care they provide to both of my dogs and for the genuine thoughtfulness they showed during a particularly frightening moment. I would highly recommend them to anyone looking for a veterinary team that truly cares about both their patients and the people who love them. ❤️🐾
-  - name: "g aherne"
+  - name: "Greta Gerstner"
     rating: 5
-    date: "2026-05-19"
     comment: |
-      Dee always provides exceptional customer service. She is knowledgeable, helpful, and has such an uplifting personality. She truly goes above and beyond to ensure every customer leaves with all their questions answered. Her patience, dedication, and kindness genuinely stand out. Dee is an incredible support to the fantastic doctors, Dr. Mohamed and Dr. Basha. The team at Edmonton Animal Hospital consistently provides compassionate and professional care, and it’s always a positive experience visiting the clinic.
-  - name: "Zachary Czeto"
-    rating: 5
-    date: "2026-07-27"
-    comment: |
-      Actual fair prices for their services, the staff is super friendly and caring. One of the few vets/animal hospitals that feel like they care about the animal and don’t blame the owner. Seriously recommend this to anyone looking, they stay late to make sure things are done and done properly. Dr. Basha is amazing and helped so much with my cat and her emergency walk-in surgery and after care.
-  - name: "Mandy Mattson"
-    rating: 5
-    date: "2026-01-05"
-    comment: |
-      This place is incredible. Everyone here is so incredibly caring and compassionate. I unfortunately had to rush my dog here during an emergency and he passed within moments of arriving. Everyone did what they could to help us, they even rushed us into the room to be with him as he had his final moments. I didn't get her name but the woman who helped us was so wonderful through everything that horrible day.
-      
-      I can't thank everyone here enough for that way they handled the worst moment of our lives.
-      
-      I will be bringing my other dog here for her care now if I am able. Even in the worst day this place left me with such a great impression.
-      
-      Thank you all ♥️
+      We had a really great experience here. We were able to get our new puppy Bear an appointment right away which we appreciated as he was really sick. Staff and Dr Basha were amazing. We have brought our other pets here and they took amazing care of them as well. Highly recommend them.
 ---

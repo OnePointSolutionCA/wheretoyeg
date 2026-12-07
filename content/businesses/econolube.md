@@ -5,8 +5,8 @@ category: "auto-repair"
 subcategory: "oil-change"
 neighborhood: "Spruce Grove"
 address: "120 St Matthews Ave #8, Spruce Grove, AB T7X 3B5"
-rating: 4.9
-review_count: 758
+rating: 4.8
+review_count: 804
 tier: "featured"
 phone: "(780) 962-1117"
 website: "http://www.econolube.ca/"
@@ -14,34 +14,41 @@ google_maps: "https://maps.google.com/?cid=7518020489327020308&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/econolube.jpg"
 reviews:
-  - name: "George Rankin"
+  - name: "Jennifer Henry"
     rating: 5
     comment: |
-      Always a great place to go to. Friendly staff, quick service, tell you everything they are doing. Free water or coffee.
-      They also have serviced the transmission and changed out the radiator for me.
-      10 out of 10👍
-  - name: "Kim Stirling"
+      A great team! I’ve really appreciated getting my tires here this year. It’s been convenient to come back for TWO nail repairs at no extra cost. Doggo Harvey is getting very comfortable with his early morning affections here. Thanks, team!
+  - name: "C M"
     rating: 5
     comment: |
-      The team was friendly, helpful and informative.  Everything was explained well so i had a clear understanding of what was happening.  I particularly enjoyed when a number of employees began singing along with the radio. Knowing this is a local, family owned business and seeing happy team members tells me they are treated well.  I was delighted to have brought them my business and look forward to continue.  Highly recommend!
-  - name: "Matthew Munan"
+      The team at econolube are INCREDIBLE. Not only did they charge me fairly to diagnose my car, they gave me 2 options, a cheap and an expensive, and gave me some really good on advice on whether I should even keep that car. I decided to get a new car and they spent 10 minutes with me on a very busy Saturday discussing what vehicles they would recommend. Their insight helped me so much in my purchase! I can’t wait to bring my new vehicle to be serviced there. You can truly tell the manager/owner cares as it’s his families shop and he’s passionate about what he’s doing.
+  - name: "GillesL"
     rating: 5
     comment: |
-      This place is awesome. The staff at econolube genuinely care and want to provide a good service. I was having trouble with my brake lights.  I had a replacement bulb but needed help with the install. The staff at econolube installed the lights and would not take payment!
+      The staff are incredibly knowledgeable, friendly, and professional. What really stands out is their ability to explain vehicle issues in a way that anyone can understand, even if you don't know much about cars.
       
-      For reference, Canadian Tire quoted me $48 per light to install brake lights!
-  - name: "Matteo Peruch"
+      They take the time to answer questions, explain what's going on, and make sure you understand everything without overwhelming you with technical jargon.
+      
+      It's refreshing to deal with a business that genuinely values its customers and makes the entire experience easy and stress-free.
+      
+      Highly recommend Econo Lube for their outstanding customer service and knowledgeable team!
+  - name: "donna braucht"
     rating: 5
     comment: |
-      I have been coming here for all my vehicles service and repairs since I owned my very first car back in 2021. I highly recommend this shop as they are very honest, reliable, and knowledgeable about everything. I have also bought 3 sets of tires now from them and all 3 times they were very honest about which tire I had selected and which tire would fit my best needs. 10/10 recommend them! Also a big bonus: they are locally owned and operated! If I could give 10 stars, I definitely would!
-  - name: "Ashley Rosenow"
+      Have been coming here with ALL of my vehicles since I started driving my own vehicles some 40 years ago. I noticed these folks are happy to answer customers' questions with respect.
+      There is a clean, comfortable waiting room with free beverages, TV and play area for customers that may need more than a quick oil change.
+      Depending on the time of day, you can drive up and get your oil change and fluids check, etc on the spot, well before you have finished your coffee.
+      They also have a mechanics shop in the industrial area which has done great work for reasonable rates. They were very good at answering my questions and performing only the needed work on my car at the time as my family mechanics were away working.
+      I put my trust in the folks at Econolube and I have never been disappointed.
+  - name: "Joelan Barr"
     rating: 5
     comment: |
-      My family and I were on our way to Jasper, towing our trailer, when our check engine light suddenly came on. We found out our spark plugs needed to be replaced immediately. Since turning around and heading home wasn't an option, we stopped at EconoLube hoping they could help.
+      Really good customer service,
+      And they even vacuumed my floor mats which was really appreciated.
       
-      The staff were incredibly accommodating and fit us in right away. They replaced the spark plugs quickly and had us safely back on the road so we could continue our trip with peace of mind.
+      My breaks are making a little bit of a weird sound now, but I don't think they touched the breaks at all. I may put them on a lift and take a look at them to see.
       
-      We're so grateful for their kindness, professionalism, and willingness to help us in a stressful situation. Thank you, EconoLube, for saving our vacation! Highly recommend!
+      They just changed the tires and did a good job. I'm happy with the work that was done.
 hours:
   monday: "8:00 AM–6:00 PM"
   tuesday: "8:00 AM–6:00 PM"

@@ -30,29 +30,24 @@ tags: ["edmonton", "counselling"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Mike Rickson"
+  - name: "Munir Bahbah"
     rating: 5
-    date: "2026-04-19"
     comment: |
-      Always a great experience.  A welcoming, non judgmental, calming, safe environment.  The knowledge, skills and expertise shared here allow those visiting to embrace change and real life struggles.  Thank you so much for walking alongside me on this journey.
-  - name: "Kristine C"
+      Was my first session and I feel like there wasn't enough time! Jennifer bond was amazing and I will definitely be going back again
+  - name: "Kristine"
     rating: 5
-    date: "2025-10-06"
     comment: |
       I just had my first appointment with Emily Anderson, and she was absolutely wonderful. From the moment we started, she made me feel comfortable, heard, and truly understood. She listened with compassion, asked thoughtful questions, and created such a safe, calm space to open up. It’s rare to find someone who connects so naturally and genuinely cares about helping you move forward. I left feeling hopeful and supported — I’m really grateful to have found her. Highly recommend!
-  - name: "Kathy Giroux"
+  - name: "Mike Rickson"
     rating: 5
-    date: "2026-03-28"
     comment: |
-      I like the fact that after our first session she had a plan in place to continue with my therapy.  She is the first therapist who’s ever put that in place by the time our session was up.  Definitely recommend Charlene Frank
-  - name: "Richard Thornley"
+      Always a great experience.  A welcoming, non judgmental, calming, safe environment.  The knowledge, skills and expertise shared here allow those visiting to embrace change and real life struggles.  Thank you so much for walking alongside me on this journey.
+  - name: "Jay T"
     rating: 5
-    date: "2026-04-07"
     comment: |
-      Monika got right to the heart of the issue I've been having and this was only my second session with her! Highly recommend. (Update: Now into maybe my eighth session and still making great progress. Even if I come into a session not knowing what we will be talking about, I always leave with a feeling of accomplishment! She has helped me to so much insight and grounding!)
-  - name: "Lekan Oladokun"
+      Taylor Hand is an amazing Therapist she really helped me get back on track when I was on stress leave from work. Definitely recommend this place.
+  - name: "Liz Greenaway"
     rating: 5
-    date: "2026-04-15"
     comment: |
-      In just a couple of sessions, Ashley has helped my partner and I navigate recurring challenges by providing clarity. She balances professional insight with empathy, making both of us feel heard and supported.
+      Rosa Gregory is an exceptional therapist. She is an excellent empathetic professional who offers insight and always leaves me with the knowledge and resources I need to go forward. She is truly exceptional. I can not recommend her highly enough.
 ---

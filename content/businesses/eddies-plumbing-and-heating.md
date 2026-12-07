@@ -24,37 +24,37 @@ photos:
   - "/photos/eddies-plumbing-and-heating-g1.jpg"
   - "/photos/eddies-plumbing-and-heating-g2.jpg"
 rating: 5.0
-review_count: 36
+review_count: 38
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Ahmed"
+    rating: 5
+    comment: |
+      I highly recommend Eddie’s Plumbing and Heating! Excellent service, professional, friendly, and reliable. They did a great job and made sure everything was working properly.
+      Thank you!
+  - name: "Kyle Berthaudin"
+    rating: 5
+    comment: |
+      After needing my furnace and hot water tank replaced due to a sewer back up, Eddie and his team were assigned to me by insurance. The temperature was dipping fast, and he was able to come in on the weekend and get it done in a day so that I had a working furnace going into temperatures near freezing.
+      
+      Eddie is personable, very hard working, and was easy to communicate with. He made sure that only the best work was done for me and ensured that I had a say in any decisions that had to be made. I even got to sit with him and his crew during their pizza dinner and share a slice.
+      
+      Highly recommend. Thank you, Eddie!
+  - name: "Greg Kalmbach"
+    rating: 5
+    comment: |
+      We have been very happy with Eddie’s work, he did a great job on our recent renovations of two bathrooms and has been very quick to respond when we needed furnace and plumbing repairs. I would recommend him to famIly and friends.
+  - name: "Blizz781"
+    rating: 5
+    comment: |
+      Eddie has been amazing to deal with. No BS, creative, get'er done kind of guy. Good pricing, fast responses,  and extremely helpful. I appreciate all you help with making a sump basin Eddie.
   - name: "Shaun Hughes"
     rating: 5
-    date: "2026-06-24"
     comment: |
       I had a great experience with Eddie’s Plumbing and Heating. I needed help on very short notice to remove and then reinstall a hot water heater so I could move forward with some home renovations, and they were incredibly accommodating.
       Their team responded quickly, showed up on time, and handled everything efficiently and professionally. The work was done smoothly with no issues, which really helped reduce the stress of an already busy project. On top of that, their pricing was very reasonable for the quality and speed of service provided.
       I highly recommend Eddie’s Plumbing and Heating to anyone looking for reliable, responsive, and professional plumbing services
-  - name: "Pam Lee"
-    rating: 5
-    date: "2026-06-13"
-    comment: |
-      Ed from Eddys plumbing and heating is amazing. Very professional very knowledgeable very accurate and efficient . He goes extra mile for his clients n helps. I give them 10 star out of 5. Yu can trust them for hardest jobs.
-  - name: "Omar Najmeddine"
-    rating: 5
-    date: "2026-05-31"
-    comment: |
-      Best journeyman plumber always comes in a flash and fixes up everything I need. Also very fair with pricing and transparent with all the work that’s being done. Would recommend everyone especially my friends and family to call Eddie if you need anything plumbing and heating. He really is the best in the business.
-  - name: "Kas"
-    rating: 5
-    date: "2026-06-01"
-    comment: |
-      I can’t recommend Eddies Plumbing and Heating enough! From start to finish, the team was professional, punctual, and incredibly knowledgeable. They quickly diagnosed the problem, explained all my options clearly, and got the job done efficiently without any hassle. The quality of their work was outstanding, and their customer service was friendly and approachable. If you’re looking for a reliable plumber who truly cares about their work, this is the company to call!
-  - name: "Ala Alasi"
-    rating: 5
-    date: "2026-06-01"
-    comment: |
-      I’ve used this company multiple times for both HVAC and plumbing issues, and they have been excellent every time. Eddie and his team are reliable, professional, and always show up when they say they will. They take the time to explain the problem, and provide quality workmanship. It’s reassuring to have a company I can trust for both plumbing and heating/cooling needs. Highly recommend!
 ---

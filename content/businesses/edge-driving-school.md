@@ -24,38 +24,48 @@ photos:
   - "/photos/edge-driving-school-g1.jpg"
   - "/photos/edge-driving-school-g2.jpg"
 rating: 4.9
-review_count: 710
+review_count: 744
 amenities: []
 tags: ["edmonton", "driving-school"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "parveen bala"
+  - name: "Ji Zhang"
     rating: 5
-    date: "2026-07-17"
     comment: |
-      I had an excellent experience with Edge Driving School. My instructor, Sandeep, was very patient, professional, and supportive throughout my Class 5 training. He explained everything clearly, helped me improve my driving skills, and gave me the confidence I needed for the road test.
+      I really appreciate Edge Driving School for helping me with my driving lessons. Passing the Class 5 road test today was quite a challenge, especially as it’s starting to snow, the roads are slippery, and the road lines are covered, making it tough for new learners.
+      A special thank you to Mr. Kawaljit for his great work!
+      Here are a few tips for new learners:
+      1. Review the theory often: The Class 5 theory course provided by the driving school is very important—make sure to review it frequently once you start your driving practice.
+      2. Learn from every session: Go over your mistakes and your instructor's suggestions after every lesson, and prepare questions for your next session. Mr. Kawaljit was very kind and patient in answering all of my questions, which I really appreciate.
+      3. Build your own driving system: Combine your instructor's advice, your own understanding, and helpful tips from free driving videos on YouTube to develop a personal driving system.
+      I struggled a lot during my first four or five road practices because there were so many mistakes to fix. Unlike the old two-stage road test system in Alberta, today’s Class 5 road test combines both city and highway driving into a single exam, which creates a very steep learning curve and a huge challenge for beginners. However, after my sixth practice, I finally built up my own driving system. So never give up—take it easy, everyone, and good luck!
+  - name: "Unisha Sharma"
+    rating: 5
+    comment: |
+      I had a wonderful experience with Edge Driving School and my instructor, Kawaljit. Kawaljit Sir was patient, clear, and super encouraging, making it easy to build confidence behind the wheel. I felt completely prepared for the road and highly recommend them to anyone learning to drive!
+  - name: "asha patel"
+    rating: 5
+    comment: |
+      ⭐⭐⭐⭐⭐
       
-      His tips on parking, lane changes, and safe driving were extremely helpful. Thanks to his guidance and encouragement, I passed my Class 5 road test. I highly recommend Sandeep and Edge Driving School to anyone looking for a knowledgeable and friendly driving instructor. Thank you for all your support!
-  - name: "Rizwan ahmed"
-    rating: 5
-    date: "2026-07-29"
-    comment: |
-      I am having a great experience with this Edge driving school. They explain everything clearly and make sure you understand both the practical skills and the rules of the road. The theory classes are detailed.
+      Highly Recommended – Kawaljit Sir, Edge Driving School, Edmonton!
       
-      I was really nervous at first, I am doing much better now. My instructor, Mani she is a really good driving instructor, she makes sure to explain everything well and in detail.
-  - name: "Arshmeet Sandhu"
-    rating: 5
-    date: "2026-07-07"
-    comment: |
-      I had such a great experience with Edge Driving School and would definitely recommend them to anyone learning to drive. My instructor, Kawaljit, was patient, professional, and always explained things in a way that made sense, which really helped me feel more confident behind the wheel. He gave helpful feedback, answered all my questions, and made sure I felt ready for my road test.
+      If you’re looking for driving lessons in Edmonton, don’t just choose a school for its brand name. Choose a driving school that doesn’t just help you pass your road test but teaches you to become a confident, safe, and responsible driver. My sincere recommendation is Edge Driving School and Kawaljit Sir!
       
-      Thanks to his guidance, I passed my driving test! I’m really grateful for all the support and encouragement throughout the process. If you’re looking for a driving school with a knowledgeable and supportive instructor, I highly recommend Edge Driving School and Kawaljit.
-  - name: "Mihaela Iordache"
+      Within just 10–12 days of training, I completed my lessons, booked my road test, and passed on my very first attempt! I was especially weak at parallel parking, but Sir made me practise it repeatedly until I learned it properly.
+      
+      What makes Kawaljit Sir special is how much he genuinely cares about his students. He pays attention to every detail, patiently explains the rules, and makes sure you feel confident behind the wheel. His goal is not just to help you pass your test but to make you a safe and responsible driver.
+      
+      Practice makes perfect, but the right instructor makes all the difference!
+      
+      Thank you so much, Kawaljit Sir, for your patience, dedication, and guidance. I’m truly grateful to have learned from you. I wholeheartedly recommend Edge Driving School, especially Kawaljit Sir, to anyone looking for a dedicated driving instructor in Edmonton. 🙏❤️
+  - name: "jackie small"
     rating: 5
-    date: "2026-07-19"
     comment: |
-      We are very pleased with Edge Driving School! Our daughter was their student and she took in-person theory classes and on-road driving instruction. They were professional, caring, and easy to deal with.
-      Special appreciations to Khushwinder, who was our daughter’s instructor! He explained everything clearly and made driving feel easy and comfortable. He was punctual, calm, patient, and helpful. His method of teaching helped our daughter build up her skills and confidence, and she passed the Class 5 Road Test on her first attempt.
-      Thank you Khushwinder and Edge Driving School!
+      I highly recommend Edge Driving School! We really appreciated the patience, guidance, and support Ryley received throughout his driving journey. His instructor helped him build his confidence behind the wheel while developing the skills needed to become a safe and responsible driver. As a parent, it was reassuring to know he was in good hands. Thank you for your encouragement and dedication to helping young drivers succeed!
+  - name: "Saili Sanjay Shirke"
+    rating: 5
+    comment: |
+      I had an amazing experience with Edge Driving School! A huge thank you to my instructor, Sandeep sir, for his incredible patience, clear instructions, and calm demeanor. He helped me build my confidence behind the wheel and prepared me thoroughly for my test. I'm thrilled to share that I passed my Class 5 test today! I couldn’t have done it without his guidance. Highly recommend Edge Driving School and Sandeep to anyone looking to learn how to drive safely and with confidence!
 ---

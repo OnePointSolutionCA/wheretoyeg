@@ -19,7 +19,7 @@ hours:
   saturday: "Closed"
   sunday: "Closed"
 photos: ["/photos/edmonton-law-office-1.jpg", "/photos/edmonton-law-office-2.jpg", "/photos/edmonton-law-office-3.jpg"]
-rating: 4.7
+rating: 4.8
 review_count: 605
 price_range: "$$"
 amenities:
@@ -28,34 +28,52 @@ tags: ["edmonton", "legal"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Kamy"
+  - name: "Nikki Walsh"
     rating: 5
     comment: |
-      Great experience working with Gurpreet and the team at Edmonton Law Office. Gurpreet was professional, knowledgeable, and always took the time to explain every step of the legal process clearly. Communication was prompt, and I always felt supported .
+      ⭐⭐⭐⭐⭐
       
-      The entire team was courteous, responsive, and genuinely cared about achieving the best possible outcome. Their professionalism and attention to detail gave me emotional stability during a stressful time.
+      After spending a couple of years with another lawyer and making very little progress, we decided to switch to Edmonton Law Office, where we had the pleasure of working with Mr. Gurpreet Bains. It was one of the best decisions we could have made.
       
-      I highly recommend Gurpreet and Edmonton Law Office to anyone looking for reliable, honest, and dedicated legal representation. Thank you for your excellent service!
-  - name: "rick rick"
+      Mr. Bains was able to move our case forward and finally bring a lengthy divorce process to a resolution. Having already spent a considerable amount of money on legal fees with very little progress, we were understandably concerned about the financial burden of continuing. However, Edmonton Law Office made excellent use of both our time and money. We never felt taken advantage of, and we genuinely felt that our best interests were a priority. It was worth every penny.
+      
+      The entire staff was professional, kind, approachable and extremely helpful throughout the process. Their dedication and efficiency made an otherwise stressful situation so much easier to navigate.
+      
+      We are incredibly grateful to Mr. Bains and his team for helping us finally close this chapter of our lives.
+      
+      I would highly recommend Edmonton Law Office to anyone seeking trustworthy, professional and effective legal representation. I will absolutely be returning to this firm for any future legal needs.
+  - name: "Shan Dias"
     rating: 5
     comment: |
-      I had a fantastic experience with Atty. Jessette Apao for my estate planning. She was incredibly professional, knowledgeable, and took the time to explain every detail of my will clearly. Her guidance made a complex process feel seamless and reassuring. I highly recommend her services to anyone needing estate planning support.
-  - name: "Sheryl Villarosa"
+      We had an amazing experience working with Belal and Melonia throughout the process of selling our property and purchasing our new home.
+      Belal was extremely thorough, professional, and knowledgeable. He took the time to go through all the paperwork with us, explaining everything step by step to make sure we understood what we were signing. During the purchase process, we also needed some legal advice regarding a few amendments related to water damage at the property. Belal was kind enough to provide his advice and guidance over email without charging us anything extra, which we truly appreciated.
+      Melonia was also amazing! She was very helpful, organized, and patient, guiding us through all the paperwork and making sure everything went smoothly from start to finish.
+      We couldn't have asked for a better experience. Both Belal and Melonia went above and beyond to make the entire process as stress-free as possible.
+      I would highly recommend Belal and his team to anyone looking to buy or sell a property. Thank you both for all your hard work and support. We truly appreciate everything you did for us!
+  - name: "shefa raffat"
     rating: 5
     comment: |
-      I highly recommend Jessette Apao for her outstanding legal services. She assisted me and my family with our legal needs in a professional, knowledgeable, and efficient manner. Throughout the process, she was kind, friendly, accommodating, and always willing to answer my questions.
+      I have had the privilege of having Humaira Ahmad as my family lawyer for several years, and throughout this journey, she has consistently demonstrated professionalism, integrity, compassion, and genuine dedication.
       
-      Jessette made us feel comfortable and well-supported every step of the way. Her excellent communication, attention to detail, and genuine care for her clients made the entire experience smooth and stress-free. Thank you, Jessette, for your exceptional service.
-  - name: "Anna Ramos"
+      Family law matters can be extremely difficult and emotionally challenging, and having the right lawyer beside you makes a tremendous difference. Humaira has been much more than simply a lawyer handling my case. She takes the time to listen, understand the circumstances, explain the legal process clearly, and provide thoughtful and practical advice.
+      
+      What truly sets Humaira apart is that she genuinely goes the extra mile for her clients. She is thorough, detail-oriented, responsive, and committed. During complicated and stressful situations, she remains calm, patient, and focused on finding the best way forward. I have never felt like I was simply another file on her desk; she makes her clients feel heard, respected, and supported.
+      
+      Over the years, I have seen firsthand her strong knowledge of family law and her commitment to advocating for her clients. Her professionalism, attention to detail, sound judgment, and ability to navigate difficult situations have made a meaningful difference in my experience.
+      
+      I am sincerely grateful for all the time, effort, guidance, and support Humaira has provided me over the years. It is not easy to find a lawyer who combines strong legal knowledge with genuine compassion and dedication.
+      
+      I would highly recommend Humaira Ahmad to anyone looking for a knowledgeable, trustworthy, compassionate, and dedicated family lawyer who truly cares about her clients and is willing to go above and beyond for them.
+  - name: "Margaret Sisley"
     rating: 5
     comment: |
-      I am very grateful to Attorney Jessette Apao for helping me with the requirements for my mom's Permanent Residency (PR) application. She was knowledgeable, professional, and very patient throughout the process. She explained everything clearly and made sure all the documents and requirements were completed properly.
-      
-      Her guidance gave me peace of mind and made the application process much less stressful. I highly recommend Attorney Jessette Apao to anyone looking for reliable and trustworthy immigration assistance.
-      
-      Thank you for your excellent service and support! 😊
-  - name: "Jeff Ross"
+      I was very pleased with the service I received from Edmonton Law Office.  Everyone I had contact with behaved professionally, but was still friendly and approachable.  Josiah made sure my documents were correct in every detail and that I understood the purpose of each clause.  I would definitely use this practice again if the need arose.
+  - name: "sandy bhullar"
     rating: 5
     comment: |
-      I am extremely satisfied with Jessette's expertise in making my mom her will, power of attorney,  and personal directive.  She has lots of experience in making these documents and knows what she's doing. She answered all of our questions in a kind and understanding manner. She replied quickly to all of our emails, despite being very busy with other matters, which, to me, showed that she really cares. Jessette is an amazing, understanding, caring and knowledgeable lawer. I'd recommend her services to anyone who needs help with making these documents, 10/10!
+      I had a great experience with Gurpreet Bains at Edmonton Law Office regarding my family law matter. Gurpreet explains every topic in great detail and answers all my questions clearly and patiently. During one of the most stressful times of my life, his guidance and support gave me emotional strength, stability, and peace of mind. After speaking with him, I always felt more comfortable and less stressed.
+      
+      I am truly grateful for his understanding, professionalism, and support throughout the process. I highly recommend Gurpreet to anyone looking for help with a family law matter!
+      
+      Thank you, Gurpreet Bains, for your excellent support!
 ---

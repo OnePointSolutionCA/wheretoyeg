@@ -24,49 +24,38 @@ photos:
   - "/photos/edmonton-furnace-repair-g1.jpg"
   - "/photos/edmonton-furnace-repair-g2.jpg"
 rating: 5.0
-review_count: 96
+review_count: 114
 amenities: []
 tags: ["edmonton", "hvac"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Max Awada"
+  - name: "Jennifer Hunt"
     rating: 5
-    date: "2026-03-26"
     comment: |
-      I honestly can’t say enough good things about this guy. I called him early in the morning expecting a standard service call, and he was upfront about his $150 call-out fee. When I hesitated, instead of pushing for the job, he actually took the time to walk me through the issue over the phone step by step.
-      
-      He listened carefully, asked the right questions, and helped me diagnose the problem myself — turns out it was a clogged condensate trap causing water to back up into the furnace. Thanks to his guidance, I was able to fix it on my own.
-      
-      That level of honesty and integrity is rare these days. He could have easily just come out, charged the fee, and fixed it in 10 minutes — but instead, he chose to help.
-      
-      If you’re looking for someone who actually cares, knows what he’s doing, and won’t take advantage of you, this is your guy. I wouldn’t hesitate to call him again.
-      
-      Highly recommend.
-  - name: "Jessica De Rosa"
+      We had a great experience with Jesse when replacing our furnace. He was knowledgeable, professional, and prompt, and was able to quickly diagnose the problem. He offered us a great price on a new furnace, and we were able to have it replaced within a day! We really appreciated his efficiency and how quickly he got everything taken care of, especially with having no heat. I would highly recommend Jesse to anyone needing furnace repairs or replacement, and we will definitely be calling him for any future services we need!
+  - name: "PTB"
     rating: 5
-    date: "2026-08-01"
     comment: |
-      I am exceptionally impressed with the service provided by this individual. Despite being on holiday, he offered comprehensive remote assistance for my air conditioning issue at 7 PM. His guidance was precise and effective, demonstrating a profound understanding of the problem. This level of dedication, even during personal time, exemplifies outstanding customer service and a commitment to exceeding expectations. I fully intend to re-engage his services upon his return.
-  - name: "Lambert nguyen"
+      Jesse really lives up to his five star ratings. He is a very ambitious self employed person who cares for his customers satisfaction. He does a thorough job of diagnosing the problem and getting the job done right in a timely fashion. He keeps you informed of the progress and what the costs maybe with different repair options when possible. Thanks to Jesse.
+  - name: "Harun Nasry"
     rating: 5
-    date: "2026-03-09"
     comment: |
-      Jesse was quick to respond to my call about troubleshooting a dead furnace. He immediately knew where to check for problems. Jesse was thorough and took attention to detail when replacing parts and educating me about the ins and outs of furnace maintenance. He shows professionalism and knowledge throughout the job, I appreciate the help Jesse!
-  - name: "shawn eadie"
+      Excellent service! The technician was professional, knowledgeable, and very friendly. He quickly diagnosed the problem with our furnace, explained what was wrong, and had it repaired in no time. The work was done properly, the price was fair, and he made sure everything was running perfectly before leaving. Very reliable and easy to deal with. I would definitely recommend him to anyone needing furnace repair or HVAC service!
+  - name: "Pea W"
     rating: 5
-    date: "2025-08-26"
     comment: |
-      I recently had a humidifier installed by Edmonton Furnace Repair, and I couldn’t be happier with the service. Jesse, the owner, personally handled the installation and did an absolutely exceptional job.
+      Jesse saved our furnace, and our wallet!
       
-      From start to finish, Jesse was professional, knowledgeable, and friendly. He took the time to explain the benefits of the humidifier, walked me through the process, and made sure everything was set up perfectly. The installation was done neatly and efficiently, and he left the area spotless afterwards.
+      We were really worried we’d have to replace our entire furnace, but Jesse from Edmonton Furnace Repair came to the rescue! He took the time to methodically diagnose the problem, and managed to repair it instead of pushing us toward a costly replacement.
       
-      Since the humidifier was installed, the air in my home feels much more comfortable, and I can already notice a big difference. It’s clear that Jesse takes pride in his work and truly cares about his customers.
-      
-      I would highly recommend Edmonton Furnace Repair to anyone in need of furnace or humidifier services. If you want the job done right the first time, Jesse is the person to call!
-  - name: "Lydia Z"
+      His expertise, honesty, and “repair before replace” approach truly stood out. He saved us a huge expense and got our furnace working perfectly again. Highly recommend Jesse — a true professional who stands behind his motto!
+  - name: "larry warner"
     rating: 5
-    date: "2026-05-04"
     comment: |
-      I was very happy with Jesse's honest advice and professional work when repairing a leaky furnace. He taught me how to clean air conditioners as well! Would highly recommend for anyone looking for prompt, reliable service of heating and cooling. Thank you for helping me at a stressful time!
+      Great customer service !
+      Great prices!
+      Efficient!
+      
+      We have been having issues with our furnace for a year, after multiple technicians call outs Jesse figured it out quickly and realized that the furnace was not correctly installed and programmed, Jesse got it all tuned up and running as it should ! I can not give enough praise ! I will be calling for every issue I have and passing on his info to anyone that asks !
 ---

@@ -23,35 +23,30 @@ hours:
 photos:
   - "/photos/ecoway-movers-edmonton-ab-g2.jpg"
 rating: 4.9
-review_count: 127
+review_count: 154
 amenities: []
 tags: ["edmonton", "moving"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Talia Morrison"
+    rating: 5
+    comment: |
+      Excellent service. The company recommended two movers and one truck for our one-bedroom apartment. They were quick, efficient, and handled our furniture and belongings with care. Most of our items were already packed in medium boxes, so they only needed to disassemble the bed frame. I had no complaints and really appreciated their focus on customer service and making sure we were satisfied with the experience. Great service, and I would definitely recommend Ecoway Movers.
+  - name: "Chad McGill"
+    rating: 5
+    comment: |
+      The move went only about 30 minutes over the estimated time, which was completely reasonable considering how tricky it was to fit everything into the small storage unit. The movers were polite and pleasant throughout. I would absolutely use Ecoway Movers again. They made the whole experience easy and stress-free!
   - name: "Robert Graves"
     rating: 5
-    date: "2026-07-06"
     comment: |
       I expected moving day to be stressful, but Ecoway Movers took care of everything and made it feel effortless. For my 1 bedroom apartment move in Edmonton, Blake and Logan arrived on time, worked efficiently, and treated all of my belongings with genuine care. The movers even helped me drop off a few items at a nearby donation centre, which was an unexpected gesture that I really appreciated. The service was professional, reasonably priced, and offered excellent value. I'd gladly recommend Ecoway Movers to anyone looking for reliable movers.
-  - name: "Timothy McClure"
+  - name: "Ronald Henley"
     rating: 5
-    date: "2026-06-08"
     comment: |
-      When it came time to relocate from Edmonton back to Calgary, I didn't spend time shopping around for another moving company. After a positive experience before, I went straight back to Ecoway Movers. The move was handled just as professionally as the first one. Communication was clear, scheduling was easy, and the movers worked efficiently while taking good care of my furniture and boxes.Moving between cities can feel overwhelming, but having a reliable company makes a huge difference. The service was worth every dollar, and the entire process was completed without any issues. Some companies earn repeat business because they're convenient. Ecoway Movers earned mine because they consistently deliver exactly what they promise.
-  - name: "Francine Isabelle"
+      I was very impressed with the preparation and communication before the move. The movers arrived early, worked extremely quickly, and were courteous throughout. They also handled the required certificates of insurance and additional building paperwork without any trouble. The unloading was especially impressive—the movers got everything through the service entrance and into the new unit so quickly that even the building staff commented on it. Victor was also helpful with the coordination. I’d definitely recommend them.
+  - name: "Harvey Bishop"
     rating: 5
-    date: "2026-07-20"
     comment: |
-      Out of all the moves we've done, our Edmonton move with Ecoway Movers was by far the smoothest.Alex, Noel, and Marco kept us informed throughout the day, answered every question, and were always happy to accommodate our requests. There were a few unexpected challenges,including limited truck parking and moving several large planters to the rooftop of our new apartment, but the movers handled everything without complaint and found practical solutions.They finished sooner than we expected, and our belongings arrived with hardly any damage. We were genuinely impressed with the level of care and professionalism. Ecoway Movers will definitely be our first choice the next time we move.
-  - name: "Pamela Mann"
-    rating: 5
-    date: "2026-06-20"
-    comment: |
-      I've used enough moving companies to know that hidden fees and surprise charges are unfortunately pretty common.That's why I was pleasantly surprised by how transparent everything was during my apartment move in Edmonton.Victor provided a straightforward quote, clearly explained the pricing, and there were no unexpected add-ons on moving day.The only optional charges discussed were for specialty protective materials if needed for certain fragile items,which seemed completely reasonable. Reliable, affordable, and professional movers. I would gladly recommend Ecoway Movers to anyone planning a move in Edmonton.
-  - name: "Ashley Jamison"
-    rating: 5
-    date: "2026-07-25"
-    comment: |
-      They anticipated what needed to be done, went the extra mile whenever we needed help, and made the whole experience feel effortless.If you're looking for dependable movers who genuinely care about their work, I wouldn't hesitate to recommend Ecoway Movers. Ramon, Noel, and Jasper arrived for our 3-bedroom house move, they took charge with confidence and professionalism.The movers handled every piece of furniture carefully, protected our fragile items, and worked so efficiently that we barely had to do anything ourselves. Our real estate agent highly recommended Ecoway Movers, and after our move from Windermere Blvd & Terwillegar Dr NW, Edmonton, I completely understand why. They exceeded our expectations in every way.
+      The booking process was simple, and the office explained everything clearly.The movers arrived on time and wrapped every piece of furniture securely, leaving everything free of scratches. They worked efficiently when transferring items from storage and took care not to mark the walls during unloading. I also appreciated the small finishing touches, such as adding felt pads to protect the floors.This was one of my best moving experiences, and I'd gladly recommend them.
 ---

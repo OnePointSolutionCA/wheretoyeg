@@ -5,14 +5,19 @@ category: "medical"
 subcategory: "dentists"
 neighborhood: "Edmonton"
 address: "652 Kingsway NW, Edmonton, AB T5G 0W8"
-rating: 4.4
-review_count: 39
+rating: 4.3
+review_count: 40
 tier: "featured"
 phone: "(825) 333-3368"
 website: "https://edmontonemergencydentists.com/"
 google_maps: "https://maps.google.com/?cid=5770677396393874865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 photos: []
 reviews:
+  - name: "Chris P"
+    rating: 1
+    comment: |
+      First Vist on Monday. I was told both need to be taken care of during my next visit teeth 26 & 27. Second visit on Friday, dentist do root canal on one teeth then wall away leaving me in pain  for 48h. Rushed back today don't even knowledge their screwed up
+      Worse telling me that the freezing would last 3 hours and after an hour back in pain. Emergency? Maybe for actual dentist? Hell no! When someone do a root canal you are not supposed to be in pain for a week after that. Translation avoid those guys
   - name: "Chona Llamoso"
     rating: 5
     comment: |
@@ -30,16 +35,12 @@ reviews:
     rating: 5
     comment: |
       I’m very freaked out when going to the dentist but the one I had here kept checking in on me every few minutes to make sure I was doing alright, had a tooth pulled and a root canal, it was very quick and they let me have a friend in the room the whole time which really helped with my anxiety. Staff was very nice would definitely go back.
-  - name: "Danielle Martin"
-    rating: 5
-    comment: |
-      I never go to the dentist as I've always been afraid. I woke up with intense pain and sensitivity on my tooth so I knew I had to go. I called this emergency phone number as I don't have a regular dentist. The lady on the phone was very nice and booked me right away. When I arrived at the clinic I immediately felt welcome but I was still anxious. When I got in to see the dentist he said I needed a root canal which was scary. Turns out, the process was easy and relatively pain free. The dentist recommended I come in regularly for cleanings and check ups and I think I just found my regular dentist!
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
   sunday: "Open 24 hours"
 ---

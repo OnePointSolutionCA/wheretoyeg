@@ -24,7 +24,7 @@ photos:
   - "/photos/eden-health-wellness-inc-g1.jpg"
   - "/photos/eden-health-wellness-inc-g2.jpg"
 rating: 5.0
-review_count: 74
+review_count: 90
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "chiropractors"]
@@ -33,7 +33,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Doodleworx Reviews!"
     rating: 5
-    date: "2026-07-27"
     comment: |
       Just moved to the city and I checked out Eden Health & Wellness Inc. I have had two massages with Alexis now and I have booked a third one and sent my wife to Alexis as well. She is very professional, talented, friendly and kind. I highly recommend her, as I always feel much better after a treatment.
       
@@ -42,26 +41,28 @@ reviews:
       The office is to the right side of the building, so just drive to the far side and park, as I was at first confused where it was located as there is another business to the left. The entrance is around a bit of a dividing wall that separates Eden Health into its own little area.
   - name: "Scarface"
     rating: 5
-    date: "2026-07-28"
     comment: |
       ⭐⭐⭐⭐⭐
       
       Excellent experience from start to finish! The staff was very welcoming, and I really appreciated the complimentary drinks, cookies, candies, and snacks—they’re such a nice touch that makes you feel valued.
       
       Brittany was amazing! She gave an outstanding deep tissue massage, listened to my concerns, and worked on all the right areas with the perfect amount of pressure. I left feeling refreshed and much better. Highly recommend Brittany and this clinic!
-  - name: "Svitlana Power"
+  - name: "Mona Ali, Ph.D"
     rating: 5
-    date: "2026-06-07"
     comment: |
-      I was referred to Eden from Health & Wellness by one of her clients, and my first impression was excellent. The atmosphere was clean, relaxing, and welcoming, and I received a professional 60-minute massage. Edith was incredibly knowledgeable, friendly, and helpful. She listened carefully to my concerns, identified the problem areas, and found all the right spots. The pressure was perfect, and I left feeling noticeably less tense and with a much better range of motion. I highly recommend her services!
-  - name: "Randy Campbell"
+      An amazing place with friendly staff, a welcoming atmosphere, and a relaxing space. I receive my treatments with Mouna, and her work is truly exceptional. She is caring, highly professional, and very experienced.
+      
+      Mouna has offered helpful recommendations to support my health and wellness and is always responsive to questions within her expertise. She maintains high standards of care and makes her clients’ comfort a top priority. I especially appreciated her aftercare: she checked in the next day to see how I was feeling and whether I had any questions or concerns.
+      
+      I have received manual lymphatic drainage treatments with Mouna and highly recommend her. I will definitely continue my treatments with her at Eden Health & Wellness.
+      
+      Thank you, Mouna and the team!
+  - name: "Anbin Sabu"
     rating: 5
-    date: "2026-07-10"
     comment: |
-      What a wonderful place. The wait room alone is worth coming here. Alexis was great she really knows how to take care of your needs. I would recommend this place to anyone 10/10
-  - name: "Katelyn Lavoie"
+      I had an excellent deep tissue massage experience with Ryleigh. She took the time to listen carefully to my concerns and focused on the areas that needed attention. Her professionalism, attention to detail, and technique were outstanding. I left feeling much more relaxed and relieved. Highly recommend her.
+  - name: "Ashley Kirk"
     rating: 5
-    date: "2026-07-03"
     comment: |
-      First, the space is beautiful and very clean. Second, my massage therapist Alexis was amazing! Very courteous and conscious of consent. Talking me through everything and making sure we were both on the same page. I truly appreciate her patience and skill!
+      Absolutely love this business, amazing owners and wonderful staff! I see Moana and she is wonderful, my whole family goes to her now and I look forward to every appointment I  have with her. Moana truly has a gift she has helped me with shoulder pain and provides the most amazing relaxation massage I have ever had! Highly recommend.
 ---

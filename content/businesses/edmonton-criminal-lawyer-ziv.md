@@ -23,7 +23,7 @@ hours:
 photos:
   - "/photos/edmonton-criminal-lawyer-ziv-g1.jpg"
   - "/photos/edmonton-criminal-lawyer-ziv-g2.jpg"
-rating: 4.8
+rating: 4.7
 review_count: 152
 amenities:
   - "Wheelchair Accessible"
@@ -31,9 +31,16 @@ tags: ["edmonton", "legal"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Chad Nadeau"
+    rating: 5
+    comment: |
+      I can’t thank Rory and Sharline enough for all their help and support. They were professional, responsive, understanding, and genuinely cared about my situation. They made a stressful process much easier to navigate and I couldn’t be happier with the service I received. I highly recommend Rory Ziv and his team to anyone needing legal representation.
+  - name: "Johnny"
+    rating: 1
+    comment: |
+      This Law Firm is a total joke! All they want is money, money and more money but don't give you any confidence as a client. The Lawyer-Rory Ziv glanced at the charges and paperwork for 5min and said $8K. I was also told I could be going to jail on these 2 matters and spoke to 2 different lawyers and was told that was not going to happen under the circumstances of the charges and facts. I was told I would be brought in as soon as Sharlene got paperwork sent to the Law Firm and that was 4 weeks ago? Then told on the phone that the lawyer can't see me until December but want more money sent.  Don't give them a retainer or even your business unless your a millionaire and want to be bled dry of your hard earned money. STAY AWAY FOLKS. Crooked Law Firm. 0 Stars STAY AWAY FOLKS!!!
   - name: "umm bilal"
     rating: 5
-    date: "2026-06-05"
     comment: |
       sharing anonymously
       
@@ -49,25 +56,16 @@ reviews:
       I will never be able to fully express my gratitude to Ziv and sharline for everything they did for me. They helped me reclaim my freedom, my future, and my peace of mind.
       
       If you are looking for a lawyer who is compassionate, dedicated, and fiercely committed to his clients, I cannot recommend Ziv highly enough. You think your case is complexed and impossible? You just haven’t spoken to Ziv yet. He’s the man.
-  - name: "Decontie Chea"
+  - name: "Wayne English"
     rating: 5
-    date: "2026-03-05"
     comment: |
-      I’m really grateful for the help I received from Matthew Pagels at Ziv Law Firm. My case lasted a little over three years, from 2023 to march 2026, and it was my first time ever dealing with the legal system. Matthew was calm, confident, and reassuring throughout the entire process. He didn’t just represent me  he really took the time to teach me about the law and make sure I understood what was going on. Our one on one meetings preparing a strong defence felt like we were truly working as a team.
-      
-      I also want to give a big thank you to Sharline in the office. She was always great at keeping me informed about meetings and appointments, and she was very helpful working around my schedule whenever needed. It really made the process much smoother.
-      
-      Another thing I appreciated was Matthew’s dedication. There were even times he took the time to prep with me on Sundays when the office was technically closed. That kind of commitment meant a lot.
-      
-      When the case was finally closed, it was a huge relief and gave me a lot of clarity moving forward with my life. I’m truly thankful for Matthew and the whole team at Ziv Law Firm. If you’re looking for someone professional, knowledgeable, and who genuinely cares about their clients, I highly recommend them.
-  - name: "Jo Anne Armstrong"
+      Yago Medeiros was amazing and so easy to talk with.  I would encourage all commercial truck drivers that have run inns with DOT inspectors that go too far with overreaching regulations and just making up violations to pad their performance to call this guy and push back and challenge them in court.  If we don’t I fear DOT inspectors will just keep doing what they do.
+  - name: "Jade Thornton"
     rating: 5
-    date: "2026-07-31"
     comment: |
-      Was in a situation where I thought I was trapped went to Brett and his legal team and wow to the concern. Talked to Brett and justice was served. Brett was on our side!!! The whole team did an amazing job.   They saved my driving. They are the team you need. Living proof. Worth the money.
-  - name: "T Ss"
-    rating: 5
-    date: "2026-05-22"
-    comment: |
-      Had a pleasant experience with Rory and Brett. Was able to get the outcome I was looking for when in a tough situation. Wouldn’t hesitate to reach out to them for any issues you may need help with
+      If your freedom and future are on the line, you want Matthew Pagels in your corner. I was facing a firearm charge that could have changed my life forever. My freedom, future and reputation were at stake.
+      
+      Matthew worked incredibly hard on my case, found a problem in the evidence, and fought for me all the way through trial with skill and confidence.
+      
+      I couldn’t have asked for a better lawyer and highly recommend his services. I will never forget what he did for me.
 ---

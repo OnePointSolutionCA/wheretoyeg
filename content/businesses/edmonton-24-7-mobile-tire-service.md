@@ -5,40 +5,46 @@ category: "auto-repair"
 subcategory: "tires"
 neighborhood: "Edmonton"
 address: "10620 104 Street NW #102, Edmonton, AB T5H 2W2"
-rating: 4.2
-review_count: 10
+rating: 4.5
+review_count: 185
 tier: "featured"
 phone: "(647) 451-2391"
 google_maps: "https://maps.google.com/?cid=2753997722541851422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 photos:
   - "/images/businesses/edmonton-24-7-mobile-tire-service.jpg"
 reviews:
-  - name: "Mike Mallais"
+  - name: "Wael Chehayeb"
     rating: 5
     comment: |
-      Tire completely exploded off the rim, with the rim dented while I was downtown. Within an hour of me calling their mobile tire service I was driving again. Really fast, really affordable. Amazing service
-  - name: "Jeralynn Laviolette"
+      I had an exceptional experience with Mobile Tire Services Edmonton! They came right to me in sherwood park and handled dismounting my tires, remounting them onto different rims, and doing a full rotation and balance. Their pricing is down to earth and better than the rest.
+      
+      Lee was the technician who helped me, and he was fantastic. He was extremely punctual, incredibly friendly, and a true professional throughout the entire process. His workmanship is top-notch, and he clearly knows his stuff inside and out. It’s rare to find service this convenient and high quality—I wouldn't hesitate to recommend them to anyone. Thanks again, Lee!
+  - name: "Chelsea McKenzie"
     rating: 5
     comment: |
-      I was stuck on the side of the road with a flat tire, and after Kal Tire tried to scam me, I called this mobile tire service instead—he was professional, honest, fast, and provided outstanding service that got me back on the road quickly.
-  - name: "Naheen Ahnaf"
-    rating: 1
-    comment: |
-      Had my tire punctured and called these guys to see if I could get it fixed in a pinch. They said they would get back to me after checking their tire inventory, however, they never called back and proceeded to decline my calls after I tried to get an update. If you can’t do the service at least inform me!
-  - name: "nicholas hannah"
+      I had an excellent experience with Lee and Mobile Tire Services Edmonton. Communication was prompt, clear, and professional from start to finish. I sent a text and within minutes I had an appointment booked. Lee kept me updated, texted when he was on his way, and arrived exactly on time.
+      
+      He was friendly, efficient, and completed the tire change quickly while doing a great job. The convenience of having the service come to you is hard to beat, and it saved me a tremendous amount of time and hassle.
+      
+      I really appreciate the level of customer service Lee provides. Reliable, professional, and incredibly convenient. We will absolutely be returning customers and wouldn't hesitate to recommend him to anyone looking for a stress-free tire change. Thank you, Lee!
+  - name: "Darth-Alex Mercer"
     rating: 5
     comment: |
-      Came out an hour out if town and stayed till the job was done couldn’t recommend someone better!
-  - name: "daniels chike"
-    rating: 1
+      Absolutely amazing service. Was done in 45 minutes and I booked less than 24 hours in advance. All 4 tires- mount, balanced, installed at my door for $160. Will be recommending them constantly.
+  - name: "Tarik S"
+    rating: 5
     comment: |
-      They're very unprofessional! The service man Umut gave me a $120 quote over the phone, after repairs he put up a fight insisting I must pay him $150. He coursed and threatened me. He ripped me off of additional $30. Use their service at your own risk!
+      Lee is an absolute professional. I’ve used his services a few times already and I keep calling him for all my tire needs. I just had him install another set of tires on my truck and I couldn’t be happier. Great price great friendly service as always and very efficient. I most definitely recommend him for any tires you need. Truck looks and drives amazing once again. Thanks a lot Lee, appreciate you as always!
+  - name: "Crystal Ladouceur"
+    rating: 5
+    comment: |
+      This kind man Lee came right to my home to swap my tires for me. He was a pleasure the entire time, helped get the tires outside and then put my winter tires back in my garage when he was done. I was happy to not have to lift anything. I will definitely be calling him for every tire swap in the future. Great price and great service! Very appreciative of his efficiency and service.
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
-  sunday: "Open 24 hours"
+  monday: "9:00 AM–5:00 PM"
+  tuesday: "9:00 AM–5:00 PM"
+  wednesday: "9:00 AM–5:00 PM"
+  thursday: "9:00 AM–5:00 PM"
+  friday: "9:00 AM–5:00 PM"
+  saturday: "9:00 AM–5:00 PM"
+  sunday: "9:00 AM–5:00 PM"
 ---

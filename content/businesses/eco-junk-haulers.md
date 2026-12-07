@@ -24,7 +24,7 @@ photos:
   - "/photos/eco-junk-haulers-g1.jpg"
   - "/photos/eco-junk-haulers-g2.jpg"
 rating: 5.0
-review_count: 582
+review_count: 598
 amenities: []
 tags: ["edmonton", "junk-removal"]
 active: true
@@ -32,28 +32,23 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Uno Cruz"
     rating: 5
-    date: "2026-06-25"
     comment: |
       Excellent service! They were professional, honest, and offered very reasonable prices. They arrived on time, worked efficiently, and made the whole process easy. It’s hard to find a company that is both reliable and trustworthy, and Eco Junk Haulers exceeded my expectations. I highly recommend them to anyone looking for junk removal services. Thank you!
+  - name: "Robert E"
+    rating: 5
+    comment: |
+      Like most companies it is the people that make all the difference. Right from my initial inquiry call yesterday evening to the pickup of our old couch this morning, everyone is kind, personable, and caring about their work and their relationship with the customer.  The two main drivers Khaled and Alaa were very polite and professional. They phoned ahead like the dispatcher said they would, they showed up on time. They were very careful not to get the floor dirty from last night's snow, very careful about not bumping into the walls as they brought the couch upstairs. The other 2 guys even said they'd wait outside in the cold even though I encouraged them to wait by the front door to keep warm. These are good guys!  Khaled explained their email, invoice, and receipt process very clearly and sent it to me immediately. I am happy with all aspects of my interactions with the Eco Junk Haulers and will happily call them again should the need arise. I highly recommend them to anyone who needs something picked up and taken away quickly at a reasonable price.
   - name: "Susana Sison"
     rating: 5
-    date: "2026-07-15"
     comment: |
       The employees deserve a 5 star. Very friendly staff. Emptied my basement and I am
       Very happy for their Service.
-  - name: "Mazola Gerlitt"
+  - name: "Monika"
     rating: 5
-    date: "2026-07-14"
     comment: |
-      Two young, strong lads removed a 6'x4.5'x1.5' partially disassembled steel filing cabinet from my basement to their truck & carried an air conditioner to the second floor that was too heavy for me to get upstairs. They were fast, careful & very pleasant. I was so grateful for the help & I'll definitely hire them again.
-  - name: "Samuel Wondemu"
+      They were quick and polite to deal with by email as well as in person.  And they were able to pick up our bedroom furniture the same day I messaged them which made my life easier. The movers were careful not to dirty our carpets and they called me 12 mins before their arrival so we knew exactly when they would be here.
+  - name: "Jessica Brownoff"
     rating: 5
-    date: "2026-06-25"
     comment: |
-      Khalid and his team were excellent. They came in and did a great cleanup job for us. They were reliable, showed up on time, and worked efficiently. I would definitely recommend them to anyone looking for a dependable junk removal company.
-  - name: "omar Hamid"
-    rating: 5
-    date: "2026-07-31"
-    comment: |
-      Highly recommend these guys for anyone looking for junk removal, fair pricing, and good communication. They’re reliable too — they showed up just an hour after I called. I was quoted $110 for a pretty big load, which would’ve cost me an extra $100 elsewhere. Best pricing in the market!
+      After doing a fair bit of research, I stumbled upon Eco Junk Haulers. I have had some furniture to dispose of and I appreciated their quick, communicative, well-priced and eco approach to their business. They were easy to communicate with via email and I was able to send photos and explain the haul away items, to decide on a price point before they arrived to the site. Other companies only primarily communicated via phone call (while I was working), provided too vague of price ranges and required an on-site free consult. Thanks Ajay and team! I will definitely use your services again and refer to anyone who may be looking in the future.
 ---
