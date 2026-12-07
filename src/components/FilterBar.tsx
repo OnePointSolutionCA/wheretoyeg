@@ -87,7 +87,7 @@ export function FilterableList({
 
   return (
     <div>
-      <div className="sticky top-16 z-30 -mx-5 border-b border-line bg-white/95 px-5 py-3 backdrop-blur sm:mx-0 sm:rounded-2xl sm:border sm:px-4">
+      <div className="sticky top-16 z-30 -mx-5 sm:top-[68px] md:top-[76px] border-b border-line bg-white/95 px-5 py-3 backdrop-blur sm:mx-0 sm:rounded-2xl sm:border sm:px-4">
         <div className="flex flex-wrap items-center gap-2">
           {/* Price */}
           <div className="flex items-center gap-1 rounded-full border border-line bg-white p-1">

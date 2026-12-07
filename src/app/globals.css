@@ -15,58 +15,6 @@ html { overflow-x: clip; }
 html, body { background: #ffffff; color: var(--ink); }
 body { font-feature-settings: "cv11", "ss01"; }
 
-/* ---------- Animated OnePoint-style nav logo ---------- */
-.oplogo {
-  position: relative;
-  display: inline-block;
-  height: var(--oplogo-h, 42px);
-  aspect-ratio: 1093 / 450;
-  line-height: 0;
-}
-.oplogo img {
-  position: absolute; inset: 0;
-  height: 100%; width: 100%;
-  object-fit: contain; display: block;
-}
-.oplogo__mark {
-  clip-path: inset(0 67.6% 0 0);
-  transform-origin: 15.6% 52%;
-  animation: opmark 15s ease-out infinite;
-}
-.oplogo__text {
-  clip-path: inset(0 0 0 32.4%);
-  animation: optext 15s cubic-bezier(.22,.61,.36,1) infinite;
-}
-.oplogo__shine {
-  position: absolute; inset: 0; pointer-events: none;
-  -webkit-mask: url(/logo-horizontal-alpha-sm.webp) center / contain no-repeat;
-          mask: url(/logo-horizontal-alpha-sm.webp) center / contain no-repeat;
-  background: linear-gradient(100deg, transparent 44%, rgba(241,102,76,.85) 50%, transparent 56%);
-  background-size: 250% 100%;
-  background-position: 160% 0;
-  animation: opshine 15s ease-in-out infinite;
-}
-@keyframes opmark {
-  0%   { transform: rotate(-175deg) scale(.28); opacity: 0; }
-  7%   { opacity: 1; }
-  12%  { transform: rotate(0) scale(1); opacity: 1; }
-  100% { transform: rotate(0) scale(1); opacity: 1; }
-}
-@keyframes optext {
-  0%,4% { clip-path: inset(0 100% 0 32.4%); opacity: 0; }
-  17%   { clip-path: inset(0 0 0 32.4%); opacity: 1; }
-  100%  { clip-path: inset(0 0 0 32.4%); opacity: 1; }
-}
-@keyframes opshine {
-  0%,19% { background-position: 160% 0; }
-  34%    { background-position: -60% 0; }
-  100%   { background-position: -60% 0; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .oplogo__mark, .oplogo__text { animation: none; }
-  .oplogo__shine { display: none; }
-}
-
 /* ---------- utility classes ---------- */
 .container-page { @apply mx-auto max-w-page px-5 sm:px-6 lg:px-8; }
 .btn-primary { @apply inline-flex items-center justify-center rounded-full bg-coral px-5 py-2.5 font-semibold text-white transition hover:bg-coral-500 active:translate-y-px; }

@@ -52,7 +52,7 @@ export default function CategoriesPage() {
 
       {/* Quick jump */}
       <nav
-        className="sticky top-[6.5rem] z-30 border-b border-line bg-white/90 backdrop-blur lg:top-20"
+        className="sticky top-16 z-30 border-b border-line bg-white/90 backdrop-blur sm:top-[68px] md:top-[76px]"
         aria-label="Jump to a category"
       >
         <div className="container-page flex gap-2 overflow-x-auto py-3" style={{ scrollbarWidth: "none" }}>
