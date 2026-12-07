@@ -71,7 +71,7 @@ export function areaHubMetadata({ category: c, sub, area, businesses }: HubProps
     title: { absolute: title },
     description,
     ...pageMeta({ path: canonical, title, description, image: `/photos/_hero/${c.slug}.jpg` }),
-    ...(!hubIndexed(n, sub?.slug) ? { robots: { index: false, follow: true } } : {}),
+    ...(!hubIndexed(n, sub?.slug, hubHref(c.slug, area, sub?.slug)) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 

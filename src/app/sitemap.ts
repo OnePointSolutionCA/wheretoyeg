@@ -55,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const b of businesses) subCounts.set(`${b.category}/${b.subcategory}`, (subCounts.get(`${b.category}/${b.subcategory}`) ?? 0) + 1);
   const dups = duplicateCanonicals();
   const hubs = allHubs(HUB_MIN).filter(
-    (h) => hubIndexed(h.count, h.sub) && !(h.sub && isRedundantSubHub(h.category, h.sub, h.area)),
+    (h) => hubIndexed(h.count, h.sub, hubHref(h.category, h.area, h.sub)) && !(h.sub && isRedundantSubHub(h.category, h.sub, h.area)),
   );
 
   // A listing changes when it is added; the daily refresh does not write a date of its own.
