@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { clientIp, isRateLimited } from "@/lib/rateLimit";
 import { sendGetListedEmail } from "@/lib/email";
 
 export const runtime = "nodejs";
@@ -24,6 +25,9 @@ function validEmail(s: string): boolean {
 }
 
 export async function POST(req: Request) {
+  if (isRateLimited(`get-listed:${clientIp(req)}`)) {
+    return NextResponse.json({ error: "Too many messages. Please wait a few minutes and try again." }, { status: 429 });
+  }
   try {
     const data = await req.json().catch(() => ({}));
 
