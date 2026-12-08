@@ -28,7 +28,7 @@ amenities:
   - "Corporate Events"
   - "Walk-Ins"
 tags: ["axe-throwing", "group-activity"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Charlotte Mahoney"

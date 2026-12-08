@@ -27,7 +27,7 @@ amenities:
   - "Beginner Friendly"
   - "Community"
 tags: ["crossfit", "coached", "functional-fitness"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Fabian Gonzalez"

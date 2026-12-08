@@ -2748,5 +2748,100 @@
     "source": "/professional-services/mortgage",
     "destination": "/professional-services",
     "permanent": true
+  },
+  {
+    "source": "/professional-services/alberta-immigration-services",
+    "destination": "/professional-services/immigration",
+    "permanent": true
+  },
+  {
+    "source": "/restaurants/alcami-pizza",
+    "destination": "/restaurants/pizza",
+    "permanent": true
+  },
+  {
+    "source": "/activities-fun/batl-axe-throwing-edmonton",
+    "destination": "/activities-fun/axe-throwing",
+    "permanent": true
+  },
+  {
+    "source": "/grocery-markets/bosnian-deli",
+    "destination": "/grocery-markets/middle-eastern",
+    "permanent": true
+  },
+  {
+    "source": "/medical/century-dental-edmonton",
+    "destination": "/medical/dentists",
+    "permanent": true
+  },
+  {
+    "source": "/hair-salons/colour-bar-edmonton",
+    "destination": "/hair-salons/colour",
+    "permanent": true
+  },
+  {
+    "source": "/gyms-fitness/crossfit-terminus",
+    "destination": "/gyms-fitness/crossfit",
+    "permanent": true
+  },
+  {
+    "source": "/restaurants/namaste-diner",
+    "destination": "/restaurants/indian",
+    "permanent": true
+  },
+  {
+    "source": "/activities-fun/padel-alberta",
+    "destination": "/activities-fun/padel",
+    "permanent": true
+  },
+  {
+    "source": "/restaurants/pho-boat-vietnamese",
+    "destination": "/restaurants/vietnamese",
+    "permanent": true
+  },
+  {
+    "source": "/nail-salons/polished-nail-art-studio",
+    "destination": "/nail-salons/nail-art",
+    "permanent": true
+  },
+  {
+    "source": "/bakeries/prairie-sourdough-co",
+    "destination": "/bakeries/sourdough",
+    "permanent": true
+  },
+  {
+    "source": "/activities-fun/putters-mini-golf",
+    "destination": "/activities-fun/mini-golf",
+    "permanent": true
+  },
+  {
+    "source": "/restaurants/thai-boat",
+    "destination": "/restaurants/thai",
+    "permanent": true
+  },
+  {
+    "source": "/activities-fun/ultrazone-laser-tag",
+    "destination": "/activities-fun/laser-tag",
+    "permanent": true
+  },
+  {
+    "source": "/restaurants/zaatar-w-zeit",
+    "destination": "/restaurants/mediterranean",
+    "permanent": true
+  },
+  {
+    "source": "/cafes-coffee-shops/arya-cafe",
+    "destination": "/cafes-coffee-shops/caf-aria",
+    "permanent": true
+  },
+  {
+    "source": "/medical/downtown-chiropractic",
+    "destination": "/medical/edmonton-tower-chiropractic",
+    "permanent": true
+  },
+  {
+    "source": "/medical/northgate-family-dental",
+    "destination": "/medical/the-dentists-at-northgate-edmonton",
+    "permanent": true
   }
 ]

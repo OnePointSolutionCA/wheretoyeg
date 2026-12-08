@@ -26,7 +26,7 @@ amenities:
   - "Beginner Friendly"
   - "League Play"
 tags: ["padel", "racquet", "drop-in"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Kelly Hurley"

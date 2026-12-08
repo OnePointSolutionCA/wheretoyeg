@@ -19,9 +19,7 @@ Edmonton has way more to do than people give it credit for. Beyond the malls and
 
 ## Axe throwing and physical stuff
 
-[BATL Axe Throwing Edmonton](/activities-fun/batl-axe-throwing-edmonton) is the OG axe throwing spot. They'll teach you proper technique, and by your third throw you'll feel like a Viking. Great for team events and birthday parties.
-
-[Axe Monkeys](/activities-fun/axe-monkeys) is the local alternative. Same concept, good vibes, and a solid option for groups looking to do something different.
+[Axe Monkeys](/activities-fun/axe-monkeys) is the go to axe throwing spot. They teach you proper technique, and it is a solid option for team events, birthdays and groups looking to do something different.
 
 ## Active entertainment
 

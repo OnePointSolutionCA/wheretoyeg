@@ -26,7 +26,7 @@ amenities:
   - "Takeout"
   - "Family Friendly"
 tags: ["persian", "iranian", "halal", "coffee", "middle-eastern"]
-active: true
+active: false
 date_listed: "2026-08-18"
 uber_eats: false
 doordash: false

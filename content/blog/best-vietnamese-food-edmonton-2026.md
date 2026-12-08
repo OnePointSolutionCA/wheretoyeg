@@ -21,8 +21,6 @@ Pho is the gateway, and Edmonton does it right.
 
 [Pho Anh Huyen](/restaurants/pho-anh-huyen) has been serving Edmonton for years. Their special combination pho is loaded, brisket, tendon, tripe, rare beef, and the broth has that deep, star anise-forward flavor that pho purists want.
 
-[Pho Boat Vietnamese](/restaurants/pho-boat-vietnamese) brings a slightly different take with a rich, full-bodied broth. A solid choice if you're on the south side.
-
 ## Beyond pho
 
 [Dac Biet (DB) Restaurant](/restaurants/dac-biet-db-restaurant) goes well beyond pho. Their menu covers the full Vietnamese spread, vermicelli bowls, broken rice plates, and stir-fries. The name literally means "special," and the portions don't disappoint.

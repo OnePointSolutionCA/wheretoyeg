@@ -27,7 +27,7 @@ amenities:
   - "Delivery"
   - "Family Friendly"
 tags: ["pizza", "halal", "family-friendly"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Saunak Kumar Sah"

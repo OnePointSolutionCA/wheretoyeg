@@ -25,7 +25,7 @@ amenities:
   - "Deli"
   - "Family Friendly"
 tags: ["bosnian", "balkan", "deli", "halal"]
-active: true
+active: false
 date_listed: "2026-08-20"
 reviews:
   - name: "Dan C"

@@ -2,7 +2,7 @@
 title: "Rainy-Day Activities in Edmonton (2026) | Indoor Fun When the Weather's Trash"
 seoTitle: "Rainy Day Activities in Edmonton 2026 | Indoor Fun Near Me | WhereToYEG"
 slug: "rainy-day-activities-edmonton-2026"
-description: "Best indoor things to do in Edmonton, climbing gyms, escape rooms, arcades, padel courts, bowling, board game cafes, and axe throwing. Rain or -30, we've got you."
+description: "Best indoor things to do in Edmonton, climbing gyms, escape rooms, arcades, bowling, board game cafes, and axe throwing. Rain or -30, we've got you."
 publishedDate: "2025-05-06"
 tags: ["activities", "rainy-day", "indoor", "date-night", "family-friendly", "guides"]
 ---
@@ -35,12 +35,6 @@ Book a group of 4 to 6. Anything smaller feels sparse, anything bigger and half 
 
 **[Another World VR & RC Gaming](/activities-fun/another-world-vr-rc-gaming):** VR plus RC racing, a perfect 5.0 from its reviewers.
 
-## Padel & racquet sports
-
-Padel is the fastest-growing racquet sport in the country, think tennis on a smaller court with glass walls you can play off. Easy to pick up, hard to master.
-
-**[Padel Alberta](/activities-fun/padel-alberta):** dedicated padel courts, coaching, drop-in nights, and league play.
-
 ## Trampoline parks
 
 Best for kids' birthdays or a legit workout you'll feel for three days.
@@ -53,19 +47,11 @@ For younger kids who just need to climb and run, browse all the [indoor playgrou
 
 Coached in the first 10 minutes, so everyone in your group can actually hit the target by the second round.
 
-**[BATL Axe Throwing Edmonton](/activities-fun/batl-axe-throwing-edmonton):** walk-ins, private groups, corporate events. 4.7 stars over 340 reviews.
+**[Axe Monkeys](/activities-fun/axe-monkeys):** 4.8 stars. Edmonton's go to axe throwing spot, with instructors who teach proper technique. Good for groups, birthdays and team events.
 
 ## Racing simulators
 
 **[TraqLab](/activities-fun/traqlab):** pro-grade racing simulators, 5.0 stars over 680+ reviews. The closest thing to track time without leaving the city.
-
-## Mini golf
-
-**[Putters Mini Golf](/activities-fun/putters-mini-golf):** indoor black-light mini golf, 18 themed holes, family-friendly, birthday party rooms.
-
-## Laser tag
-
-**[Ultrazone Laser Tag Edmonton](/activities-fun/ultrazone-laser-tag):** multi-level arena, group play, birthday packages.
 
 ## Coffee & work if all else fails
 

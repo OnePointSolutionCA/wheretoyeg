@@ -33,8 +33,6 @@ For more, see the [best shawarma in Edmonton guide](/blog/best-shawarma-edmonton
 
 ## Best Mediterranean mezze and sit down
 
-**[Zaatar w Zeit](/restaurants/zaatar-w-zeit):** 4.6 stars, 2,057 reviews. West Edmonton. Great for weekend brunch. Manakeesh with zaatar, labneh, fattoush salad. Bring friends.
-
 **[Donair & Shawarma House Sherwood Park](/restaurants/donair-shawarma-house-sherwood-park):** 4.6 stars, 1,491 reviews. Sherwood Park. Big menu, fast service, solid prices.
 
 **[Basha Donair & Shawarma](/restaurants/basha-donair-shawarma-south-edmonton):** 4.4 stars. South Edmonton. A local chain that has been around long enough that most Edmontonians have an opinion. The donairs are the real draw.

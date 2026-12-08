@@ -38,7 +38,6 @@ Full guide: [Best Pakistani Food in Edmonton](/blog/best-pakistani-food-edmonton
 ## Lebanese
 
 - **[Paramount Fine Foods](/restaurants/paramount-fine-foods):** premium halal Lebanese chain, north Edmonton. Charcoal-grilled shish taouk, kafta, fresh baklava. Weekend brunch is real.
-- **[Zaatar w Zeit Mediterranean](/restaurants/zaatar-w-zeit):** mezze, manakish, grilled meats. Alcohol-free.
 - **[Al Salam Bakery & Restaurant](/bakeries/al-salam-pita-bakery):** bakery + restaurant hybrid.
 
 ## Afghan
@@ -60,14 +59,15 @@ Full guide: [Edmonton's Halal Smash Burger Scene](/blog/edmonton-halal-smash-bur
 
 ## Halal pizza
 
-- **[Alcami Pizza](/restaurants/alcami-pizza):** halal thin-crust and NY-style, no pork, no alcohol.
 - **[Checkers Pizza & Kabab](/restaurants/checkers-pizza-kabab):** Whyte Ave institution for 16+ years.
 
 Full guide: [Best Pizza in Edmonton](/blog/best-pizza-edmonton-2026).
 
 ## Halal Indian
 
-- **[Namaste Diner](/restaurants/namaste-diner):** butter chicken, tandoori, biryani, samosas. Halal meat, no alcohol.
+- **[Circle of Flavors](/restaurants/circle-of-flavors):** Halal, 4.8★. A strong all rounder for curries and tandoor dishes.
+
+Full guide: [Best Indian Food in Edmonton](/blog/best-indian-food-edmonton-2026).
 
 ## Halal cafes & coffee
 
@@ -76,7 +76,6 @@ Yemeni coffee houses and Palestinian cafes are one of Edmonton's underrated scen
 - **[Mokha Coffee House](/cafes-coffee-shops/mokha-coffee-house):** Yemeni coffee (Mofawar) and Adani tea, halal, late-night.
 - **[Kahwa Raw Cafe](/cafes-coffee-shops/kahwa-raw-cafe):** Middle Eastern late-night cafe on the north side.
 - **[Made in Palestine Culture Café](/cafes-coffee-shops/made-in-palestine-cafe):** Palestinian cultural café, women-owned.
-- **[Arya Cafe](/cafes-coffee-shops/arya-cafe):** Persian-influenced cafe.
 
 ## Halal bakeries
 

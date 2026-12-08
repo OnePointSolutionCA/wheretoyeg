@@ -25,7 +25,7 @@ amenities:
   - "New Patients Welcome"
   - "Emergency Appointments"
 tags: ["dentist", "dental", "family-dentistry"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Sydney Roylance"

@@ -9,10 +9,6 @@ tags: ["thai", "restaurants", "curry", "pad-thai", "edmonton"]
 
 Edmonton's Thai food scene covers everything from classic pad thai joints to restaurants doing proper Isaan-style dishes that'll light your mouth up. Whether you want the comforting sweetness of massaman curry or the sour punch of real tom yum, the city has you covered.
 
-## The classics
-
-[Thai Boat](/restaurants/thai-boat) is a long-standing favorite. The name is simple, the food is solid, and if you're in the area you already know. Their tom kha gai (coconut chicken soup) is one of the better versions in the city.
-
 ## For adventurous eaters
 
 [Zaab Thai: YEG](/restaurants/zaab-thai---yeg) brings Isaan (northeastern Thai) flavors. "Zaab" means delicious in Isaan dialect, and the food lives up to it. Think som tum (papaya salad) with proper funk, larb with toasted rice powder, and grilled meats with sticky rice.

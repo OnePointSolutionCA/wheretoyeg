@@ -24,7 +24,7 @@ amenities:
   - "Takeout"
   - "Family Friendly"
 tags: ["sourdough", "bread", "artisan"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Mike"

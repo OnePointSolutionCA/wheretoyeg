@@ -24,7 +24,7 @@ amenities:
   - "Consultations"
   - "Colour Specialist"
 tags: ["colour", "balayage", "highlights"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Amanda Lunn"

@@ -27,7 +27,7 @@ amenities:
   - "Delivery"
   - "Family Friendly"
 tags: ["indian", "halal", "tandoori", "biryani"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Garrett Hill"

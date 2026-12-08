@@ -19,15 +19,13 @@ Pizza is one of those things Edmonton has quietly gotten good at. The city has p
 
 ## Top pizza in Edmonton
 
-**[Alcami Pizza](/restaurants/alcami-pizza):** halal thin-crust and NY-style, no pork, no alcohol. Fresh dough daily, hand-tossed, wood-fired ovens. Family-owned with a loyal following.
-
 **[Checkers Pizza & Kabab](/restaurants/checkers-pizza-kabab)** on Whyte Ave, halal pizzeria that also does kebabs and karahi. 16+ years on the strip. 4.3 stars over 290 reviews.
 
 Browse all [pizza spots in Edmonton](/restaurants/pizza) or filter [restaurants by Halal](/halal-restaurants).
 
 ## Pizza styles, what to order
 
-- **NY-style:** thin, foldable, oversized slices. The Alcami / Checkers style.
+- **NY-style:** thin, foldable, oversized slices.
 - **Neapolitan:** 12" thin-crust, puffy leopard-spotted rim (called the "cornicione"), soft center that requires a knife and fork.
 - **Sicilian:** thick square, focaccia-like base, sauce often on top of the cheese.
 - **Detroit-style:** rectangular, thick crust, cheese pushed all the way to the edges so it caramelizes against the pan.
@@ -37,7 +35,7 @@ If you're new to a shop, order the plain cheese first. Cheese pizza is the truth
 
 ## Halal pizza in Edmonton
 
-Halal pizza has become a legit category in the city. Alcami and Checkers are the flagship options, both have proper halal certification and don't serve alcohol. There are also several halal locations of larger chains, but the independents win on quality.
+Halal pizza has become a legit category in the city. Checkers Pizza & Kabab on Whyte Ave is the flagship option, and its menu is 100% halal. There are also several halal locations of larger chains, but the independents win on quality.
 
 ## Late-night pizza
 

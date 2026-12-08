@@ -29,7 +29,8 @@ Butter chicken, dal makhani, naan fresh from the tandoor: North Indian comfort f
 
 South Indian food is a different world, dosas, idli, uttapam, sambar, coconut chutneys. It's lighter, more rice-based, and often vegetarian.
 
-- **[Namaste Diner](/restaurants/namaste-diner):** South Indian breakfast items alongside North Indian staples. Good for when one person wants dosa and another wants butter chicken.
+- **[Suvai Dosa's South Indian Cuisine](/restaurants/suvai-dosas-south-indian-cuisine-edmonton):** South Edmonton, 4.7★. A southside spot for South Indian cooking.
+- **[Nitara, Flavours of South India](/restaurants/nitara-flavours-of-south-india):** South Edmonton, 4.7★. Another solid southside pick for South Indian food.
 
 ## Pakistani and Punjabi crossover
 

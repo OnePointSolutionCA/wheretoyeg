@@ -26,7 +26,7 @@ amenities:
   - "Takeout"
   - "Family Friendly"
 tags: ["mediterranean", "lebanese", "halal", "manakish"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Minh Tuấn Ngô"

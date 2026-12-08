@@ -25,7 +25,7 @@ amenities:
   - "Sports Injury"
   - "Lunch Hour Slots"
 tags: ["chiropractor", "spinal", "active-release"]
-active: true
+active: false
 date_listed: "2026-08-20"
 reviews:
   - name: "Monster Girl Fitness"

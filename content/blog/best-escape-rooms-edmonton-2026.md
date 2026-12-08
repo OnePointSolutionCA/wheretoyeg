@@ -40,8 +40,6 @@ For when you need to throw something sharp at a wall and call it fun.
 
 **[Axe Monkeys](/activities-fun/axe-monkeys):** 4.8 stars. The original Edmonton axe-throwing spot. Great instructors, good for beginners, and they've got league nights if you get hooked.
 
-**[BATL Axe Throwing Edmonton](/activities-fun/batl-axe-throwing-edmonton):** 4.7 stars. Part of a national chain, but the Edmonton location holds its own. Clean lanes, solid coaching, good for groups.
-
 ## Laser tag in Edmonton
 
 Laser tag isn't just for kids' birthdays anymore. The Edmonton spots have stepped up with tactical arenas and multi-level courses.
@@ -49,8 +47,6 @@ Laser tag isn't just for kids' birthdays anymore. The Edmonton spots have steppe
 **[Tactical Laser Tag Classified YEG](/activities-fun/tactical-laser-tag-classified-yeg):** 4.9 stars. This is the real deal, tactical arena, serious equipment, multi-level course. Closer to airsoft than a kids' arcade.
 
 **[Laser City Laser Tag](/activities-fun/laser-city-laser-tag):** 4.6 stars. Good for families and casual groups. The arena is large enough to feel like you're actually in a game, not a hallway.
-
-**[Ultrazone Laser Tag Edmonton](/activities-fun/ultrazone-laser-tag):** 4.4 stars. West Edmonton Mall location, so it's easy to combine with food and shopping. Solid for a full day out.
 
 ## Bowling in Edmonton
 

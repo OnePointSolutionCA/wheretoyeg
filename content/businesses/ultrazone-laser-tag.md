@@ -26,7 +26,7 @@ amenities:
   - "Corporate Events"
   - "Family Friendly"
 tags: ["laser-tag", "team-play", "family-friendly"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Olena Lytvynenko"

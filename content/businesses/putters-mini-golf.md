@@ -26,7 +26,7 @@ amenities:
   - "Family Friendly"
   - "Black Light"
 tags: ["mini-golf", "indoor", "family-friendly"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Raf"

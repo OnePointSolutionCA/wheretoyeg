@@ -25,7 +25,7 @@ amenities:
   - "ICCRC-Regulated"
   - "Multilingual"
 tags: ["immigration", "permits", "pr", "consultants"]
-active: true
+active: false
 date_listed: "2026-08-20"
 reviews:
   - name: "Evgeniy Arbuz"

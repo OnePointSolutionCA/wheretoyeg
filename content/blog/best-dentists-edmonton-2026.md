@@ -25,8 +25,6 @@ Finding a good dentist in Edmonton shouldn't require a referral from three frien
 
 **[Manchester Dental](/medical/manchester-dental):** 4.8 stars. South side clinic with strong reviews for cleanings and restorative work.
 
-**[Century Dental Edmonton](/medical/century-dental-edmonton):** 4.7 stars. Established practice with experienced dentists. West end location with good parking.
-
 ## Emergency dentist Edmonton, where to go right now
 
 Dental emergencies don't wait for Monday morning. Here's what counts as an emergency and where to go:
@@ -52,7 +50,7 @@ Not every clinic takes walk-ins, but these do:
 
 - **[Emergency Dental Care](/medical/emergency-dental-care):** built for walk-ins
 - **[West Edmonton Mall Dental Clinic](/medical/wem-dental-clinic):** 4.5 stars. Inside WEM, open extended hours including weekends
-- **[Northgate Family Dental](/medical/northgate-family-dental):** 4.7 stars. North Edmonton, usually has same-day availability
+- **[The Dentists at Northgate](/medical/the-dentists-at-northgate-edmonton):** 4.7 stars. North Edmonton, usually has same-day availability
 
 Call ahead if you can, even walk-in clinics move faster with a heads-up.
 

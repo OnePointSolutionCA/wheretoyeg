@@ -25,7 +25,7 @@ amenities:
   - "Takeout"
   - "Delivery"
 tags: ["thai", "curry", "pad-thai"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Dani Le"

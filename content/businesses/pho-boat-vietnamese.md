@@ -25,7 +25,7 @@ amenities:
   - "Takeout"
   - "Family Friendly"
 tags: ["vietnamese", "pho", "banh-mi"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "E Kung"

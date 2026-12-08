@@ -27,7 +27,7 @@ amenities:
   - "New Patients Welcome"
   - "Kids Dentistry"
 tags: ["dentist", "family-dentistry", "invisalign", "kids"]
-active: true
+active: false
 date_listed: "2026-08-20"
 reviews:
   - name: "Paula Diaz Bollain"
