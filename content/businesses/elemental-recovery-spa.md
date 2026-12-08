@@ -22,21 +22,42 @@ hours:
   sunday: "8:00 AM–10:00 PM"
 photos: []
 rating: 4.4
-review_count: 65
+review_count: 89
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "massage"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Lisa Fuhr"
+    rating: 5
+    comment: |
+      I treated myself to a facial with Addison today, and the entire experience was exceptional from beginning to end!
+      
+      From the warm greeting at the front desk during check-in to the lovely farewell when departing, every detail made me feel welcomed and pampered. The treatment room was warm, inviting, impeccably clean, and incredibly comfortable. The heated treatment bed was an added touch of luxury!
+      
+      Addison’s knowledge, skill, and technique immediately put me at ease and allowed me to completely relax. The facial, head, and neck massage were undoubtedly my favourite parts of the treatment — absolute relaxation! She took the time to tailor the experience to my needs, using gentle yet effective techniques and quality products. That chocolate scented exfoliant worked amazing!!!
+      
+      I left feeling refreshed, relaxed, and thoroughly spoiled. I couldn't have asked for a better experience. I will absolutely be back and look forward to pairing my next facial with a hydrotherapy session!
+      
+      From my experiences at Elemental Recovery & Spa, I highly recommend Addison and the entire team for anyone looking for a truly exceptional spa experience!
+  - name: "Kelsey Chow"
+    rating: 5
+    comment: |
+      My husband and I went for a relaxing Monday of hydrotherapy and a couples massage. It was a great experience, clean facility, and very calming.
+      Robes, towels, and comfy sandals are provided for use in the facility.
+      The decor is beautiful and the change room and showers are clean with Salt Spring products. In the women's room, there are small amenities for comfort and styling after your session. The sauna has a dry sauna, hot pool, and a cold plunge pool plus loungers for relaxation (max 12 people in each 2.5h time block). Complimentary tea and infused water is available and light snacks can be ordered for an additional cost.
+      The couples massage was great and we added it at the end of the hydrotherapy. They direct bill as well, so that's super convenient for using our benefits.
+  - name: "Luisa Ramos"
+    rating: 5
+    comment: |
+      I usually do a spa day for my birthday, and this was such a treat! I started out with 2 hours of hydrotherapy, where I had enough time for 3 full cycles without feeling rushed. Afterwards, I had an amazing 1-hour massage with Kelly. She was incredible and left me feeling so refreshed, especially after being sore from Lagree and having regular mom brain going on! Every staff member was so nice and welcoming. 10/10 would recommend!
   - name: "Hannah"
     rating: 5
-    date: "2026-08-10"
     comment: |
       I don’t write reviews but I had such an amazing experience. The spa itself was beautiful, relaxing, and welcoming right from entry. But what really stood out to me was how incredible my facialist, Addison, was. I get facials somewhat often but she was so kind, professional, and knowledgeable, and I could tell she genuinely cared about making sure I had the best experience possible. She took the time to understand my skin and made the entire facial feel so personalized and relaxing, not rushed at all. My skin felt absolutely amazing afterward. She was truly the best facialists I’ve ever had, and I would definitely recommend her to anyone looking for a great facial and a relaxing experience. Wanting to try the hydrotherapy as well.
   - name: "Ashley St. Jean"
     rating: 4
-    date: "2026-06-21"
     comment: |
       I recently visited Elemental Recovery Spa and overall had a great experience. The facility is beautiful, especially the change rooms, which are thoughtfully equipped with robes, towels, wet-bag storage for bathing suits, combination-lock lockers, feminine hygiene products, a Dyson blow dryer, GHD straightener, and high-quality shampoo and conditioner.
       
@@ -47,25 +68,4 @@ reviews:
       One thing we were unsure about was the etiquette around conversation versus silence, as there wasn’t much guidance provided. While I enjoyed the experience, I personally find $79 for a 2-hour weekend visit a bit expensive and would be more likely to return at that price point if it were a private experience.
       
       Overall, it’s a beautiful and well-maintained spa with excellent amenities, and I’d rate it 4/5 stars.
-  - name: "Miel Papadopoulos"
-    rating: 5
-    date: "2026-05-28"
-    comment: |
-      Elemental Recovery and Spa is such a luxurious and relaxing experience. The atmosphere is beautiful, calming, and incredibly clean, and the staff are so welcoming and professional. Every treatment feels high-end and personalized, leaving you feeling refreshed and rejuvenated. Highly recommend for anyone looking to unwind and treat themselves.
-  - name: "Jaclyn Hlushak"
-    rating: 5
-    date: "2026-07-19"
-    comment: |
-      My visit to Elemental Spa was nothing short of elevated relaxation! We were here for a hydrotherapy session with a small group. Upon arrival we were greeted by the friendly staff, given our robes and shoes, and escorted to the change room. Miel was an extremely friendly and helpful attendant.
-      
-      The change rooms were a “wow” experience on their own. The lighting, choice of tile, luxurious floor to ceiling private tiled showers, and locally sourced personal care products were a nod to the care and thoughtfulness put into every detail.
-      
-      Once we were in the hydrotherapy area I was immediately taken to another world where I felt like the world outside was miles away and I was in a resort spa. The were ample loungers to sit on, a warm pool, cold plunge pool, and sauna. This is not your regular sauna - no detail or expense spared here, the real deal when it comes to sauna with true dry heat.
-      
-      If you value personal wellness, this is the place to enjoy some alone time or some tranquil time with family or friends. I can’t wait to visit again and make a ladies wellness date of it.
-  - name: "Brittany M"
-    rating: 5
-    date: "2026-05-24"
-    comment: |
-      I LOVED this place. I had been keeping up with their Instagram page and waiting for them to open and I was NOT dissapointed. They skipped no attention to detail. The whole place was beautiful and so relaxing. I did the hydrocircut this time but next time I’ll add a massage. Beautiful, clean, and relaxing. Can’t wait to come back
 ---

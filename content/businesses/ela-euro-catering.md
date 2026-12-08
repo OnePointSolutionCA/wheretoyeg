@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/ela-euro-catering-1.jpg", "/photos/ela-euro-catering-2.jpg", "/photos/ela-euro-catering-3.jpg"]
 rating: 4.9
-review_count: 190
+review_count: 198
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -30,28 +30,28 @@ tags: ["edmonton", "event-catering"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Joan Schmidt"
+  - name: "Marilyn Mcmillan"
     rating: 5
     comment: |
-      We recently had the pleasure of ElaEuro providing catering services for our daughter's wedding at Central Lions. Laura was excellent to work with and very accommodating. Everything went as planned with the staff providing a very delicious and sufficient meal from start to finish. There was plenty of choices for all of the guests and the food was excellent! Many positive comments were made regarding the service and the food. We would highly recommend their catering services. ( The pierogies and cabbage rolls are to die for!) Well done and thank you again!!!
-  - name: "B P Machine Ltd."
+      We attended a very good production of Nunsense in Devon this weekend and I was very impressed by the buffet lunch that was included. It was catered by Ela Euro Catering and both the meal and the desserts were delicious. The salads were fresh and tasty, the chicken was perfectly cooked and flavourful, as were the meatballs. The perogies were obviously made by experts and were probably the best I’ve eaten. The cakes, pastries and abundant fruit plates were wonderful and the star of the table was the gluten free pavlovas—also the best I have tried.  I highly recommend this catering company!
+  - name: "Alexandra Burchill"
     rating: 5
     comment: |
-      Our company recently hosted an Employee Appreciation event for approximately 70 people, and we chose Ela Euro Catering to provide the food. Ela and her team were wonderful to work with—friendly, kind, and very professional throughout the entire process.
-      The food was absolutely delicious, beautifully prepared, and presented with great attention to detail. There was more than enough for everyone, and our guests thoroughly enjoyed the entire meal. The perogies and crème puffs were especially popular!
-      The presentation was tastefully arranged and added a lovely ambience to the event. Everything was well organized and executed seamlessly.
-      We highly recommend Ela Euro Catering for any event or party. Their service is professional, well organized, and the food is outstanding.
-      Thank you to Ela and the entire team at Ela Euro Catering for helping make our event such a success!
-  - name: "Ava Wolf"
+      We had such a wonderful experience with Ela Euro for our wedding! From start to finish, they were punctual, professional, and incredibly easy to work with. They made the whole process feel seamless and stress-free, which is exactly what you want on such an important day.
+      
+      And the food was absolutely amazing! We are still getting compliments from our guests about how delicious everything was. It was clear that so much care and attention went into both the food and the service.
+      
+      We couldn’t be happier with our experience and would highly recommend Ela Euro to anyone planning a wedding or special event. They truly helped make our day even more memorable!
+  - name: "Louise Jubinville"
     rating: 5
     comment: |
-      Ela Euro Catering is a very agile company providing excellent food in a variety of settings. I had a recent pleasure to attend a large New Year Eve celebration at the Lions Center in Edmonton. Superb food served in many different ways to enhance the event. Beside Polish specialty dishes like a tripe soup, hunter stew, and red borscht with French pastry there were traditional Canadian dishes as Ceasar salad, chicken cutlets, and incredibly tasting meat loaf with some secret ingredients which totally rocked. It should be patented and sold in stores. It was moist, soft, but still holding it shape until melting away in my mouth. I never had such a delicious meatloaf. Describing all the dishes would take way to long. Attending crowd was so pleased, that nobody talked about anything else. Thank you, Ela.
-  - name: "Hellby MacKay"
+      Ela Euro catered my husband's 70th birthday party and they did an incredible job! The food was like home cooking at its best and the presentation perfect for the occasion. Laura was exceptional to work with in both the planning and execution of the food service. I would highly recommend Ela Euro for any catering needs!
+  - name: "Karen Sokol"
     rating: 5
     comment: |
-      My Sister had her wedding this Saturday and the wonderful staff at Ela Euro catered it. All the food was presented so beautifully. Every one of the dishes were so full of flavour and cooked to perfection. I was even fortunate enough to receive a few of the left overs, and I am so gleeful that I get to experience this meal once again. I will be ranting about this meal forever and ever! Thank you for feeding our family and friends!
-  - name: "Terry Knoop"
+      Ela Euro Catering were hired to cater our celebration of life for my mother in law. The presentation and taste of the meal was beyond anything I have ever had before. I wish I could give 6 stars. I would use them in the future and highly recommend. Thank you for the amazing meal.
+  - name: "Mary Ann RQ"
     rating: 5
     comment: |
-      Ela Euro did the catering for my father’s Celebration of Life and did a fantastic job. The food was excellent and we were extremely happy with how everything worked out. Thank you!
+      Such a good experience! Our Seniors (FSCA organization) held our 44th Anniversary there and we couldn't have been happier.  This is why we keep coming back. The food was good as always and more than adequate. Elizabeth and her crew continue to be friendly, kind, accommodating and helpful.
 ---

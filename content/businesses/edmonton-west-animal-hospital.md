@@ -22,7 +22,7 @@ photos:
   - "/photos/edmonton-west-animal-hospital-2.jpg"
   - "/photos/edmonton-west-animal-hospital-g2.jpg"
 rating: 4.6
-review_count: 2330
+review_count: 2397
 price_range: "$$"
 amenities:
 
@@ -30,6 +30,34 @@ tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Kat Phul"
+    rating: 5
+    comment: |
+      I came to the Edmonton West Animal Hospital for urgent care of a stray kitty who now belongs to me. He was showing signs of sickness and not eating. I was able to book an appointment within a few hours of calling and received excellent care. The staff there were very attentive and did a great job of listening to me and answering all my questions. Mr. Marshall is now feeling much better on his antibiotics and I’m so grateful for Edmonton West for helping his healing journey start so smoothly.
+  - name: "Earlclark Jules Camelotes"
+    rating: 5
+    comment: |
+      It was amazing experience and Doctor is very nice and polite. He treats my cat very well and explained well all the procedures before the vaccine. Highly recommended and great experience with my pet Misa and Yumi.
+  - name: "sarah lang"
+    rating: 5
+    comment: |
+      I have been here for a few visits with 2 of my kitties and each time has been great.
+      
+      Last night I had to take in my older cat and it was the first time she has not had to be sedated for an exam. She is pretty spicy and is typically impossible to examine without some form of sedation prior. I especially want to shout out Dr. Schuster. She has a way with cats. She was able to examine her & even picked her up to move her to the scale without getting scratched or bit. I am beyond impressed.
+      
+      Her treatment plan is great as well. It feels like enough to resolve the issues without recommending unnecessary treatments. I really value that she listened to what I told her and recommended treatments based off certain details.
+      
+      I would highly recommend this clinic to everyone.
+      
+      The pricing is very reasonable. And the scope of what they can do in this clinic is convenient.
+      
+      I also purchase vet prescribed food from this clinic for the last few months and every time I go in, it's a very pleasant experience.
+      
+      Thank you all for what you do! 🫶
+  - name: "Amy Sherstobitoff"
+    rating: 5
+    comment: |
+      Dr. Robert King treated our small cat at five months old for Poisoning after she drank medication for my child. The clinic was extremely fast at getting our kitten in dealing with the situation calmly assessing things giving me a full rundown with the actual doctor and giving me upfront costs as there was no surprise Bill they took very good care of her all day and dr. King made sure to touch base with me. I felt like I was heard understood and valued. It was a warm inviting atmosphere and I am generally grateful that they were able to help us out.
   - name: "Gina Foley"
     rating: 5
     comment: |
@@ -37,30 +65,4 @@ reviews:
       They have helped support our furry friends through all of their difficulties, big and small and were especially caring and sympathetic during our pets most difficult times.  Our cat Tiger lived until she was 19. Their proactive and attentive care helped her navigate several health problems and eventually allowed us help her peacefully cross the rainbow bridge. More recently, our dog Banshee, age 13, has been given a new lease of life thanks to their expert management of chronic pancreatitis and hypothyroidism. Thanks to their treatment, Banshee gets to engage in all of her favourite old hobbies that her illness briefly prevented her from enjoying.
       Finally, they went above and beyond in helping us transport our pets to the UK.  In order to transport our pets, we needed to ensure they were in good health and that all of their correct documentation was in order. Despite how complicated this could be at times, they helped support us through all of this.
       We are incredibly grateful for their compassion, expertise, and dedication over the years. Highly recommended to anyone looking for a veterinary team that genuinely cares. :)
-  - name: "Amy Sherstobitoff"
-    rating: 5
-    comment: |
-      Dr. Robert King treated our small cat at five months old for Poisoning after she drank medication for my child. The clinic was extremely fast at getting our kitten in dealing with the situation calmly assessing things giving me a full rundown with the actual doctor and giving me upfront costs as there was no surprise Bill they took very good care of her all day and dr. King made sure to touch base with me. I felt like I was heard understood and valued. It was a warm inviting atmosphere and I am generally grateful that they were able to help us out.
-  - name: "Jacqueline Odera"
-    rating: 5
-    comment: |
-      My Auggie is a spicy gal. She has fought treatment every step of the way but the staff at Edmonton West Animal Hospital have made this process so much easier. They do not surprise you with costs and will give you a full breakdown of treatment prior to giving the treatment. They are empathic and very kind to cat-moms like me with anxiety about these sorts of things. From the ladies at the front desk, to the vet techs, to the doctors, every person in this business has compassion and empathy like no other. We thank you!!
-  - name: "Виктория Слюсарева"
-    rating: 5
-    comment: |
-      We had our dog spayed on Monday at Edmonton West Animal Hospital & Spay/Neuter Centre, and we are truly grateful for the amazing care we received.
-      
-      I was extremely worried because my dog is like my child, but the staff’s professionalism, kindness, and compassion immediately gave me peace of mind. Everything was explained clearly, and my dog was treated with so much love and gentleness.
-      
-      Special thanks to Lina from Ukraine — she was incredibly attentive, supportive, and caring. She guided us through this stressful experience and made it so much easier for both me and my dog.
-      
-      Thank you to the entire team for your empathy, professionalism, and outstanding care. Highly recommended!
-  - name: "Jimmie D"
-    rating: 5
-    comment: |
-      My dog Eazy has been seen at this vet since he got fixed. They treat him so good. The doctors are amazing and have never tried to upsell a test or treatment option just to make money.
-      
-      Eazy goes every 4 weeks to get nails trimmed and they treat him so good. He struggled with them doing them at first because he doesn't like nails done but they have him so comfortable that he is actually starting to trust them. Their patients and calm presence it's amazing.
-      
-      I am so thankful for this clinic and would never take my animals to anyone else. .
 ---

@@ -22,7 +22,7 @@ photos:
   - "/photos/elite-dance-studio-2.jpg"
   - "/photos/elite-dance-studio-g2.jpg"
 rating: 4.8
-review_count: 84
+review_count: 85
 price_range: "$$"
 amenities:
 
@@ -30,55 +30,28 @@ tags: ["edmonton", "dance"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Belinda Brodziak"
-    rating: 5
-    comment: |
-      You know your favorite little coffee shop?
-      The one where you are remembered and welcomed.
-      The one that prides itself on its uniqueness and providing something a step above the rest.
-      The one that doesn't just meet a need but satisfies something in your soul.
-      That's the joy dancing at Elite can bring you.
-      
-      We initially sought out Elite Dance Studio as one of few studios that would teach ballroom dance to youth. Our family has since tried their youth recreational ballroom, youth competitive ballroom, as well as some of their adult classes.
-      
-      Elite Dance Studio quickly becomes a second home.
-  - name: "Bryan M"
-    rating: 5
-    comment: |
-      Had a great experience taking an intro hip hop class with Ryan. His classes were lighthearted, well-paced, and educational and his obvious passion and enthusiasm for dance made the classes very enjoyable.
-      
-      The location was a bit out of the way and it would have been nice to have a mirror for practice but these are very minor complaints that didn't detract from the overall experience. Would highly recommend for anyone looking to get into and explore hip hop dancing.
-  - name: "Kewei"
-    rating: 3
-    comment: |
-      I previously left a positive review earlier in my training; after completing over 2 years in the competitive ballroom dance program, my perspective has evolved after the full experience, and here are as follows below:
-      
-      I trained at Elite Dance Studio as an adult in the Pro-Am competitive ballroom dance program for approximately 2.5 years.
-      
-      During that time, I invested significant time and financial resources into private lessons, competitive practices, and competitions (local and out-of-province). I practiced consistently, reviewed videos, took detailed notes, and actively asked for feedback on progression.
-      
-      The instructors are technically skilled, and the studio emphasizes discipline and competitive standards.
-      
-      For adult competitive students, here are important considerations:
-      • There was no written or objective progression framework outlining typical timelines between levels
-      • Advancement criteria were not formally documented and relied on instructor assessment
-      • Progress discussions were primarily verbal rather than structured in measurable benchmarks
-      • Costs can escalate beyond private lessons (competitive practices, mock events, visiting coaches, Pro-Am competitions, etc.)
-      • Dance competition expenses can range approximately $1,000–$3,500+ per event, excluding travel and accommodations
-      
-      This model may work well for students who are comfortable with open-ended timelines and long-term financial commitment.
-      
-      For adults seeking clearly defined benchmarks, written evaluation criteria, and predictable budgeting, I recommend clarifying expectations in detail before committing to an intensive competitive track.
-      
-      Ultimately, I chose to step away because the financial structure and progression model no longer aligned with my personal goals.
-      
-      This review is shared to provide transparency for future competitive students so they can make informed decisions.
   - name: "Anna Groat"
     rating: 5
     comment: |
       My husband and I took dance lessons at Elite in preparation for our wedding! We chose our song and worked with our instructor, Jim, to plan a beautiful and simple choreography. He was very flexible and communicative from first lesson to final preparation! As this was our first experience with dance lessons together, Jim offered his expertise and was patient with our awkwardness while listening to our needs and wants. Within 5 lessons we were feeling confident for the big day and had little to no need for extra practise - even with spins and a lift! We are looking forward to returning to Elite for future date nights and highly recommend them for couple’s choreography.
+  - name: "Elizabeth Chaves"
+    rating: 5
+    comment: |
+      Our daughter has been dancing at Elite Dance Studio for about 3 years and we are so grateful to be part of such an amazing environment! The teachers are amazing; focused on detail, supportive and truly care about each dancer’s growth. The studio also has a warm, family-like community that makes every dancer feel valued. Highly recommend!
+  - name: "Heather Taylor"
+    rating: 5
+    comment: |
+      We used Elite Dance Studio for wedding dance lessons and our instructor Jim was fantastic! He was a great teacher and helped us make a beautiful first dance for our wedding. As well, their studio was beautiful and their dance lesson packages were very reasonable! We had a great experience and have found a new hobby that we can do together.
   - name: "Mazn Mangory"
     rating: 5
     comment: |
       We used Elite Dance to help us with our first dance in preparation for our wedding. Jim went above and beyond for every part of our dance lessons. We selected the silver package (I believe it was called that). We don't have any dance ability lol so choosing this package helped us to get 8 practice sessions in. Jim was able to get us in shape for our first dance. The facility is nice but can get hot in the warm summer days. Thank you Jim!
+  - name: "Tanner Dale"
+    rating: 5
+    comment: |
+      We paid for the 8 class package with Jim Deglau to get ready for our wedding! Jim was fantastic to work with - positive, understanding that we were beginners, and his schedule was very flexible for scheduling classes on evenings and weekends! He loved to crack jokes which put us at ease. He’s very good at what he does and it shows!
+      
+      He helped us choreograph a routine to hit big moments in our song, and helped us practice to ensure we could look good dancing! It was the talk of our wedding! Not to mention, it was under half the price other studios in Edmonton quoted us.
+      
+      We had an amazing time - this was a fun date night activity leading up to our wedding, and we will be going back for other dance classes with Elite!
 ---

@@ -22,37 +22,33 @@ hours:
   sunday: "12:00 PM–5:00 PM"
 photos: []
 rating: 5.0
-review_count: 90
+review_count: 94
 amenities: []
 tags: ["edmonton", "acupuncture"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Heather MacArthur"
+  - name: "MD"
     rating: 5
-    date: "2026-07-31"
     comment: |
-      Eileen is amazing, I had never had acupuncture before and she was very informative, friendly and professional.  Every time I go I feel my energy lifted and well being amplified.  Highly recommend, she is very knowledgeable in Chinese medicine and also an amazing human.  ♥️♥️♥️
-  - name: "Leslie Siegrist"
+      I’ve been seeing Eileen for quite some time and have been so happy with my experience! After struggling with long cycles and being told everything was “normal,” I wanted a more natural approach without relying on birth control. Since starting treatments with Eileen, I’ve noticed improvements in my cycle length, as well as less jaw tension and clicking after appointments. Eileen has such a sweet, calming demeanour and always goes above and beyond to listen and support my concerns. I’m so grateful I found her and highly recommend her!!
+  - name: "Nataliia Barkalova"
     rating: 5
-    date: "2026-07-22"
     comment: |
-      Eileen is an amazing acupuncturist. Her knowledge & skills are top class!  She not only treats the “trouble” areas, she cares for the whole body.  I would highly recommend her and if I could I would give her 10 stars!⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️
-  - name: "Juby Sprake"
+      I had never tried acupuncture before, but after my very first session with Eileen I knew it was absolutely right for me! She is incredibly knowledgeable, professional, and caring.I love how she combines acupuncture with other treatments, including facial treatments, to create such a wonderful and relaxing experience
+      I always feel comfortable and well taken care of with her. I genuinely enjoy every session and am so happy I found her.
+      I highly recommend Eileen to anyone looking for an excellent, caring, and dedicated specialist. She truly loves what she does, and it shows in the quality of her work. Thank you, Eileen for always making every visit such a great experience.
+  - name: "Melissa Jayne"
     rating: 5
-    date: "2026-07-06"
     comment: |
-      I’ve had acupuncture treatments for many years and have seen several practitioners, but Eileen is by far the best.  Her knowledge, professionalism, and genuine care are exceptional, and her expertise in facial acupuncture is truly outstanding.  I always leave feeling refreshed and well cared for.  She has truly raised the bar for acupuncture care.  Five stars without hesitation!
-  - name: "Marianne Stover"
+      I could never recommend Eileen enough. She has been an integral part of my journey back to restored health.
+      She is very knowledgable in her craft, and she is also very intuitive. She uses a multifaceted approach to her treatments, and seems to always know exactly what to do for me;) I see both immediate results as well as ones that unfold over the days following my monthly appointments with her. You can tell she genuinely cares, and she has this beautiful shiny presence that makes a person feel right at home 💗
+  - name: "Caroline Ecoutin"
     rating: 5
-    date: "2026-05-19"
     comment: |
-      I started going to Eileen to ease stress in my neck, shoulders and whole body. Her treatments are incredible and she delivers them with detail and care.
-      
-      My partner (a chef) started going shortly after me, and has found huge relief in tight calf and back muscles. Highly recommend!
-  - name: "Courtney Gette"
+      Eileen is my go to therapist when my body feels down. Even if you come see her for one issue, she will work on the whole body in many ways, not just needles. She is very skilled and generous in her care and intentions. I love our chat at the start of a session, she wants to know her clients to provide the best care and I can sense that a lot. I found her on reddit to be honest, where people mentioned her name. I'll never go elsewhere. I got results on my face after 2 sessions of acupuncture. Not small. BiG results. Thank you Eileen❤️
+  - name: "Hazel Grace Deneve"
     rating: 5
-    date: "2026-03-13"
     comment: |
-      I cannot say enough good things about Eileen! She is incredibly intuitive and takes care to create a plan that is individual to you. It is obvious she genuinely wants to provide the best treatment possible and sees your healing as success. I always leave feeling great!
+      Where do I begin? Eileen has been the nicest and kindest acupuncturist I have ever been to. She cares so much about her clients. I always leave feeling 1000x better even just after 1 treatment. Thank you so much for being awesome Eileen!
 ---

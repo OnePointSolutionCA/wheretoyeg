@@ -6,7 +6,7 @@ subcategory: "cuts-styling"
 neighborhood: "Spruce Grove"
 address: "70 McLeod Ave, Spruce Grove, AB T7X 3C7"
 rating: 4.3
-review_count: 333
+review_count: 336
 tier: "featured"
 phone: "(780) 962-9364"
 website: "http://www.elegancehair.com/"
@@ -14,6 +14,18 @@ google_maps: "https://maps.google.com/?cid=15395847278162601052&g_mp=Cidnb29nbGU
 photos:
   - "/photos/elegance-hair-design-g0.jpg"
 reviews:
+  - name: "Carissa Town"
+    rating: 5
+    comment: |
+      I’ve been coming to Elegance for a while now with my kids, and I decided to give Jade a shot since I’m usually pretty picky when it comes to my hair cuts.
+      
+      I absolutely loved how she took the time to double-check what I wanted, asked what I thought throughout the appointment, and made sure I was happy with everything. She was very polite, kind, and made me feel comfortable the whole time.
+      
+      I’m so happy with how my hair turned out and would definitely recommend Jade to anyone! 💜
+  - name: "Jonathan Hretsina"
+    rating: 1
+    comment: |
+      My teenage son got his haircut today for $29. When he got home my wife said that it was still too long & needed some more trimming. He called back and they said they would trim it for free. He goes back & then they tell him its going to cost an extra $10. He paid the extra fee, got the trim & left. That is horrible customer service & unfortunately for them they just lost a potential new customer & now my son will tell other people about his experience. Charge an extra $10 for trim when you said over the phone you would do it for free, pathetic.
   - name: "Annissa Anderson"
     rating: 2
     comment: |
@@ -29,14 +41,6 @@ reviews:
       Please avoid this place if you are wanting a haircut for a child. Jim has no patience whatsoever with children, he grabbed my toddler by the neck, just to get him to stay up (mama bear that’s protective), I still let it go because I’m understanding my child is not cooperating. At the end of it all he purposely cut him with the razor all because he was frustrated with him, to top it all of he was blaming my child. You be rhe judge!
       
       PLEASE PLEASE DO NOT SUPPORT THIS BUSINESS. Narcissistic person who has no patience. No care at all.
-  - name: "Divina Gossen"
-    rating: 5
-    comment: |
-      Third time coming here for haircuts with my daughter and we are always happy with the results. SIM is friendly, patient, and really does a great job. We’ve never been disappointed. Highly recommend!🤗❤️
-  - name: "Trish Torgerson"
-    rating: 5
-    comment: |
-      I saw Jade April 2 she cut my hair quick and effectively. Jade is amazing and I will recommend friends and my family member sees her as well. THANK YOU JADE!! I give a 10 plus star review
 hours:
   monday: "10:00 AM–7:00 PM"
   tuesday: "10:00 AM–7:00 PM"

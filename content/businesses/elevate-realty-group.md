@@ -20,7 +20,7 @@ hours:
   sunday: "8:00 AM–9:00 PM"
 photos: ["/photos/elevate-realty-group-1.jpg", "/photos/elevate-realty-group-2.jpg", "/photos/elevate-realty-group-3.jpg"]
 rating: 5
-review_count: 343
+review_count: 354
 price_range: "$$"
 amenities:
 
@@ -28,37 +28,73 @@ tags: ["edmonton", "real-estate"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Amanda MacDonald"
+  - name: "Mieke Cameron"
     rating: 5
     comment: |
-      Brent Anderson was an excellent real estate agent throughout the purchase of my first home. I first connected with Brent over a year ago to view a property that had been listed. While it wasn't the right fit for me, Brent took the time to listen to what I was looking for and understood my needs and requirements.
+      Brent Anderson became my realtor June 13, 2026. Living out of province, many of our dealings were virtual, although in the last few weeks, we also worked in person.  We found him to be knowledgeable,  accommodating and quick to respond.
       
-      From there, he narrowed my search and consistently sent me listings that matched my criteria, reaching out whenever he found a property he thought would be a great fit. His guidance and attention to detail ultimately helped me find the perfect home for me, and I'll be closing on it this week.
+      In our first interaction, he did an in-person virtual walk through, allowing us to ask our questions along the way.  This was a good beginning to our relationship! In subsequent property visits, he was willing to work with family members who lived in Edmonton. They also enjoyed working with Brent.
       
-      As a first-time homebuyer, the process felt overwhelming at times, but Brent was patient, knowledgeable, and always willing to answer my questions. His support and clear communication gave me peace of mind every step of the way.
+      In all, we considered many options and saw over 10 properties. He helped us through the process of making offers,  inspections and purchase. He was willing to arrange 2nd visits when necessary.  He was responsive to our needs and questions, but never pushy.  It was a good experience. As a realtor,  Brent Andrrson deserves an A+ !!
+      Mieke Cameron
+  - name: "Mark"
+    rating: 5
+    comment: |
+      100% RECOMMEND!
+      We are incredibly grateful to have had Crystal Quan as our realtor throughout our home-buying journey. From the very beginning, Crystal was professional, patient, knowledgeable, and always willing to go the extra mile to help us.
       
-      I'm incredibly grateful to have had Brent as my realtor and would highly recommend him to anyone looking to buy a home. I'm so excited to get my keys and move into my new place soon!
-  - name: "Bernie S"
+      She listened to what we were looking for, answered all of our questions, guided us through the process, and made what could have been a stressful experience feel so much easier. We always felt that she genuinely cared about finding the right home for our family-not just making a sale.
+      
+      Crystal was always there when we needed her and worked hard to make sure our interests were taken care of. We truly appreciate all the time, effort, and dedication she put into helping us.
+      
+      Without a doubt, Crystal is the best realtor we could have asked for, and we would 100% recommend her to anyone looking to buy or sell a home! Thank you so much, Crystal, for everything you've done for Cadiz family!
+  - name: "michelle mcnally"
     rating: 5
     comment: |
-      We truly couldn’t have done this without Kristen Cathcart. She stayed patiently with us through every showing, every question, and every decision. Especially as first time home buyers we had a lot of questions that we needed clarity on, but she guided us through every step and made the whole process effortless.
-      You can tell she genuinely care about helping people find not just a house, but a home.
-      Her work ethic and commitment was incredible, and we’re thankful to have had her by our side during such an important milestone. I highly recommend her to anyone looking for a realtor in the Edmonton area.
-  - name: "NHds"
+      Hi Katherine Kwan
+      
+      I cannot say enough wonderful things about my experience working with you. From beginning to
+      end, you have been absolutely magnificent, and I am incredibly grateful to have had you by my
+      side throughout this entire process.
+      Your communication has been exceptional. You kept me informed every step of the way,
+      provided regular updates, and was always available to answer any questions or concerns with
+      patience, knowledge and understanding. You went above and beyond by connecting me with a
+      financial advisor, lawyer and home inspector, ensuring I had the right people and support in place
+      throughout the process.
+      What truly sets you apart, though, is how genuinely you understood me and what I was looking
+      for. You seemed to just get me right from the start. You understood my needs, anticipated what I
+      wanted, and guided me in the right direction without ever making me feel pressured or
+      overwhelmed.
+      Buying and navigating a new chapter can be stressful, but you walked me through every step
+      with such kindness, patience, empathy and reassurance. You made what could have been an
+      overwhelming experience feel manageable, comfortable and, most importantly, seamless.
+      I honestly cannot thank you enough for the care, dedication and genuine thoughtfulness you
+      brought to this experience. You are so much more than a realtor; you are someone who seems to
+      truly cares about their clients and goes above and beyond to make sure they feel supported.
+      I would recommend you without hesitation to anyone looking for a realtor who is
+      knowledgeable, attentive, compassionate and genuinely invested in their clients. You have been
+      an absolute pleasure to work with, and I feel incredibly fortunate to have had you guiding me
+      through this transition.
+      Thank you for everything. You have made a lasting impression, and I cannot express how much I
+      appreciate you!
+      
+      Sincerely Michelle
+  - name: "Jessica Herfort"
     rating: 5
     comment: |
-      We recently worked with Katherine Kwan for the second time, and once again she was absolutely amazing. She helped us buy our condo back in 2021, and now she’s helped us find and purchase our forever home.
-      Throughout the entire process, Katherine went above and beyond. She was always quick to answer our questions, gave honest and thoughtful advice, and her knowledge of the market really gave us confidence every step of the way. She genuinely cares about her clients and always made us feel like a priority.
-      We’re so grateful to have had her by our side for two major milestones in our lives, and we wouldn’t hesitate to recommend her to anyone looking for a realtor! Thank you, Katherine, for all of your hard work and dedication :)
-  - name: "Kevin Pereira"
+      We worked with Jesse Richards on purchasing and selling our home. Jesse was an absolute pleasure to work with. He listened to all of our concerns and tailored his approach to the feedback we shared. Jesse made purchasing a new home a breeze. He was always punctual and flexible. Jesse walked with us through the homes and carefully listened to each concern, providing information we might not have known along the way such as warranties on products. During the negotiation phase, Jesse was honest on the pricing and quick to get back to us.
+      
+      When it came to selling our house, Jesse was wonderful. He assisted us to best prepare our home to be listed. He communicated well when people wanted to view our home and the feedback provided.
+      
+      We would recommend Jesse to everyone and would use him again — if we were to ever sell! Jesse is great with kids too if you’re searching with your little ones! He sure left a positive impression on our little one!
+      
+      Jesse is reliable, honest, punctual, and kind!
+  - name: "Caity M."
     rating: 5
     comment: |
-      Brianna Wagner She is our real estate broker we have worked with her for a long time  while we searched for our very first home. From day one, she was incredibly patient, knowledgeable, and supportive through what turned out to be a long journey. Her attention to detail during the offer, process and negotiations was outstanding. Every step of the way she made sure everything went smoothly.
-      Thank you Brianna in finding our perfect first home.
-      If you're looking for a dedicated, trustworthy, and truly caring realtor, look no further. We are so grateful. Thanks again from Sheryl & Kevin.
-  - name: "Karen J"
-    rating: 5
-    comment: |
-      Absolutely loved working with Robert Hasek! He was knowledgeable, honest, organized, and always made me feel like I was in good hands. He wasn’t afraid to steer me away from a bad decision and helped me find a home that was a great fit and great value. We clicked right away, which made the process much easier.  I couldn’t be happier with how everything turned out. Highly recommend!
-      Karen J.
+      We had a fantastic experience with Damara Carnegie; she is wise, honest, and it was clear she had our best interest in mind.
+      
+      While viewing houses, she would point out various things to consider and if we were willing to deal with the challenges of the property, whether big or small. I can't overstate how knowledgeable she is, and how helpful her insights were. There were so many instances where she had our back, fighting for what we wanted while also being realistic and down to earth about everything.
+      
+      Simply put, Damara is great at what she does, she's a true gem. On top of being a great realtor, she's a pleasure to work with and talk to. Our first home is perfect for us, thanks to Damara.
 ---

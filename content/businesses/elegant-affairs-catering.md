@@ -6,7 +6,7 @@ subcategory: "event-catering"
 neighborhood: "St. Albert"
 address: "25 Grosvenor Blvd, St. Albert, AB T8N 1P3"
 rating: 4.8
-review_count: 71
+review_count: 70
 tier: "featured"
 phone: "(780) 709-6070"
 website: "http://elegantaffairscatering.ca/"
@@ -18,22 +18,23 @@ reviews:
     rating: 5
     comment: |
       John and the team at Elegant Affairs are exceptional!! We had John cater our wedding and the food was amazing. Leading up to our day, John was always available to answer questions and very accommodating to dietary restrictions. He was readily available to make changes if need be and catered to what we were looking for. John went above and beyond. Our guests raved about his food. His service and personable attitude made working with John a breeze. Thank you for everything.
-  - name: "Haley 2112"
+  - name: "Portia & Trevor Pols"
     rating: 5
     comment: |
-      John and everyone at Elegant Affairs Catering are amazing to work with, and we got endless compliments on how good the food was. John took excellent care of us, answering all our questions promptly, and making adjustments to our quote whenever we asked. The day of everything ran so smoothly, they are very professional. I would highly recommend Elegant Affairs for your next event!
+      We hired John and his team for ur wedding of 140 people and could not have been happier with the result. The food was excellent, they were on time, their communication was great and they were extremely accommodating. We had a buffet style and John served my husband and I plate service. We would recommend them to everyone!!
+  - name: "Josh Clark"
+    rating: 5
+    comment: |
+      We strongly recommend John and the Elegant Affairs catering team for your upcoming event. Communication was clear and the price was fair. We had the Ukrainian Buffet for approximately 110 people for our wedding and all of the guests spoke highly of the food. They were also very straight forward on which foods contained what ingredients so our allergy restricted guest didn’t have any issues on what to eat.
+  - name: "Abbie Giesbrecht"
+    rating: 5
+    comment: |
+      I truly can't say enough good things about John and the team.After our last-minute wedding venue change, they didn't hesitate for a second to help make everything work. They were accommodating, kind, and made the whole process so much less stressful.And the food… absolutely incredible. Guests were coming up to us all night telling me how amazing it was! The staff were so friendly and kept checking in throughout the evening to make sure everything was perfect.
+      Thank you all so much for being such a huge part of our day. If you're looking for a caterer, look no further!
   - name: "Sydney Logan"
     rating: 5
     comment: |
       I highly recommend booking with John with Elegant Affairs! John and his team were amazing for my wedding May 23 2026. We had the Ukranian buffet and poutine late night snack. Not only were the prices reasonable, the food was amazing! I have received so many compliments on the food and that the food was a highlight of our wedding. In addition, John made sure to take care of us- checking in on my husband and I, and bringing us food throughout the dinner service. John is such a lovely person and we truly enjoyed having him at our wedding!
-  - name: "Cody Nisbet"
-    rating: 5
-    comment: |
-      Elegant affairs catered our wedding and it was phenomenal. The planning was seamless and day of they took care of everything. They had been at our venue before so they just showed up and went to work. The food was talked about all weekend and we joked that we wished we had another plate at the end of the night (delicious). Food was amazing and very reasonably priced. 100% would recommend.
-  - name: "Cara Perozok"
-    rating: 5
-    comment: |
-      Elegant Affairs catered my daughter's wedding reception of 250 people in June 2026. They were very professional in their conduct,  even checking occaisionally during the dinner with the head table to make sure everything was well. I still hear from guests how good the food was, and several of them said they would use Elegant Affairs in the future. The food was on time, delicious, and the staff were considerate and easy to deal with.
 hours:
   monday: "9:00 AM–5:00 PM"
   tuesday: "9:00 AM–5:00 PM"

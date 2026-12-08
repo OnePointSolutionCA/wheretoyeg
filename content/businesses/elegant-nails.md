@@ -23,36 +23,43 @@ hours:
 photos:
   - "/photos/elegant-nails-g1.jpg"
 rating: 4.6
-review_count: 207
+review_count: 209
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Wintuur Cold"
+    rating: 5
+    comment: |
+      Great service! I showed a picture of what I wanted and they delivered no problem. The staff are friendly and kind and their prices are one of the best I’ve seen compared to others.  Image work done by Anna and Le. Would definitely go back again.
   - name: "Sydney Turner"
     rating: 5
-    date: "2026-07-21"
     comment: |
       Absolutely love my set I got done a couple days ago,. They make sure you leave with exactly what you want even if it means staying late! Thank you guys so much. Favourite set yet. We definitely be going back!
-  - name: "Eden Alene"
+  - name: "Shay LeClair"
     rating: 5
-    date: "2026-06-25"
     comment: |
-      ​I had my nails done by Anna and she did a phenomenal job! They look so incredibly natural and beautiful. 🤩 If you want flawless, gorgeous nails, go see Anna!
-  - name: "Esther Lei"
+      If I could give Elegant Nails 10,000 stars, I absolutely would!! 🤍
+      
+      I brought my 3-year-old daughter in to get her nails done after she had been asking me forever, and I genuinely cannot say enough amazing things about how wonderful the ladies were with her.
+      
+      She was a little nervous and scared at first, but they were SO incredibly sweet, patient, and welcoming. They made her feel completely comfortable and made the whole experience so special for her.
+      
+      The lady who did her nails was beyond accommodating. She let my daughter sit in one of their chairs while she did her little manicure, and when it came time to do her toes, she literally sat on the floor to make sure my daughter was comfortable. 🥹🤍 That kind of patience and kindness means so much, especially when you’re bringing in a little one for their first nail experience.
+      
+      By the end, my daughter was SO happy and proud of her nails, and she is already asking when she can go back and get them done again! 😂💅
+      
+      I’ve been coming to Elegant Nails and have never had a bad experience, but seeing how amazingly they treated my daughter made me love this salon even more. I truly cannot stress enough how wonderful these ladies are.
+      
+      Thank you for making her first nail appointment such a happy and memorable experience. 🤍 We will absolutely be back!
+  - name: "Reem Salame"
     rating: 5
-    date: "2024-08-20"
     comment: |
-      I’ve been going here for the past 4 years and am always happy with my experience. The ladies are always super nice and the pricing is also super reasonable. The ladies are also super experienced and great at their craft. I often show them a picture of what I want and they are able to replicate it/ similar design (including colour matching for me which is nice because i suck at determining the colour). When I get extensions, my nails also aren’t super thick and look very natural. Overall would recommend!
+      My favourite go-to salon! They always cater to what I would like and staff is always so friendly ❤️
   - name: "Jasmine Jadot"
     rating: 4
-    date: "2025-03-20"
     comment: |
       Feeling BLUE today… more like finding this place became my happy place! Took good care of me… best pedicure [Thank you DAISY]… ingrown nails & even embedded piece of glass 🫣gone. They even stayed after hours to complete a fill with my design interest, without rushing even tho I was the one feeling bad. Super sweet ladies, busy place next time I’ll book a proper day off to do my nails since I noticed they care about making you happy not just a paying customer. This BLUE is a happy blue I will be back. Thank you Daisy  & Anna. I really appreciated your service.
-  - name: "Sejla Sadic"
-    rating: 5
-    date: "2026-04-23"
-    comment: |
-      Been going here for well over 15 years, the ladies are all amazing! Big shout out to Lilly and Anna, they always do a fabulous job!!
 ---

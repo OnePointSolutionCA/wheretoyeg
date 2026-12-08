@@ -15,16 +15,16 @@ google_maps_url: "https://maps.google.com/?cid=3561104615153597754"
 latitude: 53.585
 longitude: -113.567
 hours:
-  monday: "9:00 AM–5:00 PM"
-  tuesday: "9:00 AM–5:00 PM"
-  wednesday: "9:00 AM–5:00 PM"
-  thursday: "9:00 AM–5:00 PM"
-  friday: "9:00 AM–5:00 PM"
+  monday: "8:30 AM–5:00 PM"
+  tuesday: "8:30 AM–5:00 PM"
+  wednesday: "8:30 AM–5:00 PM"
+  thursday: "8:30 AM–5:00 PM"
+  friday: "8:30 AM–5:00 PM"
   saturday: "Closed"
   sunday: "Closed"
 photos: []
 rating: 4.6
-review_count: 171
+review_count: 176
 amenities:
   - "Electronics Recycling"
   - "Computer Pickup"
@@ -32,7 +32,31 @@ amenities:
   - "Drop Off Depot"
   - "Non Profit"
 tags: ["electronics-recycling", "computer-recycling", "e-waste", "data-wiping", "computer-donation", "non-profit", "north-edmonton"]
-reviews: []
+reviews:
+  - name: "Erin Wilcosh"
+    rating: 4
+    comment: |
+      We’ve always had a great experience with ERA’s pickup team. The staff who come out are friendly, professional, and great to deal with, and their response times are excellent!
+      
+      My only frustration has been the number of different representatives who frequently contact our business asking if we need pickups. It can be a bit overwhelming, especially when we only require their services occasionally.
+      
+      That aside, everyone I’ve dealt with has been lovely, and I really appreciate their friendly service and quick responses!
+  - name: "Jovan Dokic"
+    rating: 5
+    comment: |
+      As an IT business, we often have old hardware that needs to be recycled and every time we reach out to ERA Edmonton, they are quick and friendly to respond to our request for hardware pickups.  The team comes at the scheduled time and the large pile of old IT hardware gets taken out of our office within minutes.  Great service and communication and we will definitely keep using ERA to dispose of and recycle old and outdated IT hardware and electronics.
+  - name: "Mrs Carey"
+    rating: 5
+    comment: |
+      I had a great experience working with David and Justyce. Both were extremely professional, helpful, responsive, and accommodating throughout the entire process. They made everything easy and were willing to work with us to meet our needs. I truly appreciated their excellent customer service and would highly recommend them and the company!
+  - name: "B. Han Ong"
+    rating: 5
+    comment: |
+      I have been dealing with ERA for more than 7 years+. Of course our company have been calling ERA to pickup old IT equipments more than that. They also did an awesome job by sorting things out, counted and most importantly very friendly crews. Highly recommended.
+  - name: "Kanoy Bexon"
+    rating: 5
+    comment: |
+      Matthieu, Bruno, and Fabrice were really wonderful. Customer service was 10/10 and they exceeded my expectations and they got everything recycled that I needed recycled. They're a good group. They trust each other. The driver is super confident in his abilities. The way he was able to back that truck up in a very difficult angle was just very, very good to see and I would definitely call again if I needed anything recycled. Thank you
 active: true
 date_listed: "2026-12-05"
 ---

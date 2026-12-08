@@ -22,7 +22,7 @@ photos:
   - "/photos/elite-massage-care-clinic-inc-2.jpg"
   - "/photos/elite-massage-care-clinic-inc-3.jpg"
 rating: 4.9
-review_count: 200
+review_count: 210
 price_range: "$$"
 amenities:
 
@@ -30,25 +30,26 @@ tags: ["edmonton", "massage-therapy"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Elvira Bacruya"
+  - name: "Lei Punzalan"
     rating: 5
     comment: |
-      My husband and I had the best massage experience with Josie. My husband went first, and when he told me how good she was, I immediately decided to get an appointment the next day. What my husband said was true — she’s really good.From the moment the session began, she made us feel comfortable and at ease with her warm and professional approach. Her technique was exceptional—she knew exactly how to find and release the tension in my body, balancing firm pressure with soothing strokes. I left the session feeling completely relaxed, refreshed, and re-energized.
-      We will definitely come back again, and I will highly recommend her to others.
-  - name: "Lyla Potts"
+      Had a good massage with Luz! I heard she’s a new therapist, but honestly, her work felt like she’d been doing it for years. ⭐️ 10/10 massage! Every stroke was so relaxing, and the stretching was definitely my favorite part. She was really good, and I’d definitely recommend her!
+  - name: "Sorina Daroczi"
     rating: 5
     comment: |
-      I had a BOMBASTIC time. Marceline, the angel, provided me with such great service that I 100% recommend her. She was very accommodating and kind, always checking in on me and made sure I was comfortable. I came in for my first time not knowing what to expect, and I'll admit, I never realized how much stress my shoulders were under until Marceline gave the attention they needed. I left the place feeling like I was floating on a cloud, I never felt so relaxed. This was one of the better decisions I made in quite a while. A nice gesture to myself that I don't regret making whatsoever. I'll forever be grateful to the service that I was provided that day!
-  - name: "Sherlyn Baluyut"
+      Marsilyn is one of the most skillful massage therapists I've met. Her approach is much different from the deep tissue massages I've had in the past. Thank you, Marsilyn.
+  - name: "Cee-Cee Rockwell"
     rating: 5
     comment: |
-      Ljupka is incredible. Her lymphatic massage was gentle, precise, and genuinely effective. I left feeling lighter, less bloated, and deeply relaxed. She creates such a calm, welcoming environment and explains everything in a way that makes you feel completely comfortable. Highly recommend her to anyone looking for real results and exceptional care.
-  - name: "Adrian Dimailig"
-    rating: 1
-    comment: |
-      Me and my wife went for a massage last Tuesday (June 23, 2026) the one who massage me is good but the bed and the headrest is so uncomfortable as you can feel the metal in your body particularly in the headrest as the foam keeps on sliding. The worst is the massage to my wife that instead of getting a well deserve rest and relaxation why wife got stressed. She keeps on telling the staff as to where she needs to concentrate and the amount of pressure that she needs to put but nope she was just like gliding her hands to her body. The money that we paid for 1.5 hours is not worth it. Some a business who's charging too much for a service that the customer is availing, they should give a proper service worthy of the price. Upgrade your equipment and train your staff properly.
-  - name: "Karen Hugya"
+      Highly Recommend Marsilyn, Professional, Humble and a Wonderful Massage Therapist. I fell asleep the first time with a relaxation massage and my sinuses were literally decongesting the second time with a deep tissue massage.
+      
+      Thank-you Marsilyn!!
+  - name: "Victor I. Daroczi"
     rating: 5
     comment: |
-      I have had a knee replacement and am struggling with bending and straightening my leg. I found the therapeutic massage from Jason really helped my tight muscles. He was careful to avoid any sensitive areas around the knee, but worked on the muscles and I found relief. I felt listened to. Thank you.
+      I really appreciated the attention to care. Your professional therapist is very knowledgeable and experienced. Great location with easy access and very clean. Thank you for the effort and guidance.
+  - name: "Mohammad Askari"
+    rating: 5
+    comment: |
+      The clinic staff are very professional and welcoming. My therapist, Marsilyn, was excellent and truly an expert at what she does. I really appreciated her professionalism, expertise, and support throughout my experience. Thank you to the entire team!
 ---
