@@ -4,7 +4,7 @@ slug: "oxyderm-laser-hair-removal-clinic-edmonton"
 category: "spas-esthetics"
 subcategory: "laser-hair-removal"
 tier: "featured"
-description: ""
+description: "Oxyderm Laser Clinic and Academy in Edmonton offers laser hair removal, skin rejuvenation and other advanced skin treatments.\n\nEvery client starts with a free consultation. The team looks at your skin type, goals, medical history and lifestyle, then builds a treatment plan for you, whether you want to reduce unwanted hair, improve acne, fade pigmentation, soften fine lines or improve skin texture.\n\nBefore any treatment they explain your options, expected results, number of sessions, possible risks and aftercare. The clinic is on 76 Avenue in Edmonton and is open Monday to Saturday, 10:00 AM to 6:00 PM."
 address: "6958 76 Ave NW #211, Edmonton, AB T6B 2R2"
 neighborhood: "Edmonton"
 phone: "(780) 863-7561"
@@ -22,7 +22,6 @@ hours:
   sunday: "Closed"
 photos:
   - "/photos/oxyderm-laser-hair-removal-clinic-edmonton-g1.jpg"
-  - "/photos/oxyderm-laser-hair-removal-clinic-edmonton-g2.jpg"
 rating: 4.7
 review_count: 292
 amenities: []

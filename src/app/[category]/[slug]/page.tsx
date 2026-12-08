@@ -155,7 +155,7 @@ export async function generateMetadata({ params }: { params: { category: string;
   // A name that already holds its area (e.g. "Treehouse Indoor Playground-South Edmonton") must not repeat it.
   const norm = (s: string) => ` ${s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()} `;
   const areaCore = (b.neighborhood ?? "").trim();
-  const nameHasArea = place !== "Edmonton" && !!areaCore && norm(b.name).includes(norm(areaCore));
+  const nameHasArea = place === "Edmonton" ? norm(b.name).includes(" edmonton ") : !!areaCore && norm(b.name).includes(norm(areaCore));
   const title = fitTitle(
     [
       ...(b.seo_title ? [b.seo_title] : []),
