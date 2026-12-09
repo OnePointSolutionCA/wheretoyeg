@@ -23,7 +23,7 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 5
-review_count: 36
+review_count: 43
 price_range: "$$"
 amenities:
   - "Free Consultation"
@@ -38,6 +38,14 @@ pinned: true
 active: true
 date_listed: "2026-08-17"
 reviews:
+  - name: "ValleyCare Pharmacy"
+    rating: 5
+    comment: |
+      We recently started working with Moe and the team at OnePoint Solutions and have been very impressed with their service so far. They are professional, efficient, quick to get things done, and always respond promptly. The entire process has been smooth and hassle-free. Highly recommend them to any business looking for a reliable and responsive team!
+  - name: "Christina Marocco"
+    rating: 5
+    comment: |
+      Moe has been working with us for many months and has completely revamped our online presence. I would highly recommend Moe to anyone!
   - name: "Mary Canaday"
     rating: 5
     comment: |
