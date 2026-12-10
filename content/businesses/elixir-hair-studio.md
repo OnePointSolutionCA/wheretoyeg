@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/elixir-hair-studio-1.jpg", "/photos/elixir-hair-studio-2.jpg", "/photos/elixir-hair-studio-3.jpg"]
 rating: 4.9
-review_count: 563
+review_count: 569
 price_range: "$$$$"
 amenities:
 
@@ -28,6 +28,18 @@ tags: ["edmonton", "cuts-styling"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Shelby lynn"
+    rating: 5
+    comment: |
+      I had previously visited this salon a few years ago at their old location and had a great experience, but I wanted to update my review to reflect my most recent visit!
+      
+      As it sometimes happens I had a sudden urge to revamp my hair. So the night before, I booked a last-minute appointment and was matched with Cassandra for the following day. I came in with long brown hair that hadn’t been touched in at least a year and decided it was time to go a little shorter and add some dimension with highlights.
+      
+      Firstly, the new location is beautiful, clean, and everyone was very welcoming. But the real highlight of my visit was Cassandra, she took the time to look through my reference photos, was genuinely excited to take on the project, and absolutely nailed the look I was going for. I couldn’t be happier (I was definitely “feeling myself” when I left the salon)
+      
+      She was also incredibly easy to talk to, and it’s always a bonus when you find a stylist you have things in common with, especially when you’re spending 3+ hours in the chair. I also had totally forgotten that I had put a little green in my hair for fun a while back and while funky colours can be a pain to remove Cassandra did a great job making sure I didn’t leave looking like a sea witch.
+      
+      Overall, I’m so happy with the outcome and will absolutely be booking with Cassandra again in the future.
   - name: "Septreyelma Erquita"
     rating: 5
     comment: |
@@ -36,13 +48,10 @@ reviews:
     rating: 5
     comment: |
       What a sweetheart . She did incredible job with my hair. She was super friendly and kind and made sure I was comfortable the whole time. I highly recommended her. She listened to everything I asked  her to do to my hair and she was really good styling it .she only started in October and she seemed like she has been doing hair cutting for many years.i will be going back too see her. Thank you for treating me soo good and your kindness was really appreciated.the best hair cut I had in very long time thank you again.
-  - name: "Theo O'quinn"
+  - name: "Karen Pantile"
     rating: 5
     comment: |
-      Cassandra made my appointment a very relaxing experience. She was very friendly and easy to talk to.
-      I really enjoy the scalp massage and the advice given. There was no rush with my service that I received today.
-      The staff were very friendly and my stylist made sure I was happy with everything before I left. I didn’t feel pressured at all to add more services.
-      I will definitely return there again.
+      Cassandra did an amazing job on my hair. She was professional and attentive. Asked all the right questions to make sure I got the cut I wanted. I really enjoyed our conversation. Will definitely be back.
   - name: "Tori Tori"
     rating: 2
     comment: |
@@ -56,8 +65,4 @@ reviews:
       I do not mean this as a slander review, as I understand mistakes happen and my stylist was incredibly nice when I came in the first time to get layers, but it is the very disrespectful treatment when I came back by blaming it on me when I was very clear with what I wanted and then was told “it’s actually not that much shorter.”. It was not about getting my money back, it was feeling unjustified in having to pay when I did not get what I asked for, then was denied any suggestions on how to make it work. I asked for layers to add definition and to make it less heavy, along with face framing. I did not agree to this at all.
       
       Edit for readers after the owners comment: I will make it known I had told the stylist I liked my length and shape, just wanted more layers. Please do not lie when commenting to bad reviews just to avoid accountability. It is so, so incredibly untrue that I said my hair was already shorter than desired.
-  - name: "Quincy"
-    rating: 5
-    comment: |
-      Had a great time with Cass! She was super professional and diligent and she clearly cares what’s she’s doing and how comfortable the customer is. Very sweet and easy to chat with. Left feeling comfortable and cute. Yay!
 ---

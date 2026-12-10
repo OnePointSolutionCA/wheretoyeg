@@ -55,16 +55,8 @@ reviews:
     rating: 5
     comment: |
       This place has coffee and other refreshments but what I want to talk about is the sandwiches.  Every day they pull out a fleet of 2 breakfast and 3 lunch sandwiches, all of them delicious.  The offerings always included a vegetarian selection for those going meatless.  The sandwiches differ from day to day but the quality is consistent.  The only con I have ever had with this place is they make a sandwich so good your sad to see it go the next day.  The catering is also top quality!
-  - name: "Wade Rossmann"
-    rating: 5
+  - name: "Glen B"
+    rating: 4
     comment: |
-      I don't know where Tidings Mpofu had coffee, but it definitely was not Elm. The most pretentious thing about Elm is the occasional snooty customer. I have never seen the staff be anything but friendly and courteous to every customer regardless of if they have a complicated coffee order, or want to know the difference between a latte and a cappuccino.
-      
-      Their brewed coffee is top-notch, [even by my snobby standards] and their lattes are so good your eyes will roll back in your head. Their delicious muffins are baked fresh in the cafe every day, and if you're lucky you might find a batch of fresh cookies as well.
-      
-      The sandwiches... oh such sandwiches. There's always 2 early breakfast sandwiches, and 2 to 4 lunch sandwiches. [after 11] These all have the same effect as the lattes. Fresh baked bread, fresh ingredients, and amazing flavor. Their chefs in the catering kitchen upstairs absolutely know how to pair their ingredients for something amazing.
-      
-      Elm has been my absolute favorite place since it opened, and there's rarely been a morning where I haven't stopped by for coffee and a muffin, or a latte and a sandwich. It actually pains me to move out of the province and not be able to go to Elm, but the absolute last thing I will do before I leave is to stop at Elm and load up on coffee, sandwiches, and muffins for the trip.
-      
-      Do yourself a favor and give them a try, I guarantee you won't regret it.
+      Elm Cafe is a unique sort of place.   They only have food for take-out, although there is a patio in the summer.   This is a place to buy sandwiches but not just ordinary sandwiches.   They are great sandwiches.   The flavour is amazing and there is more inside food than bun so you are not just filling up on bread.    I've been to the Elm Cafe twice and both times there were four major items to choose from.    Two sandwiches are breakfast type with eggs and things to put with eggs.  Two sandwiches are lunch type and the variety is endless.    They usually also have muffins and a surprise or two on the menu.   I'll certainly go back.   Not for the decor as it is a tiny take-out place but for the delicious food.  Think of it as a fixed location food truck and you'll have the idea.
 ---

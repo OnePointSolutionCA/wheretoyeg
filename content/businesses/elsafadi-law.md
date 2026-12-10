@@ -24,42 +24,45 @@ photos:
   - "/photos/elsafadi-law-g1.jpg"
   - "/photos/elsafadi-law-g2.jpg"
 rating: 4.9
-review_count: 215
+review_count: 225
 amenities: []
 tags: ["edmonton", "legal"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Ahmadin M"
+  - name: "Marwan Asiff"
     rating: 5
-    date: "2026-06-12"
     comment: |
-      My name is Ahmadin M, and I want to thank Adam AL Safadi at AL Safadi Law for his outstanding support with the sale of my home. From the first moment, Adam was professional, respectful, and very welcoming. He explained every legal detail clearly and made the whole process smooth and stress‑free.
-      Adam gave me complete peace of mind with his honesty, patience, and dedication. I truly felt he cared about my best interests. I highly recommend Adam AL Safadi to anyone buying or selling a home. Thank you, Adam, for making everything so easy and comfortable for me.  Ahmadin
-  - name: "Tarik Ahmed"
-    rating: 5
-    date: "2026-06-08"
-    comment: |
-      Ahmed is an excellent lawyer. Professional, knowledgeable, and responsive throughout my case. He took the time to explain everything clearly and made a stressful situation much easier to navigate. I highly recommend his services to anyone in need of strong legal representation.
-  - name: "Ekram Taha"
-    rating: 5
-    date: "2026-06-12"
-    comment: |
-      I recently worked with Adam Alsafadi at Alsafadi Law for the purchase of my home, and I am truly grateful for the exceptional service I received. Adam helped me with a very professional, respectful, and welcoming approach from the first moment. He carefully checked every legal detail of the house and made sure I understood everything clearly.
-      Throughout the whole process, Adam gave me peace of mind and made me feel completely comfortable. His honesty, patience, and dedication showed me that he truly cares about his clients. Because of his support, the entire transaction went smoothly and stress‑free.
-      I highly recommend Adam AL Safadi to anyone who is buying or selling a home. He is trustworthy, knowledgeable, and genuinely committed to helping people. Thank you, Adam, for everything you did for me.             Ekram
-  - name: "Khaled Aldossari"
-    rating: 5
-    date: "2026-04-14"
-    comment: |
-      I was referred to Ahmed through a mutual contact, and I can confidently say that my experience exceeded expectations. He consistently went above and beyond in handling my matter. Despite maintaining a busy schedule, he made me feel prioritized, and his communication was always prompt, clear, and professional. My legal issue is quite specialized, and I was particularly impressed by his depth of knowledge from our very first discussion. Even though it was a unique case he had not previously encountered, he demonstrated a strong understanding of the subject and approached it with confidence and competence. I would not hesitate to recommend Ahmed to anyone seeking legal representation. I am highly confident in his ability to handle complex matters effectively, and I believe others will be just as satisfied with his services as I have been.
-  - name: "Ahmed Dhaiban"
-    rating: 5
-    date: "2026-04-15"
-    comment: |
-      I had a very positive experience working with Ahmed. He was professional, knowledgeable, and always took the time to clearly explain every step of the process. His communication was excellent—I always felt informed and supported throughout my case.
+      I have used Adam Elsafadi and his team at Elsafadi Law multiple times over the years, and they have always provided excellent service. Adam is professional, knowledgeable, and someone I really trust.
       
-      What stood out the most was his attention to detail and genuine dedication. Ahmed handled everything with confidence and care, which gave me peace of mind during a stressful time. I truly felt like he had my best interests at heart.
+      A special thank you to Aleksandra for her help with my recent home purchase. She kept me informed throughout the process and made everything easy and stress-free.
       
-      I would highly recommend Ahmed to anyone looking for a reliable and trustworthy lawyer.
+      I truly appreciate Adam, Aleksandra, and the entire team for their continued support and excellent service. I highly recommend Elsafadi Law and will definitely continue using them in the future!
+  - name: "Anaiya Omairi"
+    rating: 5
+    comment: |
+      I want to thank Ahmed and Adam for representing  me! Elsafadi Law made this so easy and I was amazed with my results. If you are looking for great lawyers  these guys are the best!
+      Ahmed and Adam  also represented my father for all sorts of business over the years.  Their professionalism and  work ethic  was always exceptional.
+  - name: "Lily Reid"
+    rating: 5
+    comment: |
+      I had a wonderful experience working with Adam Elsafadi and his team! They made the whole process of buying my house quick, smooth, and stress-free. Everyone was really helpful, responsive, and easy to deal with. They got everything done so quickly and made sure everything went smoothly from start to finish.
+      
+      Really happy with the service and would definitely recommend Elsafadi Law to anyone purchasing a house!
+  - name: "Mil Onnnee"
+    rating: 5
+    comment: |
+      This firm went above and beyond for my dad, and we will forever be grateful. Despite his limited English and many calls, they were always patient, kind, and understanding. They kept me informed via email so I could translate for my dad.
+      
+      We trust them completely and know they genuinely fight for their clients. It is an honour to have this team on our side. Highly, highly recommend!
+      
+      Thank you again Elsafadi Law!
+  - name: "Abdiweli Ahmed"
+    rating: 5
+    comment: |
+      I am very grateful for the excellent service we received from Ahmed Elsafadi at Elsafadi Law. He was professional, knowledgeable, patient, and genuinely cared about helping us throughout the entire process.
+      
+      Ahmed took the time to explain everything clearly, answered all of our questions, and guided us with great care and professionalism. We truly appreciate all of his hard work, support, and dedication.
+      
+      He is an excellent lawyer, and we would highly recommend Ahmed Elsafadi and Elsafadi Law to anyone looking for a lawyer they can trust. Thank you so much, Ahmed, for all your help!
 ---

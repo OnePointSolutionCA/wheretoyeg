@@ -5,8 +5,8 @@ category: "restaurants"
 subcategory: "pizza"
 neighborhood: "Castle Downs"
 address: "5316 Admiral Girouard St, Edmonton, AB T5X 3N5"
-rating: 4.6
-review_count: 181
+rating: 4.5
+review_count: 196
 tier: "featured"
 phone: "(780) 456-5005"
 website: "https://elitepizzaanddonair.com/"
@@ -14,6 +14,18 @@ google_maps: "https://maps.google.com/?cid=2646032034371766134&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/elite-pizza-and-donair.jpg"
 reviews:
+  - name: "Skyward Homes"
+    rating: 5
+    comment: |
+      Took on their food challenge, a huge donair with a jumbo side of fries. Took me three attempts, and some practice runs in between, but eventually got it done in under 30min! Got to know the family over the last 6 months and you can tell they put their heart into the business, both the food and how they treat their customers. Highly recommend them, whether you want to try and tackle an enormous donair, or have a normal sized burger, pizza, or donair!
+  - name: "Jay Falcone"
+    rating: 2
+    comment: |
+      Came to this establishment because it’s close to my house and based in some of the reviews of the pizza .
+      
+      Ordered a medium turkey ham, green peppers and mushrooms. Not sure what kind of meat is being used but it’s not turkey ham for sure .. looked like bologna and could see the fat oozing from it . C’mon at least use ingredients that claim to be on the menu .. The mozzarella also was off .. clumpy and tasted acidic and sour .. again, it looks like cutting corners on ingredients that obviously affects overall taste.
+      
+      Now that I’ve read some more reviews, it seems to be consistent with some other customers .
   - name: "Amandeep Kalsi"
     rating: 5
     comment: |
@@ -28,18 +40,10 @@ reviews:
     rating: 5
     comment: |
       First things first, the food here is delicious. My friend and I have been stranded here because our rental car broke down. The kind gentlemen here gave us a free pastry as we’ve been waiting in here for hours. All to say, it was great food, great music, and great service. This man made our bad day a little bit better. A little act of kindness always goes far.
-  - name: "Jack Adams"
-    rating: 3
-    comment: |
-      I was at your establishment for the first time on Monday.  I noticed as some of the reviews indicate that your staff do not wash prior to handling food.  I think the only way you’re going to get through to your staff is to put a camera in the kitchen.  Just because you put “elite” in the name of your food place, doesn’t mean anything if you don’t follow through.  I would identify the staff member, but I don’t want anyone to lose their job. I’d like to try your place again, maybe as a mystery shopper and see if there are any improvements.
-  - name: "Jack Clausen"
+  - name: "Joseph Howse"
     rating: 5
     comment: |
-      Ordered off skip 3-4 times, food is always worth the money even with the skip up charge, pizza is amazing even on day 2 that even the dog is begging for some. Donairs taste so fresh and the Donair poutine is a must have here.
-  - name: "asya"
-    rating: 5
-    comment: |
-      Just ordered for the first time and wow. This is now me and my family’s new go to pizza place. Absolutely beautiful pizza. Tastes like something my mom used to make. Never change the recipe!!!  They also included complimentary ice cream and cinnamon buns. Amazing first impression !! Im lucky to have found it right before Ramadan!
+      What awesome pizza 🍕 😋....I mean if u like the old bacco franchise pizza that were all over alberta till BP bought them out ....this is what it is  Today at elite pizza. My goshhhh please do try this pizza place out....u won't be disappointed......mmmmmmmmmm.....ohhhhhhhh and the owner is such a friendly human...makes for a comfy atmosphere.....
 hours:
   monday: "11:00 AM–11:00 PM"
   tuesday: "11:00 AM–11:00 PM"

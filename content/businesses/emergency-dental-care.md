@@ -28,6 +28,10 @@ tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Excalibur Flint"
+    rating: 5
+    comment: |
+      I haven't been to the dentist for years and I had exceptional service at my appointment here yesterday. Every single staff member was unbelievably kind and friendly. I felt so comfortable during my visit. I know my teeth and especially my gums weren't in the best shape but my hygienist did such a fabulous and thoughtful job of being honest about the things I need to work on to improve my dental health. I never felt like I was being talked down to, if anything I left feeling inspired to take better care of my teeth. The cleaning was also so good, one day later and my teeth and gums feel amazing. I was genuinely excited to use the new FREE electric toothbrush they gave me too!! It's so awesome having such an amazing business in my neighborhood. If you're looking for a dental office to care about and respect you, please book an appointment here.
   - name: "Gisurere Hima"
     rating: 5
     comment: |
@@ -60,8 +64,4 @@ reviews:
       Thank you AZARKO
       
       NOTE: The parking lot is tiny so if you are driving a big rig like me, do NOT bring the trailer.  Bobtail os OK but tight at certain times
-  - name: "Wall Spaceplan"
-    rating: 5
-    comment: |
-      I had my tooth extraction today . Tania ,dentist assistant, was so great and Dr. Amit did great job without any pain. I love the way they look after thier clients. Very nice facility with lots of Dr. around. Easy to make an appointment when emergency.  Thanks Tania , again for your kindness
 ---

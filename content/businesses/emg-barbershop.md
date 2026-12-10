@@ -23,7 +23,7 @@ photos:
   - "/photos/emg-barbershop-g1.jpg"
   - "/photos/emg-barbershop-g2.jpg"
 rating: 4.9
-review_count: 583
+review_count: 596
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -32,9 +32,20 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Volodymyr Kuts"
+    rating: 5
+    comment: |
+      I want to say big thank you to Viktoriia. She is still learning, she is new barber, but she works with big heart. She listen what I want, she was not in hurry, she check every detail two times. Very creative girl, she see how to make the haircut better for my head, not just copy a picture. Her mentor Jaz was beside her and helped her, and together they did amazing job. Next day at work everybody noticed my haircut and said wow. I am very happy, really happy. Viktoriia, don't stop, you will be great barber very soon. I will come back only to you. Highly recommend!
+  - name: "Caussandra Sutherland"
+    rating: 5
+    comment: |
+      Jashan and Nico did an amazing job on my boys cuts. Will definitely be bring them to see them from now on, it’s hard to find great barbers!!
+  - name: "Navreet Safri"
+    rating: 5
+    comment: |
+      I have been coming to EMG for years now and at this point all of my friends and family go here. I highly recommend this place. George and the team give a 5 star service every time. It always feels like a family atmosphere and this is something other barber shops struggle to achieve. All in all EMG is amazing and they have been pulling through with the nicest cuts while keeping time in consideration!!! Thank you EMG!!!
   - name: "Carl jameson Peralta"
     rating: 5
-    date: "2026-03-16"
     comment: |
       I’ve been going to Priya for my hair since 2023, and I can confidently say she is the best hairstylist I’ve ever had. She truly knows her job — very skilled, professional, and passionate about what she does. Every time I visit, she listens carefully to what I want and also gives helpful suggestions that always turn out amazing.
       
@@ -43,22 +54,6 @@ reviews:
       I highly recommend Priya to anyone looking for a talented, reliable, and caring hairstylist. Thank you for always making my hair look beautiful 😊✨
   - name: "Donna UnderTrem"
     rating: 5
-    date: "2026-04-10"
     comment: |
       Love this barber shop! My boys have been coming here for the last 3 years, and they always get amazing haircuts. I had my own hair treated to a pink glow up, and it’s absolutely gorgeous! Thanks EMG!
-  - name: "Reem Mkhalalaty"
-    rating: 5
-    date: "2025-12-08"
-    comment: |
-      I came in today and they close early because it's a Sunday but they still help me even though they were doing their Christmas decoration. The place is super clean. I got the best haircut. I highly recommend this place. I'm sharing a few photos of how nice the place
-  - name: "Yaniet Alazar"
-    rating: 5
-    date: "2026-05-13"
-    comment: |
-      Carlos was great and made G feel comfortable and welcomed throughout the whole visit, and the haircut turned out amazing. The whole staff are great. They were incredibly patient, kind, and respectful You can really tell they care about their customers and go above and beyond to provide excellent service to everyone. Highly recommend!”
-  - name: "Katherine Molina"
-    rating: 5
-    date: "2026-05-19"
-    comment: |
-      I’ve taken both of my sons to Nico twice now, and both times they’ve come out looking great. My youngest usually struggles with haircuts, but he specifically asked for Nico to cut his hair again, which says a lot. Nico was patient, friendly, and did an excellent job. Highly recommend!
 ---

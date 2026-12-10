@@ -24,47 +24,34 @@ photos:
   - "/photos/ellerslie-pet-hospital-g1.jpg"
   - "/photos/ellerslie-pet-hospital-g2.jpg"
 rating: 4.7
-review_count: 560
+review_count: 568
 amenities: []
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Mr Beegs"
+  - name: "AJ Sysko"
     rating: 5
-    date: "2026-05-08"
     comment: |
-      Recently, our Beagle required TPLO surgery, our local vet gave us a few suggestions of clinics that perform the surgery. We are so grateful, we chose Ellerslie Pet Hospital! Dr. Hanna and his staff were amazing, we were able to have the surgery done within a week of contacting them and the followup checkup was included. Dr. Hanna went through the entire procedure and rehab, answering all our questions. When we thought our dog may have had a setback during rehab, we were able to get him checked by Dr. Hanna within a day, with no additional charges. It's been 9 weeks now and looks like Charlie will make a full recovery. Thank you Ellerslie Pet Hospital 🤗
-  - name: "Keegan"
+      This vet clinic is truly amazing. After a horrible experience at another clinic where a vet suggested rehoming my 5-year-old Frenchton just because I asked for help with his severe leash anxiety, I brought him here for an emergency visit when he hurt his back.
+      The doctor here immediately understood what we were going through. Instead of judging, they reassured me, explained everything clearly, and put together a solid recovery plan—even including a free follow-up visit a week later to make sure he was healing properly. Fast forward a month, and his back is all better and we’re actively working on a new anxiety plan to go alongside his ongoing training. Thank you so much for taking such great care of my boy!
+  - name: "Kara Murphy"
     rating: 5
-    date: "2026-03-19"
     comment: |
-      I cannot recommend Ellerslie Pet Hospital enough! They were incredibly welcoming right from the start, offering our first check-up completely free of charge and even giving our cat a complimentary toy.
-      ​Before we adopted our girl from a rescue, she had a surgery performed here, and I am amazed at how spectacularly she has healed. It is clear they provide top-notch medical care and truly care about the animals they treat.
-      ​What really sets them apart for us is their extensive experience with Sphynx cats; something that is surprisingly hard to find! If you check their Instagram, their profile picture is actually a Sphynx. It gives us so much peace of mind knowing our hairless cat is in the hands of professionals who understand her specific needs. Between their specialized knowledge and their evident expertise with all kinds of animals, we know we’ve found our long-term vet. Huge thank you to the whole team!
-      If that wasn't enough, we just got their card in the Mail today. Very caring and hospitable staff here at this pet hospital!
-  - name: "Mariel Tan"
+      5 weeks ago one of our cats broke her femur, and after a 2 days stay at VCR Guardian, we brought her to Ellerslie Pet Hospital to have the leg amputated. Dr Hannah and his team did a wonderful job with taking care of our girl, and her surgery went flawlessly, as did her recovery. They answered any questions I had and also were honest about what she needed. Cannot say enough good things about them during a very stressful time for us!
+  - name: "Gareth M"
     rating: 5
-    date: "2026-04-24"
     comment: |
-      First visit with our puppy Woody and it was such a great experience. The team was very welcoming even before the appointment—answering my questions and making everything feel easy and stress-free.
-      They gave Woody a free toy for his first visit, which was such a thoughtful touch. Dr. Hana was kind, patient, and took the time to answer all of my questions clearly.
-      Really happy we chose this clinic and feel confident bringing Woody here moving forward.
+      We had a wonderful first time experience at Ellerslie Pet Hospital for our puppy Nova on her second round of vaccinations. They were recommended to us by our rescue organization, and we are so glad we chose them. The staff was kind, gentle, and professional, making the entire visit stress-free and answering all of our questions thoroughly.
+  - name: "ellie"
+    rating: 5
+    comment: |
+      We brought our dog here for her vaccines, and Dr. Hanna was wonderful!! He explained everything clearly, answered all of our questions, and took great care of our dog. This will definitely be our new vet clinic. Highly recommend!!
   - name: "Sarah Robert"
     rating: 5
-    date: "2026-06-27"
     comment: |
       Mila and Maggy are treated very nice by Dr. Hannah. Very nice service. Was really re-insuring last October when Maggy had a accident!
       Then we brought our new baby Mila and she dose love the treats!
       
       Thanks to the whole team
-  - name: "Kunal Anand"
-    rating: 5
-    date: "2026-06-22"
-    comment: |
-      We had a wonderful experience at Ellerslie Veterinary Clinic! As first-time puppy parents to our Havanese pup, Raisin, everything is new and comes with a learning curve. The entire team was incredibly welcoming and accommodating with appointment times that worked for us.
-      
-      Raisin was showered with love from the moment we walked in, and the welcome gift was such a thoughtful touch. Dr. Hannah was amazing—he took the time to answer our questions, reassure us, and remind us that dog parenting is more about joy than stress.
-      
-      We left feeling confident, supported, and very happy with our experience. Highly recommend Ellerslie Veterinary Clinic, especially Dr. Hannah!
 ---

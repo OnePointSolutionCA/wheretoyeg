@@ -23,27 +23,36 @@ hours:
 photos:
   - "/photos/emerald-hills-leisure-centre-g1.jpg"
   - "/photos/emerald-hills-leisure-centre-g2.jpg"
-rating: 4.5
-review_count: 391
+rating: 4.6
+review_count: 398
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "gyms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Michael W"
+    rating: 2
+    comment: |
+      The facility is nice. The staff seem to have internal confusion and conflicting information.
+      My wife signed up for the babyfit aquatics class after our twins because they allow a support person to help with the twins for free.
+      After months of doing this no issues she was confronted by a staff member who essentially told her she was stealing by not paying for two spots. The staff member was incredibly rude and made her cry over what is clearly a miscommunication.
+      9/10 for facility, 0/10 for staffing and clarity of policy.
+  - name: "Satnam Sandhu"
+    rating: 5
+    comment: |
+      Paige is an amazing swimming teacher and helped my son to become comfortable in water he had 5 classes with her in July and really appreciate her patience and gentle approach towards him during swimming lessons. Thank you Paige for making difference.
+  - name: "Neil Ritokoski"
+    rating: 5
+    comment: |
+      Awesome place for swimming and learning about swimming.  Helpful, friendly staff always willing to help. Programs for toddlers to seniors, great opportunities.
+  - name: "Gregory Campbell Hough"
+    rating: 5
+    comment: |
+      Most excellent no sloppy people
+      here
   - name: "Ed Frank"
     rating: 5
-    date: "2026-04-21"
     comment: |
       My wife and I were here last July for a few weeks visit and decided to come for swim. We discovered the walking lanes and fell in love with this place. We both ended up getting 1 month passes. We came almost everyday for 2 weeks then we went home to Sask. Can't wait till this July to revisit. Looking forward to seeing the staff again as they were super nice to us.
-  - name: "Elaine Ford"
-    rating: 5
-    date: "2026-01-21"
-    comment: |
-      Great swim at Emerald Hills. Staff are very friendly and the facility is clean and everything is in good working order. Can't say the same about the pool area at Millennium.
-  - name: "Ryan R."
-    rating: 4
-    date: "2026-03-11"
-    comment: |
-      It's a great place worth visiting but their steam could be a little bit better.
 ---

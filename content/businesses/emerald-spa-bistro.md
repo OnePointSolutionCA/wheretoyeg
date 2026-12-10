@@ -23,39 +23,34 @@ hours:
 photos:
   - "/photos/emerald-spa-bistro-g1.jpg"
   - "/photos/emerald-spa-bistro-g2.jpg"
-rating: 4.8
-review_count: 168
+rating: 4.7
+review_count: 183
 amenities:
   - "Family Friendly"
 tags: ["edmonton", "day-spas"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Alysse Barkman"
+    rating: 1
+    comment: |
+      So incredibly disappointed… Went for a pedicure before my engagement party in a few days- the finish is terrible. In the chair they looked ok given that it’s nearly pitch black. In daylight, i’m unimpressed. Before a special event and $90 later.
+  - name: "kris phillips"
+    rating: 5
+    comment: |
+      I came to Canada from the United States for new experiences and to meet new people. At this spa, I received all of this and I have only been here one day. I tried my first lash tint with Haley and she was wonderful. So friendly and professional. My next treatment was a lymphatic massage with Rose’. All I can say is “wow”. From her warm energy to her amazing  knowledge. I felt like I’ve known her forever. What a gem. If the rest of the people in Canada are like this, I’m in for a real treat! Thank you so much for such an amazing experience!
+  - name: "Cv Nt"
+    rating: 1
+    comment: |
+      I was very disappointed with my experience at this spa. One of the most uncomfortable aspects was witnessing the manager speak to an employee in an incredibly rude, demeaning, and unprofessional manner. Regardless of the circumstances, employees deserve to be treated with basic respect, and that kind of behaviour does not reflect well on a business that is supposed to promote relaxation, wellness, and self-care.
+      
+      The spa also seemed very disorganized, with a noticeable lack of professionalism and organization. Overall, the atmosphere did not feel welcoming or well-managed. Customer experience is important, but so is how a business treats the people working behind the scenes. Unfortunately, what I witnessed left a very poor impression, and I would hesitate to recommend this establishment.
   - name: "Christine Moore"
     rating: 5
-    date: "2026-06-19"
     comment: |
       Went in for a brow shape and tint + lash tint and I am SO happy with how it all turned out. I think the ladies name was Haley though I could be wrong, but she was awesome and knew exactly what she was doing. And I love that you can prepay online! Highly recommend this spa, tech and service
-  - name: "Alicia Souveny"
-    rating: 5
-    date: "2026-04-10"
+  - name: "Carlie W"
+    rating: 2
     comment: |
-      Nice little spa, got pedicures with some girlfriends. Pedicures were good, staff were friendly! Nice coffee drinks and enjoyed some mimosas as well! Bonus, they even gave me a discount for only having one leg! They also gave us a cupcake because we were celebrating a birthday!
-  - name: "Erin White"
-    rating: 5
-    date: "2026-05-06"
-    comment: |
-      We were able to book 3 massages and hot tub access last minute for our sisters bday- SO fantastic that they made the effort to fit us in.  Phasan was incredible making the bday girl feel special with decorations and mimosas!  The hot tub was a super fun way to get relaxed before the massages. All 3 of us get regular massages so we have lots of feedback and it was unanimous in the end that they were close to the best ones we have all ever had. I highly recommend this place and encourage you to go !
-  - name: "Grace McElwain"
-    rating: 4
-    date: "2026-08-02"
-    comment: |
-      I was booked for a japenese head spa treatment and it was AMAZING 👏 Tori was absolutely phenomenal!!!!!! Relaxing, professional and I loved the experience. 1000/10 (I will definitely be back for this service with her!!!!)
-      
-      Unfortunately due to a staff issue, my pedicure wasn't super great. The tech tried but I could tell she was quite slow. 100% not her fault as she doesnt normally do pedicures but it would have been nice for the spa to give me some kind of discount as I did not receive a full spa shellac pedi package, it was pre-paid, or give me an option to rebook the pedicure.
-  - name: "laura faulds-sadownyk"
-    rating: 4
-    date: "2026-07-21"
-    comment: |
-      Went for a massage and facial and it was fantastic.  The customer service was also wonderful.  Interior inside the actual spa area was very calming and relaxing. Everything was very clean.  Would very much recommend.  The packages are wonderful deals as well.  Will definitely be returning and exploring more of the services they have to offer!
+      I went to the Emerald spa and bistro on July 5 and had a gel manicure done. The staff were very nice and did a good job in the moment. Unfortunately the gel did not last, the attached photos are what my nails looked like 8 days later on July 13. I reached out via their website when the nails began to chip on July 7 but did not hear back.
 ---

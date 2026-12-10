@@ -24,38 +24,35 @@ photos:
   - "/photos/emerald-hills-pelvic-floor-physio-sport-clinic-sherwood-park-g1.jpg"
   - "/photos/emerald-hills-pelvic-floor-physio-sport-clinic-sherwood-park-g2.jpg"
 rating: 4.9
-review_count: 665
+review_count: 673
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Amanda"
+    rating: 5
+    comment: |
+      I've had an overall great experience at this clinic from the front staff being so kind and friendly to my therapist Navdeep who worked closely with me with Pelvic floor physio 8months post partum and always made me feel comfortable. After just 6 sessions and the exercises given to do at home I have gained my strength back and reduced frequency significantly! Navdeep not only addressed my bladder concerns she focused on my lower back aswell. I am very thankful I found this clinic and will highly recommend to anyone else searching for pelvic floor physio!
+  - name: "Anastasia Axente"
+    rating: 5
+    comment: |
+      I had a great experience with Emerald Hills Physio. Mani completed my initial assessment, and then Krushiben took over my care until I fully recovered. Krushi was always calm, peaceful and her clear knowledge made it easy for me to trust and follow all of her recommendations.
+      
+      I was also assisted by great team members: Manjot and Jay, who created a wonderful, relaxing atmosphere. Every exercise assigned for home practice was explained and demonstrated very clearly. On top of that, the front desk staff were always welcoming and very helpful with adjusting appointments to fit my schedule. The facility itself is clean, bright, and well-equipped.
+      
+      I highly recommend Emerald Hills Physio! That said, a quick note to future patients: to get great results, YOU HAVE TO DO YOUR PART consistently and diligently at home, too.
+  - name: "Sarah Haight"
+    rating: 5
+    comment: |
+      Love this clinic! Krushi is my physiotherapist and she is just incredible, knowledgeable, genuinely kindhearted and easy to work with. I am super grateful for her continued dedication to helping me heal my wrist and get me back to 100%. Everyone from Sarah at the front desk, to Jay, Julie and Manjot are so welcoming and lovely. They make me feel just like home! Thank you all!!! 10/10 would recommend!
+  - name: "H M"
+    rating: 5
+    comment: |
+      I’ve had an excellent experience at Emerald Hills Physio. The therapists, assistants, and front‑desk staff are consistently friendly, welcoming, and truly committed to patient care. The physiotherapy services are outstanding, knowledgeable professionals who take the time to listen, explain, and tailor treatment to individual needs. Highly recommended for anyone looking for compassionate and effective physiotherapy support.
   - name: "Sandeep Gairola"
     rating: 5
-    date: "2026-07-31"
     comment: |
       I had a great experience with the Emerald hills physio and sport clinic team. My physiotherapist Navdeep is very knowledgeable, professional, and genuinely cared about my recovery. They took the time to explain my treatment plan, answered all my questions, and provided exercises that helped reduce my pain and improve my mobility. I felt supported throughout every session and saw steady progress. All staff are very professional and Viji the admin operation manager is highly professional and organized, she ensured everything ran smoothly and efficiently while always being approachable and responsive.I highly recommend this clinic to anyone looking for high-quality physiotherapy care.
-  - name: "Kendra Moore"
-    rating: 5
-    date: "2026-04-17"
-    comment: |
-      I had such a great experience with Huda! From the moment I walked in, she made me feel comfortable and relaxed. She really listens to what your body needs and tailors the massage to focus on problem areas without it feeling rushed or routine. I left feeling so much better, both physically and mentally. You can tell she genuinely cares about her clients and takes pride in her work. I highly recommend Huda to anyone looking for a skilled, professional, and thoughtful massage therapist.
-  - name: "Louise Jessup"
-    rating: 5
-    date: "2026-05-01"
-    comment: |
-      I went in for vestibular and TMJ therapy and felt at ease immediately upon entering the office. The front counter staff are kind, welcoming and professional. My physiotherapist is Navdeep and I highly recommend her, she is gentle, calm, thoughtful and patient (I had a lot of questions and she answered them respectfully and honestly, even if it wasn’t something I wanted to hear). It’s my first go around here and i will be coming back should I need physio again.
-  - name: "Kathy Bragg"
-    rating: 5
-    date: "2026-06-04"
-    comment: |
-      I have been very impressed with the thorough assessment and treatment I have received at this clinic. Denise did a thorough assessment which then followed up with treatment to multiple areas. I initially had been given a prescription by my doc for a cortisone in my hip but that will now not be necessary. So very pleased.
-  - name: "Amanda Killan"
-    rating: 4
-    date: "2026-04-28"
-    comment: |
-      I have been seeing Navdeep for pelvic floor therapy. This treatment made a significant difference in an area of my health that isn’t always easy to talk about. The care was professional, discreet, and very effective—I felt comfortable throughout the process and saw real results.
-      I would have appreciated a bit more explanation at times, just to better understand the process, but overall it was still a very positive experience.
-      I would recommend this clinic to anyone looking for support in a sensitive area.
 ---

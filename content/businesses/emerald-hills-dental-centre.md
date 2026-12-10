@@ -5,8 +5,8 @@ category: "medical"
 subcategory: "dentists"
 neighborhood: "Sherwood Park"
 address: "170, 8005 Emerald Dr #170, Sherwood Park, AB T8H 0P1"
-rating: 4.8
-review_count: 269
+rating: 4.9
+review_count: 308
 tier: "featured"
 phone: "(587) 269-4900"
 website: "https://www.emeraldhillsdental.ca/"
@@ -14,35 +14,42 @@ google_maps: "https://maps.google.com/?cid=12702001467177544200&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/emerald-hills-dental-centre.jpg"
 reviews:
-  - name: "Paul Forget"
+  - name: "ryan white"
     rating: 5
     comment: |
-      I had a very positive experience at Emerald Hill Dental. I scheduled an appointment with Dr. Jaffer to discuss the benefits and drawbacks of Invisalign braces. She thoroughly addressed my questions and concerns, and I subsequently booked an appointment to proceed with the procedure.
+      Hands down the best dental experience I’ve ever had! And given my extensive history with orthodontics and past dental work, that is saying a lot. I saw Dr. Adrian Hoffman at Emerald Hills Dental Centre, and he and his team were genuinely amazing in every way. They were all genuinely friendly, super accommodating, and exceptional communicators.
       
-      The team provided exceptional service, demonstrating both accommodation and professionalism. Svetlana, the dental registered assistant, diligently prepared for the procedure, and the final result with Dr. Jaffer was highly satisfying.
+      Unlike past experiences I’ve had elsewhere, Dr. Hoffman and his team were happy to fix previous issues and communicate proactively while ensuring I had full insight, informed consent, and complete autonomy over my treatment plan.
       
-      I highly recommend this office for all your dental needs. The friendly and inviting staff is exceptional.
-      Love my new smile…
-      Thank you.
-      Paul F.
-  - name: "mont von"
-    rating: 5
-    comment: |
-      Emerald Hills Dental is one of the best places to go if you need dental work. The front staff are friendly, so helpful and very pleasant. Dr. Hoffman is a caring dentist and makes you feel so comfortable. I am nervous to go to a dentist and I hate needles but after going to Dr. Hoffman I have no issues going back and will keep going to him and Emerald Hills for all my dental work.
-  - name: "Wendy Dickinson"
-    rating: 5
-    comment: |
-      I had such a great experience with my dental hygienist Lisa . She is incredibly gentle, kind, and patient, which made my visit so comfortable and stress-free. She took the time to explain everything and always checked in to make sure I was okay.
+      From the front desk receptionists to the dental assistants and doctors, the entire staff is warm and welcoming (and the complimentary coffee and tea in the waiting area is a great touch!). Their level of care is so exceptional that I happily make the commute from further away in Edmonton just to come to this Sherwood Park location.
       
-      Lisa’s calm and friendly demeanor really stands out, especially if you’re someone who gets nervous about dental visits. I truly appreciate her kindness and professionalism—she’s an absolute gem .
-  - name: "Pauline Noetzel"
+      My wife also recently switched over to this clinic and has just as high, if not higher praise for them. It is immediately obvious where their excellent ratings and reviews come from, and honestly, even their top reviews might be an underestimate. I cannot recommend them highly enough!
+  - name: "Anastasia Silva"
     rating: 5
     comment: |
-      Family and I have been going to Emerald Hills dental about 4 years now and have had nothing but great experiences. Staff are kind and patient, the atmosphere is very calming and clean. Would absolutely recommend for any dental procedure.
-  - name: "Brittany Walker"
+      Such a wonderful experience at Emerald Hill Dental! Dr. Jaffer did an amazing job on my filling and made me feel comfortable throughout the entire appointment. I really appreciate the care, kindness, and attention to detail. Thank you for making a dental visit such a positive experience. Highly recommend!
+  - name: "Anna Trofimuk"
     rating: 5
     comment: |
-      This was my first time at Emerald Hills Dental and it was great. The staff are all very friendly, Dr.Jeffer was really knowledgeable and someone you can trust with your teeth. I know lots of people who get nervous about the dentist (myself included) but everything went really smoothly and me and my family will be regular patients going forward.
+      I’ve been a patient of Dr. Jaffer for the past 7 years, and at this point, I think she knows my teeth better than I do!
+      
+      Over the years, we’ve been through quite a journey together - root canals, wisdom teeth removal, braces, dental crowns… you name it! I’m pretty sure I’ve spent enough time in that dental chair to qualify as part of the team😂
+      
+      Through it all, Dr. Jaffer has been absolutely amazing - professional, knowledgeable, patient, and genuinely caring. She always makes sure I feel comfortable and well taken care of, even during the not-so-fun procedures.
+      
+      A special thank you to Svetlana, the wonderful dental assistant, who always makes every visit more comfortable and enjoyable.
+      
+      Seven years, countless appointments and one very grateful patient later, I can confidently say I wouldn’t trust my smile to anyone else!🦷
+      
+      Highly recommended!
+  - name: "Riley Burgess"
+    rating: 5
+    comment: |
+      I have always struggled with dental anxiety, but the team at this office made me feel so comfortable and at ease. Reese was a great assistant!! And all the staff were kind, patient, and understanding throughout the entire experience, which made such a big difference for me. I’m so grateful to have found a dental office where I feel safe and cared for. Highly recommend!
+  - name: "Danny Hoffman"
+    rating: 5
+    comment: |
+      Had a really good experience when I came in for my appointment. Everyone was super friendly and made it easy fory 2 year old son, the hygienist who cleaned our teeth did a really good job. They didn't rush and made sure we were comfortable the whole time. Very glad I went here and will be coming back.
 hours:
   monday: "9:00 AM–5:00 PM"
   tuesday: "10:00 AM–7:00 PM"

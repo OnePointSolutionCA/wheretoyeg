@@ -20,7 +20,7 @@ hours:
   sunday: "10:00 AM–9:00 PM"
 photos: ["/photos/elsafadi-mediterranean-supermarket-1.jpg", "/photos/elsafadi-mediterranean-supermarket-2.jpg", "/photos/elsafadi-mediterranean-supermarket-3.jpg"]
 rating: 4.4
-review_count: 1290
+review_count: 1302
 price_range: "$$"
 amenities:
   - "Halal"
@@ -28,26 +28,27 @@ tags: ["edmonton", "halal-meat", "halal"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Oguz Gur"
-    rating: 1
+  - name: "A E"
+    rating: 5
     comment: |
-      Guy that sells deli meat (i asked about pastirma/dried meat) has a weird sense of humour. When i asked when theyd restock so i could come back on a later date, I was told theyd restock tomorrow, next week or today next year🤣. Not worth 25 mins of drive from west end haha. Im not 100% sure but i was told all pastirma you get in Edmonton gets distributed from somewhere in Quebec, it tastes great if you can get your hands on it. Ill just try another place
+      "Smaller" middle eastern grocery store but it is packed with items and very organized. It is clean and tidy with nice presentation of food items. The people at the cash were friendly and welcoming.
   - name: "Family 133"
     rating: 1
     comment: |
       Absolutely disgusting store. I reached out to pick up some fruit and put it in a bag, and literally hundreds of fruit flies flew out. The fruit section was absolutely infested with bugs. This is extremely unhygienic and unacceptable.🤮and could easily bring fruit flies into your home.
       
       I highly recommend the other Al Safadi Supermarket instead—it is large, extremely well-organized, and very clean. The difference between the two stores is unbelievable. I definitely won’t be shopping here again.
-  - name: "Ahmed Shalaby أحمد شلبي"
-    rating: 5
-    comment: |
-      All items there are Halal, variety of products, specially the Arabic ones. Diary and meats are also available and fresh. 2 branches are there in the city
-  - name: "V. Raposa"
+  - name: "Oguz Gur"
     rating: 1
     comment: |
-      This store is so dirty and it smells like sewage, this store should investigated by OHS!! What’s up with children working here? Forcing child labour here?? They don’t even look 16 years of age 😳, I still yet haven’t seen an adult working here. Everything in this place is so cramped in, you can barely walk without elbowing the other customer next to you.
-      
-      Customers beware, this some shady business going on here…
+      Guy that sells deli meat (i asked about pastirma/dried meat) has a weird sense of humour. When i asked when theyd restock so i could come back on a later date, I was told theyd restock tomorrow, next week or today next year🤣. Not worth 25 mins of drive from west end haha. Im not 100% sure but i was told all pastirma you get in Edmonton gets distributed from somewhere in Quebec, it tastes great if you can get your hands on it. Ill just try another place
+  - name: "M S"
+    rating: 1
+    comment: |
+      Full gas this morning every where less than Alsafadi
+      I asked the cashier  she said $1.75
+      I checked every where it’s $1.57
+      I talked with the owner he said yes cuz when we refill the price go up. Didn’t understand his answer.
   - name: "Kirk Dewhurst"
     rating: 5
     comment: |

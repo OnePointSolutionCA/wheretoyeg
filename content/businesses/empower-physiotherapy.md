@@ -24,40 +24,32 @@ photos:
   - "/photos/empower-physiotherapy-g1.jpg"
   - "/photos/empower-physiotherapy-g2.jpg"
 rating: 4.9
-review_count: 191
+review_count: 201
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Moe Elkhatib"
+  - name: "Abed Al-Aloushal-Issa"
     rating: 5
-    date: "2026-03-31"
     comment: |
-      I had an amazing experience at Empower Physiotherapy! From my very first session, Ahmed Albarqaei was incredibly professional and knowledgeable he took the time to explain everything clearly and made a real difference in my recovery. The front desk team, especially Mahin and the rest of the staff, were always friendly, welcoming, and super helpful. The whole clinic has such a positive and supportive atmosphere. Highly recommend Ahmed and the entire Empower Physiotherapy team if you’re looking for quality care and real results!
-  - name: "Abdu alazeez Abougoush"
+      had an amazing experience at Empower Physiotherapy! The staff are incredibly friendly, professional, and welcoming. They genuinely care about their patients and take the time to listen, explain everything clearly, and make sure you feel comfortable throughout your treatment. The service was excellent, and I felt well taken care of from start to finish. I highly recommend Empower Physiotherapy to anyone looking for quality care, a supportive environment, and a great overall experience. Definitely one of the best places to go!
+  - name: "Mohammed Mahfouz"
     rating: 5
-    date: "2026-04-16"
     comment: |
-      So happy I found this clinic. I have had many poor experiences with physiotherapy in the past and thought I would have to live with neck and knee pain forever. After being referred here by a friend and just a few sessions with Moe things are starting to make sense and already feel better. Moe takes the time to accurately diagnose and formulate a treatment plan that actually works. He is knowledgable and thorough and emails the exercises so you will never lose them.
-      10/10 experience with the entire team Majd and Danya have been a great help as well
-      Thank you Moe and the entire Empower team!
+      I had a great experience at Empower Physio! Moe was my physiotherapist, and he was very professional, knowledgeable, and helpful throughout my treatment. He took the time to understand my concerns and made sure I was comfortable during every session. I've noticed a huge improvement and I'm feeling much better now. The staff were also very friendly and welcoming. I would definitely recommend Empower Physio to anyone looking for physiotherapy!
+  - name: "Malik Haymour"
+    rating: 5
+    comment: |
+      There is not enough words to describe how good the service is at Empower physiotherapy. I walk in to a warm and comfortable atmosphere, and was welcomed by a great team. Paired with the great service and advice given by Moe to help me recover and get back to full strength after my injury. Highly recommend!!
   - name: "Daniel"
     rating: 5
-    date: "2026-06-20"
     comment: |
       I had a great experience at the clinic for an initial assessment. Mo was very knowledgeable and skilful with breaking down and helping me understand the interventions he recommended. He was very attentive and had great bedside manners and often checked in and asked if I had questions. Would recommend!
-  - name: "mark erb"
+  - name: "Amal Sleiman"
     rating: 5
-    date: "2025-10-02"
     comment: |
-      My experience at empower has been friendly, professional and Moe explains my injury very well and set forth a really amazing recovery program. He is so encouraging and assures me that I will keep up with the progression if I continue with patience throughout the journey. Nadia has been fantastic when it comes to scheduling my appointments and having quick chats. Highly recommend
-  - name: "MG"
-    rating: 5
-    date: "2026-04-21"
-    comment: |
-      I’ve had a really good experience here over multiple visits. The female physiotherapist I see is very knowledgeable and makes me feel comfortable the whole time.
-      
-      The girls at the front desk are always kind, great with booking around my schedule, and handle my insurance adjuster so I don’t have to worry about it. Definitely recommend!
+      Came to see Moe because of my headaches, and tight muscles on my neck! He was amazing, did some dry needling, taught me some exercises and i have been feeling better since then !
+      Highly recommened this clinic
 ---

@@ -30,7 +30,7 @@ photos:
   - "/photos/elite-self-storage-st-albert-g4.jpg"
   - "/photos/elite-self-storage-st-albert-g5.jpg"
 rating: 4.9
-review_count: 184
+review_count: 185
 price_range: "$$"
 amenities:
   - "Heated Indoor Units"
@@ -42,4 +42,29 @@ amenities:
 tags: ["self-storage", "storage-units", "rv-storage", "boat-storage", "vehicle-storage", "heated-storage", "drive-up-storage", "business-storage", "moving-storage", "riel-park-storage", "st-albert", "north-edmonton", "morinville", "sturgeon-county"]
 active: true
 date_listed: "2026-11-17"
+reviews:
+  - name: "Janet Hart"
+    rating: 5
+    comment: |
+      We have had a wonderful experience with Elite RV Storage in St. Albert. The staff are friendly, professional, and always a pleasure to deal with. The yard is well maintained, clean, and organized, with excellent security measures in place. It is reassuring to know that our motorhome is stored in a facility where safety and security are clearly a priority. We are very pleased with our choice and would highly recommend Elite RV Storage to anyone looking for a secure, well-managed storage facility.
+  - name: "Thomas Scott (Thomas Culture)"
+    rating: 5
+    comment: |
+      We had a great experience with Elite Storage in St. Albert. The rental process was straightforward and hassle-free from start to finish. The staff were friendly, accommodating, and took the time to answer all of our questions while providing helpful information about the facility and rental options.
+      
+      The facility itself is clean, secure, and very well maintained. Our storage unit was spotless, and it was clear that security and monitoring are taken seriously, which gave us confidence that our belongings would be safe.
+      
+      There were no hidden fees or surprises, and the promotional deal they offered ultimately tipped the scales in favour of choosing Elite Storage over other options. Overall, I would definitely recommend Elite Storage to anyone looking for a clean, secure, and professionally managed storage facility in St. Albert.
+  - name: "Pascal Dumoulin"
+    rating: 5
+    comment: |
+      Excellent service and communication. Rates were competitive and I even appreciated the nice touches like offering a water while I waited and the little swag bag with stuff you actually need when moving! Unit was also clean. Great experience all around.
+  - name: "Ehjae Chan"
+    rating: 5
+    comment: |
+      This is a fantastic place to store your belongings. The admin staff are wonderful, the spaces are well maintained and incredibly clean. I could not recommend this storage facility more wholeheartedly.
+  - name: "John Scott"
+    rating: 5
+    comment: |
+      Excellent friendly staff very knowledgeable very accommodating very easy process I've been here in the past and I continue to be a customer moving back.
 ---
