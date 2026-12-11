@@ -141,7 +141,7 @@ const ADVERTISERS: Record<AdvertiserId, Advertiser> = {
   },
   dentclinic: {
     id: "dentclinic",
-    name: "Dent Clinic Sherwood Park",
+    name: "Dent Clinic Edmonton",
     logoSrc: "/logos/dent-clinic-sherwood-park-sm.webp",
     logoSize: [440, 110],
     logoAlt: "Dent Clinic",
@@ -169,7 +169,7 @@ const ADVERTISERS: Record<AdvertiserId, Advertiser> = {
     color: "#04399C",
     tint: "#EEF3FB",
     listings: ["full-service-automotive"],
-    searchTerms: "mechanic mechanics auto car repair repairs oil change brake brakes alignment alignments suspension steering tire tires diagnostic diagnostics transmission drivetrain maintenance",
+    searchTerms: "mechanic mechanics auto car repair repairs windshield windshields chip oil change brake brakes alignment alignments suspension steering tire tires diagnostic diagnostics transmission drivetrain maintenance",
   },
   ironforce: {
     id: "ironforce",

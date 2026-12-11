@@ -1,12 +1,12 @@
 ---
-name: "Dent Clinic Sherwood Park"
+name: "Dent Clinic Edmonton"
 slug: "dent-clinic-sherwood-park"
 category: "auto-repair"
 subcategory: "body-shops"
 tier: "premium"
 pinned: true
 logo: "/logos/dent-clinic-sherwood-park.png"
-description: "Paintless dent repair and hail damage repair on Provincial Avenue in Sherwood Park, serving Sherwood Park and Edmonton. They remove dents, dings and hail damage without filler or paint, so your original finish stays, and they also do windshield chip repair. Free estimates and help with insurance claims. The same team moved here from 99 Street in Edmonton in November 2026."
+description: "Paintless dent repair and hail damage repair on Provincial Avenue in Sherwood Park, serving Sherwood Park and Edmonton. They remove dents, door dings, creases and hail damage without filler or paint, so your original finish stays. Free estimates and help with insurance claims. The same team moved here from 99 Street in Edmonton in November 2026."
 address: "Unit 160, 167 Provincial Ave, Sherwood Park, AB T8H 0M3"
 neighborhood: "Sherwood Park"
 phone: "(780) 466-4468"
@@ -37,7 +37,7 @@ price_range: "$$"
 amenities:
   - "Paintless Dent Repair"
   - "Hail Damage Repair"
-  - "Windshield Chip Repair"
+  - "Door Ding and Crease Repair"
   - "Free Estimates"
   - "Insurance Claims Help"
   - "Wheelchair Accessible"
