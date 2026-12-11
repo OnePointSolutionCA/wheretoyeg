@@ -38,6 +38,10 @@ pinned: true
 active: true
 date_listed: "2026-08-17"
 reviews:
+  - name: "Aida"
+    rating: 5
+    comment: |
+      Quick and efficient.
   - name: "ValleyCare Pharmacy"
     rating: 5
     comment: |
