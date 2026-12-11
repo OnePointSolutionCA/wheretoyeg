@@ -24,7 +24,7 @@ photos:
   - "/photos/eufora-hair-salon-in-sherwood-park-g1.jpg"
   - "/photos/eufora-hair-salon-in-sherwood-park-g2.jpg"
 rating: 4.7
-review_count: 83
+review_count: 82
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "cuts-styling"]
@@ -33,7 +33,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "moon beam"
     rating: 5
-    date: "2025-03-29"
     comment: |
       A huge shout-out to this salon and the owner! We had an insane snowstorm this day, and I walked in with no appointment around 3:30 in the afternoon, she gladly took me in after inquiring if I would come back the next day( and if I didn't live out of town, I 100% would have come back the next day)
       
@@ -42,24 +41,21 @@ reviews:
       To anyone needing great customer at a salon with knowledgeable staff, this is your place to go!
       
       *to note, the owner had the most wonderful puppy who has a happy little spot right at the front of the salon! So friendly!
-  - name: "Penny Davis"
-    rating: 5
-    date: "2026-05-01"
-    comment: |
-      Lindsey does my hair excellent job with color and cut. Super nice salon very friendly. Prices are reasonable
   - name: "Anna Woodward - Flaman"
     rating: 5
-    date: "2026-07-17"
     comment: |
       Lorie is amazing . I was looking for a new stylist and salon and the experience has been incredible and I am so happy.
-  - name: "Natasha Lee"
+  - name: "R T"
     rating: 5
-    date: "2026-04-23"
     comment: |
-      I had my hair done by Kim, I went from Balayage to brown and blonde underneath. She did an amazing job, I recommend you see her !
+      Lindsay always does an amazing job on my hair! She’s an incredibly talented stylist. I have very dark hair, and she consistently lightens it beautifully with perfectly toned results. She uses the airtouch technique on me, which creates a seamless blend and allows for a soft, natural grow-out. I highly recommend Lindsay and Eufora!
   - name: "Chantell"
     rating: 5
-    date: "2025-11-28"
     comment: |
       My sister and I both get our highlights done by Monika. We won’t go anywhere else. My sister travels all the way from Calgary for her appointments. Perfect blonde highlights every time. The salon is clean, comfortable and the perfect size too.
+  - name: "C M"
+    rating: 5
+    comment: |
+      November 13/24 was the first time I had the wonderful opportunity to experience the incredible service delivered by Eufora Hair Studio.
+      Teresa provided such amazing expertise when working with me to decide on a hair color and hairstyle. I cannot say enough positive things about my experience. Thank you Teresa for such a warm welcome to your salon and your professionalism was above and beyond. I look forward to seeing you again.
 ---

@@ -20,7 +20,7 @@ hours:
   sunday: "10:00 AM–11:00 PM"
 photos: ["/photos/escape-street-1.jpg", "/photos/escape-street-2.jpg", "/photos/escape-street-3.jpg"]
 rating: 5
-review_count: 1378
+review_count: 2038
 price_range: "$$"
 amenities:
 
@@ -28,24 +28,24 @@ tags: ["edmonton", "escape-rooms"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Kiera Dunbar"
+    rating: 5
+    comment: |
+      This place was awesome! The puzzles were challenging but not impossible based on which room you decide to do! Very creative and the actor who was in the story was a super fun touch. Definitely gets you thinking outside the box! Highly recommend this place!
   - name: "Matthew Charrois"
     rating: 5
     comment: |
       This was our first time here. The staff were incredibly friendly. The rooms were designed with thought and care, and were aesthetically appealing. The puzzles were challenging but achievable. We can’t wait to go back again.
-  - name: "Chantay Shayla"
+  - name: "James Triste"
     rating: 5
     comment: |
-      Amaaaazing twists and turns! Loved the interactive part with the characters that come in to spooky or guide you! The staff were very kind, helpful and fun! Would definitely go again!!
+      The room “The curse of the miner” was great they were very well built and very thought out. I’m also going to add that the rooms were all hand built puzzles and it was great! I had so much fun at this escape room, I will definitely come back soon! The employees were very nice and informative. I recommend definitely coming here!!!!!
+  - name: "Krystal Ralph"
+    rating: 5
+    comment: |
+      So much fun, made me actually think and slightly moody… loved it
   - name: "Andrew Adams"
     rating: 5
     comment: |
       Booked a last minute early morning room before leaving for home.  The owner was super friendly, with just 2 of us in the room, it was challenging but fun and rewarding.  Loved the live actor inclusion in the game, we’ve done lots of escape rooms and having a communal area with (potentially) other players playing separate rooms, and live actors be a part of your experience was refreshing and added a great atmosphere.  The room itself was well crafted and thought out with great puzzles.  Thanks for a wonderful experience! We will be back (with more than just 2 of us hopefully!) to try the rest!
-  - name: "samantha"
-    rating: 5
-    comment: |
-      I’ve been to many escape rooms but this was by far the best! All employees were nice and welcoming immediately. The moment you entered it was very immersive and done very well, with thought out stories. They had lockers, bathrooms, complementary drinks and allow phones in the rooms. The escape room was challenging enough to have fun. Thank you for the great experience even when I got jump scared over the old man for no reason. I will be coming back again!
-  - name: "Sarah Memon"
-    rating: 5
-    comment: |
-      Had a great experience here! We finished the room, love the interactiveness, definitely spooky but in the best way!
 ---

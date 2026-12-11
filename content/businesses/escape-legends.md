@@ -24,44 +24,35 @@ photos:
   - "/photos/escape-legends-g1.jpg"
   - "/photos/escape-legends-g2.jpg"
 rating: 4.8
-review_count: 178
+review_count: 181
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "escape-rooms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Natalia"
+  - name: "Madison Palmer"
     rating: 5
-    date: "2026-05-22"
     comment: |
-      Went here for my friend’s bachelorette and it was amazing! I had been years ago and remember enjoying the experience very much so was excited to return. The team is incredibly friendly and helpful, even omitting the bride-to-be’s admission which was so sweet. We didn’t quite finish the room in time, but they allowed us to complete it after our timer finished which we appreciated! I definitely will be back - out of all the escape rooms I’ve tried in Edmonton area this is my favourite by far!
+      We love escape rooms. We go as a family and started when our youngest was 5, and escape legends treats us amazing. The girls at the front are super warm and friendly and give age appropriate help to the kids with their hints. We also appreciate that they can bring water into the room with them. It’s the only escape room in the Edmonton area that we’ve completed all their rooms as of now, because we keep coming back. Excited to see the new room in 2027!
+  - name: "Hannah Rice"
+    rating: 5
+    comment: |
+      Had a super great time playing tombstone, the room is so creatively built and consists of fun and challenging clues. The staff is also super friendly. I will definitely come here again!
+  - name: "Ryan Frostad"
+    rating: 5
+    comment: |
+      amazing time! really fun puzzles which required a decent amount of deduction. Immersive experience with decor that made you feel the story laid out before you. 10/10 already know where I'll book my next escape room experience.
   - name: "Kevin Bayrack"
     rating: 5
-    date: "2026-03-07"
     comment: |
       Book in advance, as this place always fills up quickly.
       
       Guests have the option to choose from four distinct escape room experiences: Titanic, DB Cooper, Dragon Treasure, and Tombstone. Each one is well-put-together and fun to figure out. Some are a little changing, but all and all, a great time.
       Fun for date nights small parties and just going out to have fun.
       They do serve small beverages if you get thirsty and have some merch to purchase.
-  - name: "Hayden Jackson-Bailey"
-    rating: 5
-    date: "2026-03-22"
+  - name: "Danielle Doell"
+    rating: 3
     comment: |
-      Me, my mom and my stepdad went to the dragon treasure room this afternoon and it was a great experience! I am an autistic young adult and I get very paranoid about escape rooms but love them. The room was challenging but engaging and we had the most wonderful staff member helping us out!
-      
-      I don’t remember her name but she gave us good hints, flashlights, a holdable light, etc. Very accommodating and supportive! We were able to finish the room! I highly recommend!
-      
-      I did also like the detail of a rapunzel style flag on the wall. It’s not relevant to the room but it’s an awesome touch!
-  - name: "Ryan Frostad"
-    rating: 5
-    date: "2026-08-29"
-    comment: |
-      amazing time! really fun puzzles which required a decent amount of deduction. Immersive experience with decor that made you feel the story laid out before you. 10/10 already know where I'll book my next escape room experience.
-  - name: "Eric and Steph Roberge"
-    rating: 5
-    date: "2026-05-10"
-    comment: |
-      We did the Titanic experience for mother's day. The staff were so incredibly helpful and we had a fantastic time. The puzzles were pretty clever we thought and thankfully they were very generous with the hints (which we appreciated immensely) and we would absolutely go back. They had a dragon one which looked exciting!
+      We've done two rooms here. Both were very tired and the automatic releases were working. We wasted a lot of time repeating puzzles, but did finish both. Hosts were nice both times
 ---

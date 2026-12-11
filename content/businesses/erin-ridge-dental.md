@@ -18,21 +18,34 @@ hours:
   wednesday: "8:00 AM–6:00 PM"
   thursday: "8:00 AM–6:00 PM"
   friday: "8:00 AM–3:30 PM"
-  saturday: "Closed"
+  saturday: "7:30 AM–3:30 PM"
   sunday: "Closed"
 photos:
   - "/photos/erin-ridge-dental-g1.jpg"
 rating: 4.9
-review_count: 581
+review_count: 600
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Jill Atkins"
+    rating: 5
+    comment: |
+      Erin Ridge is stellar! From the front end staff, to the assistants and then the doctor's,  absolutely amazing. Every question or concern is dealt with in transparency and honest knowledge. I appreciate this office,  the employees and how approachable everyone is.
+  - name: "Ryker Mason"
+    rating: 5
+    comment: |
+      Being at the dentist is my most uncomfortable place, I have been to this place a few times, but the two people I had today were excellent and probably my best visit to any dentist so far and I’ve been all over the city, they made sure I was ok the entire time and didn’t make me feel rushed to get to the next client, they also were equally as good with my son.
+      
+      Thanks everyone great work today, right from the front desk crew on.
+  - name: "Scott Savard"
+    rating: 5
+    comment: |
+      This dental clinic will work with you to stay within the dental guidelines of your benefit plan. They took the time to show me that they will not surprise you with out of pocket expenses. I have not had an issue with this clinic. I love that I can walk here.
   - name: "Addison Brown"
     rating: 5
-    date: "2026-06-26"
     comment: |
       Amazing experience.
       It’s hard to find a good dental clinic in the Edmonton Area and this one is the best. Well worth the 30 minute drive.
@@ -46,29 +59,8 @@ reviews:
       Then I was moved to a different room (which was awesome, it breaks up the appointment so you’re not just sitting in the chair waiting for people) where my dental hygienist Aman worked on cleaning my teeth. He was so funny and so gentle while he worked! My teeth feel amazing.
       
       10/10 experience, I wasn’t upsold on anything, there was no pressure surrounding rebooking or add-ons. Finding this place is like striking gold. I will be back!
-  - name: "T"
-    rating: 5
-    date: "2026-04-25"
+  - name: "Alyssa Letwin"
+    rating: 1
     comment: |
-      Such a great dentist office. The space is always clean, organized, and conveniently located, which makes every visit easy.
-      
-      What really stands out is how honest they are. There is never any pressure or constant upselling, just straightforward recommendations you can trust.
-      
-      Any work I have had done has been seamless and handled with care. I also bring my two younger kids here, and they are amazing with them. They are patient, kind, and make the whole experience comfortable for everyone.
-  - name: "Emma Bohn"
-    rating: 5
-    date: "2026-05-28"
-    comment: |
-      I love the workers there, kaitlyn is my favourite- she deals with Invisalign treatment with dr earl. They are both fantastic. And when i moved away they conveniently mail my new trays to me, i dont mind paying for the shipping. They work with your schedule. I recommend two of my coworkers to them and they both love going there too.
-  - name: "ANUBHA"
-    rating: 5
-    date: "2026-08-07"
-    comment: |
-      We had an appointment for my 6 years old and it went well. Although he was nervous at first but the staff was great.
-      No waiting time. Smooth process. It’s always a Great experience at Erin Ridge Dental.
-  - name: "Ciana Bee"
-    rating: 5
-    date: "2026-06-11"
-    comment: |
-      The best Dental office I’ve experienced. The staff are super knowledgeable and friendly. They are also very gentle when cleaning, but get the job done well. Since switching to Erin Ridge with Dr. Earl I haven’t had any issues. 10/10 I’d highly recommend them :)
+      I can say with certainty that I would never recommend this place to get invisalign to anyone. There were many communication and appointment issues with my treatment which made the experience more stressful than enjoyable. The whole reason they recommended me to get invisalign was because of my overbite, after my treatment was “completed” I went to a different dentist for a cleaning and immediately got told that I should get invisalign due to my overbite, along with other notable new issues I became aware of. That spoke volumes to the treatment I received, I trusted the process because of their profession and I wish so badly I went elsewhere.
 ---

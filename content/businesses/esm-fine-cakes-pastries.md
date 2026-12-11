@@ -19,7 +19,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/esm-fine-cakes-pastries-1.jpg", "/photos/esm-fine-cakes-pastries-2.jpg", "/photos/esm-fine-cakes-pastries-3.jpg"]
 rating: 4.8
-review_count: 828
+review_count: 857
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -29,24 +29,28 @@ tags: ["edmonton", "cakes"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Kayla Mcarthur"
+  - name: "Josephene Chong"
     rating: 5
     comment: |
-      The food was delicious!! We had an Oreo cheesecake that was fluffy and super tasty and a pistachio bar that was light and the perfect amount of sweet. The service was amazing, they even took precautions to make sure our cheesecake wouldn't fall over in its box! Definitely recommend this place if you're looking for a sweet treat :)
-  - name: "Maria Politti"
+      The cheese cakes are delicious. Smooth and creamy yummy icing. They sell sausage rolls and must tried . Pastry was light and with a crunch. The owner recommended to lightly toast in a toaster oven to bring out the crunch. The Mable cake was moist . The gourmet Toss toast is best with light butter spread. It will make you want to eat more . They sell different varieties of cakes and other pastries as well . Local bakery in Edmonton for 40 years .
+  - name: "ASHLEE A"
     rating: 5
     comment: |
-      The birthday cake was delicious and super fresh. I loved that I could customize it and choose the size I wanted. Great customer service, very friendly and helpful. Highly recommend! I’ll definitely order again!
-  - name: "Janmeet Bali"
+      Such a hidden gem on the south side! My mom and I ordered my sister’s 21st birthday cake from this lovely family-owned bakery, and we had such a great experience! They have an amazing selection of products, and you can really tell how much care goes into what they do. It’s always nice to support a local family business, especially one with such great quality. Definitely a spot worth checking out. Highly recommend! ❤️🎂
+  - name: "Ashley Schreiber"
     rating: 5
     comment: |
-      I would like to thank ESM Cakes team for making this wonderful Dinosaur theme cake for my daughter’s 2nd Birthday. Shams the owner is excellent in improvisation and would give the perfect advice. This is our family go to place now without a doubt and would highly recommend ESM Fine Cakes and Pastries. Best of luck folks
-  - name: "Rachel H"
+      Absolutely STUNNING cake and an even better experience! 🎂✨ From the beautiful details to how delicious it was, everything exceeded expectations. You can truly see the time, love, and talent that goes into every creation. Not only was the cake gorgeous, but it tasted just as incredible as it looked!
+      
+      If you’re looking for someone who puts their heart into their work and delivers something truly special, I cannot recommend this business enough. We will definitely be ordering again! Highly recommend! ❤️
+  - name: "J Scott"
     rating: 5
     comment: |
-      This bakery is so good. Went in to try the pastries saw from the window and we are so happy we did because  the sausage roll is so yummy and not greasy. I also ended up buying cakes slices. The gentleman is super nice and friendly, provide us good customer service. Will definitely come back.
-  - name: "Andrew Oliver"
+      Found ESM online and decided to give it a try.  One of the owners was adamant he knew exactly what time the party was so he could give me the freshest cake possible.  They took the time to explain the options and make sure I got everything I wanted.  The cake was so beautiful, and delicious.  I will definitely be going back for my next occasion.  I just picked up the cake a hour or so ago and Both my wife and I really enjoyed it.  Thank you very much!
+  - name: "Jaime Martsinkiw"
     rating: 5
     comment: |
-      OMG 😳 How did we not know about this place? They made my son a BAKED CHERRY Graduation cheesecake. Our entire party said the same thing… “Best cheesecake I’ve ever had…” 💯 This has become our new go to bakery! Customer service also top notch!
+      ESM did my birthday cake and my best friend's (black forest and chocolate mocha respectively). Not only did both cakes look amazing, they tasted just as good.
+      Moist cake, fresh, rich-tasting, but supper light and not too sweet. Perfect combination!!
+      High quality cakes, excellent service....Highly recommended!!!
 ---

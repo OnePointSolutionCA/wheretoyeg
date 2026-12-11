@@ -22,16 +22,35 @@ hours:
   sunday: "Open 24 hours"
 photos: []
 rating: 4.9
-review_count: 134
+review_count: 136
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "real-estate"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Isaac Courneyea"
+    rating: 5
+    comment: |
+      An Exceptional Realtor with an Outstanding Team and Expert Guidance
+      
+      We highly recommend Erin William to anyone selling their home, particularly CAF members navigating a SIRVA relocation. One of her greatest strengths is the team of professionals supporting her, including an interior designer, photographer, and videographer, who work together to showcase your property professionally and maximize its appeal.
+      
+      Erin is well versed in SIRVA’s policies and practices and provided informed advice on our asking price based on market research. She explained the reasoning behind her recommendations, allowing us to make confident, well-informed decisions throughout the process.
+      
+      Her communication was equally impressive. Erin provided weekly updates on marketing feedback, keeping us informed about prospective buyers’ responses and helping us understand how that feedback informed our selling strategy. With her dedicated team behind her, we also had access to prompt support throughout the selling and advertising process.
+      
+      Her turnaround time was remarkable: from our initial contact to accepting an offer we were comfortable with took less than a month! Her combination of strategic advice, professional marketing, and responsive communication made the experience efficient and well organized.
+      
+      Erin offers far more than simply listing a property; she provides expert guidance, transparent communication, and a coordinated team working toward your goals. We wholeheartedly recommend her to CAF families selling during a SIRVA relocation and anyone seeking a knowledgeable, professional realtor.
+      
+      If you’re preparing to sell your home, Erin William is an excellent person to have in your corner.
+  - name: "Tracey B"
+    rating: 5
+    comment: |
+      My father recently passed away and Erin helped us sell his condo.  We had talked to other realtors first, but the moment we met Erin, we felt we found the right match.  Her confidence and experience with estate sales was a huge comfort at a very difficult and overwhelming time.  The condo sold after just a couple of days on the market, at a higher price than we expected.   The whole process from start to finish was easier and smoother than I ever could have expected.  We will be forever grateful for her help and expertise.
   - name: "Victoria Specht"
     rating: 5
-    date: "2026-01-17"
     comment: |
       This review is very overdue, as over the last year my spouse and I have now trusted Erin to not only sell our two previous houses but to help us locate and buy our current dream home!
       
@@ -46,31 +65,16 @@ reviews:
       You will not regret trusting her to help you sell or buy a home.
       
       Thanks again Erin! :)
-  - name: "Joseph Henebury"
-    rating: 5
-    date: "2025-10-09"
-    comment: |
-      We had such a great experience working with Erin to buy our new home! Her communication was excellent — always quick to respond and proactive in finding answers. She was incredibly available and made us feel supported every step of the way. Erin’s knowledge of the market and her ability to point out which issues were minor versus major really helped us make confident decisions. The process was smooth and stress-free, and we couldn’t be happier with our new home. Highly recommend Erin to anyone looking for a dedicated, knowledgeable, and trustworthy realtor!
-      
-      Erin also did a fantastic job selling our home! Her market knowledge, communication, and attention to detail made the process seamless from start to finish. She provided great advice on pricing, staging, and timing — and thanks to her hard work, we received full asking price. Erin went above and beyond to make sure everything went smoothly, and we couldn’t have asked for a better experience. We highly recommend her to anyone looking to sell their home with confidence.
-  - name: "Evan K"
-    rating: 5
-    date: "2026-03-13"
-    comment: |
-      We hit the jackpot when we enlisted Erin to find our forever home in St. Albert and sell our former home.  Her and Loretta at Remax Elite made both transactions seamless and anxiety-free.  Communication was always quick and professional, and the listing they created managed to sell our home in one day.  There are so many perks to working with Erin, you’ll have to find out for yourself.
   - name: "Joey & Ashley"
     rating: 5
-    date: "2025-10-11"
     comment: |
       Erin made the home-buying process feel so easy and comfortable. She was always quick to respond and never made us feel like we were bothering her with questions. I really appreciated how available she was and how she took the time to explain things clearly. Her knowledge of homes and what to look for was incredibly helpful — she pointed out what was just cosmetic and what could turn into a bigger issue. We felt taken care of and confident with every step. I’d recommend Erin in a heartbeat!
       
       Also, selling our home with Erin was such a positive experience. She helped us price it properly, walked us through everything, and kept us in the loop the entire time. Her advice on getting the house ready made a big difference, and thanks to her hard work we got full asking price! She was professional but also so easy to talk to, and I always felt like she genuinely cared about the outcome. I’d absolutely recommend her to anyone looking to sell.
-  - name: "Janet Lien"
+  - name: "Joseph Henebury"
     rating: 5
-    date: "2025-10-24"
     comment: |
-      This is the second time we have worked with Erin Willman, and once again, it was a great experience.  From selling our home to finding the perfect new place.
-      From start to finish, she was professional, knowledgeable, and had our best interests at heart. The communication was always prompt and clear, and she went above and beyond to make sure every detail was handled smoothly.
-      Erin’s understanding of the market, strategic advice, and calm guidance made what could have been a stressful process feel easy and even enjoyable. Our home sold quickly and at a great price, and we found the perfect new place.
-      I would highly recommend Erin Willman to anyone looking to buy or sell, you will be in excellent hands!
+      We had such a great experience working with Erin to buy our new home! Her communication was excellent — always quick to respond and proactive in finding answers. She was incredibly available and made us feel supported every step of the way. Erin’s knowledge of the market and her ability to point out which issues were minor versus major really helped us make confident decisions. The process was smooth and stress-free, and we couldn’t be happier with our new home. Highly recommend Erin to anyone looking for a dedicated, knowledgeable, and trustworthy realtor!
+      
+      Erin also did a fantastic job selling our home! Her market knowledge, communication, and attention to detail made the process seamless from start to finish. She provided great advice on pricing, staging, and timing — and thanks to her hard work, we received full asking price. Erin went above and beyond to make sure everything went smoothly, and we couldn’t have asked for a better experience. We highly recommend her to anyone looking to sell their home with confidence.
 ---

@@ -23,7 +23,7 @@ photos:
   - "/photos/essential-fitness-nutrition-g1.jpg"
   - "/photos/essential-fitness-nutrition-g2.jpg"
 rating: 5.0
-review_count: 20
+review_count: 31
 amenities: []
 tags: ["edmonton", "gyms"]
 active: true
@@ -31,30 +31,35 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Anonymous Anonymous"
     rating: 5
-    date: "2026-06-27"
     comment: |
       Essential fitness is an amazing place and great community. The owner is amazing and a great trainer. I love the small classes she has vs the regular gym which I use to do.
       I Love 😍 the one on one training and
       Alley the owner's style of training is the bomb. As now I am my 40s her workouts are intense in a short window.  Been going there 5 weeks now and getting stronger as i a break with workouts due to life and she helped me get stronger and looking forward to what's to come with the training. Love there app as she designed programs based on your needs which is really cool and uses a different app for communication within the gym community which is great.
       Love her one dog during classes she is great addition to the gym.
-  - name: "Kayla Drews"
-    rating: 4
-    date: "2022-05-27"
-    comment: |
-      Alley is an amazing trainer and goes beyond just teaching you. She will look into your nutrition as well as any issues you may have. Since I started she’s been trying to help figure out the possible cause of my back pain. She’s very motivating in a group or one-on-one. Will push you to new limits. I have not trained with Eran but he is very nice and I hear great things! It is small and I hope to see their business grow in the future. It’s also very reasonable prices for the sessions. If you don't use all your sessions in that month, you will lose them though, but there are many options available. There are nutrition classes now which are great and Alley also does prehab/rehab which is wonderful! I cannot wait to see what I accomplish with them!
-  - name: "Katie Penstone"
+  - name: "Cara Thorgrimson"
     rating: 5
-    date: "2023-05-11"
     comment: |
-      I really enjoy going to Essential Fitness! It's a safe space to work out, learn new things, push yourself, all while having a lot of fun! Alley is a great trainer and I really appreciated that she offers nutrition consults too!
-  - name: "Greg Szybunka"
+      I’ve been a member here for over 4 years and it’s easily the best gym experience I’ve had. The equipment is always clean, well-maintained.
+      and the overall vibe makes it easy to stay consistent.
+      I’ve noticed real progress in my strength and energy levels. Highly recommend this gym if you’re looking for a place that actually helps you show up and get results.
+  - name: "Peg"
     rating: 5
-    date: "2022-07-31"
     comment: |
-      If you want to build muscle, lose weight and have fun then work out at Essential Fitness and Nutrition.  Alley….. one of the trainers is very good at working you, allowing your body to receive maximum results under minimum stress.  I would recommend this gym to accomplished athletes as well as beginners.
-  - name: "Sarah Williams"
+      I was looking for a new gym and tried out a few in the area, including Essential Fitness. Alley was responsive and patient, answering all of my many questions. After meeting her and completing a few workouts, I knew this was the gym for me! Essential Fitness offers a smaller, more personal environment where Alley pays attention to detail and ensures her clients lift safely and feel encouraged throughout their workouts. The programming challenges and strengthens all muscle groups while supporting steady progress toward my fitness goals.
+      
+      I’m grateful to have found Aleey & Essential Fitness.  Since joining I’ve seen significant improvements in my strength and endurance. Alley’s positive attitude, encouragement, and genuine support create a welcoming, empowering atmosphere where progress is celebrated, big or small.
+  - name: "Paul LaBine"
     rating: 5
-    date: "2021-07-04"
     comment: |
-      I've been doing personal training sessions here to fix a nagging back injury and am loving it. Usually I worry about how certain exercises might cause a spasm, but they take absolute care to not just work around problem areas, but to strengthen them. I trust that they have my overall health in mind and the knowledge to help me. I am so excited to build my strength back up and challenge myself without fear of injury!
+      I started my journey at Essential four years ago when I realized I needed to do more than just get through the busyness of everyday life and expect to feel my best. The welcoming, small-gym atmosphere made it easy to incorporate fitness into my routine without feeling intimidated.
+      
+      Along the way, I've been encouraged and supported by both the amazing members and Ally, whose positive energy and coaching have made a real difference.
+      
+      I come to Essential to be stronger, healthier, and better prepared for everyday life, which aligns perfectly with the gym's values. I'm not interested in bodybuilding or chasing unrealistic fitness goals. I simply want to feel good, stay active, and be ready for whatever life throws my way.
+      
+      If that sounds like you, Essential is the gym for you. Give Ally a call and start your own journey. You won't regret it! ⭐⭐⭐⭐⭐
+  - name: "Rho Reich"
+    rating: 5
+    comment: |
+      I’ve been a regular here for several years, and coming to this gym has become an essential part of my life. I feel healthier and have gotten stronger for everyday life. Over the years, Alley ~ owner and trainer ~ has provided valuable training advice. She is professional and so knowledgeable to help me where I most need it. It’s always clear just how much she cares about every single person who walks through the door. She takes the time to truly get to know everyone individually, offering personalized fitness and nutritional guidance to support our daily lives. The classes are structured to accommodate individual goals while keeping the workouts well-rounded, engaging, and inclusive for everyone. We work hard, but we always have fun doing it! Essential Fitness is my gym, I can't imagine going anywhere else. This place is a supportive community of like-minded people dedicated to improving their lives through strength and wellness.
 ---

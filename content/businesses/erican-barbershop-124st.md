@@ -20,7 +20,7 @@ hours:
   sunday: "11:00 AM–7:00 PM"
 photos: ["/photos/erican-barbershop-124st-1.jpg", "/photos/erican-barbershop-124st-2.jpg", "/photos/erican-barbershop-124st-3.jpg"]
 rating: 4.9
-review_count: 761
+review_count: 777
 price_range: "$$"
 amenities:
 
@@ -32,36 +32,26 @@ reviews:
     rating: 5
     comment: |
       Alex is an excellent barber—professional, reliable, and always honours his appointments and scheduled times. I’ve been to other barbers who don’t respect appointment times, so I really appreciate his punctuality. On top of that, he’s genuinely good at what he does. Highly recommend!
-  - name: "Yuliya Bulatkina"
+  - name: "Ubong Etuk"
     rating: 5
     comment: |
-      Today, my three men all got haircuts here, and we couldn’t be happier with the results! Excellent haircuts and true masters of their craft!👏
-      
-      Marco was especially attentive to every detail and incredibly polite and professional. He did a fantastic job and made sure everything was perfect.
-      
-      I don’t remember the other barber’s name, but he was also a true professional and did an excellent job!
-      
-      We will definitely be coming back. Highly recommend this place 100%! ❤️
-  - name: "daniel humberto sauceda fregoso"
+      I’ve been going to meet John for over 10 years, and his service has been consistently excellent. He knows exactly how I like my haircut, pays attention to detail, and always makes sure I leave looking fresh. His professionalism, consistency, and skill are second to none. It’s hard to find a barber you can trust for that long. Highly recommend to anyone looking for a great barber. PS: Gave a clean haircut to the Canadian national soccer team😬
+  - name: "Yosief Zeru"
     rating: 5
     comment: |
-      I highly recommend my barber, Yonas. He is professional, skilled, and always pays close attention to detail. He takes the time to understand exactly what you want, and every haircut comes out clean and precise.
-      
-      On top of that, he's friendly, punctual, and makes every visit a great experience. If you're looking for a barber you can trust to deliver consistently excellent results, Yonas is the one. Five stars!
-  - name: "Abdinur Abdullahi"
+      I found Erican Barbershop on Instagram while looking at their haircut pictures and videos. I noticed they have worked with people like the Canadian National Soccer Team, which made me interested in trying them out.
+      I decided to book an appointment, and I’m very happy with my haircut! The barber was professional, skilled, and paid attention to the details. The shop has a great atmosphere, and the service was excellent.
+      I’m definitely satisfied with my experience and would highly recommend Erican Barbershop to anyone looking for a great haircut in Edmonton!
+  - name: "Munashe HAMADZIRIPI"
     rating: 5
     comment: |
-      Ercan Barbershop is a great place. The shop is always clean and well maintained, and they provide excellent service. Alex always takes care of me and is a great guy—friendly, professional, and provides excellent customer service. I highly recommend Ercan Barbershop!
-  - name: "RTM Cleaning Solutions"
+      I’ve been going to Abel for my haircuts, and I can honestly say he’s one of the best barbers I’ve had. He’s very professional, friendly, and takes his time to make sure everything is done properly. Abel pays close attention to the details and always makes sure the haircut looks clean, sharp, and exactly the way I want it.
+      
+      What I really appreciate is that he actually listens to what you ask for and makes sure you’re happy with the result. The service is great, the atmosphere is comfortable, and you can tell that Abel genuinely cares about his customers and takes pride in his work.
+      
+      Every time I leave the shop, I’m happy with my haircut and feel confident with how I look. If you’re looking for a barber who is skilled, reliable, and takes his work seriously, I definitely recommend Abel. I’ll absolutely be coming back again! 💈✂️🔥
+  - name: "Dr. Joshua Konu"
     rating: 5
     comment: |
-      If haircuts were an Olympic sport, Yonas would be taking home the gold every single time.
-      
-      I’ve been to plenty of barbers over the years, and nobody comes close. Yonas is an absolute perfectionist—every fade is razor sharp, every beard trim is on point, and he somehow knows what I want before I even finish explaining it. He doesn’t just cut hair; he performs minor miracles.
-      
-      The vibe at Erican Barber Shop is awesome too. Great atmosphere, friendly people, and you leave feeling like a brand-new person. I walked in looking like I was about to audition for Cast Away and walked out looking ready for a GQ cover shoot.
-      
-      If you’re thinking about booking with Yonas, stop thinking and do it. Just don’t take my appointment spot. The guy is that good.
-      
-      Highly recommend—10/10, five stars, and if Google let me, I’d leave six.
+      Yonas is easily one of the best barbers I’ve been to. He’s consistent, professional, pays attention to detail, and always takes the time to make sure the cut comes out exactly how you want it. The shop experience is always welcoming and relaxed, and I leave happy every time. Highly recommend Yonas if you’re looking for a barber you can trust.
 ---

@@ -23,33 +23,31 @@ hours:
 photos:
   - "/photos/erin-ridge-veterinary-centre-g2.jpg"
 rating: 4.3
-review_count: 76
+review_count: 79
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Brittany Serben"
+  - name: "greg Or"
     rating: 5
-    date: "2025-10-11"
     comment: |
-      Absolutely amazing clinic! From the front desk to the vets, everyone is professional, compassionate, and knowledgeable. They treated my pup like family and followed up after the appointment, which meant a lot. Dr Wheeler took the time to explain everything clearly and made sure my pet was comfortable the entire visit, plus the girls Brianna, Starci, Gabbie and Britney were so sweet and just all around fantastic.You can tell everyone there genuinely loves animals. Highly recommend!
-  - name: "Bethany Vreugdenhil"
+      Great staff who always handle our beloved pets with care. They have been very accommodating on short notice and for that we are extremely thankful. You can tell that the wellbeing of the animals comes before the business.
+  - name: "Abbey Dyck"
     rating: 5
-    date: "2026-02-17"
     comment: |
-      I can’t recommend this clinic enough! From the moment you walk in, the staff is incredibly friendly and welcoming. One of my cats is usually a nervous wreck in the carrier and on the exam table, but Dr. Buisman has a magic touch—she really knows how to put anxious cats at ease and keep the environment calm.
-      
-      What I appreciate most is that they are highly professional but totally down to earth. They are easily approachable and actually listen to your concerns without making you feel rushed. Truly the best feline-friendly care around!
-  - name: "V Tay"
+      Beyond impressed with this clinic. They fit us in when it was a tight schedule just to make sure our dog would be okay. They kept us well informed while he was in surgery, it was so evident that all the staff cared deeply about doing what they could to save our dog in a hopeless situation and they did everything they could to help him and were successful. They understood that we had a limit on what we could spend and did all they could to work within that to help us. Could not be more thankful for the whole team at Erin ridge, especially Dr Buisman, Dr Nowicki and the vet tech Britney. Could not be more grateful for the team and their care for the job they have! Highly recommend the team at Erin Ridge
+  - name: "Crystal"
     rating: 5
-    date: "2025-11-15"
     comment: |
-      Dr. Buisman is such an amazing vet. She’s not only so very knowledgeable but she has an absolute connection with our doggie, Hamish.  He totally loves her because she makes a vet visit fun and engaging. She’s truly exceptional!!! Her staff too is so very friendly, kind and helpful. We are so blessed to have Hamish in the care of Dr. Buisman and the wonderful staff at Erin Ridge Vet. My husband and I highly recommend them.
-  - name: "Ileaha Swann"
+      Amazing staff, very caring and professional. I have dogs and cats and both are very well taken care of each and every time we have to come into the vet.
+  - name: "Cory Tarrent"
     rating: 5
-    date: "2026-07-16"
     comment: |
-      Love this clinic. They are all so friendly and Dr. McCoy was beyond fantastic when we had to say goodbye to our cat Rusty. I would give 6 stars if I could.
+      A fantastic, caring, kind and compassionate staff. Professional and knowledgeable Veterinarians (as well as caring, kind and compassionate). I have English Bulldogs so I'm no stranger to the Vet. clinic. I recommend Erin Ridge Vet. Center to anybody who asks me if I know a good Vet. in St. Albert or North Edmonton and sometimes I recommend them even if nobody has asked! :^)
+  - name: "Erin McKay"
+    rating: 5
+    comment: |
+      Can not say enough about this clinic and the staff. We have been going here for years with both of our dogs and every interaction has been dealt with in a compassionate and informative manner. They explain everything in such good detail, which I appreciate. All 3 doctors, techs, and admin we have crossed paths with are nothing short of amazing.
 ---

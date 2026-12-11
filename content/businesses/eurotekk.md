@@ -24,32 +24,38 @@ photos:
   - "/photos/eurotekk-g1.jpg"
   - "/photos/eurotekk-g2.jpg"
 rating: 4.5
-review_count: 158
+review_count: 160
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "european-cars"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Featherheadd"
+    rating: 5
+    comment: |
+      Francesco and the team at Eurotekk are fantastic mechanics.
+      
+      A big obstacle when it comes to luxury or classic car ownership is the expertise required to maintain them. If I wasn't able to rely on the team at Eurotekk I would either be out tens of thousands of dollars to the Mercedes dealership or I'd be car-less!
+      
+      The skill and knowledge at Eurotekk can be trusted implicitly.
+  - name: "Nathaniel Schick"
+    rating: 5
+    comment: |
+      Very happy with the times I have brought my Mercedes to Francesco. You can tell he cares about the cars they work on. I appreciate the explanation of any issues found, images presented, and notes on parts that are starting to age.
+      The old owner was tough to deal with. The new one, Francesco, is awesome.
   - name: "George Wong"
     rating: 5
-    date: "2026-08-08"
     comment: |
       Had my 2008 MB SL550 and 2010 Porsche 911 in for service recently with oil/fluid/filtre changes and some other maintenance. Really impressed with everything about Eurotekk. Francesco was really good to work with, explained the work completed, pricing was reasonable and tons of parking at the shop. I would not hesitate to continue having my vehicles serviced at Eurotekk.
-  - name: "Johan de Jager"
+  - name: "Tarick Taha"
     rating: 5
-    date: "2026-05-20"
     comment: |
-      I had a problem with the EGR system on my Mercedes-Benz GL350 BlueTEC, so I contacted EuroTekk looking for a permanent solution. From my very first conversation with Francesco, it was clear that he had detailed knowledge of the vehicle and fully understood the available options. He took the time to explain the issue clearly, outline the pros and cons of each approach, and answer all of my questions without pressure.
+      Francesco is always fantastic to deal with. His attention to detail, honest advice, and fair pricing are second to none. He takes the time to thoroughly explain the issue, walks you through the repairs, and even shows you the old parts that were replaced so you understand exactly what was done and why.
       
-      Based on his explanation and recommendation, I made an appointment to bring the vehicle to his facility in Edmonton. The work was completed professionally and on schedule, and the results have been excellent. The vehicle is running noticeably better, and I now have confidence that the issue has been properly addressed.
-      
-      What stood out most to me was the honesty, technical expertise, and customer service throughout the entire process. Francesco communicated clearly from start to finish and made sure I understood exactly what was being done and why.
-      
-      I would highly recommend EuroTekk to anyone dealing with diesel emissions or EGR-related issues on a Mercedes-Benz vehicle.
-  - name: "Javier Socorro"
+      He’s my go-to mechanic for our BMW, and I trust his work completely. If you’re looking for someone who is knowledgeable, transparent, and genuinely cares about his customers, I highly recommend Francesco.
+  - name: "Moazzam Sadiq"
     rating: 5
-    date: "2026-04-24"
     comment: |
-      I went to Eurotekk for a suspension diagnostic for my vehicle, The Eurotekk team was very professional and knowledgeable , they found the issue and explained it very clear to me. I was very impressed with how clean and organized the shop area and office area is. I highly recommend Eurotekk. Im very happy with his honesty and professionalism. I’m looking forward to my repair appointment next week, thanks Eurotekk Team
+      I had a fantastic experience getting my 2013 Mercedes C-Class serviced here. They did an excellent job fixing the control arms, Front Cv Axle and replacing the thermostat, I really appreciate the great service . Highly recommend Eurotekk
 ---

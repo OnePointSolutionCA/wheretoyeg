@@ -6,7 +6,7 @@ subcategory: "dentists"
 neighborhood: "Castle Downs"
 address: "15277 Castle Downs Rd NW, Edmonton, AB T5X 3N5"
 rating: 4.9
-review_count: 139
+review_count: 155
 tier: "featured"
 phone: "(780) 457-2227"
 website: "https://enjoydental.ca/"
@@ -14,6 +14,20 @@ google_maps: "https://maps.google.com/?cid=3953026571278982153&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/enjoy-dental.jpg"
 reviews:
+  - name: "Dale Wright"
+    rating: 5
+    comment: |
+      I initially came to Enjoy Dental feeling pretty nervous (borderline phobia), knowing I had quite a bit of dental work ahead of me. From the very first visit, Dr. Richard, Dr. Enoch and their entire team made me feel welcome, comfortable and, most importantly, safe.
+      
+      Their approach is genuinely exceptional. Everyone is kind, patient, gentle and incredibly accommodating. They’ve completely changed how I feel about going to the dentist, and that’s no small thing.
+      
+      The quality of their dental work is equally impressive. Their attention to detail and the standard of care they provide are outstanding. They’re also incredibly flexible and always willing to go the extra mile, whether it’s accommodating a busy schedule or helping with an unexpected dental emergency.
+      
+      What really sets Enjoy Dental apart, though, is the people. I genuinely appreciate every interaction with the team, even if I’m still not particularly fond of the dentist chair!
+      
+      I have complete confidence in them, would trust them with my family’s dental care without hesitation, and recommend them to absolutely anyone looking for an exceptional dental experience.
+      
+      I’m genuinely grateful to have found this team. They really are the very best at every level.
   - name: "Patrick Lam"
     rating: 5
     comment: |
@@ -26,36 +40,24 @@ reviews:
       Dental care in Canada can be very expensive, even with insurance. That's why I especially appreciate a dentist who values education, prevention, and honesty over unnecessary treatment. I never felt pressured—only supported and respected.
       
       I'm truly grateful to the friend who recommended Enjoy Dental, and even more grateful to have met Dr. Richard Ng. If you've been struggling to find a dentist you can genuinely trust, I wholeheartedly recommend Dr. Ng. He is not only an excellent dentist but also a kind and compassionate person who truly puts his patients first.
-  - name: "D. Young"
+  - name: "Katrina Kephart"
     rating: 5
     comment: |
-      I've been to many dental clinics over the years, and this one is by far the best. Dr. Richard and Dr. Enoch are exceptionally professional, knowledgeable, and genuinely care about their patients. I see both dentists, and they always take the time to explain treatment options, provide thoughtful advice, and recommend what's truly in the patient's best interest.
-      
-      Both dentists are approachable, kind, and make every visit comfortable and stress-free. The staff are equally friendly and attentive. Lori always greets me with a smile and says hello whenever I come in, which makes the experience feel very personal.
-      
-      The clinic is always spotless, well-maintained, and there is plenty of convenient parking outside. I highly recommend this practice to anyone looking for honest, skilled, and caring dental professionals.
-  - name: "Patrick Lam"
+      Dr. Enoch is absolutely amazing!
+      He is very patient and kind. He thoroughly explained all our options. He answered all my questions, didn't rush me at all. Love that he has more than just standard treatments available. The treatment plan I have set up is way more realistic than CPAP, or a mandibular device... Autism with severe sensory issues doesn't allow standard treatments...
+      Absolutely adore this man... His staff was amazing as well. Very kind and patient and willing to bend over backwards to get the information I needed. Made sure that the plan was in place before I left the office. Within 10 minutes of getting home all referrals had already been made, with confirmation messages sent to me.
+      It has been a long time since I have set foot in a medical establishment that has been this on top of things and this thorough.
+      100% am planning to move my whole family over to Dr Enoch.
+      The only thing I would change is the location of his office I wish it was in my end of the city, lol...
+      I will travel to see him though!
+  - name: "Florino Angeles"
     rating: 5
     comment: |
-      I've met many dentists over the years, and unfortunately, not all of them shared the same philosophy. Too often, the focus seemed to be on treating the immediate problem rather than helping patients understand why the problem existed in the first place. The treatment solved the symptom, but not the cause.
-      
-      Meeting Dr. Richard Ng was a completely different experience.
-      
-      What impressed me most wasn't just his professional knowledge—it was his integrity. He genuinely wants his patients to have healthier teeth for life, not simply return for more treatments. He patiently explained what was causing my dental issues and, more importantly, taught me how to protect my teeth through better daily habits and preventive care.
-      
-      Many professionals would simply recommend another procedure, but Dr. Ng is willing to spend his valuable time educating his patients, even though helping people prevent problems may mean fewer visits in the future. That level of honesty, generosity, and patient-first thinking is incredibly rare today.
-      
-      I believe great dentists don't just repair teeth—they empower people to take care of their own oral health. Dr. Richard Ng is one of those rare professionals.
-      
-      I sincerely hope Dr. Ng continues to stay healthy and keep serving the Edmonton community for many years to come. Our city is fortunate to have a dentist like him.
-  - name: "Kyle"
+      Enjoy dental’s staff are friendly, very helpful & respectful. Clinic is very clean well adapted to modern equipments. The doctor’s father & son duo are very knowledgeable , professional & friendly. Dr Richard Ng is my first & has been for close to 40 years & all these years never thought of going to another. Dentist & would never hesitate to refer to friends & relatives.
+  - name: "Nicole B"
     rating: 5
     comment: |
-      Dr. Enoch is an incredible dentist. We were referred to him for my son’s lip and tongue tie. He sat us down, clearly explained how the procedure works, the risks, cost, follow up care, pros and cons, etc. He gave us time to talk it over and told us if we weren’t interested we could walk out. It was very low pressure. The procedure was done quick and he was very empathetic towards us and our son. The follow up appointments were quick and we received the same level of care from all staff at this clinic. I highly recommend Dr. Enoch and we will for sure see him for years to come.
-  - name: "Gabby C"
-    rating: 5
-    comment: |
-      Great experience with our newborn getting his tongue tie done. The dentist explained everything to us prior to the procedure and made sure we were comfortable. He was very gentle and kind. Would recommend Dr. Enoch for lip or tongue tie correction in your newborn.
+      My two sons both completed expansion with Dr.Ng over the past year. We had such an amazing experience with him. From start to finish the staff was so friendly, we felt so cared about. Dr. Ng is so knowledgeable and answered all our questions putting us at complete ease. We are so happy with how both our our sons new smiles look. I highly recommend Enjoy Dental.
 hours:
   monday: "11:00 AM–7:00 PM"
   tuesday: "11:00 AM–7:00 PM"
