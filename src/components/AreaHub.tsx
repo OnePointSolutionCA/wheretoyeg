@@ -1,7 +1,7 @@
 import { ChipGroup } from "@/components/ChipGroup";
 import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
+import { ThumbImage } from "@/components/ThumbImage";
+import Link from "@/components/Link";
 import type { Business, Category, Subcategory } from "@/lib/types";
 import { FilterableList } from "@/components/FilterBar";
 import { FaqSection } from "@/components/FaqSection";
@@ -132,7 +132,7 @@ export function AreaHub({ category: c, sub, area, businesses }: HubProps) {
       />
 
       <section className="relative overflow-hidden bg-teal text-white">
-        <Image src={`/photos/_hero/${c.slug}.jpg`} alt="" fill priority sizes="100vw" className="object-cover opacity-50" />
+        <ThumbImage large src={`/photos/_hero/${c.slug}.jpg`} alt="" priority sizes="100vw" className="object-cover opacity-50" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/55 to-black/35" aria-hidden="true" />
         <div className="container-page relative py-14 sm:py-20" data-reveal="left">
           <nav className="flex flex-wrap items-center gap-x-1.5 text-xs text-white/70" aria-label="Breadcrumb">

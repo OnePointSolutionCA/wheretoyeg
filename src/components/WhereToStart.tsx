@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { Business } from "@/lib/types";
 import { pinnedFirst } from "@/lib/pin";
 import { noDash } from "@/lib/seo";
@@ -46,7 +46,7 @@ export function WhereToStart({ businesses, noun, className = "" }: { businesses:
           <li key={b.slug} className="flex min-w-0 gap-2">
             <span className="font-bold text-coral">{i + 1}.</span>
             <span className="min-w-0">
-              <Link href={`/${b.category}/${b.slug}`} prefetch={false} className="font-semibold text-teal hover:text-coral">
+              <Link href={`/${b.category}/${b.slug}`} className="font-semibold text-teal hover:text-coral">
                 {noDash(b.name)}
               </Link>
               <span className="text-teal-300">

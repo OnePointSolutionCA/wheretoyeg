@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { COLLECTIONS } from "@/lib/collections";
 import { getBusinesses } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";

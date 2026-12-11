@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 
 /** Turns [text](/path) in hand-written intro copy into internal links; everything else stays plain text. */
 export function withLinks(text: string) {

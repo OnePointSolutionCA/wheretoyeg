@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { ReviewCard } from "./ReviewCard";
 import { Carousel } from "./Carousel";
 import type { Review } from "@/lib/types";

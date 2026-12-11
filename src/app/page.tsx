@@ -1,5 +1,5 @@
-import Image from "next/image";
-import Link from "next/link";
+import { ThumbImage } from "@/components/ThumbImage";
+import Link from "@/components/Link";
 import { neighborhoodStats } from "@/lib/neighborhoods";
 import { AreaTile } from "@/components/AreaTile";
 import { HeroSearch } from "@/components/HeroSearch";
@@ -240,7 +240,7 @@ export default function HomePage() {
           <SectionHead index="02" kicker="This week" title="What Edmonton is" accent="reading & rating." href="/blog" linkLabel={`All ${guideCount} guides`} />
           <div className="mt-10 grid gap-6 lg:grid-cols-[1.35fr_1fr] lg:gap-8">
             <Link href={`/blog/${leadPost.slug}`} className="group relative flex min-h-[420px] min-w-0 flex-col justify-end overflow-hidden rounded-3xl bg-teal text-white shadow-card sm:min-h-[520px]">
-              <Image src={leadCover} alt="" fill sizes="(max-width: 1024px) 100vw, 700px" className="object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105" />
+              <ThumbImage large src={leadCover} alt="" sizes="(max-width: 1024px) 100vw, 700px" className="object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-105" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/0" aria-hidden="true" />
               <div className="relative p-6 sm:p-10">
                 <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em]">
@@ -267,7 +267,7 @@ export default function HomePage() {
                     <Link href={`/${b.category}/${b.slug}`} className="group flex items-center gap-4 py-3.5">
                       <span className="w-8 shrink-0 font-editorial text-4xl font-medium italic leading-none text-coral">{i + 1}</span>
                       <span className="relative h-14 w-14 shrink-0 overflow-hidden rounded-xl bg-mist">
-                        <Image src={b.photos[0]} alt="" fill sizes="56px" className="object-cover" />
+                        <ThumbImage src={b.photos[0]} alt="" sizes="56px" className="object-cover" />
                       </span>
                       <span className="min-w-0 flex-1">
                         <span className="block truncate font-semibold text-teal transition group-hover:text-coral">{b.name}</span>
@@ -357,7 +357,7 @@ export default function HomePage() {
                   href={`/${b.category}/${b.slug}`}
                   className={"group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-3xl bg-black/30 shadow-lift " + (i % 2 === 1 ? "sm:translate-y-8" : "")}
                 >
-                  <Image src={b.photos[0]} alt="" fill sizes="(max-width: 1024px) 50vw, 320px" className="object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <ThumbImage src={b.photos[0]} alt="" sizes="(max-width: 1024px) 50vw, 320px" className="object-cover transition-transform duration-700 group-hover:scale-105" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" aria-hidden="true" />
                   <div className="relative p-4">
                     <span className="rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-teal">{catBySlug[b.category]}</span>
@@ -385,7 +385,7 @@ export default function HomePage() {
                   (i === 0 ? "col-span-2 aspect-[16/10] lg:row-span-2 lg:aspect-auto" : "aspect-square lg:aspect-auto")
                 }
               >
-                <Image src={b.photos[0]} alt="" fill sizes={i === 0 ? "(max-width: 1024px) 100vw, 600px" : "(max-width: 1024px) 50vw, 300px"} className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-110" />
+                <ThumbImage large={i === 0} src={b.photos[0]} alt="" sizes={i === 0 ? "(max-width: 1024px) 100vw, 600px" : "(max-width: 1024px) 50vw, 300px"} className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" aria-hidden="true" />
                 <div className={"relative " + (i === 0 ? "p-6 sm:p-8" : "p-4")}>
                   <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm">
@@ -408,7 +408,7 @@ export default function HomePage() {
             <Carousel label="Collections" itemClassName="w-[72%] sm:w-[calc(40%-12px)] lg:w-[calc(25%-15px)]">
               {collections.map((c) => (
                 <Link key={c.slug} href={`/collections/${c.slug}`} className={"group relative flex aspect-[3/4] flex-col justify-end overflow-hidden rounded-3xl bg-gradient-to-br text-white shadow-card transition-all duration-500 hover:-translate-y-1 hover:shadow-lift " + c.gradient}>
-                  {c.cover && <Image src={c.cover} alt="" fill sizes="(max-width: 640px) 72vw, (max-width: 1024px) 40vw, 300px" className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-110" />}
+                  {c.cover && <ThumbImage src={c.cover} alt="" sizes="(max-width: 640px) 72vw, (max-width: 1024px) 40vw, 300px" className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-110" />}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/0" aria-hidden="true" />
                   <span className="absolute left-4 top-4 rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-teal">{c.count} spots</span>
                   <div className="relative p-5">

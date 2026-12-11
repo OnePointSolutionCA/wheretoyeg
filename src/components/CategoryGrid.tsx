@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { getCategories, countByCategory } from "@/lib/content";
 import { CategoryIcon } from "./CategoryIcon";
 import { HeroPicture } from "./HeroPicture";

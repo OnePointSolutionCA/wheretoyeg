@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 
 /** Editorial section header: numbered kicker, headline with a serif-italic accent, optional "see all" link. */
 export function SectionHead({

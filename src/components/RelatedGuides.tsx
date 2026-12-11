@@ -1,5 +1,5 @@
-import Image from "next/image";
-import Link from "next/link";
+import { ThumbImage } from "@/components/ThumbImage";
+import Link from "@/components/Link";
 import type { BlogPost } from "@/lib/blog";
 import { distinctCovers, postCategory, postCover } from "@/lib/blogMedia";
 
@@ -11,10 +11,9 @@ export function GuideCard({ post: p, cover, priority = false }: { post: BlogPost
       className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
     >
       <div className="relative aspect-[16/9] overflow-hidden bg-teal">
-        <Image
+        <ThumbImage
           src={cover ?? postCover(p)}
           alt=""
-          fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
           className="object-cover transition-transform duration-700 group-hover:scale-105"
           priority={priority}

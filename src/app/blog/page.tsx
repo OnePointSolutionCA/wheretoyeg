@@ -1,5 +1,5 @@
-import Image from "next/image";
-import Link from "next/link";
+import { ThumbImage } from "@/components/ThumbImage";
+import Link from "@/components/Link";
 import type { Metadata } from "next";
 import { getBlogPosts } from "@/lib/blog";
 import { distinctCovers, postCategory } from "@/lib/blogMedia";
@@ -47,10 +47,9 @@ export default function BlogIndex() {
             className="group grid overflow-hidden rounded-3xl border border-line bg-white shadow-card transition-all duration-300 hover:shadow-lift md:grid-cols-[1.25fr_1fr]"
           >
             <div className="relative aspect-[16/10] overflow-hidden bg-teal md:aspect-auto md:min-h-[360px]">
-              <Image
+              <ThumbImage large
                 src={covers.get(lead.slug)!}
                 alt=""
-                fill
                 priority
                 sizes="(max-width: 768px) 100vw, 660px"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"

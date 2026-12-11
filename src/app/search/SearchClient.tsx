@@ -1,7 +1,7 @@
 "use client";
 
 import Fuse from "fuse.js";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { BusinessCard } from "@/components/BusinessCard";

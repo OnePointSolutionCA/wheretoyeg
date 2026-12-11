@@ -1,5 +1,5 @@
-import Image from "next/image";
-import Link from "next/link";
+import { ThumbImage } from "@/components/ThumbImage";
+import Link from "@/components/Link";
 import type { AreaPhoto } from "@/lib/areaPhotos";
 
 /** Neighborhood photo in a teal/coral duotone that blooms into full colour on hover. */
@@ -32,10 +32,10 @@ export function AreaTile({
       className={"group relative isolate flex flex-col justify-end overflow-hidden rounded-3xl bg-teal-900 text-white shadow-card transition-shadow duration-500 hover:shadow-lift " + className}
     >
       {src && (
-        <Image
+        <ThumbImage
+          large={lg}
           src={src}
           alt={`${name}, Edmonton`}
-          fill
           priority={priority}
           sizes={lg ? "(max-width: 1024px) 100vw, 600px" : "(max-width: 1024px) 50vw, 300px"}
           className="object-cover brightness-105 contrast-110 grayscale transition-[filter,transform] duration-700 ease-out group-hover:scale-105 group-hover:brightness-100 group-hover:contrast-100 group-hover:grayscale-0"

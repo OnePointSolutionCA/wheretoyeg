@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { faqSchema, JsonLd } from "@/lib/schema-extra";
 
 export type FaqEntry = { q: string; a: string; links?: { label: string; href: string }[] };

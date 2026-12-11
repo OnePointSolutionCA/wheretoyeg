@@ -1,5 +1,5 @@
-import Link from "next/link";
-import Image from "next/image";
+import Link from "@/components/Link";
+import { ThumbImage } from "@/components/ThumbImage";
 import type { Business } from "@/lib/types";
 import { StarRating } from "./StarRating";
 import { OpenNowBadge } from "./OpenNowBadge";
@@ -24,14 +24,12 @@ export function BusinessCard({ business, categoryName }: { business: Business; c
           aria-hidden="true"
         >
           {photo && (
-            <Image
+            <ThumbImage
               src={photo}
               alt={`${b.name}${b.neighborhood ? ` in ${placeLabel(b.neighborhood)}` : ""}`}
-              fill
               // Card widths: phone = screen minus page padding, tablet = 2 columns, desktop = 3 columns of a 1200 px page.
               sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(50vw - 34px), 380px"
               className="object-cover"
-              loading="lazy"
             />
           )}
           {!photo && <CategoryPlaceholder category={b.category} name={b.name} logo={b.logo} label={categoryName ?? b.neighborhood} />}
@@ -44,7 +42,7 @@ export function BusinessCard({ business, categoryName }: { business: Business; c
       {/* Logo badge, only shown when there IS a photo, so the logo sits over it like Yelp */}
       {photo && b.logo && (
         <div className="absolute left-4 top-4 flex h-12 w-12 items-center justify-center overflow-hidden rounded-xl border border-white/70 bg-white shadow-card">
-          <Image src={b.logo} alt="" fill sizes="48px" className="object-contain p-1.5" />
+          <ThumbImage src={b.logo} alt="" sizes="48px" className="object-contain p-1.5" />
         </div>
       )}
       <div className="flex flex-1 flex-col gap-2 p-5">

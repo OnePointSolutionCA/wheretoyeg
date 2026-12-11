@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ThumbImage } from "@/components/ThumbImage";
 
 /** Stand-in for businesses without a usable photo: the category photo in brand duotone, with the business mark on top. */
 export function CategoryPlaceholder({
@@ -17,10 +17,9 @@ export function CategoryPlaceholder({
   const hero = size === "hero";
   return (
     <div className="absolute inset-0 overflow-hidden bg-teal-900">
-      <Image
+      <ThumbImage
         src={`/photos/_hero/${category}.jpg`}
         alt=""
-        fill
         sizes={hero ? "(max-width: 1200px) 100vw, 1200px" : "(max-width: 640px) 100vw, 400px"}
         // The hero size is the listing page's main image (top of the page), so load it first.
         priority={hero}
@@ -32,7 +31,7 @@ export function CategoryPlaceholder({
       <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center">
         {logo ? (
           <div className={"relative rounded-2xl bg-white shadow-lift transition-transform duration-500 group-hover:scale-105 " + (hero ? "h-32 w-32 sm:h-36 sm:w-36" : "h-20 w-20")}>
-            <Image src={logo} alt="" fill sizes={hero ? "144px" : "80px"} className="object-contain p-3" />
+            <ThumbImage src={logo} alt="" sizes={hero ? "144px" : "80px"} className="object-contain p-3" />
           </div>
         ) : (
           <div className={"flex items-center justify-center rounded-2xl bg-white/15 ring-1 ring-white/30 backdrop-blur-sm transition-transform duration-500 group-hover:scale-105 " + (hero ? "h-32 w-32 sm:h-36 sm:w-36" : "h-20 w-20")}>

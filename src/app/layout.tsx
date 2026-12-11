@@ -1,3 +1,4 @@
+import { PHOTO_HOST, THUMB_HOST } from "@/lib/thumbs";
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
@@ -108,6 +109,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const navCategories = cats.map((c) => ({ name: c.name, slug: c.slug }));
   return (
     <html lang="en" className={`${inter.variable} ${fraunces.variable}`} suppressHydrationWarning>
+      <head>
+        <link rel="preconnect" href={THUMB_HOST} />
+        <link rel="preconnect" href={PHOTO_HOST} />
+      </head>
       <body className="font-sans antialiased">
         <script
           dangerouslySetInnerHTML={{

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useId, useState } from "react";
 
 export type Chip = { href: string; label: string; count?: number; active?: boolean };

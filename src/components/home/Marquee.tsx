@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 
 /** Slow ticker of what people search for; pauses on hover, static for reduced motion. */
 export function Marquee({ items }: { items: { label: string; href: string }[] }) {

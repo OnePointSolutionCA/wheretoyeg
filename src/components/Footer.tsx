@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { SITE } from "@/lib/site";
 import { areaSlug } from "@/lib/place";
 import { getCategories } from "@/lib/content";

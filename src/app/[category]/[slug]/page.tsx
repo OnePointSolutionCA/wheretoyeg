@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import Image from "next/image";
+import Link from "@/components/Link";
+import { ThumbImage } from "@/components/ThumbImage";
 import { notFound } from "next/navigation";
 import {
   getBusinesses,
@@ -287,7 +287,7 @@ function SubcategoryView({ category: c, sub }: { category: ReturnType<typeof get
         />
       )}
       <section className="relative overflow-hidden bg-teal text-white">
-        <Image src={`/photos/_hero/${c.slug}.jpg`} alt="" fill priority sizes="100vw" className="object-cover opacity-50" />
+        <ThumbImage large src={`/photos/_hero/${c.slug}.jpg`} alt="" priority sizes="100vw" className="object-cover opacity-50" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/55 to-black/35" aria-hidden="true" />
         <div className="container-page relative py-14 sm:py-20" data-reveal="left">
           <nav className="flex flex-wrap items-center gap-x-1.5 text-xs text-white/70" aria-label="Breadcrumb">
@@ -456,7 +456,7 @@ function BusinessView({ business: b, category: cat }: { business: ReturnType<typ
             <div className="flex min-w-0 items-start gap-4 sm:gap-5">
               {b.logo && (
                 <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-2xl border border-line bg-white shadow-card sm:h-24 sm:w-24">
-                  <Image src={b.logo} alt="" fill sizes="96px" className="object-contain p-2" />
+                  <ThumbImage src={b.logo} alt="" sizes="96px" className="object-contain p-2" />
                 </div>
               )}
               <div className="min-w-0">
@@ -713,7 +713,7 @@ function BusinessView({ business: b, category: cat }: { business: ReturnType<typ
               <ul className="mt-3 grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
                 {nearby.map((x) => (
                   <li key={x.slug}>
-                    <Link href={`/${x.category}/${x.slug}`} prefetch={false} className="font-medium text-teal hover:text-coral">{x.name}</Link>
+                    <Link href={`/${x.category}/${x.slug}`} className="font-medium text-teal hover:text-coral">{x.name}</Link>
                     <span className="text-teal-300"> · {x.neighborhood}</span>
                   </li>
                 ))}

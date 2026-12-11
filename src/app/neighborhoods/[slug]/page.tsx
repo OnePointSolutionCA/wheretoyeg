@@ -1,6 +1,6 @@
 import { ChipGroup } from "@/components/ChipGroup";
-import Image from "next/image";
-import Link from "next/link";
+import { ThumbImage } from "@/components/ThumbImage";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
@@ -80,7 +80,7 @@ export default function NeighborhoodPage({ params }: { params: { slug: string } 
         />
       )}
       <section className="relative overflow-hidden bg-teal text-white">
-        {cover && <Image src={cover} alt={photo ? placeLabel(name) : ""} fill priority sizes="100vw" className={"object-cover " + (photo ? "opacity-60" : "opacity-40")} />}
+        {cover && <ThumbImage large src={cover} alt={photo ? placeLabel(name) : ""} priority sizes="100vw" className={"object-cover " + (photo ? "opacity-60" : "opacity-40")} />}
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/55 to-black/30" aria-hidden="true" />
         <div className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-coral/20 blur-3xl" aria-hidden="true" />
         <div className="container-page relative py-14 sm:py-20" data-reveal="left">

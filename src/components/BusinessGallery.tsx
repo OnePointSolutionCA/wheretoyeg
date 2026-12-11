@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ThumbImage } from "@/components/ThumbImage";
 import { CategoryPlaceholder } from "./CategoryPlaceholder";
 
 
@@ -58,10 +58,9 @@ export function BusinessGallery({
             (i < n ? placement[n][i] + (i > 0 ? " sm:rounded-xl" : "") : "sm:hidden")
           }
         >
-          <Image
+          <ThumbImage large
             src={p}
             alt={alts?.[i] || (i === 0 ? altBase ?? `${name} main photo` : `${altBase ?? name}, photo ${i + 1}`)}
-            fill
             sizes={i === 0 ? "(max-width: 640px) 86vw, (max-width: 1200px) 50vw, 600px" : "(max-width: 640px) 86vw, (max-width: 1200px) 25vw, 300px"}
             className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
             priority={i === 0}

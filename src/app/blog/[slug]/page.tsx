@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
+import { ThumbImage } from "@/components/ThumbImage";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import { getBlogPost, getBlogPosts, getHeadings, renderMarkdown } from "@/lib/blog";
 import { postBusinesses, postCategory, postCover } from "@/lib/blogMedia";
@@ -76,7 +76,7 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
 
       {/* HERO */}
       <section className="relative overflow-hidden bg-teal text-white">
-        <Image src={cover} alt="" fill priority sizes="100vw" className="object-cover opacity-45" />
+        <ThumbImage large src={cover} alt="" priority sizes="100vw" className="object-cover opacity-45" />
         <div className="absolute inset-0 bg-gradient-to-t from-teal-900 via-teal-900/70 to-teal-900/30" aria-hidden="true" />
         <div className="container-page relative pb-12 pt-10 sm:pb-16 sm:pt-14">
           <nav className="flex flex-wrap items-center gap-x-1.5 text-xs text-white/70" aria-label="Breadcrumb">
