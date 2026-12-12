@@ -19,44 +19,44 @@ hours:
   thursday: "8:00 AM–7:00 PM"
   friday: "8:00 AM–7:00 PM"
   saturday: "10:00 AM–2:00 PM"
-  sunday: "Closed"
+  sunday: "10:00 AM–2:00 PM"
 photos:
   - "/photos/excelsior-physiotherapy-sherwood-park-g1.jpg"
   - "/photos/excelsior-physiotherapy-sherwood-park-g2.jpg"
 rating: 5.0
-review_count: 268
+review_count: 281
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Jacques Requier"
+  - name: "Manpreet Kaur"
     rating: 5
-    date: "2026-06-22"
     comment: |
-      Excelsior Physiotherapy has been a wonderful place to help me heal from an apparent arthritic left shoulder pain.
-      The attendant physio therapists are actually angels come down to earth with their gentle therapies and I can say today that I am well on my way to a full healing. Trust my words & trust these awesome therapists. Thanks for your attention & care dear professionals.
-  - name: "Shivam"
+      I don’t know what took me so long to write this review because they truly deserve it!
+      
+      I have never met a physiotherapist as kind and soft-spoken as Amandeep. She is genuinely one of the sweetest people I’ve met. She makes you feel comfortable, listens to your concerns, and truly cares about your well-being. Her gentle nature and compassionate approach make such a difference, and you can tell that she genuinely wants the best for her patients.
+      
+      A big shout-out to the entire team as well! The front desk staff are so friendly, welcoming, and helpful, and the supportive team working behind the scenes with the physiotherapist deserves just as much appreciation. Everyone makes you feel welcome and cared for, which makes the entire experience so much better.
+      
+      I also want to give a special thank-you to my doctor, Dr. Abdurrahman, for referring me here. I’m genuinely grateful for the referral because it led me to such a wonderful physiotherapist and an amazing team.
+      
+      I would highly recommend this clinic to anyone looking for physiotherapy. It’s not just about the treatment; it’s also about how people make you feel, and this team truly makes you feel cared for.
+  - name: "Scott Dinstel"
     rating: 5
-    date: "2026-05-11"
     comment: |
-      Absolutely outstanding service! The team at this business went above and beyond to make sure everything was perfect. The staff were friendly, knowledgeable, and truly cared about my experience. The quality exceeded my expectations, and I left feeling genuinely impressed. Highly recommend to anyone looking for exceptional service and great value.
-  - name: "Cindy Kimmell"
+      I've had a great experience at Excelsior Physiotherapy, especially with Amandeep Kaur. She's been fantastic in helping me with my shoulder and knees. She's knowledgeable, caring, and takes the time to understand your needs and provide the right treatment. I really appreciate her professionalism and dedication. Highly recommend Amandeep and the team at Excelsior Physiotherapy!
+  - name: "sayuran"
     rating: 5
-    date: "2026-07-15"
     comment: |
-      All staff are very friendly, the lady doing my Ultra sound and Tinns is always making sure I am comfortable, the lady showing me my exercises makes sure I understand  what and why she is asking me to do particular stretching and exercises. For my first physio experiemce I appreciate their patience and kindness
+      Excellent customer service, Amandeep was excellent, really helped my quad heal after I sport injury I suffered, really good exercises and very friendly as well. The receptionist was also very friendly and kind, always greeted me with a smile and asked how I was doing, would definitely be back (hopefully I wouldn't need to , lol)
   - name: "Blaise T"
     rating: 5
-    date: "2026-02-07"
     comment: |
       I was referred by my doctor after a work-related incident. From the very first call to set up my initial appointment, I experienced both professionalism and a genuine human touch. Booking was easy, and working with the team at Excellior (Sherwood Park), especially Amandeep K., Sukhwinder,  Rupinder and the rest of the staff, has been a very positive experience. They have made sure I am well taken care of during this recovery and adjustment period after my injury. Thank you, and keep up the great work.
-  - name: "Julieann Bautista"
+  - name: "Careen Gregorio"
     rating: 5
-    date: "2026-04-27"
     comment: |
-      I had a wonderful experience at Excelsior Physiotherapy. My physiotherapist, Amman, is excellent—very knowledgeable, professional, and genuinely cares about her patients’ recovery. She explains everything clearly and makes sure you feel comfortable during each session.
-      
-      The receptionists are also very friendly and welcoming, which makes every visit even more pleasant. Highly recommend this clinic to anyone looking for quality physiotherapy care!
+      All of the staff are friendly and welcoming, especially my physiotherapist, Amandeep. She is highly skilled, professional, and genuinely caring. She made me feel comfortable throughout my treatment and provided excellent care. I highly recommend this clinic to anyone looking for quality physiotherapy services.
 ---

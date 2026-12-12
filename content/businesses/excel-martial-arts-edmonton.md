@@ -24,32 +24,35 @@ photos:
   - "/photos/excel-martial-arts-edmonton-g1.jpg"
   - "/photos/excel-martial-arts-edmonton-g2.jpg"
 rating: 5.0
-review_count: 141
+review_count: 139
 amenities: []
 tags: ["edmonton", "martial-arts"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Alexandra Nechytailo"
+    rating: 5
+    comment: |
+      We couldn't be happier with our experience! This has been the best sports program we've ever been part of. The coaches are amazing, supportive, and truly care about every student. Our child loves every class and has grown so much in confidence and discipline. We highly recommend this martial arts school!
   - name: "Laine Camplair"
     rating: 5
-    date: "2026-07-18"
     comment: |
       We’ve had an amazing experience with Excel martial arts for our 2 boys. From day one, the instructors have been incredibly welcoming, patient, and genuinely invested in each child’s growth. They strike the perfect balance between discipline and fun, which keeps the kids engaged while still teaching important life skills.
       Since starting, we’ve noticed a huge boost in our kids’ confidence, focus, and respect—not just in class, but at home and school as well. I find my kids are starting to show alot more independence and initiative. The structure of the class are excellent, and the instructors do a great job of making every child feel included and supported, no matter their skill level.
       The facility is always clean, organized, and has a really positive atmosphere. You can tell they truly care about the kids and the community they’re building.
       We highly recommend this place to any parent looking to get their kids involved in something that builds both physical skills and strong character. It’s been such a positive experience for our family!
-  - name: "Liudmyla Turgut"
+  - name: "Estefania Nunez"
     rating: 5
-    date: "2026-07-09"
     comment: |
-      Our son has been attending karate classes here for a year and a half, and we couldn’t be happier with our experience. We have seen tremendous growth in his confidence, discipline, focus, and physical fitness.
+      Our two boys started at Excel Martial Arts, and we couldn't be happier with our experience. The instructors are kind, patient, knowledgeable, and genuinely care about helping each child succeed.
       
-      The instructors are professional, patient, and truly care about every child. They create a positive, supportive, and motivating environment where children enjoy learning while developing important life skills.
+      One thing we really appreciate is that they bring in different instructors to judge the belt tests. It gives the students the opportunity to receive feedback from different perspectives and makes the experience even more valuable.
       
-      We are very grateful for everything the team does and highly recommend this karate school to any family looking for an excellent martial arts program!
+      Our  son loves it so much that he now wants to become an instructor one day! That speaks volumes about the positive influence the team has had on him.
+      
+      We highly recommend Excel Martial Arts to any family looking for a welcoming, supportive, and professional martial arts school.
   - name: "Trever Urchyshyn"
     rating: 5
-    date: "2026-07-11"
     comment: |
       The staff are fantastic. They are excellent and patient working with children while getting firmer as they advance.
       
@@ -60,18 +63,6 @@ reviews:
       Trever, Jazmin and Declan
   - name: "Émilie Hayes"
     rating: 5
-    date: "2026-08-27"
     comment: |
       My two daughters have been going to Excel Martial Arts Edmonton for almost a year and they love it. They progressed so much over the year. The instructors are all very nice and the classes are well structured. The way the schedule works is also great as you can switch days according you what works for you that week. I highly recommend it!
-  - name: "Estefania Nunez"
-    rating: 5
-    date: "2026-07-29"
-    comment: |
-      Our two boys started at Excel Martial Arts, and we couldn't be happier with our experience. The instructors are kind, patient, knowledgeable, and genuinely care about helping each child succeed.
-      
-      One thing we really appreciate is that they bring in different instructors to judge the belt tests. It gives the students the opportunity to receive feedback from different perspectives and makes the experience even more valuable.
-      
-      Our  son loves it so much that he now wants to become an instructor one day! That speaks volumes about the positive influence the team has had on him.
-      
-      We highly recommend Excel Martial Arts to any family looking for a welcoming, supportive, and professional martial arts school.
 ---

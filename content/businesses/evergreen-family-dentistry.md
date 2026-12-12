@@ -5,8 +5,8 @@ category: "medical"
 subcategory: "dentists"
 neighborhood: "Spruce Grove"
 address: "115 McLeod Ave, Spruce Grove, AB T7X 2H8"
-rating: 4.9
-review_count: 124
+rating: 5
+review_count: 207
 tier: "featured"
 phone: "(780) 962-9191"
 website: "http://www.evergreenfamilydentistry.ca/"
@@ -14,41 +14,29 @@ google_maps: "https://maps.google.com/?cid=15404992635236208786&g_mp=Cidnb29nbGU
 photos:
   - "/photos/evergreen-family-dentistry-g1.jpg"
 reviews:
-  - name: "ian hamilton"
+  - name: "Yamen Almousa"
     rating: 5
     comment: |
-      A good denist is one of those essential people in your life, along with a good doctor a good accountant and a good hair stylist.
-      I left two dental clinics after my dentist retired early with a bad back.
-      It was a blow to my carefully constructed support team.
-      The two fill-ins I tried were not good enough to keep.
-      Dr. Thomas and the staff at Evergreen are keepers. Just excellent.
-      Well worth the 30-min drive from Edmonton.
-      Throughly professional, massively knowledgeable and they respect  and care about their patients.
-      Which is nice.
-      Ian Hamilton
-  - name: "Anna Lachman"
+      It was a very great experience in this clinic. Every one is very knowledgeable in their job. Trexie and Tara at the front desk are super nice. Also Jackie help me with few things over the phone. Sherry and Allysa are very knowledgeable and kind. Dr. Patel is great, she listens to every single concern carefully and gives you the best results.
+      I fell that in this clinic they care about the patient more than anything else.
+      HIGHLY RECOMMEND.
+  - name: "Gina Parent"
     rating: 5
     comment: |
-      I lost a tooth, and had an emergency extraction done, at a different dental office, as Dr. Thomas was not in that day. I had an appointment booked for a checkup, with Dr. Thomas, two weeks from the extraction date. At my checkup Dr. Thomas discovered that the extraction site had exposed bone, and was infected. This area should have been sutured closed to protect the bone, but was not. Dr. Thomas put me on antibiotics and a mouth rinse. He had me come back today and cleaned up the exposed bone, packed the site,  and sutured it closed.
-      From the very first time I walked into Evergreen Family Dentistry I had a good feeling! The girls up front were very welcoming, professional,  and personable.
-      The assistant is outstanding! I can't say enough good things about her. Last but not least there's Dr. Thomas. So kind, warm, caring, professional. Simply put he is an amazing dentist and person! I feel very fortunate to have found this dental office.
-      If you are looking for a great dentist look no further!  Evergreen won't disappoint!!
-  - name: "Russel Ilustre"
+      I love the clinic. The Staff are all wonderful, very kind and considerate. The new look in the waiting area is welcoming and I love the coffee bar. They are super easy to deal with. I love that I can text them to book an appointment or change appointments without a call because im always on the go it seems its hard to even get 5 min to make a phone call. Amazing clinic.!!!
+  - name: "James Randall"
     rating: 5
     comment: |
-      Our family recently visited Evergreen Family Dentistry for the first time, and we were all very impressed with the experience. From the moment we walked in, the staff were welcoming, friendly, and made us feel comfortable right away.
-      
-      A special mention to Sherry she was amazing during my hygiene appointment. She has such a light hand. I barely felt any pain at all. It was probably one of the most comfortable dental cleanings I’ve ever had.
-      
-      We are so happy with the care and service we received. You can really tell they care about their patients and want everyone to have a positive experience. We’re very glad we found this clinic and look forward to coming back. Highly recommend Evergreen Family Dentistry!
-  - name: "Video Wiz"
+      Ria was my hygienist and was absolutely fantastic. Could not have been happier with her and the work she did. She’s reassuring, patient and kind. I hate going to the dentist but she made the experience very pleasant and has restored my confidence in the dentist.
+  - name: "Vanessa Hook"
     rating: 5
     comment: |
-      We have always had amazing service at Evergreen...everyone is so friendly and welcoming and they really try to make your visit as comfortable as possible. Specifically Sherri the dental hygenist...we always have a great chat and her cleanings are so thorough. Years ago I couldn't get into see her and I had someone else(no longer employed there) and within days I could tell that it wasn't as good as a cleaning as i was used to with Sherri. I mentioned it to them and they asked me to come back in to see Sherri and she did her magic and it was fantastic. Amazing friendly service and quality staff. Thanks!
-  - name: "Felicita Noella DSouza"
+      I have extreme dental anxiety,  the ladies here have been absolutely amazing. They take the time to listen and are so very caring. Constantly making sure you are comfortable and understand whats going on. Anyone who has any dental anxiety won't have a problem coming to see this wonderful clinic.
+  - name: "Jaimon John"
     rating: 5
     comment: |
-      Dr. Thomas and Allysa did a fantastic job with my extraction. The procedure was smooth and flawless. It was fast, completely painless, and Allysa did an excellent job keeping me comfortable throughout. Highly recommend this team for anyone looking for high-quality care!
+      Evergreen Family Dental has been a wonderful dental clinic for me and my family. I recently had an exam, hygiene appointment, and dental treatment, and the care was outstanding. Everyone was kind, professional, and genuinely cared about my comfort.
+      The hygienist Sherri did a very thorough cleaning, and the dentist Dr. Thomas was patient and explained all my options clearly. The clinic has a calm, welcoming atmosphere and feels very modern and well maintained. I left feeling well cared for and confident in the treatment I received. I would happily recommend Evergreen Family Dental to friends and family.
 hours:
   monday: "8:00 AM–4:30 PM"
   tuesday: "8:00 AM–4:30 PM"

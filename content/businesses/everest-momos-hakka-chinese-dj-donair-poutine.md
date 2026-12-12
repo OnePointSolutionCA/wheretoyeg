@@ -23,7 +23,7 @@ hours:
 photos:
   - "/photos/everest-momos-hakka-chinese-dj-donair-poutine-g2.jpg"
 rating: 4.5
-review_count: 188
+review_count: 212
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -33,33 +33,35 @@ tags: ["edmonton", "shawarma"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Clarisse Carreon"
+  - name: "Amit Mehta"
     rating: 5
-    date: "2026-04-11"
     comment: |
-      We love going to this donair place! The donair and poutine fries are our favourite. We just went again today and the owner is as friendly and welcoming as ever. Honestly, it’s one of the reasons we keep coming back as well. Thank you for the wonderful service.
-  - name: "Kayla stotski"
+      Absolutely delicious food and outstanding hospitality! I tried the chicken steamed momos, chicken fried momos, veg noodles, and chicken poutine, and everything was excellent. The service was amazing, and the packaging was so neat and thoughtful, especially for takeaway. A wonderful experience from start to finish. Highly recommend trying all their dishes! If I could give 10 stars out of 5, I absolutely would. Keep up the great work! 😊
+  - name: "Farhan Foda"
     rating: 5
-    date: "2024-04-04"
     comment: |
-      Amazing place! I really recommend! Very good portion of food, great owner, and just a great space all around.
+      Best donair shop in Edmonton and its not even close. Not only do they have exceptional food, they have the kindest staff as well. I have been coming to DJ Donair since they opened and I have never felt so welcome at a restaurant. One day, as me and my brother were walking in, the owner was there training a new staff member when he saw us and told the employee, "These are my special customers!" with a huge smile on his face. Everything here is fantastic, but if I had to recommend something, I would say the donair poutine. The beef and chicken are both excellent so get whichever you are feeling like, or get both! I know some other reviews are crying about "shredded cheese" or "crinkle cut fries" but this isn't meant to be a traditional poutine. It's meant to be something special. Oh yeah and don't forget the sweet sauce! And with the addition of their new Chinese menu, this place is the best place for whatever you're feeling. From poutine, to burgers, to wraps, to salads, to wings, to rice, to noodles, to momos, this place just doesn't miss!
+  - name: "Faraz Qureshi"
+    rating: 5
+    comment: |
+      Was my first time here and the service and food were great. I asked the guy if he had ginger beef, and he said they didn't have it on the menu, but he could make it for me with donair beef. It was great. A very unique spin on ginger beef and I loved it. We also had chili chicken and veggie fried rice and it was all well done and really good portions. We couldn't finish it all between my wife and I. Prep time was pretty good too, everything was ready within about 15 minutes. Highly recommended!
+  - name: "Dabeer Ali"
+    rating: 5
+    comment: |
+      Absolutely loved the food! The momos and Hakka noodles were the highlights of my meal. The momos were soft and juicy, with a flavourful filling that made me want to order another plate. If you’re trying this place for the first time, definitely get the momos.
       
-      Food is super great, the meat tastes incredible! The fries are crinkle which are such a nice texture to the poutine.
-      The donair is very hardy!
-  - name: "Kiara"
-    rating: 5
-    date: "2024-03-16"
+      The Hakka noodles were just as good. They had that delicious wok flavour, a nice balance of seasoning, and a little crunch from the vegetables. Every bite had plenty of flavour, and the noodles went really well with the momos.
+      
+      I’d happily come back and order the same combo again. If you’re craving momos and Hakka noodles, this place is definitely worth a visit. Easy 5 stars! ⭐⭐⭐⭐⭐
+  - name: "Liliia Horbenko"
+    rating: 2
     comment: |
-      Both the Classic Poutine with Sweet Sauce and DJ’s Special Poutine with Mixed Veggies and Honey Garlic sauce are fantastic. The sliced meat is cut into chunks not just little sticks. The crinkle fries last over 45 minutes without getting soggy and stuck together. Sweet sauce is generous. Overall, clean and organized environment. Atmosphere is welcoming, quick and easy. We were out in less than 10 minutes.
-  - name: "Nayeem Mano"
-    rating: 5
-    date: "2026-03-30"
-    comment: |
-      My family love the food here. They say the best Donaire and Poutine in Edmonton. We go there regularly. Not good for dine in but take out works fine.
-  - name: "Naeema Tahsin"
-    rating: 5
-    date: "2023-08-16"
-    comment: |
-      The new restaurant in southside!
-      Tried their donair, beef burger, chicken wings and mixed donair platter. Each and every food was delicious. Beef burger and donairs are must have items. Owner’s behaviour is lively. He is very welcoming and kind. Wanna go there again.
+      I would like to share my mixed experience after visiting your restaurant today.
+      Upon entering, I noticed that the chef was preparing food without wearing gloves.
+      After taking my order and entering it into the computer, the chef returned to preparing food. Shortly afterward, another customer walked in, and I watched the chef greet him with a handshake before going straight back to handling food without washing his hands.
+      I politely pointed this out and suggested that he should wear gloves if he was going to shake hands with customers. He responded, "Yes, yes, sorry," and put on a pair of gloves.
+      However, just a few minutes later, I noticed him using his personal phone while wearing those same gloves, putting the phone back into his pocket, and continuing to prepare food without changing them.
+      This was extremely disappointing to witness. Wearing gloves means very little if proper hygiene practices are not followed.
+      On a positive note, the food itself was absolutely delicious! Another staff member prepared my order, and I genuinely enjoyed it. I would love to compliment him on the quality of the food.
+      Unfortunately, despite the great taste, the lack of attention to basic food hygiene left me with mixed feelings about my visit.
 ---

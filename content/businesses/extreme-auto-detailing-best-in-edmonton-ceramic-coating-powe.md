@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/extreme-auto-detailing-best-in-edmonton-ceramic-coating-powe-1.jpg", "/photos/extreme-auto-detailing-best-in-edmonton-ceramic-coating-powe-2.jpg", "/photos/extreme-auto-detailing-best-in-edmonton-ceramic-coating-powe-3.jpg"]
 rating: 5
-review_count: 301
+review_count: 305
 price_range: "$$"
 amenities:
 
@@ -28,25 +28,31 @@ tags: ["edmonton", "detailing"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Jonathan Cudal"
+    rating: 5
+    comment: |
+      Took my black Range Rover to Extreme Auto Detailing and I'm blown away. The paint was covered in scratches and swirl marks, and honestly I wasn't sure how much could be saved. He corrected all of it and put the ceramic coating on, and now it looks better than the day I bought it. The black is a mirror, with no swirls and a deep, glossy finish you can see your reflection in.
+      
+      You can tell he takes real pride in his work and pays attention to every detail. If you're in Edmonton and want your vehicle to look like new (or better), this is the place. Highly recommend!
   - name: "Darcy Courville"
     rating: 5
     comment: |
       So fortunate to have Extreme do my paint up with Graphene coatings, interior detail and to clean my engine bay. Truck is going on 5 years old and looks better than it did from the factory. Huge thank you!
       He's going to hang the Raptor on his wall of fame!
-  - name: "Chuck Jarvis"
+  - name: "Stevengineer"
     rating: 5
     comment: |
-      Took them my 1968 c10 that had lots of paint swirling and fine scratches, they were able to polish them out and apply ceramic coating to make it look amazing. Would definitely recommend them
-  - name: "Neil Parker"
+      The 5-star rating should say enough, but Extreme Auto Detailing deserves the extra recognition. Dealing with Angel and his team is always quick and easy. Angel is extremely personable, friendly, and accommodating, the pricing is very fair, and they work fast while always finding a way to fit me in.
+      
+      I’m very particular about my vehicles, both when it comes to the quality of the work and who I’m comfortable leaving them with. I completely trust Angel and his team, and the results have always met my expectations.
+      
+      If you’re particular about your vehicles like I am and want someone you can trust to take care of them properly, I highly recommend Extreme Auto Detailing.
+  - name: "Yazan Ismaeil"
     rating: 5
     comment: |
-      My 2010 Lexus paint was brought back to near showroom quality. The paint was corrected and a 7 year ceramic coat was applied. Extreme Auto Detailing did an amazing job!
-  - name: "Shane R"
+      Amazing service, The owner is a very polite gentleman and took such good care of my car and made it look brand new. The prices are perfect for the job that was done and I was very satisfied. I definitely recommend this shop for someone who wants to have their car look brand new again💯
+  - name: "Stephen Campbell"
     rating: 5
     comment: |
-      Great service, pricing and a top-notch job! I will be recommending extreme auto detailing to everyone. Thanks to Angel for his experience, knowledge and dedication.
-  - name: "Raven Oki"
-    rating: 5
-    comment: |
-      Excellent work done by these guys! Came for the gold level interior clean and left with my car looking brand new inside again. Will definitely recommend people to this place, fast and efficient!
+      Highly recommend Extreme Auto Detailing! I've taken multiple vehicles for detailing, polishing, ceramic coating, and more; I’ve been 100% satisfied every time. Engjell is awesome to deal with and clearly takes pride in his work. The service is top notch, and the prices are extremely good for the quality results you get. Great experience all around!
 ---

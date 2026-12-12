@@ -23,8 +23,8 @@ hours:
 photos:
   - "/photos/express-cuts-windermere-g1.jpg"
   - "/photos/express-cuts-windermere-g2.jpg"
-rating: 4.8
-review_count: 134
+rating: 4.9
+review_count: 167
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -33,20 +33,28 @@ tags: ["edmonton", "kids-haircuts"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "ralph alver raña"
+  - name: "Joefrey Hijara"
     rating: 5
-    date: "2026-06-02"
     comment: |
-      ⭐⭐⭐⭐⭐
-      First time visiting this barbershop, and I had a great experience. Fadel did an excellent job with my haircut and made sure I was happy with every detail. He was professional, friendly, and took the time to understand exactly what I wanted. The shop was clean, welcoming, and had a great atmosphere. I'll definitely be coming back and would highly recommend Fidel to anyone looking for a quality barber. Thanks for the fresh cut! 💈👏
-  - name: "Pinoy Vlogs"
+      ​It’s hard to find high-quality barbers in town who are both skilled and affordable. Huge shout-out to Pankaj and Gerund!! They are the go-to barbers for my whole family! Always 10/10 service, an incredibly clean shop, and top-tier craftsmanship every single time. Highly recommend!
+  - name: "S. CHADI"
     rating: 5
-    date: "2026-06-20"
     comment: |
-      I had my haircut yesterday and Pankaj was my barber who meticulously did great and provided me the look that I wanted. The staff were welcoming and accommodating. Great place to have a fresh new look after getting groceries without waiting. I highly recommend this place!
+      Baha cut my hair and did solid. I’ll be coming to see him for a good while. Attention to detail was evident. Great chat while in the chair as well. Thanks bro
+  - name: "Hassan Iqbal Shaikh"
+    rating: 5
+    comment: |
+      Had a great experience at this barbershop! Baha was my hairdresser, and he did an excellent job. He took the time to understand exactly what I wanted and was very professional, friendly, and attentive throughout.
+      
+      I’m really happy with the haircut and the overall service. Baha’s attention to detail was impressive, and the whole experience was comfortable and welcoming.
+      
+      Highly recommend Baha if you’re looking for a skilled barber who genuinely cares about getting your haircut right. I’ll definitely be coming back!
+  - name: "Mr. B"
+    rating: 5
+    comment: |
+      I’ve had such a great experience with Gerund. He genuinely cares about his customers and always does what’s best for them. His customer service is exceptional, and he consistently makes sure I leave satisfied. I highly recommend him to anyone looking for a great barber. 👏🏻👌🏻 I chose him as my regular barber, and I’ll definitely keep coming back!
   - name: "Winkie Wong"
     rating: 5
-    date: "2026-06-05"
     comment: |
       Thank you, Pankaj, for my son’s haircut!
       
@@ -55,15 +63,4 @@ reviews:
       We’re very happy with the result and will definitely come back. I would also happily recommend Pankaj to my friends and family.
       
       Thank you again! 😊
-  - name: "Rosemary Okere"
-    rating: 5
-    date: "2026-09-07"
-    comment: |
-      Gerund did an awesome job cutting and styling our 3 year old’s 4c hair type. He uses a very silent clipper which helped him sit in place throughout the haircut. We’ll sure be returning here for his cuts.
-  - name: "Hamed Bayat"
-    rating: 5
-    date: "2026-06-20"
-    comment: |
-      Had a great experience at Express Cuts. The barber was professional, friendly, and paid attention to every detail. The shop was clean, the service was fast, and the haircut turned out exactly how I wanted. Great value for the price and excellent customer service. Definitely recommend this place to anyone looking for a quality haircut. I'll be coming back for my next cut!
-      — Pankaj
 ---

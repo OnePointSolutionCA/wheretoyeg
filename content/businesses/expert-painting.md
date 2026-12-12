@@ -24,21 +24,27 @@ photos:
   - "/photos/expert-painting-g1.jpg"
   - "/photos/expert-painting-g2.jpg"
 rating: 4.9
-review_count: 97
+review_count: 96
 amenities: []
 tags: ["edmonton", "painting"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Alex Wong"
+    rating: 5
+    comment: |
+      Mike and his crew recently painted our upstairs bedroom walls, ceiling, trim, and exposed brick chimney. Our house is almost 100 years old with lath and plaster walls, which are very tricky to deal with. The team handled them with professionalism and the room looks completely transformed for the better. Highly recommend.
   - name: "Marivic Clarke"
     rating: 5
-    date: "2026-07-10"
     comment: |
       Mike did an excellent job painting my house. He was professional, reliable, and paid great attention to detail. The quality of his work exceeded my expectations, and everything was completed on time with a clean finish. He took the time to prepare the surfaces properly, and the final result looks fantastic. I and my Husband highly recommend Mike to anyone looking for a skilled and trustworthy painter.  Thank
       you Mike for making our house so beautiful. Thank you for the great work my friend. Stay Blessed.🙏🏻
+  - name: "John Sorensen"
+    rating: 5
+    comment: |
+      We used Expert Painting recently to paint our home's exterior windows and we couldn't be any happier! Mike, the owner of the company, along with Kristina, performed absolute quality work in transforming our tired-looking windows into bright and cheerful ones which ultimately enhanced the curb appeal of our house. Great care was applied to scrape away loose paint and reapply caulking where necessary. The work they performed was done in a very efficient manner and their attention to detail was truly admired. It is obvious that Mike and Kristina take pride in their profession. Communication with Mike was excellent throughout the process and he was quick to respond to any questions I had. Mike knows his stuff inside out and I feel that the estimate was very reasonable. Along with their strong work ethic, Mike and Kristina are easy to have conversations with and Mike can honestly be so funny at times, too. They were a joy to work with and we highly recommend Expert Painting to anyone in need of exceptional painting services.
   - name: "Faith Catherine"
     rating: 5
-    date: "2026-08-04"
     comment: |
       From the very first conversation with Mike to the final walkthrough, the entire team exceeded every expectation I had. They had excellent professionalism, communication, craftsmanship, transparency and attention to detail.
       Mike kept me informed throughout the entire project by sending regular photos, videos, and messages explaining every step of the process, and making sure I was comfortable and knowledgeable from beginning to end.
@@ -48,25 +54,8 @@ reviews:
       Mike even offered to return after I move in to touch up any accidental damage that might happen during the move at no charge.
       If you're looking for painters who are kind, honest, charismatic, highly skilled, dependable, and genuinely passionate about what they do, look no further. Hiring them was one of the best decisions I made, and I will recommend them to anyone looking for top-quality painting services with fair prices.
       Thank you Mike, Tyler and Kristina for transforming my home. It looks absolutely beautiful, and I couldn't be more grateful!
-  - name: "Lois Doerksen"
+  - name: "L. Corser"
     rating: 5
-    date: "2026-06-28"
     comment: |
-      Mike of Expert Painting and his worker Tyler did a wonderful job of painting my living room, hall and closets.  They went above and beyond for me and their expertise is second to none. I would recommend them highly when you have a painting job to do.  They came in very quickly as I  had been let down by someone else.  Thanks Mike.  Forever grateful.
-  - name: "J"
-    rating: 5
-    date: "2026-04-04"
-    comment: |
-      I highly recommend Mike (Expert Painting) for any painting project! He recently completed a job at my house, and his attention to detail and quality of work were outstanding. Mike was punctual, communicated clearly throughout the process, and showed great follow-through on every detail. He also kept the workspace incredibly clean, which I really appreciated. If you’re looking for a professional who delivers top-tier results, Mike is your guy.
-  - name: "jordan weiss"
-    rating: 5
-    date: "2026-05-19"
-    comment: |
-      We recently had our home painted, and the experience exceeded our expectations from start to finish. The team demonstrated an incredible level of attention to detail every line was clean, every surface was carefully prepped, and the final finish truly reflects the pride they take in their work.
-      
-      What really stood out was the care they put into making the entire process a positive experience. They were organized, communicative, and respectful of our home throughout the job, which made things seamless and stress-free for us.
-      
-      Another highlight was how well they coordinated with other trades working on site. They were professional, flexible, and mindful of keeping everything running smoothly without getting in anyone’s way or causing delays. That level of awareness and collaboration is not something you see every day.
-      
-      Overall, we couldn’t be happier with the results and would highly recommend them to anyone looking for high-quality work backed by true professionalism.
+      A true professional, Mike delivered an amazing finished product which says a lot considering the source material he had to work with. I am so excited to move into my newly painted abode. The crew was friendly, professional and communicative. They took their time to ensure optimal results. No hesitation recommending Mike and his crew
 ---

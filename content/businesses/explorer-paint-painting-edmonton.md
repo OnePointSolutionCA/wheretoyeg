@@ -24,39 +24,42 @@ photos:
   - "/photos/explorer-paint-painting-edmonton-g1.jpg"
   - "/photos/explorer-paint-painting-edmonton-g2.jpg"
 rating: 5.0
-review_count: 76
+review_count: 82
 amenities: []
 tags: ["edmonton", "painting"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Tasha Muwa"
+    rating: 5
+    comment: |
+      Thanks to Admir, I had a great experience and couldn’t be happier with the results! The painting was done beautifully, with great attention to detail, and my apartment looks so fresh and polished. Professional, reliable, and easy to work with from start to finish. I would definitely recommend Admir services to anyone looking for quality painting work!
   - name: "Moses Atsbaha"
     rating: 5
-    date: "2026-07-08"
     comment: |
       I couldn’t be happier with the work Admir from Explorer Paint did on our deck. He took care of everything from sanding and cleaning to staining, and the finished result looks awesome. His attention to detail and workmanship really show.
       
       Admir was professional, efficient, and communicated with us throughout the entire process. He showed up when he said he would, completed the job on schedule, and made the whole experience stress-free. On top of that, his pricing was very fair for the quality of work he delivered.
       
       I would highly recommend Admir and Explorer Painting to anyone looking for quality work and excellent service. We’ll definitely be using him again when the time comes!
-  - name: "Jana Damgaard"
+  - name: "Home Sweep Home Cleaners"
     rating: 5
-    date: "2026-05-26"
     comment: |
-      Admir did an amazing job painting our Deck and Garage door! He had great communication and was super easy to work with!
-  - name: "Michelle Stevenson"
+      Admir and team were great to deal with and did a really good job painting the exterior of my house.
+      
+      His pricing was transparent and remained the same throughout the job.
+      
+      Great work!
+  - name: "McAley Delaney"
     rating: 5
-    date: "2025-09-15"
     comment: |
-      I requested a quote from Explorer Painting after doing a lot of research online for a company that had experience painting garage doors. Admir’s reviews were fantastic, and his prices were very reasonable. I am extremely happy with their work, they were careful to prepare all surfaces and protect surrounding areas with plastic etc. They will be the first company I call for future projects. I’ve attached a few before and after photos as well.
-  - name: "Zula Holloway"
+      Explorer Paint did an incredible job removing the popcorn ceilings in our home! I was especially impressed with their attention to detail during the prep work, as we had just had our carpets completely replaced and I was very concerned about them getting damaged. The team took great care to protect everything, and our brand-new carpets were not damaged.
+      
+      The ceiling removal, patching and painting were all done exceptionally well. They were always on time, communicated clearly throughout the process, and completed the entire job in the promised five days. Their pricing was also very competitive.
+      
+      We couldn’t be happier with the results and would absolutely recommend Explorer Paint to anyone looking for quality work and a professional, reliable team. Thank you!
+  - name: "Alvin Krawchuk"
     rating: 5
-    date: "2025-07-08"
     comment: |
-      Incredible transformation on our property!  The team was punctual, professional and went above and beyond our expectations!  After the exterior was completed, we had them paint the interior. Unfortunately, due to a leak, the bathroom ceiling needed to be replaced and walls patched…the team was quick to jump in and help me with that as well.  Their work was superior and the price was beyond fair.  We will definitely be using them again on our other properties!
-  - name: "Umit Durna"
-    rating: 5
-    date: "2025-08-27"
-    comment: |
-      Admir did a fantastic job painting our house and kitchen cabinet.Explorer Painting is an amazing company! I can't say enough good things about them!It was the best decision to go to Explorer Painting for our house painting. Really grateful for high professionalism, balancing quality and time. Our home is shining in a new way!
+      Admir did an excellent job of drywall repair and painting in our dwelling. Very professional service at a very reasonable price.  The suite looks like new. Highly recommended!
 ---

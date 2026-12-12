@@ -26,7 +26,7 @@ photos:
   - "/photos/executive-cabs-airport-taxi-sherwood-park-g1.jpg"
   - "/photos/executive-cabs-airport-taxi-sherwood-park-g2.jpg"
 rating: 4.9
-review_count: 33
+review_count: 36
 price_range: "$$"
 amenities:
   - "Open 24/7"
@@ -39,5 +39,25 @@ amenities:
 tags: ["taxi", "cab", "airport-taxi", "yeg-airport", "flat-rate-taxi", "minivan-taxi", "24-7", "sherwood-park"]
 active: true
 date_listed: "2026-12-03"
-reviews: []
+reviews:
+  - name: "Charanjit Cheema"
+    rating: 5
+    comment: |
+      I had a great experience with Airport Taxi Sherwood Park! The driver arrived on time, was friendly, and helped me with my luggage. The vehicle was clean and comfortable, and the best part was the $75 flat rate to the airport with no surprises. Excellent service, fair pricing, and a stress-free ride. I would definitely recommend them to anyone looking for reliable airport transportation!
+  - name: "hitanshu sharma"
+    rating: 5
+    comment: |
+      I had a great experience with Airport Taxi Sherwood Park. The cab was very clean, the driver was friendly and helpful, and the service was excellent. The flat-rate pricing was great with no hidden charges. The ride to the airport was smooth and on time. I would definitely recommend them to anyone looking for reliable airport taxi service in Sherwood Park! Highly recommended taxi company in service.
+  - name: "Amarjeet Bhangu"
+    rating: 5
+    comment: |
+      I booked an Airport Taxi Sherwood Park early in the morning at 4 a.m. On the way, I left my passport behind, and the driver turned back without charging any extra fees. He arrived on time, helped with my luggage, and charged exactly the agreed fare with no hidden charges. The service was excellent. The driver’s name was Ricky—very helpful and punctual. I definitely recommend this airport taxi service in Sherwood Park.
+  - name: "Navjot Singh"
+    rating: 5
+    comment: |
+      I needed a ride to Rogers Place for an Oilers game and had to call last minute. They arrived in under ten minutes, getting me there on time so I didn't miss the match. The service was fast, the driver was great, and there were no extra charges.
+  - name: "Navjot Singh"
+    rating: 5
+    comment: |
+      I have been using Airport Taxi for a long time for trips between Edmonton and Airport, and they have never disappointed me. The drivers are always very nice, the cars are consistently clean, and the pricing is always fair.
 ---

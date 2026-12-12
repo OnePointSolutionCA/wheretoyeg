@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/evergreen-family-medicine-1.jpg", "/photos/evergreen-family-medicine-2.jpg", "/photos/evergreen-family-medicine-3.jpg"]
 rating: 4.6
-review_count: 19
+review_count: 21
 price_range: "$$"
 amenities:
 
@@ -28,6 +28,10 @@ tags: ["edmonton", "family-doctors"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Melanie Di"
+    rating: 5
+    comment: |
+      Dr. Marta and Nurse Nadine are excellent at what they do! I always feel genuinely cared for and well taken care of whenever I visit this clinic. Their kindness and professionalism make such a difference. I’ll definitely continue coming here and highly recommend them!
   - name: "Zahra"
     rating: 5
     comment: |
@@ -53,8 +57,4 @@ reviews:
     rating: 5
     comment: |
       Dr. Andrea S.  is an amazing, helpful and down to earth person and very welcoming. I honestly love the facility layout not crowded and excellent time management. Thank you Dr. Andrea  you are a bunch of knowledge.
-  - name: "Keith O"
-    rating: 5
-    comment: |
-      Dr. Marta is amazing always having gone above and beyond to help our family whenever she can. I can't count how many times she has squeezed us in at the last second or still made a call to us in the evening to answer our questions. Thank you so much.
 ---

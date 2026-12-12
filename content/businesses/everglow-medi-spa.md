@@ -22,35 +22,52 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 5.0
-review_count: 207
+review_count: 208
 amenities: []
 tags: ["edmonton", "medspa"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Rose Serafin"
+  - name: "Nikka"
     rating: 5
-    date: "2026-07-27"
     comment: |
-      I enjoy every appointment! Alexa is full of knowledge, she really takes the face of her company to a higher standard. We laugh, I nap, she plays with my hair! And I leave feeling refreshed and glowing! I trust her completely with what my face needs! Thank you Alexa! Your hard work does not go unnoticed 🤍
-  - name: "Asmaa Tweeq"
+      I had such a great experience with Alexa! She took the time to do a proper consultation, going through the products I’m currently using and taking the time to understand my skin and what I’m trying to achieve.
+      
+      What I really appreciated was that she didn’t just tell me to replace everything I own with new products. She worked with what I already have, explained what could stay in my routine, and suggested changes that would better suit my skin. She was honest about what she thought would actually help rather than trying to sell me a bunch of products.
+      
+      I also had an acne facial with her, and I was genuinely impressed by how much more comfortable the extractions were compared to extractions I’ve had done at other establishments. There was significantly less pain, and I felt like she was really paying attention to my skin throughout the treatment.
+      
+      Alexa goes beyond just doing a consultation or providing a service. She makes you feel like a person she’s genuinely invested in helping on your skincare journey, rather than just another client or number. She explains things using analogies that actually make sense and are easy to relate to, and she’s honest about what will and won’t help your skin.
+      
+      I left feeling like I not only received a great treatment, but that I actually understood my skin better and had a realistic plan moving forward. I’m so grateful for the time, care, and thought Alexa put into both my consultation and treatment. I would absolutely recommend her to anyone looking for a medical esthetician who truly takes the time to understand and care for your skin!
+  - name: "Reshma M"
     rating: 5
-    date: "2026-04-12"
     comment: |
-      had such an amazing experience with Alexa! After just two sessions, I already saw incredible results—my skin has improved so much and I couldn’t be happier. She really knows what she’s doing and made me feel so comfortable the entire time. You can tell she truly cares about her clients and their results. I’m so glad I found her and I can’t wait to keep going back! Highly recommend 🤍
-  - name: "Ravneet Khaira"
+      I had such a lovely experience getting my Glow Facial with Alexa today! 🤍 Alexa was so friendly, knowledgeable, and professional. She took the time to explain everything and provided all the information I needed before starting the facial, which made me feel very comfortable.
+      
+      The space was clean, cute, and welcoming, and the whole experience was so relaxing. My skin feels fresh, refreshed, and glowing! 🤍 I really enjoyed my experience and would definitely recommend Alexa to anyone looking for a relaxing facial and great skincare experience!!
+  - name: "Puneet gill"
     rating: 5
-    date: "2026-06-15"
     comment: |
-      I feel so glad and happy whenever I visit Alexa! She is truly amazing, kind and professional🌟♥️. She explains the procedure very well and gives her best. I can finally relax now regarding my skin concerns. I am so happy to visit her for upcoming appointments. If you too have skin concerns that affects your confidence, I would truly recommend to please visit her and share your skin concerns.🌟
-  - name: "Julie Kirkwood"
+      I had a great experience with my professional facial with Alexa. She was very friendly, professional, and made me feel comfortable throughout the treatment. My skin felt so clean, fresh, and refreshed afterward. I’m very happy with the results and would definitely recommend Alexa to anyone looking for a professional facial!
+  - name: "Lorrie C."
     rating: 5
-    date: "2026-05-05"
     comment: |
-      Alexa is absolutely phenomenal! Went for a facial for the first time at her location, and she is so knowledgeable and explains things in a way that are very easy to understand and follow. She makes you feel comfortable from the moment you walk in and my facial was so relaxing with incredible results. Will definitely be going back!
-  - name: "Brianne Derby"
+      Alexa is wonderful! She is very knowledgeable about skincare and what products will enhance your skin. I’m very delighted to have her leading me on my new skin journey!
+  - name: "isabella miranda"
     rating: 5
-    date: "2026-05-16"
     comment: |
-      Alexa is amazing! I’ve had multiple treatments with her so far (IPL laser, fraxel, and micro needling), all of which have been fantastic experiences. She is informative and tailors treatment to your skins needs. I couldn’t have dreamed of the progress my skin has made while working with her regarding my acne scars and redness.
+      She is so freaking kind and knowledgeable!! 🥹🤍 From the second I walked into her studio, she greeted me with the biggest smile and such a warm welcome. I immediately felt comfortable and genuinely happy to be there.
+      
+      We started with a consultation, and I was SO impressed by how thorough she was. She took the time to ask about my previous treatments, what I’ve had done, my current skincare routine, and all of my concerns and goals. She actually listened to me and then educated me on what we were going to do, why we were doing it, and how it would benefit my skin.
+      
+      One of the things I appreciated most was that I never once felt like she was trying to sell me something. She wasn’t pushing unnecessary appointments, procedures, or products just to make a sale. She actually asked what products I already have at home and explained which ones I should continue using. She told me that once I finish what I already own, THEN we can look at products that will complement my treatments and help me reach my skin goals. That alone says so much about her integrity and professionalism.
+      
+      She made me feel so seen and heard throughout the entire appointment. You can tell she genuinely knows what she is doing and takes her profession seriously. She is fully licensed, and her credentials are displayed in her studio, which I really appreciated, especially with treatments like microneedling, where proper education, training, hygiene, and technique are so important.
+      
+      And her space!!! 😭🤍 It is absolutely adorable and IMPECCABLY clean. Everything felt professional, sanitary, organized, and still so cute and welcoming.
+      
+      The treatment itself was incredible. Her technique, knowledge, and the treatments she offers feel so thoughtful, modern, and innovative. She made me feel like she genuinely wanted me there and was just as invested in my skin and beauty goals as I am.
+      
+      Getting treatments from her genuinely feels like such a luxury. 🥹 I walked out feeling educated, cared for, and so excited about my skin journey. I feel incredibly lucky and grateful to trust her with my skin and my beauty goals. I seriously cannot recommend her enough!! 🤍✨
 ---

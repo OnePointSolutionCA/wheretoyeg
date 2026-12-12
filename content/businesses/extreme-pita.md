@@ -24,7 +24,7 @@ photos:
   - "/photos/extreme-pita-g1.jpg"
   - "/photos/extreme-pita-g2.jpg"
 rating: 4.2
-review_count: 168
+review_count: 172
 amenities:
   - "Dine-In"
   - "Takeout"
@@ -35,14 +35,32 @@ tags: ["edmonton", "shawarma"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Madden jane"
-    rating: 5
-    date: "2026-09-07"
+  - name: "brian mathieson"
+    rating: 1
     comment: |
-      I go here all the time. It’s just so good and the lady that’s there almost every time I go is just the sweetest woman. Great service and great food!
+      I ordered two pitas from here, and it was absolutely just the pitta. Only the center had any real amount of toppings and it was barely anything. Literally was massively ripped off at this location. Used to get a stuffed pita, but it was thinner than my finger and half of it had just sauce... I am utterly disappointed and won't be able to recommend this ripoff again. Shame because I used to eat here all the time.
+  - name: "John Kroetch"
+    rating: 3
+    comment: |
+      Honestly, I wasn't impressed at all. I liked all of the options available but finally settled on the Philly Cheese steak. That's always a good choice,  right?
+      
+      In this case, no. The meat was bland - no flavor. I also couldn't really taste any peppers. Not a lot of cheese. I finished it because I bought it but I will never order that again.
+      
+      I remembered going to Extreme Pita many years ago, and they were good. I might give this location another chance... but not with the Philly.
   - name: "Todd Junck"
     rating: 5
-    date: "2024-08-03"
     comment: |
       Very fresh food and very tasty. The young man working here was very polite and friendly. It wasn't very busy at all when we stopped in for lunch. This is our favourite restaurant for pita options. We had the Greek pita.
+  - name: "Julian Buckle"
+    rating: 1
+    comment: |
+      The weirdest experience I ever had in a sandwich shop. Worker started put in all the veggies according to the menu instead of asking what veggies I wanted. When I corrected her, she said that's what the menu says. I had to rudely tell her you put the veggies I want, I don't care about you menu.
+      It's also like a big shock when you rather raw veggies instead of cooked.
+      It was a big deal to not make it according to the menu.
+      
+      Won't be back.
+  - name: "S. Hunter"
+    rating: 3
+    comment: |
+      I like the food but it’s too hard to eat.  The pita always falls apart and fillings go everywhere. Trying to eat at my desk is impossible as it’s just so messy.  Would like to see a pita or wrap that can stay intact.
 ---

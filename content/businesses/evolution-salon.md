@@ -16,7 +16,7 @@ photos:
   - "/photos/evolution-salon-g1.jpg"
   - "/photos/evolution-salon-g2.jpg"
 rating: 4.8
-review_count: 128
+review_count: 130
 price_range: "$$$$"
 amenities:
   - "Wheelchair Accessible"
@@ -24,29 +24,32 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Ashley Jones"
+    rating: 5
+    comment: |
+      Alexa gave me literally the BEST haircut I’ve ever had 💟  10/10 would 100% recommend.
+      
+      I haven’t had my hair cut (other than trimming my own ends) in about 8 years. Almost every time I’ve gone to a hairstylist I’ve been disappointed in the results or they didn’t fully listen to what I wanted. I am currently a few months postpartum and my hair has never been worse (clumps falling out, dry, thinning).. so I thought I would give it another shot as it literally could not get worse. I am so, so glad I did.
+      
+      Alexa gave me exactly what I asked for and more! I’ve never left a salon feeling so beautiful and my hair has never looked healthier (which is crazy because it was at its worst). She really took the time to listen to what I wanted and executed it perfectly. You can tell she really cares about her clients and making sure they are happy! She is just the nicest person too.
+      
+      Alexa, you didn’t just give me a haircut but more confidence in a time in my life when I really needed it. As some would say you gave me a little bit of my ‘pink’ back after having my daughter. I cannot thank you enough for that!
+      
+      Will be seeing you again next time 😃
   - name: "Julie Wiseman"
     rating: 5
-    date: "2026-05-22"
     comment: |
       Clean, inviting salon! Great prices, friendly staff. I have been going to BJ for years and never disappointed. He just squeaked my daughter in with short notice for a colour correction right before her grad and it looks phenomenal!!!
   - name: "Taylor Hiscock"
     rating: 5
-    date: "2026-05-22"
     comment: |
       Evolution Salon is an amazing salon with a welcoming and professional atmosphere. BJ has been doing my hair for a while now and I honestly could not recommend him enough. He’s incredibly talented, personable, and makes every appointment feel comfortable and fun. So happy to have found both BJ and Evolution Salon, highly recommend!
-  - name: "Laura Kastelic"
+  - name: "Jessica Watson"
     rating: 5
-    date: "2026-05-16"
     comment: |
-      This past Thursday, i had my hair cut and colored by BJ. He understood all of my concerns and questions concerning my thin greying hair. He answered all of my questions and he was absolutely amazing to sit and chat with. his amazing personality and sense of humor made the appointment fly by.! I highly recommend BJ to anyone!!
-  - name: "Cassandra Hunter"
+      I had my hair done by Alexa! She is wonderful! Was very thorough in checking what I wanted and keeping me in the loop on the process! She is very kind and I will definitely be coming back to see her!
+  - name: "Christine Santocolombo"
     rating: 5
-    date: "2026-05-15"
     comment: |
-      This was my first time at the salon and I was so impressed. The space is beautiful, with lots of natural light, and it was very clean and inviting. BJ did an absolutely amazing job, as usual. I couldn’t be happier with my experience and will definitely be back!
-  - name: "Ronda Stone"
-    rating: 5
-    date: "2026-05-24"
-    comment: |
-      5/5.  BJ is the only person I trust with my hair. He always does an incredible job and I love our time to catch up and chat. The salon has such a great atmosphere with cute vibes.
+      I recently visited the salon when my stylist began working there.  It was a lovely atmosphere.  The other stylist and clients appeared to be engaged in great conversation as evidenced by the smiles and laughter.  I love my stylist (BJ) and left with a bounce in my step and a great cut and color.
 ---
