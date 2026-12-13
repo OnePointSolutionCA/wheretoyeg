@@ -24,7 +24,7 @@ photos:
   - "/photos/famous-donair-g1.jpg"
   - "/photos/famous-donair-g2.jpg"
 rating: 4.8
-review_count: 897
+review_count: 930
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -35,9 +35,13 @@ tags: ["edmonton", "shawarma"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Ryan Burton"
+    rating: 5
+    comment: |
+      24 years ago I had my first donair in the small market across the street from SAIT in Calgary, and today I've finally had one that has beat it.  Fantastic service, great environment, and 'Battle of the Donairs' 2026 winner to boot!!
+      So glad to have this in Sherwood Park.
   - name: "Pai"
     rating: 5
-    date: "2026-07-28"
     comment: |
       This is the best value-for-money donair restaurant I’ve been to! We only paid $27 for a “small” donair poutine, but it looked more like a large at most other restaurants. The beef donair wrap was huge too!
       
@@ -46,30 +50,17 @@ reviews:
       The only downside I could think of is that the restaurant seems a bit run-down, but the food and portion sizes more than make up for it. We’ll definitely be coming back! Next time, we might ask for a little less meat in the wrap since it was mostly meat with very few veggies - not really a complaint tho we just prefer a more balanced wrap.
       
       Overall, it was so worth it!
-  - name: "Remy Godin"
+  - name: "Phat Boy"
     rating: 5
-    date: "2026-06-10"
     comment: |
-      I remember eating my first donair when I was five. I've been eating my share of Donair since. 45 years later. Then Famous Donairs.
-      This place is in the top 3 places so far in my lifetime. It's among the best from East to West.
-      Also tried the crispy chicken burger. It's also uniquely good. A unique creation from this place. It's worth trying is you like chicken burger.
-  - name: "Cyn C"
+      Finally tried this joint after hearing so much about it! Service was fast and friendly and the dozer was top notch! Meat perfectly sliced and right temperature, pita held together great and the sweet sauce was awesome. Will definitely stop by again if I’m out in Sherwood Park.
+  - name: "Harlequinn Peel"
     rating: 5
-    date: "2026-05-23"
     comment: |
-      Always excellent service, food, portions, price and atmosphere. The Fajita Sandwich is my favourite, like I would eat it everyday for the rest of my life favourite! The Deluxe Poutine is incredible, the Greek Salad is so fresh and delicious, the Chicken Shawarma melts in your mouth. 5 Stars, I recommend to everyone!
-  - name: "Nikolai Biel"
+      Service was amazing, food was made perfectly and fast too. I HIGHLY recommend the donair poutine, loads of meat, cheese, and gravy. I like to get it with the garlic sauce! This is by far the best poutine I have ever had! If you havent been here, you need to try it. 100/10
+  - name: "simon s"
     rating: 5
-    date: "2026-07-25"
     comment: |
-      Absolutely delightful experience. I was awestruck by the portion sizes of their regular sized donair for their price, and even more impressed by the flavours and perfected ingredient ratios. The pita was bursting with meat, lettuce, tomatoes and onions, all fresh and coated in their signature sweet sauce. Me and my father dined in and were received by friendly, courteous staff who brought our food to our table on real plates—a pleasant surprise that I did not expect. The onion rings were superb, crispy and golden brown with a batter that didn’t overpower the flavour of the onions whilst still bringing a rich, browned butter like flavour to each mouthful. The atmosphere was casual but welcoming. I felt welcome there. Yet another factor that impressed me was how they prepared the packaging of the donairs. This may sound over the top, but believe me when I say that the plastic bag that comes over your donair to use as a sauce-catcher is ingenious and very, very necessary. Thanks to that bag I escaped a sea of delectable sauce filling my plate and possibly running down my hands and arms. They also provided us with  plentiful napkins, all of which we used. Good food is always messy, and the Famous Donair seems to be acutely aware of this. 10/10 experience. Will dine again.
-  - name: "Allan Dale"
-    rating: 5
-    date: "2026-02-05"
-    comment: |
-      I have travelled the world and eaten in more places than I can count, and I can confidently say this is the best donair I have ever had. The flavor is unreal, perfectly seasoned meat, fresh ingredients, and a sauce that somehow balances everything just right. Every bite is packed with consistency.
-      
-      This isn’t just a great local spot, it’s genuinely world class. I’ve had donairs and similar dishes across different countries and nothing comes close to what they’re doing here.
-      
-      If you are even thinking about trying this place, do it. Once you do, every other donair is going to be compared to this one, and most will fall short.
+      Coming for the first time from Edmonton, I can see why Famous has such high rating and cult like status.   Famous is such a good value to taste.
+      Their Donair is packed with meat, just enough garnish and sauce in just the right size pita.   The sweet sauce was sweeter than others and perfect for me.   They feature the coated crunchy fries.   Thanks to the cooks for working so hard in front of the hot stoves to bring joy to our mouths.
 ---

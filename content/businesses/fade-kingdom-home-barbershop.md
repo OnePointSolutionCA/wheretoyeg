@@ -21,7 +21,7 @@ hours:
   sunday: "10:00 AM–9:00 PM"
 photos: []
 rating: 5.0
-review_count: 44
+review_count: 52
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -29,29 +29,25 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Mani Sidhu"
+  - name: "Kevin Bhantooa"
     rating: 5
-    date: "2026-07-25"
     comment: |
-      Great barber shop , clean place, and vicky takes his time to make sure your haircut looks good. Really happy with my cut and I’ll definitely be coming back. Highly recommend!
+      Amazing, highly skilled and talented barber!
+      Came for a skin fade and beard trim. Love the new look I have.
+  - name: "ramanpreetsingh sidhu"
+    rating: 5
+    comment: |
+      Great experience! The barber was friendly, professional, and did an excellent job with my haircut. The shop was clean and the service was quick. Definitely recommend this place and I’ll be coming back!
+  - name: "Harshdeep Singh Gill"
+    rating: 5
+    comment: |
+      Awesome work and genuinely great person . Top of the notch hair cut experience. Highly recommend
+  - name: "Sukhwinder Gill"
+    rating: 5
+    comment: |
+      He pays great attention to detail, understands exactly what style you want, and gives a clean, sharp haircut every time. His work is professional, and he makes sure you leave the chair looking fresh and confident. Highly recommend Vicky to anyone looking for a quality haircut! 🔥✂️
   - name: "RAEMEI"
     rating: 5
-    date: "2026-08-01"
     comment: |
       I’ve been getting my hair cut by this guy for the past 2 years, and he always does an amazing job. Great attention to detail, takes his time, and the cuts are always clean. Highly recommend if you’re looking for a barber you can trust
-  - name: "sunpreet singh"
-    rating: 5
-    date: "2026-07-18"
-    comment: |
-      Amazing experience from start to finish! The barber was professional, friendly, and really took the time to understand exactly what I wanted. The haircut was done with great attention to detail, and I was very happy with the final result. The shop has a great atmosphere, and the service was excellent.
-  - name: "Dupinder Sohi"
-    rating: 5
-    date: "2026-09-01"
-    comment: |
-      Amazing experience at Fade Kingdom! My barber did an excellent job and gave me exactly the haircut I wanted. Great attention to detail, professional service, and a friendly atmosphere. Highly recommend Fade Kingdom! ⭐⭐⭐⭐⭐
-  - name: "Jattwaid"
-    rating: 5
-    date: "2026-07-25"
-    comment: |
-      I've been going to this barber shop regularly, and I can't recommend it enough. Vicky is incredibly skilled and always takes his time to listen to exactly what I want. The atmosphere is welcoming and comfortable, making every visit a relaxing experience. Whether it's a simple trim or a fresh new style, Vicky consistently delivers top-notch results. If you're looking for a barber who combines professionalism with a friendly touch, this is the place to go!
 ---

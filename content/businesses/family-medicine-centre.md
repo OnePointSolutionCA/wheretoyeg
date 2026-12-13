@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/family-medicine-centre-1.jpg", "/photos/family-medicine-centre-2.jpg", "/photos/family-medicine-centre-3.jpg"]
 rating: 4.4
-review_count: 19
+review_count: 20
 price_range: "$$"
 amenities:
 
@@ -28,6 +28,10 @@ tags: ["edmonton", "family-doctors"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Agnieszka Green"
+    rating: 5
+    comment: |
+      I am new to the clinic and as a health care professional myself, I can’t say thank you enough to my doctor “Dr.Koo” for the amazing care and kindness. I truly appreciate the time, attention, and professionalism. I’m very grateful for everything you’ve done for me! The clinic staff have always been kind, caring and attentive. It is a perfect example of what every clinic should be like and strive towards. Thank you from the bottom of my heart.
   - name: "Alysia Hammell"
     rating: 2
     comment: |
@@ -53,8 +57,4 @@ reviews:
     rating: 5
     comment: |
       After almost two years of being without a family doctor for myself or my kids, the Family Medicine Centre took us on. So far the staff are wonderful and kind, the residents are professional and personable and the quality of care from the physicians is excellent.
-  - name: "Alex Webb"
-    rating: 5
-    comment: |
-      Great clinic! They have always taken great care of me.
 ---

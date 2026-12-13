@@ -5,48 +5,40 @@ category: "cafes-coffee-shops"
 subcategory: "specialty"
 neighborhood: "Mill Woods"
 address: "1648 24 St NW, Edmonton, AB T6T 1J1"
-rating: 4.4
-review_count: 246
+rating: 4.5
+review_count: 339
 tier: "featured"
 phone: "(587) 521-6666"
 google_maps: "https://maps.google.com/?cid=17628819598956462967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 photos:
   - "/images/businesses/farmers-cafe.jpg"
 reviews:
+  - name: "Sandra Loo"
+    rating: 5
+    comment: |
+      My second time here and the same great service as the first. The drinks were tasty (I had the farmer's chai and my friend tried the Kashmiri chai) and the place was cozy and not busy when we arrived around 10 am. It got a bit busier closer to 11 am. I still recommend it!
+  - name: "Shivam"
+    rating: 5
+    comment: |
+      This place is awesome, seriously good vibes! I had such a great time at Farmer's Cafe in Laurel today. The vibe is super modern, cozy, and just so welcoming that I ended up chilling there for ages. I tried their chai, and it was absolutely perfect—so much flavor and super warm. The prices are really fair for how good everything is. And a huge shoutout to Simran, who was incredibly nice and gave amazing service. Definitely recommend this spot if you want a cool place to relax and have some tea!
+  - name: "Asni Virk"
+    rating: 5
+    comment: |
+      Absolutely loved the authentic Indian coffee and delicious pani puri! A special shout-out to Harman for her exceptional service and warm hospitality. She understood exactly what I needed and made it the perfect spot to enjoy my book. Highly recommend! ✨
+  - name: "Mariana Araujo"
+    rating: 5
+    comment: |
+      The staff was so lovely and the ambience is gorgeous! Really delicious food at a good price too!
   - name: "Singh Jot"
     rating: 5
     comment: |
       We went there on mother’s day. Honestly, both  food and their service were excellent. I have no word to say anything about food quality. Overall our experience was great.
-  - name: "Justin Hendrick"
-    rating: 5
-    comment: |
-      Great food, ambience, and pricing. It’s such a beautiful place inside, and in an area that doesn’t have much competition. I would definitely go back again.
-  - name: "Rob Rue"
-    rating: 4
-    comment: |
-      We went here a couple weeks ago. The staff was very friendly and the atmosphere was actual cafe vibes and the music was calming. I got the aloo tiki chat which was great, a little spicey but hit the spot, my friend got a cappuccino and dessert. I also got a cardamom chai not my favorite but will definitely go there again to try other items. The cake was absolutely delicicious. Definitely worth it.
-  - name: "maninder grewal"
-    rating: 5
-    comment: |
-      Highly recommend this cafe in Laurel. The first time I was here, I had the bun kulcha, which was very affordable and filling, along with the kadak chai, which was on point.
-      
-      The second time, we had the Amritsari kulcha, and it is one of the best ones I’ve had in a while. The portion size is amazing, and the taste is delicious. We also had the Bombay chutney sandwich, which was very light and fluffy and served with chips. The Indian coffee was also amazing.
-      
-      We also tried the pistachio waffle brownie platter, which was decent too. I personally would have preferred a little more waffle, but the overall taste was good.
-      
-      The ambience of the place is modern, warm, and welcoming, and the staff is very friendly as well.
-      
-      The Farmer’s Cafe definitely gets 5/5 from me.
-  - name: "gursimar kaur"
-    rating: 5
-    comment: |
-      Cafe is really good not too much Expensive and their food is so tasty
 hours:
-  monday: "8:00 AM–11:00 PM"
-  tuesday: "8:00 AM–11:00 PM"
-  wednesday: "8:00 AM–11:00 PM"
-  thursday: "8:00 AM–11:00 PM"
-  friday: "8:00 AM–12:00 AM"
-  saturday: "8:00 AM–12:00 AM"
-  sunday: "8:00 AM–11:00 PM"
+  monday: "9:00 AM–11:00 PM"
+  tuesday: "9:00 AM–11:00 PM"
+  wednesday: "9:00 AM–11:00 PM"
+  thursday: "9:00 AM–11:00 PM"
+  friday: "9:00 AM–12:00 AM"
+  saturday: "9:00 AM–12:00 AM"
+  sunday: "9:00 AM–11:00 PM"
 ---

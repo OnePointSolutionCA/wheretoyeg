@@ -23,31 +23,33 @@ hours:
 photos:
   - "/photos/eyeselect-spruce-grove-g1.jpg"
 rating: 4.8
-review_count: 105
+review_count: 129
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "eye-care"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Michael Chayka"
+    rating: 5
+    comment: |
+      I had such a wonderful experience at Eye Select Optometrist! Candy and Cindy were absolutely amazing. They were both so friendly, helpful, and patient, and really took the time to make sure I loved the glasses I picked out. They made the whole experience enjoyable and made me feel confident in my choice. It’s so nice to receive that kind of personal care and attention. Thank you both for going above and beyond! You ladies are wonderful! 🤍
+      -Johanna Landrie
+  - name: "Kylie Robinson"
+    rating: 5
+    comment: |
+      I absolutely love this place! The staff are always so friendly, helpful, and amazing to deal with. They recently replaced my glasses free of charge when the metal started to tarnish, and I couldn’t be more impressed with their customer service. They truly go above and beyond to make sure their customers are happy. I highly recommend them to anyone looking for great glasses and exceptional service!
+  - name: "Kayla Tate"
+    rating: 3
+    comment: |
+      Everyone was really nice and the eye exam was great but unfortunately they lost our sale because they couldn’t direct bill for our exam and our glasses. We haven’t had any other issue anywhere else and the we went to another optical right after who had no trouble direct billing so maybe an update on their system or a check in with the staff is necessary.
+  - name: "boban Ackov"
+    rating: 5
+    comment: |
+      Thank you eye select for you fabulous help.
+      Kandy was very helpful around making sure we get the best we can do. Shout out for you too
   - name: "Into Fitness"
     rating: 5
-    date: "2026-08-29"
     comment: |
       This is the second time in two years that I return to EyeSelect in Spruce Grove because of their outstanding service!  Dr. Reena Hothi, the optometrist I've seen twice for an eye exam is personable, patient to ensure your eye exam and new prescription is accurate!  I dealt with Candy who was in training as well as Cindy and they were both beyond excellent!!  I would highly recommend this optical shop to anyone!  I want to return there just to see them both again!  Thank you so much Ladies!  Léona :)
-  - name: "McKenna"
-    rating: 5
-    date: "2026-03-06"
-    comment: |
-      If you need any information Debra is the best person to go to! She is awesome and I 100% recommend this place! Debra does an awesome job in helping and is the #1 person to go to for help! She is so kind in so many ways. Debra is smart in the glasses category.
-  - name: "Jax"
-    rating: 5
-    date: "2026-02-17"
-    comment: |
-      The Optometrist at Eyeselect said I have a common eye infection, left side, and gave me RX drops n said come back in a week. That’s why I had so much goop for last couple months. Leanne, front desk, was helpful and personable and the store was very clean and tidy. 2 weeks previous, SpecSavers said nothing wrong with eye health. I went to EyeSelect for second opinion, I’m glad I did.
-  - name: "Tyler Hussey"
-    rating: 5
-    date: "2025-11-29"
-    comment: |
-      Hands down the best place to go. Greeted at the door with the best hospitality makes you feel right at home and comfortable. Everything explained thoroughly and the proper time taken to make sure all your expectations are met. If you're looking for a full exam, new glasses or even just information don't hesitate to stop in. Place is amazing!
 ---

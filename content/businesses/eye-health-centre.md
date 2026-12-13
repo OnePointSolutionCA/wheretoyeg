@@ -24,48 +24,31 @@ photos:
   - "/photos/eye-health-centre-g1.jpg"
   - "/photos/eye-health-centre-g2.jpg"
 rating: 4.9
-review_count: 123
+review_count: 127
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "eye-care"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Logan Irvine"
+    rating: 5
+    comment: |
+      Had a great experience at Eye Health Centre in St. Albert! The staff were friendly, knowledgeable, and made the entire process of getting new glasses easy and stress-free. I also highly recommend the i-Relief mask if you struggle with dry eyes. It’s a great product and a helpful addition to your eye care routine. Overall, excellent service and a great experience!
   - name: "Ava Degannes"
     rating: 5
-    date: "2026-08-06"
     comment: |
       I have been coming to eye health centre since I was 14 and I will keep coming back!! It’s such a shame I only get my eyes checked once a year, because it is such an amazing environment to be in. It is such a wonderful place filled with wonderful people, I have always left with such a warm, fuzzy feeling. Dr. Weisbeck is the kindest, softest soul I have ever met and she always makes me feel so comfortable during my appointments. The spectacular humans who work at reception are always such a joy to talk to. Specially, Tricia. She always makes my visit filled with giggles and laughs. I recently started my journey with contact lenses and Tricia has been so helpful. She’s such a light to interact with during appointments, so much that when I got my lenses in on the first try for the first time I wanted to call the clinic and tell her! This is such an amazing place, and if I could give it 100 stars, I would.
-  - name: "Maria"
+  - name: "kelly stebner"
     rating: 5
-    date: "2026-05-06"
     comment: |
-      Eye Health Centre has been a great to spend an hour a week for 40 weeks! From the friendly staff that welcome you when you walk in, Mariah was great also warm and happy to see my daughter for vision Therapy. Dr. Joban is happy and so excited to share the many changes that have come over the progress checks. Highly recommend, for vision therapy or any eye care needs!
-  - name: "Sherri Devolder"
+      My daughter went through the vision therapy program and her reading exploded! She is now on the honour role for grade 9 and she reads for enjoyment! Thank you to all the staff especially Mariah who was so kind and patient! Dr. Jobin and her team are amazing! Thank you!!!!
+  - name: "Linda"
     rating: 5
-    date: "2026-02-11"
     comment: |
-      Maria and Dr. Jobin were amazing. Both were professional, supportive, and answered all my questions.  They also provided suggestions for the future, ideas, and therapy options that I might find useful. Thank you so much for all your help!!!!
-      
-      I was so happy with the care I got. I have circulated many cards to friends and family and brought my own immediate family to the eye health centre.
-  - name: "Dawne Roy"
+      I first came to this clinic for Dr Jobin’s incredible expertise in helping those of us with concussions. Vision therapy was a HUGE part of my recovery. I have stayed on at this clinic even though I don’t live in this city, because of the expertise of Dr Jobin, the wonderful front desk staff who always make me feel so welcome and the amazing and knowledgeable help I receive in choosing frames and lenses that actually fit my face and will work for me with all my various sensitivities and issues. This clinic is more than worth the drive it takes for me to get there.
+  - name: "Jamie Khau"
     rating: 5
-    date: "2026-01-13"
     comment: |
-      The office is very pleasant. All staff are kind and respectful. The doctor is extremely knowledgable and technicians are very skilled. They spend the time needed to get your prescription correct, address concerns and ensure your glasses fit well. They assist and provide appropriate guidance so that one you are makes a good choice  in frames.considering life style, your face/nose shape, and prescription etc.Thank you! I highly recommend Dr. Jobin and staff.
-  - name: "Ken Baden"
-    rating: 5
-    date: "2026-03-05"
-    comment: |
-      Back on February 10, 2026, I visited the Eye Health Centre for the first time.  I did book an optometrist appointment well in advance.  I was immediately greeted and welcomed by friendly staff.  I explained that I was here for an eye exam and that I needed to update my prescription.  The staff where helpful to set up my new file, collect the necessary health and healthcare information, and it wasn't long before the testing began.
-      
-      A very kind and diligent lady used 3 different machines to scan and test both of my eyes.  She then took me to my optometrist's exam room.  Dr. Weisbeck reviewed the the data and scans from the 3 tests and asked me additional questions regarding my eye health before proceeding with the eye chart exam.  I should note that she took time before the eye chart exam to share her findings with me regarding my eye health.  She was friendly, thorough and patient.  She didn't rush me and she definitely cares about her patients.
-      
-      After my eye exam with the optometrist, Dr. Weisbeck provided me with a wallet size card with my eye glass prescription details and she took me to another lady who then showed me a selection of frames for my new lenses.  The lady presenting the frames took time to explain the differences and provided me with different frames to try out so that I could choose the right frames that best suited me.  Once I made my selections payment arrangements were made and I was advised that the 3 sets of glasses I wanted would be ready in 2 weeks.
-      
-      I can tell you that two weeks later my glasses were ready for pickup, as promised!
-      
-      When I came to pick up my 3 sets of glasses Maria took care to ensure that the new frames fit correctly.  Again, she was patient, helpful and kind.
-      
-      In summary, I had a fantastic shopping experience!  I was welcomed and treated as a valued guest throughout the process.  Not only were the staff welcoming and friendly, I must say that they were diligent, thorough and patient  ensuring that I had good quality glasses delivered in a timely manner!  I highly recommend Eye Health Centre for anyone wanting both an optometrist that genuinely cares about you eye health, as well as, for anyone looking to get a new pair of glasses!  Bravo, Eye Health Centre!  I'll be back!
+      Dr. Jobin and Mariah are great at motivating my daughters throughout all of the vision therapy sessions.  Attending the sessions with them was also helpful for me to learn the visual exercises needed for strengthening ocular muscles and the visual pathway.  We also learned the visual cues we need to be mindful of to help us with the exercises and in everyday sight.
 ---

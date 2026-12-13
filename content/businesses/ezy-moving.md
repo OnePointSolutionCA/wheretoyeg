@@ -24,7 +24,7 @@ photos:
   - "/photos/ezy-moving-g1.jpg"
   - "/photos/ezy-moving-g2.jpg"
 rating: 4.9
-review_count: 192
+review_count: 200
 price_range: "$$$$"
 amenities:
   - "Wheelchair Accessible"
@@ -32,37 +32,32 @@ tags: ["edmonton", "moving"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "gopi brar"
+  - name: "Sandhu"
     rating: 5
-    date: "2026-08-02"
     comment: |
-      Ezy moving is highly recommended i recently hired them for moving my two bedroom appartment stuff from red deer to Edmonton. They cared my whole stuff like its their own and there is not any single scratch or damage and nothing was lost everything was perfect and good. This move was very smooth and we appreciate for their help and the interesting fact is that the price given by them is very reasonable and cheap and ezy moving have the best movers i have ever seen. Thanks to them…..
-  - name: "jj jj"
+      I had a really great experience with Easy Moving! The entire moving process was smooth, stress-free, and well organized. The team was very helpful, friendly, professional, and handled everything with care. They made my move so much easier and more comfortable. I truly appreciate their hard work and excellent service. Highly recommended! Thank you so much! 😊
+  - name: "Manpreet"
     rating: 5
-    date: "2026-04-21"
     comment: |
-      I had a great experience with this moving company. The team was very professional, polite, and easy to deal with from start to finish. Communication was clear and smooth, and they showed up right on time as promised.
-      The move itself was fast and efficient, and they handled everything with care. On top of that, their pricing was very reasonable for the quality of service they provided.
-      Overall, I highly recommend them to anyone looking for a reliable and stress-free moving experience. Julie
-  - name: "Alysha Evans-Singh"
+      I’m extremely happy with my experience with Easy Moving! The team was so supportive, polite, and professional. They made sure everything was handled carefully and made my moving day so much easier than I expected. Excellent service, great people, and a stress-free experience. I would definitely choose them again. Thank you for making my move so smooth! ❤️
+  - name: "AMG Brands Network Inc."
     rating: 5
-    date: "2026-08-07"
     comment: |
-      Peter and his crew were incredible. From booking to the day of moving, everything was handled so well. They arrived on time and were SO quick. Within 2 hours they had pretty much our entire house packed up into our storage container and had everything else in their truck to move and unload at our parents place where we were staying until our new house is built. Highly, highly recommend Ezy Moving and will 100% use them again in the future!
-  - name: "Brent Bymoen"
-    rating: 5
-    date: "2026-08-24"
-    comment: |
-      If you are looking for a top notch moving company I HIGHLY suggest using EZY moving.  Pav and his crew were amazing.  They are quick, efficient and respectful.  They made my move seamless.  They are clearly a very experienced moving company and their rate is very reasonable.
-      I would hire Pav and his team in a heartbeat.
-      Thanks Pav!
-  - name: "Manpreet Kaur"
-    rating: 5
-    date: "2026-02-27"
-    comment: |
-      I recently hired Ezy Moving Company for my move in Edmonton, and I’m extremely satisfied with their service. The team arrived right on time and was very polite and professional throughout the entire process. They handled all my furniture and boxes carefully, especially the fragile items, and made sure everything was safely loaded and unloaded without any damage.
+      We had an excellent experience with Ezy Moving for our move from Edmonton to Calgary. We've used other moving companies in the past that damaged several of our belongings, but the Ezy Moving team handled everything with care, and not a single item was damaged.
       
-      What I appreciated most was how efficient and organized they were. Moving can be very stressful, but they made the whole experience smooth and hassle-free for me. Their pricing was fair, and there were no hidden surprises.
+      The team was professional, efficient, organized, and clearly knew what they were doing. They made the entire moving process smooth and stress-free.
       
-      I truly thank the team for their hard work and positive attitude. I would definitely recommend Ezy Moving Company to anyone looking for reliable movers in Edmonton!
+      I would highly recommend Ezy Moving to anyone looking for a reliable, trustworthy, and professional moving company. We would definitely use them again!
+  - name: "Taniya Sandhu"
+    rating: 5
+    comment: |
+      Amazing experience with Easy Moving! Everything went perfectly from start to finish. The movers were kind, hardworking, punctual, and very professional. They made the whole moving experience easy and hassle-free. I’m really happy with their service and grateful for all their help. Definitely recommend them to anyone looking for a reliable moving company! ⭐⭐⭐⭐⭐
+  - name: "Joel Kwek"
+    rating: 5
+    comment: |
+      As part of my job, I’ve worked with Pav and his moving company for over a year. They’ve helped move all kinds of furniture and heavy items in all sorts of weather, from 20°C summer heat to -20°C winter conditions. They’ve also moved heavy furniture into all kinds of places, from basement suites to apartments as high as the 20th floor. No matter the circumstances, they never complain, always work quickly, and put in an incredible amount of effort. They’re flexible, hardworking, and always have a great attitude.
+      
+      I’ve been so impressed with their work that I’ve even hired them on several occasions to help me move things in my personal life.
+      
+      Pav is a genuinely good person who has helped me out in so many ways. I really appreciate him and his team, and I’ll definitely continue using their moving services for years to come. I highly recommend them 100%!!!
 ---

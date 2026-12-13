@@ -31,29 +31,24 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Bhavin Patel"
     rating: 5
-    date: "2026-07-04"
     comment: |
       ⭐⭐⭐⭐⭐
       Great experience with Falcon Insurance Brokers. They made the life and health insurance process simple and stress-free. Friendly staff and excellent customer service. Highly recommend!
+  - name: "Simranjeet Kaur"
+    rating: 5
+    comment: |
+      Excellent service from Falcon Insurance Brokers. Dilbaag Randhawa and Karampreet Randhawa went above and beyond to find me the best home insurance option at a great price. They were honest, responsive, and took the time to explain everything clearly. The whole process was stress-free and efficient. I truly appreciate their support and would confidently recommend them to anyone looking for quality home insurance.
+  - name: "Prince Rajpal"
+    rating: 5
+    comment: |
+      I had a very good experience with Falcon insurance company. Dilbag Randhawa went above and beyond for giving me a great experience. I highly recommend this company for anyone who is looking for insurance needs.
   - name: "Ravneet Sandhu"
     rating: 5
-    date: "2026-02-03"
     comment: |
       Great experience with Falcon Insurance Brokers. They gave me the best advice and an affordable price for my home insurance
       . Dilbagh Randhawa and Karampreet Randhawa were extremely knowledgeable, patient, and helpful throughout the process. They explained everything clearly and made sure I got the right coverage at a great rate. I truly appreciate their honesty and support. Highly recommend Falcon Insurance brokers for anyone looking for reliable and professional insurance service.
-  - name: "Simranjeet Kaur"
-    rating: 5
-    date: "2026-02-03"
-    comment: |
-      Excellent service from Falcon Insurance Brokers. Dilbaag Randhawa and Karampreet Randhawa went above and beyond to find me the best home insurance option at a great price. They were honest, responsive, and took the time to explain everything clearly. The whole process was stress-free and efficient. I truly appreciate their support and would confidently recommend them to anyone looking for quality home insurance.
   - name: "Jusleen Basran-Brar"
     rating: 5
-    date: "2026-03-16"
     comment: |
       Dilbag’s customer service is exceptional! He’s very informative, polite, and quick! He made the process so easy and stress free. Highly recommend him and his team!
-  - name: "Prince Rajpal"
-    rating: 5
-    date: "2026-05-31"
-    comment: |
-      I had a very good experience with Falcon insurance company. Dilbag Randhawa went above and beyond for giving me a great experience. I highly recommend this company for anyone who is looking for insurance needs.
 ---

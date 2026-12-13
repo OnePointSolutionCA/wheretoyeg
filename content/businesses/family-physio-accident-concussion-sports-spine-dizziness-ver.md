@@ -24,41 +24,35 @@ photos:
   - "/photos/family-physio-accident-concussion-sports-spine-dizziness-ver-g1.jpg"
   - "/photos/family-physio-accident-concussion-sports-spine-dizziness-ver-g2.jpg"
 rating: 4.9
-review_count: 346
+review_count: 356
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Aswin Maniyadath"
+    rating: 5
+    comment: |
+      Really happy with my experience at this clinic. Vijay and Amanda is very knowledgeable and patient, and  takes the time to explain everything clearly instead of rushing through the appointment. Maneesha, the PTA is also very professional, polite, and caring. Both of them made me feel comfortable throughout the treatment. Great clinic with a friendly and welcoming team. I would definitely recommend them!
+  - name: "Debbie Snell"
+    rating: 5
+    comment: |
+      I went to Family Physio because of the location. I have remained at Family Physio because of the excellent treatment from Vijay, combined with the outstanding service (over months) of the front counter staff/assistants. Appointments run on time, never feel rushed, treatment is thorough and effective. I have never had to worry about insurance forms (MVA) and billing, they are very experienced and helpful. I cannot recommend this clinic enough, lucky to have them in our community. Parking is good too!
+  - name: "Cumar Hassan"
+    rating: 5
+    comment: |
+      I had an excellent experience with Dr. Vijay and the entire clinic team. Dr. Vijay is professional, knowledgeable, compassionate, and takes the time to listen and explain everything clearly. I would also like to thank the receptionists, Emily and Rasha, for being friendly, helpful, and professional. Their excellent customer service makes every visit comfortable and welcoming. Highly recommended!
   - name: "Hamid Iqbal Arbi"
     rating: 5
-    date: "2026-06-23"
     comment: |
       I’m so impressed with the level of care here at Family Physio. Emily and Rasha at reception make every visit easy. They’re friendly, remember the details, and booking with them is effortless. They create such a calm, positive atmosphere from the moment you walk in.
       
       Shahina is a gifted massage therapist. She’s intuitive, checks in on pressure, and really knows how to work out tension. I came in with a stiff neck and shoulders, and she made a huge difference in just a few sessions. You can tell she genuinely cares about her clients’ wellbeing.
       
       Thank you to all three for outstanding service.
-  - name: "Clayton Bowick"
+  - name: "James Fischer"
     rating: 5
-    date: "2026-05-23"
     comment: |
-      After months of treatment, Family-Physio has more than earned my 5 stars. The individualized treatment plan helped me a lot, and they treat you like an actual person while working to achieve the goal of improving your health. Shahina was great and very comfortable to communicate with. Special thanks as well to Racha, Emily, and Maneesha for doing a great job assisting with my treatment. Highly recommend!
-  - name: "Adi Vijay"
-    rating: 5
-    date: "2026-08-24"
-    comment: |
-      Fantastic clinic with a warm, welcoming atmosphere. Emily and Racha at the front desk are a blast and super friendly. Vijay and Shahina are two of the best physios in the city!
-      I would highly recommend!
-  - name: "louise leblanc"
-    rating: 5
-    date: "2026-05-28"
-    comment: |
-      The team is very respectful, and caring. The rooms were clean and comfortable. I had Alyssa for my physio, she was amazing (5⭐️) If I had to do physio again I would definitely go back to this place.
-  - name: "Nancy Stagg"
-    rating: 5
-    date: "2026-04-27"
-    comment: |
-      Had a car accident. Went to VerJay a few days later and the were all AWSOME. Had the treatment and message for approximately 2 months, They were all very professional but easy to talk to. VerJay has magical hands and got me back to being able to go back to work and living.  THANK YOU for your expertise. This is the second time going an will always choose this physio clinic
+      Vijay and the whole staff are awesome! They have always helped me get back on my feet with the highest level of care. From back issues to Vertigo, I could not recommend the level of care and comfort they offer any higher.
 ---

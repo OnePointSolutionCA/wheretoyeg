@@ -22,7 +22,7 @@ hours:
 photos:
   - "/photos/fallons-family-cuts-g1.jpg"
 rating: 5.0
-review_count: 18
+review_count: 20
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -31,37 +31,25 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Courtney Theroux"
+  - name: "Yuri Furusho"
     rating: 5
-    date: "2026-02-17"
     comment: |
-      My son is on the spectrum and Fallon did such an amazing job with his cut. So fast and she made him so comfortable. Change is hard sometimes for my kiddo and he’d been going to the same place for his hair since he was a baby- he said this is his favourite place to get his hair done now 🥰🤍
+      Superb! Well thought environment for kids! it was hassle free and comfortable. Fallon is not only a specialist on how to treat each type of hair, giving sound advice, but also on how to treat each type of kid! We are satisfied with the service beyond expectations !
+  - name: "Stephannie Garcia-Rice"
+    rating: 5
+    comment: |
+      Went to see Fallon for my son’s haircut about a month ago and was very  happy and satisfied.
+      The last couple barbers we went to didn’t do a good job and hubby wasn’t happy either. We’re gonna book with her from now on :)
+  - name: "Brandi Martin-Steitzer"
+    rating: 5
+    comment: |
+      Fallon was wonderful! Made it such a great experience for my toddlers first hair cut. Loved her salon, we will definitely be back.
   - name: "Derick Blanchard"
     rating: 5
-    date: "2026-05-22"
     comment: |
       Fallon not only does amazing kids haircuts, but she also makes the whole experience so much fun for the kiddos! She’s super friendly, patient, and creates a positive atmosphere that makes coming back easy time and time again. Our kids actually look forward to getting their hair cut now. Highly recommend!
-  - name: "Kate Florian"
+  - name: "Courtney Theroux"
     rating: 5
-    date: "2026-06-02"
     comment: |
-      Fallon has been my family's hairdresser since I had my first haircut with her. She has also been so wonderful and just an all around delightful person to me and my family members.
-      
-      A few of my family members will only go to her as they say she does their hair the absolute best out of anyone.
-      
-      Fallon has always been so great with me and my siblings, especially when we were younger and a lot more difficult.
-      
-      She's a pleasant and easygoing person to be around. I would definitely recommend her to be your kids and yourselves hairdresser, as she is the very best there is, (in my opinion). I seriously cannot recommend her enough.     100/10
-      
-      10⭐️
-  - name: "Konstantin Strukov"
-    rating: 5
-    date: "2026-02-06"
-    comment: |
-      Fallon has cut my kids hair for years. She is amazing. Shes patient with kids, accommodating schedules and provides a great service. If you're looking for a hairstylist for your child then look no further.
-  - name: "Chloe Wiun"
-    rating: 5
-    date: "2026-02-20"
-    comment: |
-      Fallon is the best! She’s so quick, friendly and the best haircut my kids have ever gotten.
+      My son is on the spectrum and Fallon did such an amazing job with his cut. So fast and she made him so comfortable. Change is hard sometimes for my kiddo and he’d been going to the same place for his hair since he was a baby- he said this is his favourite place to get his hair done now 🥰🤍
 ---

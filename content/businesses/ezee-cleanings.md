@@ -30,7 +30,7 @@ photos:
   - "/photos/ezee-cleanings-g4.jpg"
   - "/photos/ezee-cleanings-g5.jpg"
 rating: 5
-review_count: 86
+review_count: 88
 price_range: "$$"
 amenities:
   - "Insured & Background Checked"
@@ -44,4 +44,27 @@ amenities:
 tags: ["house-cleaning", "cleaning-service", "maid-service", "deep-cleaning", "move-out-cleaning", "commercial-cleaning", "office-cleaning", "post-construction-cleaning", "airbnb-cleaning", "carpet-cleaning", "eco-friendly-cleaning", "south-edmonton", "sherwood-park", "st-albert", "leduc"]
 active: true
 date_listed: "2026-11-13"
+reviews:
+  - name: "Abira Sadi"
+    rating: 5
+    comment: |
+      They are very good at cleaning and I was surprised to see my apartment. Their work is very neat and professional. I like EZEE cleaning ltd Edmonton .
+  - name: "Pooja Mehta"
+    rating: 5
+    comment: |
+      I had a great experience with Ezee Cleaning! The team was professional, friendly, and very thorough. They did an excellent job cleaning, paying attention to every little detail and making sure everything was spotless. Their service was reliable, efficient, and exceeded my expectations. I’m very happy with the results and would definitely recommend Ezee Cleaning to anyone looking for a trustworthy and professional cleaning service. I will definitely use them again!
+  - name: "Rajesh Kumar"
+    rating: 5
+    comment: |
+      I had an absolutely wonderful experience with Ezee Cleaning ! From the moment I booked, their communication was prompt, professional, and friendly. The cleaning team arrived on time, fully equipped, and did an immaculate job on my home. Every corner sparkled, and they paid incredible attention to detail—especially in the kitchen and bathrooms. It felt so amazing to come home to a spotless, fresh-smelling house. I will definitely be booking them on a regular basis. Highly recommend!
+  - name: "Saroye"
+    rating: 5
+    comment: |
+      Highly recommend Ezee Cleanings!
+      Excellent service from start to finish! The team is professional, friendly, punctual, and pays great attention to detail. Their cleaning quality is outstanding, and they make sure everything looks spotless. Communication is smooth, pricing is reasonable, and customer satisfaction is clearly their priority. If you're looking for reliable, high-quality cleaning services, Ezee Cleanings is definitely a great choice. Keep up the amazing work!
+      Thank you so much. 🙌👍
+  - name: "KAMAL JAAT"
+    rating: 5
+    comment: |
+      I had an amazing experience with Ezee Cleanings! From the booking process to the final result, everything was smooth, professional, and completely hassle-free. The team was punctual, friendly, and paid incredible attention to every little detail. My place looked absolutely spotless and smelled so fresh after the cleaning. You can genuinely tell they take pride in their work and care about customer satisfaction. The pricing was reasonable, the service was outstanding, and the overall experience exceeded my expectations. Highly recommend Ezee Cleanings to anyone looking for reliable, professional, and top-quality cleaning services in Edmonton. Definitely worth every penny!
 ---

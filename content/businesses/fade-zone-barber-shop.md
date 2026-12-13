@@ -19,7 +19,7 @@ hours:
   thursday: "9:00 AM–9:00 PM"
   friday: "9:00 AM–9:00 PM"
   saturday: "9:00 AM–9:00 PM"
-  sunday: "2:30 PM–6:00 PM"
+  sunday: "1:00 PM–6:00 PM"
 photos:
   - "/photos/fade-zone-barber-shop-g1.jpg"
 rating: 4.4
@@ -31,29 +31,24 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Amber Menard"
+    rating: 5
+    comment: |
+      Highly recommend! Great customer service, great haircut and willing to go the extra mile for a customer. My boyfriend loves his haircut, he doesa great fade!
   - name: "Eyobed Bogale"
     rating: 5
-    date: "2026-08-01"
     comment: |
       One of downtown Edmonton best barber shops, I always get my trims from here before any important meetings or events/conferences from here! Fade zone is the spot for your trim needs!
-  - name: "ᓰᐱᐦᑯᓯᐤsîpihkosiw ᐊᓯᓂᐊᐧᒋasiniwacî"
+  - name: "Yousef Refai"
     rating: 5
-    date: "2026-05-22"
     comment: |
-      Gashaw gives a great fade.
+      Really good barbers been cutting there for years , nothing but excellence and hospitality … would definitely recommend going there
+  - name: "Mohamud Yussuf"
+    rating: 1
+    comment: |
+      Very difficult to get seated in an empty barbershop for a walk in haircut for some reason. Waited 10 minutes, took my money elsewhere.
   - name: "Ahmed Jimale"
     rating: 5
-    date: "2026-08-08"
     comment: |
       Been getting cuts from him for over 10 years. Always nice and always does his job professionally. 10/10.
-  - name: "Michael Mataanda"
-    rating: 5
-    date: "2022-12-29"
-    comment: |
-      Definitely one of the best barber shops in town. Great service and beautiful ambiance too.
-  - name: "Jaskirat Singh"
-    rating: 5
-    date: "2024-12-02"
-    comment: |
-      Loved the place as well as the barber. After 6 months i got the best haircut. Fully recommended from my side. Moreover the barber was too sweet and nice and talked in a very professional and gentle way and the decorum was also very peaceful and quiet.. Loved it so much ❤❤
 ---
