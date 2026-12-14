@@ -24,42 +24,39 @@ photos:
   - "/photos/fix-auto-edmonton-north-g1.jpg"
   - "/photos/fix-auto-edmonton-north-g2.jpg"
 rating: 4.7
-review_count: 244
+review_count: 259
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "collision"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Joanha Buhat"
+  - name: "Kristal Hartnell"
     rating: 5
-    date: "2026-04-18"
     comment: |
-      THE BEST FIX AUTO IN TOWN! Got our truck done at this location twice and they’ve always done an amazing work. They have the best team as well! Joanne in the reception is always pleasant to talk to and process was very smooth, she is really good at what she does. We also asked if they can install our catalytic converter shield, they’ve never installed one in the past but Morgan, the Manager said, they will see if they can do it for us and they did for the very first time! We are very satisfied and happy with the customer service! This is a definition of going an extra mile! Morgan, you’re the best! Shout out to Malik and Jessie as well, Very friendly and very accommodating!
-  - name: "Hussein Jeilani"
+      They did an amazing job on my jeep after hail damage. I was impressed when I picked it up. It looked better than brand new. The jeep was also was much cleaner than when I dropped it off. I highly recommend Fix It Auto. I'm glad my insurance company recommended them.
+  - name: "Jada Bruer"
     rating: 5
-    date: "2026-05-18"
     comment: |
-      The best place to fix your vehicle in Edmonton. Very professional. Got a quote, ordered the parts and gave a reasonable time frame to fix my car. When I told them I needed the vehicle sooner, they expedited  the parts ordered and fixed my vehicle a week after they got the parts.
-      I ended up getting my car three weeks before the time frame. I want to thank, Jesse, Jo Ann and Morgan for their professionalism, care and consideration.
-  - name: "Charms"
+      Amazing service and great turn around time! They were able to get my car in within a few weeks of me reaching out, and even when it turned out there were more issues than initially thought I got my car back in 3 days. 10/10 would highly recommend. My new bumper and trunk look great too!
+  - name: "Christopher Hache"
     rating: 5
-    date: "2026-04-22"
     comment: |
-      I had my vehicle serviced at Fix Auto Edmonton North at St. Albert Trail. Jesse and the team took an extra mile to fix my car within the initial agreed period despite discovering hidden damages which needed another day or so for parts to arrive. Way to go! And my vehicle was spot clean in and out when I came to pick it up. Your hard work is very much appreciated!
-  - name: "Chelsea Austin"
-    rating: 5
-    date: "2026-05-17"
-    comment: |
-      Everything was amazing and quick. From the day of drop of for estimate to day of dropping off/ pick up.
-      Was even more amazed when I picked up and was told they detailed my vehicle.
+      After getting into my first collision, I was recommended fix auto edmonton north to do the body work and every step of the way felt stress free. From receptionist to hand over and getting the vehicle back it was reasonably timed, estimated and completed.
       
-      My car is one of the few things I have left that I feel connected to my late fiancé.
+      Not even a 3 weeks later after getting my car back I got my windows bashed in (unrelated to the shop repairs) and they had them replaced within 24 hours,  fixed up and cleaned and the pirce wasn't too bad either.
       
-      Thank you fix auto north to you and your team 💗💗
-  - name: "Krissy R"
+      No place I'd rather go, would recommend.
+  - name: "Josh Robertson"
     rating: 5
-    date: "2025-06-07"
     comment: |
-      I was recommended fix auto by my insurance company as I was side swiped earlier this year. The staff was very friendly and knowledgeable. They did a great job repairing my VW's rear passenger door, as seen in the before and after pictures. Special thanks to Morgan for his attention to detail on my car. Would definitely recommend for future autobody work.
+      Had a great experience at this location. From the first email with Morgan to picking up my Lexus today… everything was  handled perfectly. I did not catch the name of the lady at the front desk, but she was also very pleasant and super easy To work with. Morgan took the time to come out and look at my vehicle when I first brought it in. We talked through everything that he would be able to do to do for my car, and he even did some minor fixes without any cost to me, Out of the goodness of his heart.
+      
+      Quite different than the experience you get at most auto body shops I have found, and I would absolutely recommend Morgan and his team to anybody looking to get some work done on their vehicle in the city.
+      
+      Easiest 5-Star review ever!
+  - name: "MyAn H."
+    rating: 5
+    comment: |
+      Got my car fixed, and the service was fast and top-notch. Joanne was superb with customer service, so welcoming and easy to talk to. This is the kind of experience we need, especially when customers aren’t familiar with how auto repair shops work. As the first point of contact, Joanne made everything easy to understand. Thank you all for making my car feel brand new again. Kudos to the whole team!
 ---

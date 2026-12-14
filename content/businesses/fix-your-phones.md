@@ -33,4 +33,38 @@ amenities:
 tags: ["phone repair", "cell phone repair", "iphone repair", "whyte ave", "old strathcona"]
 active: true
 date_listed: "2026-12-10"
+reviews:
+  - name: "Nix verma"
+    rating: 5
+    comment: |
+      Owner was super helpful and got my phone fixed in a great price and fast
+      
+      i highly recommend them but if ur looking for phone repair MAKE SURE to ask for the owner!!
+      
+      other co workers weren’t as experienced
+      
+      the owner had to look at my phone again to fix it
+      
+      Nevertheless i’m still happy with their service 👍
+  - name: "Gabe Wennekamp"
+    rating: 1
+    comment: |
+      He replaced the screen on my iphone 14 pro and the screen doesn't fit in the casing and is sticking out. When he gave it to me I asked him to fix it and he took it to the back and brought it back out practically the same. I asked for a refund and he wouldn't give it to me. My screen does not work now and I have to get a new phone. Do not go here.
+  - name: "Shatick Chan"
+    rating: 5
+    comment: |
+      Good customer service and explanation on what they are able to do for you as well as fair pricing.
+      
+      Before and after Photo Below is fully functional
+      
+      Within 35 minutes, the job was completed
+      Go there if your phone screen needs to be fixed
+  - name: "Paul Walker"
+    rating: 5
+    comment: |
+      I highly recommend Dev @ "Fix Your Phone", he is a wonderful caring technician that takes pride in his work.    I had my lightning cable connection fail on my I phone 7plus and he fixed it 100%.   He give you a 90 day warranty, no questions asked and you can tell he has years of experience.   I am very pleased with the fix he did, It was economical and well done.    If you have issues with your phone, look no further, this man in great at fixing phones.
+  - name: "Jamie Qualie"
+    rating: 5
+    comment: |
+      Was nexted day but everything working awesome..always does good job fair prices and usually get back same day..unless to busy etc
 ---

@@ -23,33 +23,32 @@ hours:
 photos:
   - "/photos/fit4less-g1.jpg"
   - "/photos/fit4less-g2.jpg"
-rating: 4.7
-review_count: 48
+rating: 4.8
+review_count: 71
 amenities: []
 tags: ["edmonton", "gyms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Cenk Demirtel"
+    rating: 5
+    comment: |
+      Spectacular gym, cheap, 7.99 biweekly (15$) a month. You cannot go wrong, friendly staff, they will help you with all machines if asked. Beautiful weights easy to slide on the bench, deadlift floor mat for black card users. PLEASE CAN THE WEST SIDE FIT 4 LESS GET SOME LOVE TOO???!!! (170th street) Other than that wonderful work  Jeffrey's team did, thanks for spotting me when I asked for help; I definitely wasn't forced to write this ;))
+  - name: "Jennifer Hall"
+    rating: 5
+    comment: |
+      Abdul and Shin are top tier hosts at the riverview crossing location! I always look forward to seeing them during my workouts.  Friendly and knowledge! Promote them!  They always keep the gym in pristine clean condition and always have a smile on their face upon being greeted! Great team
+      duo!!
+  - name: "Osman Khalif"
+    rating: 5
+    comment: |
+      Great gym with affordable membership and convenient 24/7 access. The facility has good equipment, plenty of options for workouts, and a welcoming atmosphere. It’s a great place to stay consistent with your fitness goals. Highly recommended
   - name: "natie"
     rating: 5
-    date: "2026-07-23"
     comment: |
       I'm really excited about this new gym! The equipment is all brand new, and the space is large and roomy. I just hope everyone who uses it treats it with respect and helps keep it in great condition.
-  - name: "Veronica Brown"
+  - name: "Cindy Heiberg"
     rating: 5
-    date: "2026-08-24"
     comment: |
-      We’ve been enjoying this gym since it has opened and love it even more after our recent experience with management. Ken went above and beyond figuring out our membership issues. Very appreciative!
-  - name: "Mitch Gulay"
-    rating: 5
-    date: "2026-07-24"
-    comment: |
-      Great gym, so far.
-      
-      Clean, brand new equipment and nice staff.
-  - name: "Natasha Guindon"
-    rating: 5
-    date: "2026-07-26"
-    comment: |
-      So much love for this new gym. It's got everything you'd want in a gym, and more! The staff are friendly and the price is right.
+      The gym is always clean, and the staff are incredible! Always friendly and available to help. I met Mo today and he was very knowledgeable and made me feel comfortable here. I look forward to coming back and to my progress. Highly recommend :)
 ---

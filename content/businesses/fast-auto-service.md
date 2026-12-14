@@ -24,31 +24,32 @@ photos:
   - "/photos/fast-auto-service-g1.jpg"
   - "/photos/fast-auto-service-g2.jpg"
 rating: 4.6
-review_count: 167
+review_count: 168
 amenities:
   - "Delivery"
 tags: ["edmonton", "oil-change"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "K Treleaven"
+    rating: 1
+    comment: |
+      Their driver drives like a lunatic and then when you call the phone number to complain he is aggressive and ignorant and calls my number back repeatedly.
+      10/10 do not recommend .
+  - name: "Kelvin Mugosa"
+    rating: 5
+    comment: |
+      We are so grateful for the service we had a tire problem ant we called Salah to help us out and he show up on time and his even wait for us to reach on park point to fix our tire. I totally recommend to hire Salah when you have any problem with your tires or oil change
+  - name: "Niran Perera"
+    rating: 4
+    comment: |
+      Got a flat tire near Edmonton Mall on a Sunday evening while driving to Calgary. Salahco Towing arrived in 15–20 minutes and fixed it quickly. A bit pricey, but worth it for the fast service.
   - name: "Travis Taylor"
     rating: 5
-    date: "2026-06-06"
     comment: |
       Awesome service, tire blew up on highway 16 during lots of traffic, this great man came in no time and help put on a new tire. Great service and good guy. Highly recommend if something happens. Great price. 5 star from me
-  - name: "Yg Fat"
-    rating: 5
-    date: "2026-08-18"
+  - name: "Leah McGillivary"
+    rating: 1
     comment: |
-      Quick and professional service. They unlocked my car quickly, were very helpful, and offered a great price. Highly recommended! 👍
-  - name: "E K"
-    rating: 5
-    date: "2026-05-24"
-    comment: |
-      Had a flat tire leaving Edmonton for Calgary.on a Sunday morning. Service was quick and professional and we were on the road within an hour of calling. Highly recommend this mobile service.
-  - name: "Wahab Fahad"
-    rating: 5
-    date: "2026-07-10"
-    comment: |
-      Their service is really great and fast. Very good service. Recommend to those who need instant support.
+      Looks like there are many other reviews for this dude being a lunatic driver. Riding my ass so hard up groat road at 6am this morning. What a stupid thing to do when your vehicle has your business name and number. Going 100kms, or more. Would never recommend or use.
 ---

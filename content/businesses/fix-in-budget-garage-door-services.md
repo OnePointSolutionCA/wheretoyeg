@@ -24,7 +24,7 @@ photos:
   - "/photos/fix-in-budget-garage-door-services-g1.jpg"
   - "/photos/fix-in-budget-garage-door-services-g2.jpg"
 rating: 5.0
-review_count: 245
+review_count: 244
 amenities: []
 tags: ["edmonton", "garage-door"]
 active: true
@@ -32,33 +32,27 @@ date_listed: "2026-10-02"
 reviews:
   - name: "VJ"
     rating: 5
-    date: "2026-08-06"
     comment: |
       Called these guys yesterday afternoon, and by 9:30 the next morning a technician was at my house. My garage door was fully repaired by 10:00!
       
       Exceptional service, fast response, and very reasonable pricing. Worth every penny—I highly recommend them.
       
       Keep up the great work, guys! It's easy to see why you have so many 5-star reviews, and I'm happy to be adding another one. 👌🏽⭐️
-  - name: "Prasanta Baidhya"
+  - name: "Amandeep Singh Minhas"
     rating: 5
-    date: "2026-02-08"
     comment: |
-      Great experience fixing my garage door. The technician arrived on time, explained the issue clearly, and had everything working smoothly much faster than I expected. The price was fair and there were no surprises. Highly recommend for anyone needing garage door repairs.
-  - name: "Anand Menon"
+      I had a great experience with Fix’n Budget. Sukh was very helpful, friendly, and professional. He took the time to understand what I needed and made the whole experience easy and stress-free. I really appreciate his excellent customer service and would definitely recommend Fix’n Budget to others. Thank you, Sukh!
+  - name: "Harprit Dhah"
     rating: 5
-    date: "2026-07-03"
     comment: |
-      Sukh responded to my request promptly when I had a garage door emergency. After trying several service providers in Edmonton without success, Sukh got back to me right away and arrived at my place within an hour. He fixed the issue quickly, professionally, and truly saved my day. I highly recommend his service!
-  - name: "Eslam Abdallah"
+      Excellent service from start to finish! They arrived on time, completed the work efficiently and professionally, and were friendly, knowledgeable, and courteous throughout the entire process.
+      We had an emergency, and they responded immediately. Their prices were reasonable, and the quality of service was outstanding. Highly recommended!
+  - name: "Rex"
     rating: 5
-    date: "2026-04-19"
     comment: |
-      They did a very good job. They install a new garage door for me with a reasonable price. The technicians are professionals.
-  - name: "Shawn Song"
+      Fix in Budget answered my questions promptly, arrived on time and installed a new garage door opener for us. He did a fantastic job, left the work place clean, and helped me with set-up. Great guy, great work, and great price!
+  - name: "satyam kumar"
     rating: 5
-    date: "2026-09-06"
     comment: |
-      My garage overhead door broke yesterday and needed it fixed as soon as possible. I randomly found this company online and they answered right away (on long weekend). Within 1 hour, they showed up to my garage and fixed the overhead door in less than an hour.
-      
-      I highly recommend this company if you need any repair done on your garage.
+      VERY impressed with the service provided by Fix in Budget Garage Doer Services. We had an issue with our garage door 2 weeks before and after calling the company who originally installed the door and being told it would be over a week to get a technician out, I decided to call Fix in Budget Garage Door Technician. I called them at 10:00 am, they had a technician at our house by 2:00 pm, and the job was completed and invoiced by 04:00 pm. Pricing was fair and the service was second to none, they will be my first call going forward! Thank You
 ---

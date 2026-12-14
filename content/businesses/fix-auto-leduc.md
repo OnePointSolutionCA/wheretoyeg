@@ -24,7 +24,7 @@ photos:
   - "/photos/fix-auto-leduc-g1.jpg"
   - "/photos/fix-auto-leduc-g2.jpg"
 rating: 4.6
-review_count: 57
+review_count: 56
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "mechanics"]
@@ -33,31 +33,26 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Adam C"
     rating: 5
-    date: "2026-06-05"
     comment: |
       Very professional and reputable body shop. Had numerous vehicles fixed by Jerry and the team. Cannot recommend them enough.
   - name: "Samantha R"
     rating: 5
-    date: "2026-05-06"
     comment: |
       Jerry and the team at Fix Auto were great to deal with! They were very communicative, got the repairs done quicker than expected, and made dealing with out of province insurance a breeze.
       
       Would definitely recommend!
   - name: "Walter Krebs"
     rating: 5
-    date: "2026-04-09"
     comment: |
       They replaced our rear bumper and side mirror on our Ram.
       Excellent work and service.   Work done early.  And, they cleaned the truck outside and inside!
       Definitely recommend them!
+  - name: "Evan Dahms"
+    rating: 5
+    comment: |
+      Had my trunk lid repaired and painted, the work done looks great!
   - name: "Jon"
     rating: 5
-    date: "2026-05-01"
     comment: |
       Had a great experience, Jerry provided great support. Vehicle looked basically new upon repair completion and was done a lot faster than expected.
-  - name: "Diana Sides"
-    rating: 5
-    date: "2025-12-06"
-    comment: |
-      Very pleasant and got my car repair quicker than they thought. They did a fantastic job on the body work.
 ---

@@ -23,7 +23,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/fix-auto-sherwood-north-1.jpg", "/photos/fix-auto-sherwood-north-2.jpg", "/photos/fix-auto-sherwood-north-3.jpg"]
 rating: 4.8
-review_count: 122
+review_count: 136
 price_range: "$$$"
 amenities:
   - "Collision Repair"
@@ -39,25 +39,33 @@ featured: true
 active: true
 date_listed: "2026-08-17"
 reviews:
-  - name: "Stevie - B (Falconer68)"
+  - name: "Todd Swekla"
     rating: 5
     comment: |
-      Omg these guys are top notch. I had a manufacturer’s Paint defect on my rear bumper. I brought my vehicle to a west side shop I won’t waste mentioning. Fired them for terrible workmanship. Looked at Fix auto Google Reviews & decided to have them preform the professional results I expected the 1st time. I highly recommend this shop for your vehicle needs as you will not be disappointed. I highly recommend. I can’t thank them all enough, from right when you are greeted at the door to Scott and the ladies in the office to the team in the back that work on the vehicles in the back
-  - name: "Sherry Seymour"
+      I brought two vehicles to Fix Auto Sherwood North for windshield replacements.  Same week.  Same attentive service.  Same quality customer care.  Scott personally dealt with all my questions and confirmed schedules and his flexibility to get the job done.
+      One vehicle was under insurance coverage, one was straight up charged.  The payment process was easy and he communicated directly with the insurance company and handled all the paperwork on that end.  Thanks Scott and your team of experts for getting this all done.  You're AWESOME!!
+  - name: "Brent Pasnak"
     rating: 5
     comment: |
-      Scott and his team at Fix Auto North in Sherwood Park are outstanding! Every person I dealt with was friendly, knowledgeable and clearly takes pride in working there. I needed my front bumper replaced and the whole process was smooth and expertly handled. From the quote to the color matching to the actual replacement, I couldn’t be more happy!  White glove service & excellent workmanship!  I highly recommend this location for any auto body work you might need!
-  - name: "Matt and Becky Waugh"
+      Hit a deer with my 2016 1 tonne truck, Fix Auto gave a quote within 24hr to my insurance company. They lined up to have the car rental company come pick me up when I dropped off the truck and drop me off when the truck was done. Truck looks perfect, it was cleaned and detailed inside and out, they did an amazing job and I would recommend them to anyone needed auto body work.
+  - name: "Glenn & Lois Giesinger"
     rating: 5
     comment: |
-      I had a fantastic experience with Fix Auto for collision repairs. The team was professional, friendly, and kept me informed throughout the entire process. The quality of the work was excellent—my vehicle looks as good as new after the repair. They made what could have been a stressful situation feel easy and smooth. I highly recommend them to anyone needing collision repair work!
-  - name: "Danny Chow"
+      Excellent service right from the beginning! I had a quote for repairs same day, my car was fixed very quickly and looks amazing.  They washed it inside and out as well which I did not even expect.
+      Great people and great service!  Scott and his team were very accommodating, kind and helpful and know how to provide great customer service.  They truly care about making their customers happy.
+      I would highly recommend this location!
+  - name: "Suki Beckow"
     rating: 5
     comment: |
-      This shop was very easy to deal with. The whole process went very smoothly.  It  was nice to be able to deal with the owner as it shows me that he cares about his business. As far as the repair goes, there were only minor issues that I could address myself which saved me a trip back. I appreciate  that they would have gladly taken care of them for me but as a retired collision  repair technician of 47 years I  didn't  mind going over everything myself and making the necessary  tweeks. Unfortunately might be one of the fussiest  customers that they might run into. One of my main concerns was the quality of the paint job and the color match as I  know that this particular Ford color could be challenging. Well, they nailed it! I would highly recommend  this Fix Auto. I  did some research and was impressed  with the feedback.  Keep in mind that any franchise can have good and not so good shops.
-      I  would gladly  use them again!!!
-  - name: "Matthew Leslie"
+      Fast professional service with a complimentary car wash!
+      The wind tore my door open so much that it broke the hinges and dented my door. The team at Fix Auto Sherwood Park North, quickly ordered the parts that same day, matched the paint color. Droped my car off in the morning and picked it up at the end of the day. One day turnaround! Fixed my car door, they also fixed the dent in my car for free and washed my car!
+      I will not hesitate to bring my vehicle here, awesome service!
+  - name: "Melanie Doyle"
     rating: 5
     comment: |
-      The ruts in our back alley tore apart the inside wheel well cover in our car and was very impressed with the whole process of having it replaced through Fix Auto Sherwood North. Dealt with the Owner, Scott, and was able to have a quick chat on the phone and send him pics for the quote. Parts were ordered and appointment was scheduled right away. Customer service experience while there was top notch, repair was done well and  quickly, and I thought the cost for the repair was very fair. It was clear that their priority is with customer service and making sure everyone they deal with leaves as happy as possible. They are definitely now my go to auto body repair shop. Highly recommend!
+      Great business, great customer service! This location fixed my vehicle when I was in an accident a few months ago. Good communication throughout the process and repairs were great!
+      
+      Then today I noticed one of the back fenders was popping off a bit and wouldn’t clip back in. I came back to Fix Auto hoping they’d look at it and schedule me in for a fix. Instead, they took my vehicle in to the shop at the moment, fixed the fender and I was in and out in less than an hour!!
+      
+      If you need a body shop, I highly recommend Fix Auto…..our go to shop from now on!
 ---

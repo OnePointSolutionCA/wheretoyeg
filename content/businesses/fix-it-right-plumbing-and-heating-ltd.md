@@ -24,46 +24,37 @@ photos:
   - "/photos/fix-it-right-plumbing-and-heating-ltd-g1.jpg"
   - "/photos/fix-it-right-plumbing-and-heating-ltd-g2.jpg"
 rating: 4.8
-review_count: 470
+review_count: 529
 price_range: "$$$$"
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Brad K"
+  - name: "Lambert & Lambchop"
     rating: 5
-    date: "2026-07-18"
     comment: |
-      We recently had our sump pump replaced and a battery backup sump pump installed by Fix It Right.
-      
-      The quote was very detailed and clearly explained everything they were going to do. Communication before the job was excellent, and the team arrived on time, worked professionally, and completed the installation efficiently. Before they left, they took the time to explain everything they had done and answered all of our questions.
-      
-      We are very happy with the service and would recommend Fix It Right Plumbing and Heating to anyone looking for honest, professional work.
-  - name: "Kyle Hoobin"
+      This business is a locally run business in Spruce Grove. Jason Leavell (owner) is a good person and has about five vans servicing the Spruce Grove / Stony Plain and County areas. His employees are respectful and courteous. A Seniors (65+) and Military discount of 5% is available. Costs are reasonable and fair. They've been at our home a few times. The staff will accommodate you to meet your needs. During any emergent matter, we've always been able to speak with someone (24/7) to determine if an immediate response is needed. Otherwise, regular booked service appointments have been very easy. They arrive on time and do their work carefully. They've been respectful of our home and never left any mess behind. I hope this helps if you need a good plumber.
+      Lambert ❤️ Lambchop
+      Spruce Grove
+  - name: "Bill Wolfe"
     rating: 5
-    date: "2026-07-17"
     comment: |
-      I had an excellent experience with Fix It Right Plumbing and wouldn’t hesitate to recommend them to anyone looking for a reliable, honest, and professional plumbing company.
+      So impressed with the service! I called the emergency line because my senior mother’s home had dropped to 15°C. The person I spoke with was very friendly and empathetic. They explained that they were extremely busy but would do their best to help.
       
-      From the first phone call to the completion of the job, everything was handled efficiently and professionally. They arrived on time, explained what needed to be done in a way that was easy to understand, and completed the work with great attention to detail. It was clear they take pride in doing things properly rather than simply getting the job done as quickly as possible.
+      They arrived the very next morning at 9:00 a.m. My mother said the technicians were incredibly friendly and kind, and most importantly, she has heat again! The price was also very reasonable, including the parts.
       
-      What impressed me most was their honesty and integrity. There was never any pressure to add unnecessary repairs or services—just straightforward advice and quality workmanship. It’s refreshing to work with a company that genuinely values its customers and stands behind its work.
-      
-      If you’re looking for a plumbing company that combines excellent service, fair pricing, outstanding craftsmanship, and professionalism from start to finish, I highly recommend Fix It Right Plumbing. I’ll absolutely be using them again for any future plumbing needs.
-  - name: "Tanya Schneider"
+      Excellent service from start to finish. Highly recommended!
+  - name: "Kinley Chorney"
     rating: 5
-    date: "2026-07-16"
     comment: |
-      We had a great experience with this company. Jason was great dealing with us on the onset and understood our issues with the backflow valve. Martine and Hayden came out on July 16th and were very professional and helpful in what we required. It was not a small job but was done very well. We are not first timers with contractors and this was a very pleasant experience.
-  - name: "GERRY O"
+      We’ve used Fix It Right on multiple occasions and the service and quality of work is always excellent.  As advertised in the name!!  Communication is excellent, they always arrive on time and the job is completed as you would expect from a professional.  It’s rare these days to find a trade who delivers and does a good job.  Fix It Right has been impressive and delivered for us on several occasions.  They disconnected and reconnected all our kitchen plumbing this week after we installed a new sink and all the teams that came out did a fantastic job.  The quality of work and customer service was above par and I would highly recommend them to anybody!  They also located a fixed a leak in our basement sink a couple of months ago that other plumbers had trouble diagnosing.  They did a great job on that too.  Thanks for the great service!
+  - name: "Jennifer Jenkins"
     rating: 5
-    date: "2026-07-20"
     comment: |
-      Had Owen out to handle a multi-job service call at our acreage (dishwasher installation, new kitchen faucet swap, and an outdoor spigot replacement). Owen showed up right on time, was extremely professional, and knocked out every single item efficiently and leak-free. It's rare to find a plumbing service this organized, fair on rates, and great to deal with. Highly recommend Fix It Right Plumbing and will definitely be using them again!
-  - name: "Ali Assaf"
-    rating: 5
-    date: "2026-07-07"
+      I had a sewer back up in my new house and I called Fix it Right on a Saturday, and Tyler was there in just over an hour and properly cleared the blockage and made sure everything was in working order. Very professional and amazing communication. He kept me informed when he was on his way and walked me throughout the process. Amazing service and will continue to hire Fix it Right for any future requirements. Thanks so much!!!
+  - name: "Heather Lorenson"
+    rating: 3
     comment: |
-      Found them online. Called the office first thing in the morning, receptionist was amazing. Polite, well informed and calculated on gathering my details. I was out on a waiting list and she called me back within an hour to tell me they had time and a technician will be out in 45 minutes. Kai came out, did a great job and cleaned up his work and gave me a thoughtful walk thru. I had a great experience and would highly recommend.
+      Hello, I had a leak coming from my upstairs bathroom. The leak was fixed but I wish they checked the faucets before cutting a hole in my ceiling as the problem was a leaky faucet. I’m happy it is fixed however now I have to either pay a lot of money to get the ceiling g fixed or get an access panel which I did buy from Home Depot for $120 which I will have to figure out how to install it. It’s just too bad the other options were not checked before the ceiling was cut.
 ---

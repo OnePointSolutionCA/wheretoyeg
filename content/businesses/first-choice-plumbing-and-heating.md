@@ -24,7 +24,7 @@ photos:
   - "/photos/first-choice-plumbing-and-heating-g1.jpg"
   - "/photos/first-choice-plumbing-and-heating-g2.jpg"
 rating: 4.8
-review_count: 119
+review_count: 125
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
@@ -32,7 +32,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Live Wesige"
     rating: 5
-    date: "2026-06-25"
     comment: |
       ⭐⭐⭐⭐⭐ Exceptional Service from First Choice Plumbing & Heating – Thank You, Kelvin!
       
@@ -61,26 +60,26 @@ reviews:
       I will gladly leave another review once that work is completed.
       
       Thank you, Kelvin, and thank you, First Choice Plumbing & Heating, for your professionalism, attention to detail, reliability, honesty, and genuine passion for helping your customers. You have earned a customer for life.
-  - name: "Amritsaritadka"
+  - name: "Poonam Chand"
     rating: 5
-    date: "2026-09-07"
     comment: |
-      We hired Kelvin with first choice plumbing and heating to fixe our plumbing issue into our house. The Poly B and underground drain was broken and they came and fix it for 2 days now we have drain working and we have drinkable water back into our house. Tremendously recommend to hire this company and the price was so beautiful and good
-  - name: "Ngoma Bonheur"
-    rating: 5
-    date: "2026-07-30"
-    comment: |
-      We hired First Choice Plumbing and Heating for our plumbing issue into our place. They did an amazing job and amazing communication to explain us the problems and what will happen if is not fix. We have underground water coming into our backwater valve and they fix it drilling the hole into our floor to give us a sum-pit for the sum-pump that we never had before. Now we safe and we are no longer have the issue of underground water. I will strongly recommend anyone to hire First Choice Plumbing and heating and the they price was fair and negotiable. This screw has communication skills and work skills to help their customers. Thank you First choice for resolving our flood issues.
+      Excellent Plumbing Service!
+      
+      Kelvan is an outstanding plumber who is professional, reliable, and incredibly efficient! He helped us replace our sink faucet quickly and deal with the pipe issues. He did an excellent job. We truly appreciate his attention to detail, quality of work, and friendly service. Whenever we have any plumbing issues, Kelvan is always there to help, and it gives us great peace of mind knowing we can count on him when we need him.
+      
+      First choice plumbing and heating is dependable and trustworthy. We highly recommend Kelvan to anyone looking for a plumber who genuinely cares about his customers and takes pride in his work. Thank you, Kelvan, for your excellent service every time!
   - name: "Teresa"
     rating: 5
-    date: "2026-08-13"
     comment: |
       I reached Kelvin at First Choice Plumbing and Heating on Wednesday evening and he was able to show up the next morning. Prompt customer service is rare these days. Kelvin was professional, genuine and capable.  He went above and beyond to provide an exceptional customer service experience. I will call Kelvin whenever I require plumbing and /or heating services.
       
       Teresa
-  - name: "Tony Spark"
+  - name: "G Mbiatem"
     rating: 5
-    date: "2026-02-25"
     comment: |
-      Kelvin fixed leaky bathroom sink drain, improperly sloped kitchen sink drain, upgraded piping size. Replaced washer how water and cold water lines. Added plenty of clean outs and proper vents. Fast responses with emails, overall great work, thank you!
+      The plumbing service at my home was excellent! The plumber was professional, punctual, knowledgeable, and very respectful of my home. The work was done efficiently and carefully, and everything was explained clearly before and during the repair. I really appreciate the quality of the work and the attention to detail. I would definitely recommend this plumbing service to anyone looking for reliable and professional work.
+  - name: "Amritsaritadka"
+    rating: 5
+    comment: |
+      We hired Kelvin with first choice plumbing and heating to fixe our plumbing issue into our house. The Poly B and underground drain was broken and they came and fix it for 2 days now we have drain working and we have drinkable water back into our house. Tremendously recommend to hire this company and the price was so beautiful and good
 ---

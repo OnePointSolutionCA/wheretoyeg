@@ -24,45 +24,38 @@ photos:
   - "/photos/fix-auto-sherwood-park-g1.jpg"
   - "/photos/fix-auto-sherwood-park-g2.jpg"
 rating: 4.8
-review_count: 441
+review_count: 453
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "mechanics"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Ryan B"
-    rating: 5
-    date: "2026-04-02"
+  - name: "Brennen Tipton"
+    rating: 2
     comment: |
-      I had a really great experience at Fix Auto Kaska road for replacing my trucks broken mirror.
-      Kind, professional communication from start to finish. Efficient communication with the insurance company. They gave me a ride to work after dropping off my vehicle. Excellent quality of work on the vehicle itself. Looks fresh. Had a nice clean wash as well which was a nice finishing touch.
+      The hail damage repair itself appears good, but the overall experience was very disappointing.
+      
+      I was quoted about 9 days, but the process took close to two months. Communication was poor throughout, and I repeatedly had to call or email for updates.
+      
+      At the first pickup, my truck had several obvious quality control issues, including an improperly installed windshield seal, missing molding, a broken interior handle, glue residue and black scuffs on the new roof, fingerprints around the windshield, and a dirty interior. While several issues were corrected after I brought it back, the promised “full detail” was also poorly done. Even the final replacement part required me to follow up after more than three weeks.
+      
+      The actual repair is why I’m giving 2 stars, but the communication, quality control, and customer experience fell well below expectations.
+  - name: "Richard McDiarmid"
+    rating: 5
+    comment: |
+      Every time I called those who answered were friendly,  polite and knowledgeable. They do understand the emotional  stress snd damage people  when had a collusion and act accordingly.  Dispite  the shop was at it's busiest( After the o first  season snowfall)  They even managed to get the job done 3 days early.  The damage front end was fixed in  a way that it looked better than brand new. .  Thank you again.
+  - name: "Terri Rosin"
+    rating: 5
+    comment: |
+      I had some 3M work done at Fix Auto Sherwood Park on Kaska Road, along with having a rear wheel molding piece repaired. Craig was great to deal with—very transparent, professional, and easy to work with. The work was completed quickly and efficiently, and I was very happy with the results. If you have automotive dents or bodywork that needs attention, go talk to Craig. Highly recommend!
+  - name: "Cathy Opalinsky"
+    rating: 5
+    comment: |
+      Friendly and knowledgeable staff.  Made an appointment to get my dented bumper repaired. It required taking the bumper off and pounding the dent out. Did a very great job, looks very good!
+      I would gladly recommend Fix Auto in Sherwood Park.
   - name: "Ivan Tur"
     rating: 5
-    date: "2025-06-08"
     comment: |
       Had an amazing experience at Fix Auto Sherwood Park. I had an insurance claim on my Audi and brought it over to get repaired at this place. The process was very smooth and the team was very easy to work with. My car came out looking brand new!! I highly recommend this place to anyone who expects quality work and excellent customer service.
-  - name: "Albert Quinn"
-    rating: 5
-    date: "2026-02-11"
-    comment: |
-      The service was fast and super efficient. Very helpful in reviewing  the initial damage and the explanation of completed repairs clearly explained and reviewed with me.My vehicle looks better than when I purchased it. Great work in a reasonable time frame. Thank you so very much
-  - name: "Adam McDermott"
-    rating: 5
-    date: "2026-06-10"
-    comment: |
-      The staff at Fix Auto Sherwood Park are great. The communication was clear and concise, and they were happy to elaborate on any questions I had without making me feel like I was stupid or wasting their time. The pricing was fair and they were able to get the work done quickly. My vehicle was clearly respected as it was returned clean. I will gladly bring my vehicle back to them and highly recommend them to anyone. Thank you Fix Auto team!
-  - name: "Andrew Bailey"
-    rating: 5
-    date: "2026-07-07"
-    comment: |
-      This place is Awesome.
-      
-      We had someone back into our vehicle damaging our front grill. Craig at Fix Auto was great. He helped us navigate through the process, was very patient and gave us our vehicle back in brand new shape.
-      
-      We were able to see the progress of our repair online so we were able to gauge exactly when we would get the vehicle bag which was very helpful for us.
-      
-      All the counter staff were super friendly. We needed some vehicle repairs also while we were there which pricing was very competitive for!
-      
-      We won’t go anywhere else.
 ---

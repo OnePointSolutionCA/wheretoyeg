@@ -6,13 +6,25 @@ subcategory: "halal-meat"
 neighborhood: "Edmonton"
 address: "11316 132 Ave NW, Edmonton, AB T5E 5C1"
 rating: 4.4
-review_count: 302
+review_count: 307
 tier: "featured"
 phone: "(780) 454-8103"
 google_maps: "https://maps.google.com/?cid=12707122571544926734&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 photos:
   - "/images/businesses/fayads-halal-meats-and-deli.jpg"
 reviews:
+  - name: "Nick H"
+    rating: 1
+    comment: |
+      I come here often despite not being of the Muslim faith, as I prefer halal due to its ethical value. NOT anymore.
+      
+      The two shop owners witnessed a woman with children being assaulted by her husband. They refused to help her or give her a phone to call the police when she was begging all passersby. They told everyone else who witnessed the scene (or stopped to offer help) not to help this woman, as only wh*res call the police on their husbands. I called the police for this woman and the owner, the taller individual, cursed at me.
+      
+      I will no longer be returning here and will spread the word to everyone else.
+  - name: "Rose Mary Sime"
+    rating: 5
+    comment: |
+      Meat always fresh. Sorrel/hibiscus very affordable.  Friendly staff. Great customer service.
   - name: "Libin Paul"
     rating: 1
     comment: |
@@ -29,25 +41,16 @@ reviews:
       
       Overall, this was a disappointing experience.
       Better customer service and clear pricing are needed.
-  - name: "Abu Laize C Basheer"
+  - name: "Zainab Kamara"
     rating: 5
     comment: |
-      Good meet and price.
-      We love hard beef and the store has it. It's very difficult to find hard beef in Edmonton.
+      This store has great customer service. The owner is super nice and has a kind heart. We came to do our shopping for the seniors in my community. We spent alot and the owner later gave us honey(6 jars of honey)  as a token before we left. God bless his business for the kind gesture.
   - name: "Mohamed Shabeer"
     rating: 1
     comment: |
       We bought 6 kg of beef from here on Friday for a birthday party on Saturday. Unfortunately, everyone who ate the beef experienced stomach upset. While checking with others, we found that a friend who hosted a different party for another group, using beef from the same source, also had guests with similar issues. Interestingly, those who didn’t eat beef were not affected.
       
       This is a serious matter that needs urgent attention rather than dismissive responses like “I sell tons of meat weekly.” I hope the concern is taken seriously and addressed properly to ensure customer safety in the future.
-  - name: "Zainab Kamara"
-    rating: 5
-    comment: |
-      This store has great customer service. The owner is super nice and has a kind heart. We came to do our shopping for the seniors in my community. We spent alot and the owner later gave us honey(6 jars of honey)  as a token before we left. God bless his business for the kind gesture.
-  - name: "Nne Idegwu"
-    rating: 1
-    comment: |
-      Very biased with the meat cuts, friend got good meat but mine was full of fat. Im  so angry, I want to throw it away. Pretty sure, they are cursing people out who dont speak Arabic.
 hours:
   monday: "11:00 AM–8:30 PM"
   tuesday: "11:00 AM–8:30 PM"

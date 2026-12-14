@@ -9,16 +9,16 @@ address: "10032 106 St NW"
 neighborhood: "Downtown"
 google_maps_url: "https://maps.google.com/?q=Farrow%20Sandwiches%20Edmonton"
 hours:
-  monday: "8:00 AM–3:00 PM"
-  tuesday: "8:00 AM–3:00 PM"
-  wednesday: "8:00 AM–3:00 PM"
-  thursday: "8:00 AM–3:00 PM"
-  friday: "8:00 AM–3:00 PM"
-  saturday: "9:00 AM–3:00 PM"
-  sunday: "9:00 AM–3:00 PM"
+  monday: "9:00 AM–7:00 PM"
+  tuesday: "9:00 AM–7:00 PM"
+  wednesday: "9:00 AM–7:00 PM"
+  thursday: "9:00 AM–7:00 PM"
+  friday: "9:00 AM–7:00 PM"
+  saturday: "9:00 AM–7:00 PM"
+  sunday: "9:00 AM–7:00 PM"
 photos: ["/photos/farrow-sandwiches-1.jpg", "/photos/farrow-sandwiches-2.jpg", "/photos/farrow-sandwiches-3.jpg"]
 rating: 4.7
-review_count: 223
+review_count: 932
 price_range: "$$"
 amenities:
   - "Breakfast"
@@ -29,35 +29,32 @@ tags: ["sandwiches", "breakfast", "brunch", "lunch"]
 active: true
 date_listed: "2026-08-18"
 reviews:
-  - name: "Wes Thorpe"
+  - name: "E to the R"
     rating: 5
     comment: |
-      No-frills deliciousness. Had the featured 1000-Island Stare with Montreal-smoked pork, 1000 island dressing, pickled, saurkraut, swiss and arugula. Absolutely outstanding sandwich. Watch out for drips, folks!  Very friendly service from the woman who took my order and made my sandwich. Not sure the guy who was also there needed to be singing to himself quite so loudly, though...
-  - name: "Taylor"
+      Delicious sandwich 1000 island stare was perfect with extra pickles and not to forget the cinnamon sugar cronut that was light and airy. Would definitely recommend, great staff small menu but big flavour.
+  - name: "Tom"
     rating: 5
     comment: |
-      My boyfriend and I love Farrow, and usually come to this location when we are out and want a quick bite. Often we are helped by Liam, who is super friendly and offers great service! We also love that you have a dedicated vegan sandwich and vegan treats, and I always enjoy grabbing the crossword :) We’ll be back soon I’m sure!
-  - name: "Hunter Arcese"
-    rating: 3
-    comment: |
-      I got the Grick Middle,
+      One of my Garneau favourites for a take out breakfast (although they do have some stools against a counter by the window inside as well as a picnic table outside).  Farrow is a great little restaurant and I just love the Grick breakfast sandwich.
       
-      It was a generous portion for a breakfast sandwich and mostly very good. The arugula and rosemary aioli were nice bonuses compared to plain lettuce and mayo in many other breakfast sandwiches.
-      However, it was SO salty, overpoweringly so by the end of the sandwich. I also would have preferred sliced tomatoes to the tomato jam and that would help manage the insane saltiness.
-  - name: "Daniel Tran"
-    rating: 4
-    comment: |
-      Visit: March 2026
+      You enter thru the blue door and exit thru the white door.
       
-      Had the feature John Pork and it was good! It was like a Hawaiian pizza in a sandwich and I enjoyed it!
+      I also really like the artwork on their labels and on the takeout coffee cups.
       
-      Visit: June 2023
-      
-      The atmosphere was nice, aesthetic, and quite cute. I got the chef beef sandwich. The sandwich was pretty balanced in taste, s good balance between the salt from the meat with the fattiness of the sauce, and the fresh greens to cut through it all. The chips were a nice texture component, but I found that there was a bit too much in there and it messed with the eating experience a bit.
-      
-      Overall, tasty sandwich, greet atmosphere, friendly staff, but a bit pricey given the size of the sandwich
-  - name: "Petar Cvitanusic"
+      Photos taken March 31, 2026
+  - name: "K Radke"
     rating: 5
     comment: |
-      Man this was one of the best sandwiches I’ve had for a long time. I had the it’s always sunny in Philadelphia and it was delicious. The bun/bread they use is just awesome. Crispy on the outside and soft on the inside. My wife had the grid middle and said the tomato jam was just awesome.
+      Farrow is the GOAT of sandwiches in Edmonton.  They don't have a large menu selection but they dont need to because their staples are legend. They have a monthly feature as well for both meat eaters and vegans. Donuts, cronuts and cookies are locally made which is awesome and we've been loyal patrons of Garneau and Ritchie locations for years. I was just there yesterday. And the day before lol. Support local, support farrow!
+  - name: "Aidan Cornish"
+    rating: 5
+    comment: |
+      Breakfast sandwich is excellent. Pulled pork sandwich has good texture but the bread was quite a bit of work to chew - sesame seed hoagie would be better. Roast beef was huge and had a good combination of flavours. Overall strong value.
+      
+      Seating is sparse so recommend taking to go
+  - name: "Arash Mollahosseini"
+    rating: 5
+    comment: |
+      Place was cozy, food was gooood, not much place to sit inside, but it was gorgeous. Try it.
 ---

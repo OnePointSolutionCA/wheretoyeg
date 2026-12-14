@@ -14,17 +14,17 @@ latitude: 53.598370
 longitude: -113.425082
 hours:
   monday: "Closed"
-  tuesday: "1:30 PM–10:30 PM"
-  wednesday: "1:30 PM–10:30 PM"
-  thursday: "1:30 PM–10:30 PM"
-  friday: "1:30 PM–10:30 PM"
-  saturday: "1:30 PM–10:30 PM"
-  sunday: "1:30 PM–10:30 PM"
+  tuesday: "12:00 PM–10:30 PM"
+  wednesday: "12:00 PM–10:30 PM"
+  thursday: "12:00 PM–10:30 PM"
+  friday: "12:00 PM–10:30 PM"
+  saturday: "12:00 PM–10:30 PM"
+  sunday: "12:00 PM–10:30 PM"
 photos:
   - "/photos/firema-smoked-shawarma-g1.jpg"
   - "/photos/firema-smoked-shawarma-g2.jpg"
 rating: 4.7
-review_count: 187
+review_count: 292
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -38,7 +38,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Secret Guy"
     rating: 5
-    date: "2026-07-18"
     comment: |
       This place is amazing!!! I highly recommend you go here! We went here for the first time and it blew my mind!
       The family who runs the establishment is friendly, welcoming, and was able to help us both with what we should try as shwarma beginners.
@@ -46,31 +45,30 @@ reviews:
       TO had the beef shawarma meal and she had the chicken shawarma meal. Both with fries.
       They came with three sauces that are simply sublime for everything even the fries!
       I truly loved this culinary experience and am grateful to the entire family and team at FireMa! Tell em Secret guy sentchya!
-  - name: "Sudip Barua"
+  - name: "Iman Najmeddine"
     rating: 5
-    date: "2026-07-19"
     comment: |
-      One of the best Shawarmas I have ever had. Jordanian Smoked Charcoal Shawarma.
-      It was so delicious. Highly recommended.
-      Rating: ⭐️⭐️⭐️⭐️⭐️
-  - name: "Jhon Adams"
+      First time here, cashier was great explained to me the options. I ordered the chicken and beef, the meat has a different taste on charcoal. Both tasted great. I was surprised how beef shawarma taste as I had beef shawarma before and they weren’t as good.
+  - name: "noha gamal"
     rating: 5
-    date: "2026-07-19"
     comment: |
-      Recently visited Edmonton, Canada, and came across this Food trailer, and the food was absolutely delicious- so authentic and full of flavor.
+      We absolutely loved the sandwiches at Firema Shawarma Truck! The meat was perfectly seasoned, with a lovely, balanced flavour that lets you actually taste the meat rather than being overwhelmed by spices.
       
-      We got a Chicken Shawarma meal and a zinger meal; both were fresh and delicious.
-      The staff was friendly and welcoming.
+      The presentation was fresh and different, especially the option of having three dipping sauces on the side. I also loved how the sandwiches are cut into smaller pieces as part of the meal – it makes them so much easier to eat and adds to the whole experience!
       
-      Highly recommended.!
-  - name: "Ghada"
+      The bowl was another great idea. We tried the shawarma with rice, and it was delicious! They also have kid-friendly options, like chicken strips, which makes it easy to find something for everyone’s taste.
+      
+      And of course, the experience got even better when Yella Kunafa parked right next to them! What could be better than finishing an amazing shawarma meal with some hot, freshly made Nabulsi kunafa? The perfect ending to a great meal!
+      
+      Definitely a combination worth trying!
+  - name: "James McMahon"
     rating: 5
-    date: "2026-08-29"
     comment: |
-      The food was sooo good 🤍 Everything we ordered was delicious! Definitely coming back again 😍
-  - name: "Tyneisha Brey"
+      I had a chicken shawarma today. Fantastic, tightly rolled, good balance of ingredients, the charcoal shines through.
+      Not a sloppy overstuffed mess like most other places.
+      Great service as well!
+  - name: "Michael Ramesh"
     rating: 5
-    date: "2026-09-06"
     comment: |
-      So delicious , best food ever!! My new favourite place ❣️
+      Amazing charcoal shawerma, must try, gotta eat in your car or take out as its just a food truck, its part of the vibe to eat in your car haha, but really these guys deserve to have a full restaurant, im sure they will right away.
 ---

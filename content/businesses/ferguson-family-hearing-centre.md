@@ -6,7 +6,7 @@ subcategory: "hearing-care"
 neighborhood: "Edmonton"
 address: "12222 137 Ave NW #114, Edmonton, AB T5L 4X5"
 rating: 5
-review_count: 13
+review_count: 12
 tier: "featured"
 phone: "(780) 456-0606"
 website: "http://www.fergusonhearing.com/"

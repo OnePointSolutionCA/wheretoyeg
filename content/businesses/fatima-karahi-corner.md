@@ -20,8 +20,8 @@ hours:
   saturday: "11:00 AM–11:00 PM"
   sunday: "11:00 AM–11:00 PM"
 photos: ["/photos/fatima-karahi-corner-1.jpg", "/photos/fatima-karahi-corner-2.jpg"]
-rating: 4.4
-review_count: 1329
+rating: 4.5
+review_count: 1586
 price_range: "$$"
 amenities:
   - "Halal"
@@ -32,43 +32,65 @@ amenities:
 tags: ["pakistani", "halal", "karahi", "trending", "south edmonton"]
 active: true
 reviews:
-  - name: "Learning Plus"
+  - name: "ravith de silva"
+    rating: 4
+    comment: |
+      From the entrance it self its a nice cozy  atmosphere. Easy on the eyes. Clean and tidy. Staff were very polite and friendly.
+      Food portion size are perfect, we ordered the biriyani and it was filling. I have tried Pakistan biriyani before and this place serves the same taste.
+      I would recommend to move the setup station to the back so it wont be in the middle.
+  - name: "Michael (IG mike.slikes)"
     rating: 5
     comment: |
-      Yesterday, I went out for lunch with my family and we decided to try Pakistani restaurant. A friend recommended Fatima Karahi Corner, so we thought we would give it a try and we're so glad we did!
+      The BEST Naan bread in Edmonton! 🤤🔥
       
-      As soon as we arrived, a server, Sudah, warmly welcomed us and quickly arranged a table for our family. Service was friendly, attentive and made us feel comfortable from the start.
+      If you love Pakistani food, @fatimakarahi.yeg deserves a spot on your food bucket list! 🇵🇰
       
-      We ordered the Chicken Karahi, Platter, Chicken Biryani, Beef Kababs, Beef Ribs, Gol Gappay, Firni and Green Tea. Every dish was full of authentic Pakistani flavors. Richness and depth of spices were outstanding and freshness of ingredients was evident in every bite. Everything was cooked to perfection and beautifully presented.
+      Here's what we tried:
       
-      I highly recommend Fatima Karahi Corner to anyone looking for delicious, traditional Pakistani cuisine in a warm and welcoming atmosphere. It's a must visit for anyone craving true taste of Pakistan. A special thanks to owner, Mariam for being such a wonderful host and making our experience even more memorable.
+      🥩 Mixed Platter (Beef, Chicken & Fish)
       
-      We will definitely be coming back again!
-  - name: "SADIK TAILOR"
-    rating: 4
+      🍖 Lamb Karahi – A traditional Pakistani dish featuring tender lamb cooked with tomatoes, ginger, garlic, green chilies and aromatic spices in a traditional wok-like pan. Rich, flavourful and packed with spices!
+      🫓 Fresh Naan
+      🍚 Kabuli Pulao
+      💙 Blue Lagoon
+      🥭 Mango Lassi
+      🍡 Ras Malai – A delicious South Asian dessert made with soft, spongy milk dumplings soaked in sweet, creamy milk.
+      A proper Pakistani feast with so much flavour! ❤️
+      📍 @fatimakarahi.yeg
+  - name: "AZAAD AAA"
+    rating: 3
     comment: |
-      We called ahead while driving from Calgary to Edmonton & the staff kindly reserved a table and took our order over the phone. By the time we arrived we didn't have to wait long for the food, which made the experience very convenient after a long drive.
-      The overall experience was good.
-      The owner was very accommodating, welcoming, and ensured we were well looked after. The food was fresh, and the service was ok, I would definitely recommend this place to anyone looking for Pakistani food in Edmonton.
-  - name: "Alnoor Saleh"
-    rating: 4
-    comment: |
-      We came here for the first time and were seated promptly.
-      The food choices are plenty and the food came hot and very tasty. The portions are decent and sufficient.
-      The slight disappointment is that the chairs, tables and floor could be a bit more cleaner or attention to detailed cleaning.
-      The dirty dishes also could be picked up more promptly and shouldn’t be our job to ask to have them picked up.
+      Mixed Experience
       
-      Summary:
-      Food - Great and tasty
-      Service- with a little encouragement, it could be a lot better.
+      We visited this halal restaurant and tried a variety of dishes, with a mixed overall experience.
       
-      Would we come back- Yes
-  - name: "Muzaffar"
+      Malai Boti: Very tasty! The sizzling platter had a wonderful aroma that made the dish even more enjoyable.
+      
+      Shank Pulao (Weekend Special): Rich in flavor and quite good. Definitely one of the better dishes we tried.
+      
+      Paya: Good and well-balanced, with the right amount of salt and spices.
+      
+      However, not everything met our expectations.
+      
+      Chicken Drumsticks: Unfortunately, these were disappointing. The meat had some blood in it and was overly oily. It also lacked the authentic flavor we were expecting.
+      
+      The interior and ambiance were good, creating a pleasant atmosphere for dining.
+      
+      Overall, some dishes were excellent, while others need significant improvement. There is definitely potential, but consistency in food quality and preparation would make the experience much better.
+  - name: "Daman Mann"
     rating: 5
     comment: |
-      Had a wonderful reunion brunch at Fatima Kadhai in Edmonton with our UET friends, the mutton kadhai and chicken kadhai were absolutely delicious, full of rich & authentic flavours, fish pakora was also a crispy & well tendered, we also had the pleasure of meeting the owner and their family during our brunch, they were incredibly warm n friendly, congrats to Abu Bakar on his wedding anniversary,
-  - name: "Gouri Prathwani"
-    rating: 4
+      Visited this place for the first time to celebrate friend’s birthday, and we had a fantastic experience!
+      
+      We ordered the Achari Chicken Karahi and Paneer Butter Masala along with fresh naans and roti. Everything was absolutely delicious, and the portion sizes were great. We also had a wonderful chat with the owner—she was incredibly friendly and warm! She gave us some great recommendations for our next visit and suggested we try the Kheer for dessert. It was delicious, and we were so glad we took her advice!
+      
+      The environment is clean, welcoming, and perfect for dining out with family or friends. Excellent service, generous portions, and very reasonable prices. We will definitely be back and highly recommend this place to everyone!
+  - name: "Imran Hafeez"
+    rating: 5
     comment: |
-      Ordered one kg chicken karahi for our table of three. They took about 30-40 minutes to prepare it. We absolutely loved it, portion size was good, we demolished everything. Chicken was tender and well done. Love the flavours of the gravy it was cooked in, it was delightful. The garlic naans were also soft and perfectly cooked. We also got paneer butter masala for our fourth vegetarian friend. It was not so good, he barely ate it. Overall, we loved what we had come for-their famous chicken karahi and left with no crumbs.
+      Fatima Karahi offers an authentic eastern taste with exceptional food quality and truly outstanding hospitality. The customer care is wonderful—warm, attentive, and welcoming from the moment you walk in. The restaurant is neat, clean, and well‑maintained, creating a comfortable dining atmosphere.
+      
+      We ordered the steak and fish, and both dishes were excellent. The flavors were rich, the quality was top‑notch, and everything was cooked perfectly. Every bite was delicious.
+      
+      Highly recommended for anyone looking for great food, great service, and a memorable dining experience.
 ---
