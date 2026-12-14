@@ -39,11 +39,12 @@ Before, nothing visitors can see:
 2. `npx wrangler d1 create wheretoyeg-ads`, put its id in `wrangler.jsonc` (env live), then
    `npx wrangler d1 execute wheretoyeg-ads --env live --remote --file cloudflare/schema.sql`.
 3. Build with `--live`, deploy with `--env live`. Live Worker address: https://wheretoyeg.onepointsolutions-alberta.workers.dev
-   Turn that address off (`workers_dev: false` for env live) right after the switch so Google sees one site only.
+   It has no noindex, so do steps 3 to 10 on the same day; step 9 turns that address off.
 4. Moe enters two secrets on the Worker `wheretoyeg` (Cloudflare dashboard, Settings, Variables and Secrets):
    `RESEND_API_KEY` (a send only key from Resend) and `AD_STATS_TOKEN` (same value as today, so the daily report
    keeps working).
-5. Moe makes a Cloudflare API token (template "Edit Cloudflare Workers", only the onepointsolutions.alberta account)
+5. Moe makes a Cloudflare API token (template "Edit Cloudflare Workers", only the onepointsolutions.alberta account
+   and the wheretoyeg.ca zone)
    and saves it in GitHub as the repository secret `CLOUDFLARE_API_TOKEN`.
 6. `node scripts/cloudflare/import-ad-history.mjs --db wheretoyeg-ads`.
 7. Check on the Worker address: pages answer 200 with no noindex header, `/llms.txt` and `/robots.txt` have no
@@ -53,7 +54,9 @@ The switch, about 10 minutes, on a quiet morning, with no gap for visitors (the 
 
 8. wheretoyeg.ca zone settings: Email Address Obfuscation off (it would rewrite the email links in our pages).
    Keep the managed robots.txt and every AI bot block off. Keep SSL on Full.
-9. Add a Worker route `wheretoyeg.ca/*` to the Worker `wheretoyeg`. Nothing happens yet, the record is DNS only.
+9. In `wrangler.jsonc`, env live: `"workers_dev": false` and `"routes": [{ "pattern": "wheretoyeg.ca/*", "zone_name":
+   "wheretoyeg.ca" }]`, deploy, commit to main. It has to be in this file, not only in the dashboard, or a later deploy
+   can bring the extra address back. Visitors notice nothing yet, the record is DNS only.
 10. Turn the proxy on (orange cloud) for the existing `A wheretoyeg.ca 76.76.21.21`. This is the switch. The Vercel
     address stays in the record. Then turn Always Use HTTPS on.
 11. www: turn the proxy on for the CNAME and add a free Redirect Rule, `www.wheretoyeg.ca/*` to `https://wheretoyeg.ca/*`,

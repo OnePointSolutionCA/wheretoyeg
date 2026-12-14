@@ -3,7 +3,7 @@ name: Deploy to Cloudflare
 # Off until the repository variable CLOUDFLARE_DEPLOY is "on" (Settings > Secrets and variables > Actions).
 # Runs after every push to main, and after the daily refresh: pushes made by a GitHub Action do not
 # start other workflows, so that one is followed by name. The daily run also renews everything that
-# changes with the date (daily picks, seasonal blocks, sitemap).
+# changes with the date (daily picks, seasonal blocks, sitemap), so it runs even when the refresh failed.
 on:
   push:
     branches: [main]

@@ -26,6 +26,9 @@
   "env": {
     "live": {
       "name": "wheretoyeg",
+      // At the switch (README step 9): set workers_dev to false and add
+      // "routes": [{ "pattern": "wheretoyeg.ca/*", "zone_name": "wheretoyeg.ca" }]
+      "workers_dev": true,
       // Secrets to set before the switch (names only): RESEND_API_KEY, AD_STATS_TOKEN
       "vars": { "FORMS_MODE": "live" },
       "d1_databases": [{ "binding": "AD_DB", "database_name": "wheretoyeg-ads", "database_id": "CREATE-AT-SWITCH" }],
