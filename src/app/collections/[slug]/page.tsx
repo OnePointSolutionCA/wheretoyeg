@@ -90,6 +90,13 @@ export default function CollectionPage({ params }: { params: { slug: string } })
 
       {/* LISTINGS */}
       <section className="container-page mt-10">
+        {c.guide && (
+          <p className="mb-6 text-teal-500">
+            {c.guide.before}
+            <Link href={c.guide.href} className="font-semibold text-teal underline hover:text-coral">{c.guide.anchor}</Link>
+            {c.guide.after}
+          </p>
+        )}
         {businesses.length > 0 ? (
           <FilterableList
             items={businesses.map(toListItem)}

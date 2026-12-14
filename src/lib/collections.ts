@@ -9,6 +9,8 @@ export type Collection = {
   description: string;
   gradient: string; // Tailwind gradient class fragment: "from-X via-Y to-Z"
   match: (b: Business) => boolean;
+  // Optional line above the list that points to the main guide on the same topic.
+  guide?: { before: string; anchor: string; href: string; after: string };
 };
 
 const hasAmenity = (b: Business, a: string) =>
@@ -66,6 +68,12 @@ export const COLLECTIONS: Collection[] = [
       (b.category === "restaurants" || b.category === "bakeries") &&
       hasAmenity(b, "Halal") &&
       (b.rating ?? 0) >= 4.3,
+    guide: {
+      before: "Just want restaurants? See our full list of ",
+      anchor: "halal restaurants in Edmonton",
+      href: "/halal-restaurants",
+      after: ", ranked by Google rating and reviews.",
+    },
   },
   {
     slug: "coffee-and-work",
