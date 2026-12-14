@@ -21,7 +21,11 @@ export const SUB_INDEX = 5;
  * Small hubs that already earn Google traffic stay indexed even under the thresholds above
  * (Ahrefs 2026-12-07: "Noindex page receives organic traffic"). Paths as hubHref() builds them.
  */
-export const TRAFFIC_HUBS = new Set(["/cafes-coffee-shops/beaumont", "/auto-repair/tires/spruce-grove"]);
+export const TRAFFIC_HUBS = new Set([
+  "/cafes-coffee-shops/beaumont",
+  "/auto-repair/tires/spruce-grove",
+  "/medical/massage-therapy/north-edmonton",
+]);
 
 export function hubIndexed(count: number, sub?: string, href?: string): boolean {
   if (href && TRAFFIC_HUBS.has(href) && count >= HUB_MIN) return true;
