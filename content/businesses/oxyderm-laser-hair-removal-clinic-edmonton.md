@@ -4,7 +4,7 @@ slug: "oxyderm-laser-hair-removal-clinic-edmonton"
 category: "spas-esthetics"
 subcategory: "laser-hair-removal"
 tier: "featured"
-description: "Oxyderm Laser Clinic and Academy in Edmonton offers laser hair removal, skin rejuvenation and other advanced skin treatments.\n\nEvery client starts with a free consultation. The team looks at your skin type, goals, medical history and lifestyle, then builds a treatment plan for you, whether you want to reduce unwanted hair, improve acne, fade pigmentation, soften fine lines or improve skin texture.\n\nBefore any treatment they explain your options, expected results, number of sessions, possible risks and aftercare. The clinic is on 76 Avenue in Edmonton and is open Monday to Saturday, 10:00 AM to 6:00 PM."
+description: "Oxyderm Laser Clinic and Academy in Edmonton offers laser hair removal, skin rejuvenation and other advanced skin treatments.\n\nEvery client starts with a free consultation. The team looks at your skin type, goals, medical history and lifestyle, then builds a treatment plan for you, whether you want to reduce unwanted hair, improve acne, fade pigmentation, soften fine lines or improve skin texture.\n\nBefore any treatment they explain your options, expected results, number of sessions, possible risks and aftercare. The clinic is on 76 Avenue in Edmonton and is open by appointment, Monday to Saturday 10:00 AM to 8:00 PM and Sunday 10:00 AM to 2:00 PM."
 address: "6958 76 Ave NW #211, Edmonton, AB T6B 2R2"
 neighborhood: "Edmonton"
 phone: "(780) 863-7561"
@@ -13,17 +13,17 @@ google_maps_url: "https://maps.google.com/?cid=11665099936346907815&g_mp=Cidnb29
 latitude: 53.512770
 longitude: -113.435340
 hours:
-  monday: "10:00 AM–6:00 PM"
-  tuesday: "10:00 AM–6:00 PM"
-  wednesday: "10:00 AM–6:00 PM"
-  thursday: "10:00 AM–6:00 PM"
-  friday: "10:00 AM–6:00 PM"
-  saturday: "10:00 AM–6:00 PM"
-  sunday: "Closed"
+  monday: "10:00 AM–8:00 PM"
+  tuesday: "10:00 AM–8:00 PM"
+  wednesday: "10:00 AM–8:00 PM"
+  thursday: "10:00 AM–8:00 PM"
+  friday: "10:00 AM–8:00 PM"
+  saturday: "10:00 AM–8:00 PM"
+  sunday: "10:00 AM–2:00 PM"
 photos:
   - "/photos/oxyderm-laser-hair-removal-clinic-edmonton-g1.jpg"
-rating: 4.7
-review_count: 292
+rating: 4.8
+review_count: 311
 amenities: []
 tags: ["edmonton", "laser-hair-removal"]
 active: true
