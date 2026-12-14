@@ -9,3 +9,7 @@ out
 next-env.d.ts
 brand-kit/*.pdf
 .env*
+.cf-build
+cloudflare/out
+.wrangler
+.dev.vars

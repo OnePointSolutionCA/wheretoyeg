@@ -10,6 +10,7 @@ const AHREFS_KEY = "LLLgJUIaV9xOIcWEWMGJTA";
  * page_view from the config call, as before.
  */
 export function Analytics() {
+  if (process.env.NEXT_PUBLIC_TEST_COPY) return null; // the Cloudflare test copy must not count visits
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
   return (
     <>

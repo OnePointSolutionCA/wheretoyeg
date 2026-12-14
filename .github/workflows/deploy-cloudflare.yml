@@ -1,0 +1,45 @@
+name: Deploy to Cloudflare
+
+# Off until the repository variable CLOUDFLARE_DEPLOY is "on" (Settings > Secrets and variables > Actions).
+# Runs after every push to main, and after the daily refresh: pushes made by a GitHub Action do not
+# start other workflows, so that one is followed by name. The daily run also renews everything that
+# changes with the date (daily picks, seasonal blocks, sitemap).
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Refresh Listings"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: vars.CLOUDFLARE_DEPLOY == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: node scripts/cloudflare/build.mjs --live
+      - run: npx --yes wrangler@4.81.1 deploy --env live
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      - name: Check the live site answers
+        run: |
+          for p in / /restaurants /sitemap.xml /api/ad-stats; do
+            echo "$p $(curl -s -o /dev/null -w '%{http_code}' "https://wheretoyeg.ca$p")"
+          done
+          test "$(curl -s -o /dev/null -w '%{http_code}' https://wheretoyeg.ca/)" = 200

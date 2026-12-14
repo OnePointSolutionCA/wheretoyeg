@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Cloudflare copy of the site. No domain or route is set here on purpose.
+  // Top level = test copy. "--env live" = the real site (not deployed until Moe says yes).
+  "name": "wheretoyeg-test",
+  "account_id": "ec03cf0d594ed601bffc8e7b2cb20356",
+  "main": "cloudflare/worker.ts",
+  "compatibility_date": "2026-03-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "alias": { "next/server": "./cloudflare/shims/next-server.ts", "resend": "./cloudflare/shims/resend.ts" },
+  "assets": {
+    "directory": "cloudflare/out",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    // Missing files go to the Worker, which sends the 404 page. The built in 404 would carry the one year
+    // cache header of /_next/static, so a script missed during a deploy would stay missing.
+    "not_found_handling": "none",
+    "run_worker_first": ["/api/*", "/404"]
+  },
+  "vars": { "FORMS_MODE": "test", "RESEND_API_KEY": "not-used-in-test" },
+  "d1_databases": [{ "binding": "AD_DB", "database_name": "wheretoyeg-ads-test", "database_id": "f4d6e996-4a35-43de-9d20-0e62f14f84c1" }],
+  "ratelimits": [{ "name": "FORM_LIMIT", "namespace_id": "4301", "simple": { "limit": 5, "period": 60 } }],
+  "observability": { "enabled": false },
+  "env": {
+    "live": {
+      "name": "wheretoyeg",
+      // Secrets to set before the switch (names only): RESEND_API_KEY, AD_STATS_TOKEN
+      "vars": { "FORMS_MODE": "live" },
+      "d1_databases": [{ "binding": "AD_DB", "database_name": "wheretoyeg-ads", "database_id": "CREATE-AT-SWITCH" }],
+      "ratelimits": [{ "name": "FORM_LIMIT", "namespace_id": "4302", "simple": { "limit": 5, "period": 60 } }]
+    }
+  }
+}

@@ -15,6 +15,22 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), payment=(), usb=()" },
 ];
 
+const redirects = [
+  {
+    // Old neighborhood slug kept its period; new URLs drop it.
+    source: "/neighborhoods/st.-albert",
+    destination: "/neighborhoods/st-albert",
+    permanent: true,
+  },
+  {
+    source: "/halal-restaurants/:slug",
+    destination: "/restaurants/:slug",
+    permanent: true,
+  },
+  ...foldedHubs,
+  ...listingRedirects,
+];
+
 const nextConfig = {
   reactStrictMode: false,
   poweredByHeader: false,
@@ -27,21 +43,13 @@ const nextConfig = {
     imageSizes: [128, 256, 384],
   },
   async redirects() {
-    return [
-      {
-        // Old neighborhood slug kept its period; new URLs drop it.
-        source: "/neighborhoods/st.-albert",
-        destination: "/neighborhoods/st-albert",
-        permanent: true,
-      },
-      {
-        source: "/halal-restaurants/:slug",
-        destination: "/restaurants/:slug",
-        permanent: true,
-      },
-      ...foldedHubs,
-      ...listingRedirects,
-    ];
+    return redirects;
   },
 };
-module.exports = nextConfig;
+
+// Static copy for Cloudflare (scripts/cloudflare/build.mjs): no server, so Cloudflare applies the
+// headers and redirects, and photos without a small copy load as plain files.
+module.exports = process.env.STATIC_EXPORT
+  ? { reactStrictMode: false, output: "export", images: { unoptimized: true } }
+  : nextConfig;
+Object.defineProperty(module.exports, "cloudflare", { value: { redirects, securityHeaders }, enumerable: false });
