@@ -19,8 +19,8 @@ hours:
   saturday: "9:00 AM–2:00 PM"
   sunday: "9:00 AM–7:00 PM"
 photos: ["/photos/flo-n-glo-yoga-studio-1.jpg", "/photos/flo-n-glo-yoga-studio-2.jpg", "/photos/flo-n-glo-yoga-studio-3.jpg"]
-rating: 4.9
-review_count: 51
+rating: 4.8
+review_count: 53
 price_range: "$$"
 amenities:
 
@@ -28,25 +28,27 @@ tags: ["edmonton", "yoga"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Alison Rombal"
+  - name: "Christina Fielden"
+    rating: 4
+    comment: |
+      This is a great studio,
+      Very clean and lovely. Friendly staff and the free tea is a nice touch. I like the instructors and feel that they are very knowledgeable and caring. My only suggestion (small pet peeve of mine) is to have the playlist reflective of the type of class- would love to have only “yoga” or ambient music rather than pop or country. In general,
+      I find lyrics during yoga a bit distracting. Just my own thoughts!
+  - name: "Marsha Iuretig"
     rating: 5
     comment: |
-      I LOVE Masa’s hot yoga classes on Monday nights and Friday morning! I get sore I’m the best ways and we don’t stop! Every class is. Different and she really makes an effort to personalize and modify poses, giving options and helping postures as needed.y favorite teacher so far jn my yoga journey. Fridays class tends to be less busy than the Monday night classes too.
+      Just finished the Pilates with puppies class at The Space. What a wonderful idea to spotlight puppies that are up for adoption while learning to do some Pilates mat exercises. The room was full of love and acceptance and laughter. Great way to start the long weekend.
   - name: "diana szafran"
     rating: 5
     comment: |
       Flo n Glo Yoga Studio is such a wonderful place. I truly enjoyed my time there. The owners are very kind and welcoming, and the studio has a beautiful, peaceful atmosphere. All of the instructors are amazing. They are very caring, patient, and take the time to guide everyone with a smile.
       It is very clean and well cared for. I highly recommend this place to anyone looking for a relaxing and positive experience. The delicious tea at the end was such a lovely touch. Thank you for creating such a special space!🤗
-  - name: "Tasha Mclay"
+  - name: "Mj D"
     rating: 5
     comment: |
-      Flo n Glo has incredible instructors.  They guide well whether you're a beginner or you've been practicing for decades. There's always a class for everyone and every mood.  I love the vibes in the studio, I always feel welcome.  When you have friendly, knowledgeable instructors, thoughtful and caring owners it makes for a wonderful place to go and practice.
-  - name: "Amy W"
+      Best yoga studio in YEG! Gorgeous space to do yoga!!!! The studio is elegant, cheerful, and impeccably clean. Many of the teachers use new, innovative sequences that keep the class interesting and challenging. I recommend Ricky, Samara and Kristina’s classes for a sweaty, more challenging fun class! Honestly, Flo.n.Glo is my happy place!
+  - name: "Alison Rombal"
     rating: 5
     comment: |
-      A beautiful and clean yoga space! The teachers (especially Masa and Ricky) are AWESOME! Great for all levels, but gives the opportunity for growth in your practice!
-  - name: "Cat Jones"
-    rating: 5
-    comment: |
-      I would highly recommend Flo N Glo to anyone. They offer a wide variety of classes where you can always learn something new. The social environment of the studio really stood out to me , with the staff being very inclusive and inviting and the studio guests supporting each other. I have attended over 20 yoga studios around North America and Flo n Glo is one of the best I've ever visited.
+      I LOVE Masa’s hot yoga classes on Monday nights and Friday morning! I get sore I’m the best ways and we don’t stop! Every class is. Different and she really makes an effort to personalize and modify poses, giving options and helping postures as needed.y favorite teacher so far jn my yoga journey. Fridays class tends to be less busy than the Monday night classes too.
 ---

@@ -23,36 +23,34 @@ hours:
 photos:
   - "/photos/force-on-force-airsoft-tactical-training-g1.jpg"
   - "/photos/force-on-force-airsoft-tactical-training-g2.jpg"
-rating: 4.3
-review_count: 282
+rating: 4.4
+review_count: 323
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "paintball"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Jay McLachlan"
+  - name: "Chad Powell"
     rating: 5
-    date: "2026-02-10"
     comment: |
-      I booked a birthday party group for my 12 year-old and his friends and I was a little apprehensive at first that maybe this would be too intense for younger kids, but the staff were very welcoming and encouraging. They made the whole experience worthwhile. The front lady Jocelyn was fantastic to deal with. She was very good with the kids explaining all the safety and being stern without being too harsh and when some of the more experienced players started to join in, they didn’t go too hard on the younger kids. So all in all it was a fantastic experience that I would recommend for birthday parties groups or just one on one visits
-  - name: "LoonieDemon"
+      My son had such a good experience at a friends birthday party last year he wanted to play airsoft again for his. The facility is fun for all ages and the equipment is well maintained and in great condition. Staff is very accommodating when it came to my booking even when I changed the number of people a few times. They held and arranged the requested number of equipment which were ready on tables when we got there. The staff are top notch, very friendly and knowledgeable. The staff also went the extra mile making the experience memorable announcing over the intercom happy birthday in which the regulars all started singing happy birthday to my son. One of the field officials/refs even gave one of our shorter boys his personal airsoft gun to use for the party as it was shorter and easier for him to manage. Thank you Force on force, we will be back.
+  - name: "Caeden Ord (Pyromaniacectra)"
     rating: 5
-    date: "2026-02-17"
     comment: |
-      ive been going to force on force for almost 2 years heres a break down of the days.
-      Wednesdays and Thursdays are mainly younger kids just learning the sport and wanting to have fun with there friends.
-      Friday and Saturday 20-40+ players are usually the most busiest (saturday moreso than friday) so if you are needing rentals on those days it would be wise to call first to make sure they are available.
-      Sunday is usually alot of the regular players but its slower 10- 30 people
+      Absolutely awsome!! I've gone there about 3 times now and I love the place. The staff are friendly, and most of the people who go have great sportsmanship, and the few bad apples are dealt with. I highly recommend, especially if you are just starting out.
       
-      parents there are cameras so u can view your kids running around the field or 2 viewing areas in which you can see the action live without risk of being shot.
-      
-      the refs are amazing and fairly patient unless you break the rules sometimes its just a verbal warning if its not that serious or they may make you sit out for a game but if you keep breaking the rules you will be asked to leave for the day. If you have any questions while you are there Jocelynne, Rose, and Nick are all well informed. and are great at answering any questions or addressing any concerns.
-      
-      If you made it this far i hope to see you on the field!!!
-  - name: "Brian Devereaux"
+      Edit: I was looking at some old reviews about staff and I can say, that they are great and very understanding, and have the perfect balance of brief to playtime, and also, you 100% get your moneys worth (and yes, you get to play, its not nearly as much standing around as people seem to say)
+  - name: "MJI"
     rating: 5
-    date: "2026-05-30"
     comment: |
-      I picked up the sport a few years ago and love it. FOF is a great place, the staff is awesome, always really nice and very helpful.  They make the games enjoyable and fun and more importantly, safe, for everyone.  Everyone looks after each other and I'm never afraid to leave my gear unattended.  Of you're looking to get into airsoft, FOF is the place to be.
+      Force on Force is fantastic for kids, beginners, and experienced players of all ages. The staff are truly excellent—they are super welcoming, patient with first-timers, and keep safety a top priority so everyone has a great time. What makes this place so great is how well the refs organize and host a huge variety of creative game modes, making every single visit feel fresh, fast-paced, and super fun. The arena is huge and has amazing structures and barricades what adds to the realistic feel.   I started with rental gear and then transitioned to purchasing my own gear.   The staff are amazing and foster a great community of players.  You are guaranteed an awesome experience here. 5/5—we will definitely be back!"
+  - name: "spartan"
+    rating: 5
+    comment: |
+      Honestly the best feild I've played indoors always fun 😁 staff are amazing, great fun, 👍 lots of different game modes and objectives to capture. Great way to spend a birthday! Or just pew pew with some buddies 10/10.
+  - name: "Eric Sikstrom"
+    rating: 5
+    comment: |
+      I took my 13 yr old nephew here for his first experience On a Friday evening. The staff were amazingly helpful and thorough with all the safety and any question we may have had. On top of that the regular patrons are welcoming and accepting of everyone. They have a great winning culture going on and would recommend this place to anybody and everybody. We will be going back  👍👍
 ---

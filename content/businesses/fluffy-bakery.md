@@ -20,7 +20,7 @@ hours:
   sunday: "8:00 AM–7:00 PM"
 photos: ["/photos/fluffy-bakery-1.jpg", "/photos/fluffy-bakery-2.jpg", "/photos/fluffy-bakery-3.jpg"]
 rating: 4.6
-review_count: 171
+review_count: 211
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -30,10 +30,26 @@ tags: ["edmonton", "pastry"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Sacha"
+  - name: "Hanieh Rezaeifar"
+    rating: 3
+    comment: |
+      The bakery has beautiful decor and a lovely seating area. I really enjoy their coffee, and the service has always been great. I also genuinely appreciate supporting local businesses.
+      
+      However, I have had a couple of disappointing experiences with their baked goods. The first time was with their lemon pie, which had a rather strong eggy smell that made it difficult for me to finish. Unfortunately, I experienced something similar again with their almond croissant this time.
+      
+      I took the croissant home and warmed it up, but the eggy smell was still quite noticeable and unpleasant. For a $7 croissant, I was also expecting something a little more substantial, especially in terms of its size and almond on the top. I’ve had much fluffier, more generously filled almond croissants elsewhere for less than $4.
+      
+      I really want to see local businesses succeed, and that’s why I think honest feedback matters. The atmosphere, coffee, and service are lovely, but I do think there’s room for improvement when it comes to the quality and preparation of the baked goods.
+  - name: "Mariia Chervona"
     rating: 5
     comment: |
-      First time at Fluffy Bakery, we booked High Tea for a group of 4. We requested dairy & gluten free for one of us and it looked and tasted amazing. All the bread, deserts, and sandwiches were made in house from scratch. Even the gluten and dairy free products. We couldn’t even eat all of the food, had over half left over to take home. Very friendly staff and the owner was lovely. Highly recommend and will be back.
+      Such a cozy and lovely café! 🤍 We especially loved the cheesecake with Spanish chocolate — absolutely delicious, creamy, and definitely worth trying. The vanilla milkshake was also amazing — rich, smooth, and so tasty.
+      
+      Another big plus is that the café is very child-friendly, which is really important to us. The curly-haired girl who served us was incredibly sweet, welcoming, and attentive. We had such a lovely experience and will definitely be back! ❤️
+  - name: "Meheraj Alam Turja"
+    rating: 5
+    comment: |
+      Went in on the back of good reviews, hoping it'd live up to them. It exceeded them. Small, friendly, welcoming, and well organized, with everything for comfort: tables, chairs, sofas. Food quality and quantity are both top-notch. Prices sit mid-range. Worth a visit with a loved one.
   - name: "Xurong Gu"
     rating: 1
     comment: |
@@ -50,34 +66,8 @@ reviews:
       I appreciate that the owner offered a partial refund, but honestly, I would not purchase this cake again, even at a discounted price.
       
       Beautiful appearance, but unfortunately a very disappointing overall experience. The worst birthday cake I’ve ever had.
-  - name: "MOHAMMAD AZAM"
-    rating: 4
-    comment: |
-      We visited Fluffy Bakery last Saturday while out for a walk near the Alberta Legislature Grounds. 10 am, they had just opened their doors and welcomed us in.
-      
-      The ambience is charming. It feels like stepping into a warm, small-batch bakery where the focus is on fresh aromas, and handcrafted treats. The mix-style seating and beautiful wall décor add to the cozy, inviting vibe.
-      
-      We ordered an almond croissant, lemon poppy seed bread, both were delicious. and tried the doner/cheese panini bread club along with a fresh brew latte—everything was wonderfully made and full of flavor.
-      
-      The hosts were very nice, polite, and made us feel right at home.
-      
-      Overall, a fantastic experience—we’re definitely looking forward to visiting again soon!
-  - name: "Amal Said"
+  - name: "Sacha"
     rating: 5
     comment: |
-      The cake was absolutely amazing—delicious and made to perfection! It was a beautiful traditional henna cake, customized exactly the way we wanted and perfectly matched the theme of our celebration. The staff were very welcoming, friendly, and helpful throughout the whole process. Their prices were also very reasonable. We were extremely happy with everything and would definitely recommend them!
-  - name: "Ivy"
-    rating: 5
-    comment: |
-      I love this place! I meet with friends here as often as I can.
-      
-      Every dessert I've tried has been fantastic! If you're a fan of rich chocolate with a crunch then I recommend the Dubai Chocolate Cheesecake cup. It's $10.50 but I ended up bringing most of it home. If you're a fan of something lightly sweet but very moist then Id recommend the Tres Leches (not sure if I'm spelling that correctly).
-      
-      The lady working the front counter is absolutely lovely. She's friendly and welcoming. The woman who makes everything is usually out a few times and it is obvious that she works very hard to make all these items from scratch.
-      
-      The atmosphere is decadent yet relaxing. It's decorated in a contemporary French country fashion but with a few couches and comfy chairs. They also have tables and chairs that could accommodate a bigger group.
-      
-      They offer a proper tea service and I've been waiting to gather a group for this.
-      
-      Give this place a try!
+      First time at Fluffy Bakery, we booked High Tea for a group of 4. We requested dairy & gluten free for one of us and it looked and tasted amazing. All the bread, deserts, and sandwiches were made in house from scratch. Even the gluten and dairy free products. We couldn’t even eat all of the food, had over half left over to take home. Very friendly staff and the owner was lovely. Highly recommend and will be back.
 ---

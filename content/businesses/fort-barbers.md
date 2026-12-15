@@ -33,17 +33,18 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Mark Leenders"
     rating: 5
-    date: "2026-06-25"
     comment: |
       Toby, who recently took over from Tony, offers real skill and GREAT attention to detail. She does all my "wife approved" haircuts!
+  - name: "Britt Small"
+    rating: 2
+    comment: |
+      Had a woman cut my hair there. Looked ok at first but when I got home I could see it was pretty jacked up. Wanted a skin fade and yeah, needless to say I gotta go get it fixed today.
   - name: "Misty Rivers"
     rating: 5
-    date: "2025-04-01"
     comment: |
       Great atmosphere! Mike & Tony are absolutely wonderful. Prices are great too. Mike never disappoints with his cuts! Highly recommend this place. Best place in the Fort! 👌
   - name: "Darren Magas"
     rating: 5
-    date: "2020-03-01"
     comment: |
       Best haircut around.
       Been coming to Tony's since he opened.
@@ -54,7 +55,6 @@ reviews:
       Thanks Tony, keep up the awesome work!!!
   - name: "Donald Wegner"
     rating: 5
-    date: "2019-07-03"
     comment: |
       Traditional barber shop that you can get a haircut the way you want it. Tony is fantastic barber who keeps the place open and inviting to all.  I will keep coming back as I have for over 20 years.
 ---

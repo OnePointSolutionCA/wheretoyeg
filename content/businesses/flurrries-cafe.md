@@ -17,14 +17,14 @@ hours:
   tuesday: "4:00 PM–10:00 PM"
   wednesday: "4:00 PM–10:00 PM"
   thursday: "4:00 PM–10:00 PM"
-  friday: "12:00 PM–11:00 PM"
-  saturday: "12:00 PM–11:00 PM"
-  sunday: "12:00 PM–10:00 PM"
+  friday: "3:00 PM–11:00 PM"
+  saturday: "3:00 PM–11:00 PM"
+  sunday: "3:00 PM–10:00 PM"
 photos:
   - "/photos/flurrries-cafe-g1.jpg"
   - "/photos/flurrries-cafe-g2.jpg"
 rating: 4.4
-review_count: 724
+review_count: 732
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -36,28 +36,37 @@ tags: ["edmonton", "dessert-cafes"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "A M"
+  - name: "Daisey Bird"
     rating: 5
-    date: "2026-01-23"
     comment: |
-      There’s no place like this in Edmonton!! I love the superb service and always met with friendliness and kindness.
+      I LOVE this place. It’s such a cute, well-decorated spot to grab a sweet treat. My favourite flavour is the Nutella bingsoo. It's a huge portion that is definitely worth the price, generously layered with chocolate inside and out, topped with sliced peanuts and a Ferrero Rocher. It's the great size to share between two people. One time we couldn't finish it all, and the staff kindly gave us a small plastic cup with a lid to take the rest to go. There isn't a huge amount of seating, but we’ve always managed to snag a table. Every time I'm in Edmonton, I always make sure to stop by!
+  - name: "Dezerae Pidborochynski"
+    rating: 4
+    comment: |
+      First time trying Bingsoo. I was staying at the hotel next door and craving mango sticky rice and this place popped up.
+      I ordered the coconut mango mini. It was very tasty, and definitely hit the spot! Mango topping was fresh, and the layered puree was really nice. Crunchy bits at the bottom were delicious. The milk shavings themself were creamy and not overly sweet.
       
-      I think I’ve tired almost every flavour of Bingsoo they have and I can say they are all extremely delicious. The croissant bites are beyond delicious Pistachio or Nutella flavour.  Cannot go wrong at all with the Taiyaki either! So fluffy and delicious.
+      There was a large group of young guys making a lot of noise, and the place looked like it needed a deep clean. It took away from the atmosphere a bit.
+      Staff weren’t very warm initially (it was near the end of shift) but once we got talking they were very sweet and did a really nice job making the dessert.
+      I can’t wait to try other items on the menu. Highly recommend for a non-traditional sweet treat!
+  - name: "Juanita Arango"
+    rating: 3
+    comment: |
+      Expected more of the croissant taokayis especially the custard one, it wasn’t really the authentic flavor, also too sweet for my taste.
       
-      I highly recommend this location. It is a regular spot for myself and my family and we just love grubbing out on some nice treats
+      When asked for ice cream addition they didn’t make it happen, even for paying extra money so the service wasn’t great.
+      
+      Great to try the big ice cream plates tho
+  - name: "MJ B"
+    rating: 5
+    comment: |
+      It was our first time visiting Flurries Cafe, and we had such a great experience! The employees were so nice, friendly, and welcoming. 😊 The place was clean and tidy, the atmosphere was great, and the music playing in the background was perfect. 🎶✨
+      
+      We ordered the large Tiramisu Bingsoo, and it was absolutely amazing! 🤤 When the employee brought it to our table, she gave us four spoons, even though we didn’t ask for them. We thought that was such a thoughtful and nice touch. 🥄❤️
+      
+      The bingsoo was delicious, and we really enjoyed our visit. We will definitely be coming back to try some of the other desserts because so many of them sound yummy! 😋🍧
   - name: "Beck Heinz"
     rating: 5
-    date: "2026-06-15"
     comment: |
       Flurries is a good place to stop, especially for some late night treats, as it’s one of the spots that stays open later, especially on weekends. I enjoy getting the split shaved ice, I like the cheesecake flavour. Had the Nutella bites this time around which were also excellent.
-  - name: "Winter Clinton"
-    rating: 5
-    date: "2026-03-11"
-    comment: |
-      One of my favourite places to go with my boyfriend!! We are always going around and looking for some good bingsu and so far this place is really high on our lists!! The staff is always friendly and their food is always so yummy. We love going after lunch (before 4 pm) because they have an offer where you can get croissant bites? with either Nutella and pistachio and they are soooo good!! I recommend the pistachio
-  - name: "C Roaquin"
-    rating: 5
-    date: "2026-06-14"
-    comment: |
-      Great spot for some Korean bingsu. Outdoor seating and indoor seating available. Free parking in a lot 1/2 block walk away. Order dessert at counter and then dine at tables.
 ---

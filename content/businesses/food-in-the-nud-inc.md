@@ -24,7 +24,7 @@ photos:
   - "/photos/food-in-the-nud-inc-g1.jpg"
   - "/photos/food-in-the-nud-inc-g2.jpg"
 rating: 4.8
-review_count: 194
+review_count: 201
 price_range: "$$"
 amenities:
   - "Takeout"
@@ -33,31 +33,25 @@ tags: ["edmonton", "gluten-free"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Amber Pula"
+    rating: 5
+    comment: |
+      This place is pure magic! Incredible to find a bakery with so many delicious options for me to choose from. 10/10 would recommend. You'll want to buy one of each! (My particular favourite, right now, is the pumpkin spice cupcake). If you're debating whether to visit Food in the Nud, just do it.
+  - name: "F K"
+    rating: 5
+    comment: |
+      absolutely amazing place! me and my friends all have different food restrictions and there was something we could all eat, which was absolutely lovely! The sandwiches were amazing and gus’s bread is absolutely phenomenal, my non-gluten free bread loving friend said it was a 10/10. The tea latte and cookies were also amazing. The staff was absolutely wonderful, so kind, and the overall vibe was lovely. Definitely will be back soon
+  - name: "Elizabeth H"
+    rating: 5
+    comment: |
+      Incredible gluten free (and often vegan) breads and sweets. The sourdough bread was incredible toasted with peanut butter. The tigernut cookie was a crunchy treat. And the chocolate raspberry Sammie was incredible. We came back a second time in our trip for bread to take to Jasper. So grateful to have found Food in the Nud!
+  - name: "Pengster"
+    rating: 5
+    comment: |
+      This is a gluten free bakery but also a cafe with a few tables and chairs. Amongst the variety of bakery items that cater to several intolerances (see website) they serve coffee, lattes and tea. The bakery items are denser than usual bakery items but delicious and packed with nutrition. The staff were lovely and also very helpful. The bakery was busy with online pickups so evidently is very popular. Enjoyed my coffee meeting here.
   - name: "Basia Rogers"
     rating: 5
-    date: "2026-06-30"
     comment: |
       Love love love this place! Food In The Nüd is a staple for me and I would come by every day if I could. Delicious treats, fantastic gluten free bread, and overall amazing vibes from staff. If you have any questions, they are so knowledgeable about what they serve and will answer with kindness and care.
       This bakery deserves every ounce of success and I hope they continue to reach more and more Edmontonians - everyone should know about Food In The Nüd!
-  - name: "Elizabeth H"
-    rating: 5
-    date: "2025-06-22"
-    comment: |
-      Incredible gluten free (and often vegan) breads and sweets. The sourdough bread was incredible toasted with peanut butter. The tigernut cookie was a crunchy treat. And the chocolate raspberry Sammie was incredible. We came back a second time in our trip for bread to take to Jasper. So grateful to have found Food in the Nud!
-  - name: "Amal Al"
-    rating: 5
-    date: "2026-08-14"
-    comment: |
-      My mother in law has severe allergies and has tried multiple places that sell cake without sugar, eggs etc and never tasted good. I highly recommend anyone that has allergies to come purchase a cake or any sweets !! Highly recommend ! Such a beautiful place :)
-  - name: "Craig James"
-    rating: 5
-    date: "2026-07-18"
-    comment: |
-      Great bakery for gluten free and vegan. We like it because of allergies and food sensitivities. It's fantastic when you can eat everything in the store and don't have to worry about the ingredients.
-  - name: "David Wilson"
-    rating: 5
-    date: "2025-07-30"
-    comment: |
-      So over in Ritchie between The Blue Chair & Party Donut is FOOD IN THE NUD. Pay attention to the name. It’s a small little bakery but a seriously important bakery. If you are celiac or have gluten issues and you’re looking for foods you can eat. EAT THEIR AMAZING PRODUCTS. So I’m neither but I have friends who are and I won’t avoid these food. They have healthy sweets like muffin, bars, cup cakes and a whole range of frozen foods. Are you struggling to find good choices. Plus if I heard correctly they use no refined sugar. Which helps a diabetic. This is the place. I had a chocolate cherry bomb cupcake yesterday and it was amazing as was the chocolate raspberry sandwich and the loaf of sesame bread which is healthy and exactly what I as a diabetic needs. It has seeds and is made with millet. It was delicious , also it freezes well. Food in the Nud is smslll and you might miss it if you didn’t know it was there but it has great neighbours so you cannot miss it, it’s right between them. I’d say this might offer a healthier option than a donut or French pastries.  The staff are friendly and helpful. So the end of the review is try this. It will give people who suffer from gluten intolerance and are celiacs. Try it.
-      David Wilson
 ---

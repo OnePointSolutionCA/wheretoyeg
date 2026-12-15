@@ -13,6 +13,10 @@ website: "http://foosh.salonmonster.com/"
 google_maps: "https://maps.google.com/?cid=10888379564257014530&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 photos: []
 reviews:
+  - name: "Ava white"
+    rating: 5
+    comment: |
+      Very kind and outgoing which is nice because I personally get a bit anxious when I’m sitting in awkward silence while at an appointment for a extended amount of time😅She did exactly what I asked for (some brightness in my hair for the summer) and also gave me a haircut and styled my hair  (included in the service!). If you’re as fortunate as me you’ll also get to meet a cute little pit bull who keeps you entertained :)
   - name: "Kelsey Hannah"
     rating: 5
     comment: |
@@ -31,10 +35,6 @@ reviews:
       I loved coming here. My hair looks great, and it's exactly what I wanted.
       
       I have a very anxious attachment to my hair because it is quite long. Keshia did a very good job of making me feel comfortable and secure during my appointment. Everything felt very professional, yet friendly. I am very particular when it comes to my hair, and this is a place and stylist that I know I can trust now. Above all else, it was a lovely experience and I would highly recommend Foosh Hair Studio to anyone looking for great quality, friendly and welcoming service.
-  - name: "Audra Gardiner"
-    rating: 5
-    comment: |
-      I've been going to Foosh Hair for almost a couple years and I love Keshia's adaptability, skill and knowledge. We first started with Keshia matching my gray hair roots and coloring the rest of my hair gray, she matched so well that one wouldn't be able to tell the difference after my hair started growing out. I wanted my hair to look like a hairstyle that I had years ago, showed her a pic and in no time at all she had matched my old style. Her location is convenient and I'm in and out in no time at all. It doesn't matter what I ask, she's spot on; I highly recommend Foosh Hair!!
 hours:
   monday: "Closed"
   tuesday: "2:00 PM–9:00 PM"

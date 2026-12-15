@@ -24,40 +24,36 @@ photos:
   - "/photos/fort-dental-health-group-g1.jpg"
   - "/photos/fort-dental-health-group-g2.jpg"
 rating: 4.8
-review_count: 304
+review_count: 340
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Judy Mackie"
+  - name: "Linda Yaremie"
     rating: 5
-    date: "2026-08-31"
     comment: |
-      Marla is the best hygienist, she is very welcoming and is easy to talk to. She is very thoughtful to ask how my husanand was after surgery.
-      The front end are also very friendly and knowledgeable.
-      I would recommend your dental clinic.
+      Always had my comfort in mind. I’m a bit of a baby and I’m usually always very tense when my teeth are getting worked on. Especially the drilling part. Barely felt the needle and was quite relaxed during the drilling segment. Dr. Fedorak for me is an exceptional and skilled dentist. She really resonated for me. Very, very happy that I got her to replace my previous dentist who retired. She overfills his shoes. I can’t find the exact words to express how very happy I found her.
+      Also all the staff that I had contact with were very pleasant and helpful. An all around very good experience.
+  - name: "Shannon K"
+    rating: 5
+    comment: |
+      We usually have Dr. Lexi as our dentist and she's the best. She has been so kind and explains everything she's doing to me as an adult and to my kiddies.
+      All the assistants and hygienists here are also amazing. They're so patient, informative and kind.
+      The receptionists are also super friendly and always greet you with a smile.
+      10/10
+  - name: "Amanpreet Kaur"
+    rating: 5
+    comment: |
+      I had tooth extraction here yesterday , welcoming and kind staff. I want to thank Dr Vishnu and dental nurse Abby alot for their kindness, patience and care as i was very nervous and scared at that time.
+      Nurse held my hand to kept me calm and Doctor was very gentle and explained all single steps to me while doing the pain free procedure. Highly recommended for amazing patient care.
+  - name: "Fred Moody"
+    rating: 5
+    comment: |
+      I have been going here for years. All the staff are great from the front desk reception, the hygienists and the dentists. No better place to go. Everyone is very friendly and they want to provide you with the best service and treatment possible.
   - name: "Dinah Miller"
     rating: 5
-    date: "2026-07-21"
     comment: |
       I have been going to Fort Dental for years and would recommend them to anyone. They are courteous, friendly and efficient! I have never had a problem with them and I love my hygienist because she’s always so gentle with cleaning my teeth!Go here if you want great dental care for your family!
-  - name: "Tom Kenny"
-    rating: 5
-    date: "2026-04-22"
-    comment: |
-      I’m so glad to tell everyone that I had such a wonderful time at the dentist today. Tera is such a great hygienist. I didn’t even cry once because she is so gentle and on top of that she gave me a toothbrush and floss when she was finished polishing my teeth. Well no cavities good for another 6 months. They surely do take care of me. Thank you Fort Dental
-  - name: "Mark Chisholm"
-    rating: 5
-    date: "2026-09-02"
-    comment: |
-      Everyone is super friendly a real pleasure to deal with. They provide information continually before, during and after a visit.
-      
-      Great work and are accomidating on schedules.
-  - name: "barb yakimets"
-    rating: 5
-    date: "2026-07-29"
-    comment: |
-      My overall experience was very good. Of course, I always Get tents and dread the freezing. At one point, I even had a nap, that’s how relaxed they made you feel.
 ---

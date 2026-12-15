@@ -24,16 +24,23 @@ photos:
   - "/photos/form-health-g1.jpg"
   - "/photos/form-health-g2.jpg"
 rating: 5.0
-review_count: 284
+review_count: 298
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "chiropractors"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Efiuvwere Ogaga"
+    rating: 5
+    comment: |
+      I had a wonderful session with Dr. Sylvia! She’s professional, personable, and a great conversationalist, which made the entire experience very comfortable and enjoyable. She even went the extra mile to recommend a sports organization that might interest me. I truly appreciate her thoughtfulness and would highly recommend her!
+  - name: "vic ami"
+    rating: 5
+    comment: |
+      I’ve been coming to form for years. All the ladies are amazing here and so welcoming. I first came to Mecca - who we all know and love and is amazing at her craft. Then once I started getting pregnant I transitioned to Naomi who specializes in all things maternity and post partum. I swear she is the reason I don’t have hip pain I swear by her. She is so thorough, thoughtful and has so much expertise. I love how I always leave feeling so much better. Highly recommend coming to Naomi if you are pregnant and experiencing any hip or back pain!!
   - name: "Or nella"
     rating: 5
-    date: "2026-07-20"
     comment: |
       Today was my first experience with acupuncture, which I decided to try as part of my recovery following a major surgery, and I couldn’t have been happier with my experience. From the moment I arrived, I felt like I was at a spa. The atmosphere was so peaceful, relaxing, and welcoming.
       
@@ -45,25 +52,12 @@ reviews:
       I’m hopeful that acupuncture will help support and speed up my healing and recovery, and I was amazed that I already left my very first appointment feeling better and more relaxed. It was such a wonderful experience, and I’m really looking forward to continuing my treatments.
       
       I would highly recommend her to anyone considering acupuncture!
-  - name: "Taabish Zaver"
+  - name: "Nader Kh"
     rating: 5
-    date: "2026-07-22"
     comment: |
-      Form is so welcoming and the service is unmatched. From day one Mecca listens, understands and adjusts perfectly. I feel taken care of and educated on what Im dealing with day to day. She has gotten requisitions for testing and for imaging, treatments and referrals much quicker than a traditional doctor. Highly recommend for all your body needs!
-  - name: "Samantha Prouty"
+      I am visiting my sister from montreal and i had an absolutely wonderful experience at this clinic today. I went in for both a massage and a chiropractic adjustment, and both practitioners (Chris and doctor Mecca) were highly skilled, professional, and incredibly welcoming. The reception team was also very kind, making me feel at home right away. It was an excellent experience from start to finish, and I highly recommend this clinic to anyone looking for top-tier care.
+  - name: "Alyx D"
     rating: 5
-    date: "2025-12-13"
     comment: |
-      Michael is a fantastic massage therapist, I’ve been going to him for years and I always leave there feeling like a million bucks. He listens and address my concerns. Michael also gives some stretching pointers between massages, which are very helpful.
-      I seen Dr. Naomi during one of my pregnancies and she was nothing but respectful and kind. I always left there feeling like I just had an hour long massage, it’s amazing how a few adjustments can make you feel soo much better!
-  - name: "Regine Zabala"
-    rating: 5
-    date: "2026-05-25"
-    comment: |
-      I’ve been seeing Dr. Naomi regularly after my MVA, and she has helped my pain and recovery so much. I was going twice a week at first and now weekly. She’s caring, knowledgeable, and takes the time to really help her patients. I would highly recommend her to anyone recovering from an accident or dealing with chronic pain.
-  - name: "Amanda Yehya"
-    rating: 5
-    date: "2026-03-04"
-    comment: |
-      I can’t recommend this place enough. Dr. Fayad paid close attention to my problem areas and made me feel heard and comfortable throughout the entire appointment. You can tell she’s passionate about helping people feel better, not just rushing patients through. The adjustment itself was excellent — very precise and effective. I noticed relief almost immediately and left feeling confident in the treatment plan.
+      If you’re looking for an RMT who actually gets to the root of the problem, book with Destiny at Form Health. I’ve been seeing her for a couple years now for recurring back issues and acute injuries, and she consistently delivers real relief. Just this week, I hurt myself lifting at work and spent two days barely able to move my left arm or turn my head. After seeing her this morning, I’m already feeling almost 100%. Whether I’m booking in for deep tissue, cupping, myofascial release, or lymphatic drainage, she always knows the exact spots to target. She’s booked out weeks in advance for a reason—can’t recommend her enough.
 ---

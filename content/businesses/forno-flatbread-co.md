@@ -5,7 +5,7 @@ category: "restaurants"
 neighborhood: "Edmonton"
 address: "3418 99 St NW, Edmonton, AB T6E 5X5"
 rating: 4.8
-review_count: 624
+review_count: 684
 tier: "featured"
 phone: "(780) 993-6766"
 website: "http://fornoflatbreadco.com/"
@@ -13,32 +13,28 @@ google_maps: "https://maps.google.com/?cid=16704137101248192247&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/forno-flatbread-co.jpg"
 reviews:
-  - name: "Vidhi Abbi"
+  - name: "Maya"
     rating: 5
     comment: |
-      We are visiting from Toronto and needed something quick before a flight. We are totally blown away by Forno Flatbread.
-      
-      The gentleman running the restaurant gave us his recommendations and was very kind. The food came out hot, fresh, and delicious. The lahmajoun was full of flavour, the haloomi sandwich was perfectly sweet and salty, and our favourite was the sujuk wrapped in pita. All portions were very generous as well.
-      
-      So sad we don’t have this restaurant at home and can only recommend it to anyone who values quality ingredients and taste. What a gem in Edmonton!
-  - name: "SERGIO LEITE"
+      Forno is a very cute and cozy place for breakfast! Comfy atmosphere and nice seating and lighting! Service was very kind and hospitable and understanding!! Lots of creativity and options in the menu. From pizzas to flatbreads and bowls and salads! They make the bread/dough fresh and the quality really shows! Me and my family got a very wide variety of stuff and nothing disappointed. My favourite was the spicy Italian deli. The bread was perfect and the toppings were fresh and it was the perfect amount of spice so that you can get a kick and still enjoy the flavours! Totally recommend!!
+  - name: "Ghada Ahmad"
     rating: 5
     comment: |
-      Fantastic experience! An explosion of delicious flavors. The sandwiches are generously sized and incredibly satisfying. The atmosphere is great, everything is spotless, and the service is excellent. I highly recommend this place to everyone!
-  - name: "New Castle Denny's"
+      Stopped by Forno and had such a great experience! The owner was super friendly and welcoming right from the start.
+      He recommended the tandoori chicken, and it was seriously awesome—super flavorful, juicy, and served on that amazing sesame-crusted bread. We also got the cheese kaake, which was honestly on another level. Everything tasted super fresh.
+      Definitely check this place out if you want great food and awesome hospitality. Will definitely be back!
+  - name: "A.H."
     rating: 5
     comment: |
-      ⭐⭐⭐⭐⭐
-      
-      Forno Flatbread is absolutely delicious! Freshly baked with a perfectly crisp exterior and a soft, fluffy inside, every bite tastes homemade. The quality of the ingredients really stands out, and the authentic flavour ,it's consistently fresh and satisfying. Highly recommended for anyone
-  - name: "WISAM M KEE ALSEBAI"
+      I genuinely enjoyed my experience at Forno Flatbread! The food was absolutely delicious, fresh, and full of flavour. You can tell care goes into the preparation, and every bite was worth it. The atmosphere was welcoming, and the service made the experience even more enjoyable. I would happily come back and recommend Forno Flatbread to anyone looking for a great meal. It’s definitely a place I’ll be visiting again!
+  - name: "Eva Chan"
     rating: 5
     comment: |
-      The ingredients used are very good and of good quality. The sausage is moderately seasoned, but not overly so; you can taste the quality of the meat. The baked falafel is a wonderful, healthy, and delicious option, and I think they're one of the few who have done it. It could have used a little more salt, but that's optional. The dough is thin and delicious. The place is very clean, quiet, and suitable for morning breakfast gatherings. My review is from a chef.
-  - name: "Jamal"
+      I haven’t had Lebanese food yet, so trying it would be a great experience. Their service attitude was excellent, and the price-to-food ratio was outstanding. Unfortunately, I’m leaving Edmonton on Sunday and wanted to visit again, but the shop closes at 5 pm, and when I arrived at 4:40 pm, they were already mopping the floor… 😥
+  - name: "Jeremy Adams"
     rating: 5
     comment: |
-      Absolutely outstanding! We tried the meat pie, Akawi cheese pie, pepperoni pizza, and the power bowl, and every single item was fresh, flavorful, and made with high-quality ingredients. The meat pie was perfectly seasoned, the Akawi cheese pie had an amazing balance of cheesy goodness and crispy crust, the pepperoni pizza was delicious with a perfectly baked dough, and the power bowl was fresh, filling, and packed with flavor. Everything tasted homemade, and the service was friendly and welcoming. We'll definitely be back. Highly recommend!
+      This was the first place I ate when I arrived in Edmonton and to say they exceeded my expectations is an understatement. I’m not sure if the owner is the one who explained the menu, but their explanation and suggestions were perfect. The Spicy Italian deli was more than enough food for me, and the sesame seed bread was killer.
 hours:
   monday: "9:00 AM–8:00 PM"
   tuesday: "9:00 AM–8:00 PM"

@@ -30,14 +30,14 @@ featured: true
 active: true
 date_listed: "2026-10-19"
 reviews:
-  - name: "JM"
-    rating: 5
-    comment: |
-      The flowers were awesome and long lasting i would really recommend to purchase from here
   - name: "Фиритдин Шамилов"
     rating: 5
     comment: |
       High quality and very good price 👏🏻
+  - name: "JM"
+    rating: 5
+    comment: |
+      The flowers were awesome and long lasting i would really recommend to purchase from here
   - name: "Younes Assaad"
     rating: 5
     comment: |

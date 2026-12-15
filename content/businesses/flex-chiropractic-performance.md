@@ -24,7 +24,7 @@ photos:
   - "/photos/flex-chiropractic-performance-g1.jpg"
   - "/photos/flex-chiropractic-performance-g2.jpg"
 rating: 5.0
-review_count: 143
+review_count: 142
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "chiropractors"]
@@ -33,17 +33,16 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Kyra vanVeen"
     rating: 5
-    date: "2026-05-25"
     comment: |
       I have been seeing Dr. Jordan for over a year now and my body feels amazing. I now come only when I need a tune up! The front staff are kind and inviting and keep the space looking fresh!
-  - name: "Vault Psychology"
+  - name: "Jordan Stanton"
     rating: 5
-    date: "2026-07-15"
     comment: |
-      Our clinic consistently refers clients to Flex Chiro and has always felt confident doing so. Jordan, Jesse, and their entire team are fantastic, professional, and welcoming. We trust that our clients will be well cared for and supported when they visit Flex Chiro. We highly recommend them to anyone looking for quality chiropractic care in Sherwood Park.
+      I had an amazing experience at Flex Chiro! The team is incredibly friendly, professional, and genuinely cares about their patients. From the moment I walked in, I felt welcomed and comfortable. The jordan took the time to listen to my concerns and explained everything clearly before starting treatment.
+      
+      After just a few visits, I noticed a huge improvement in my mobility and overall comfort. The clinic is clean, modern, and very well run. I highly recommend Flex Chiro to anyone looking for quality chiropractic and massage care and a team that truly puts patients first!
   - name: "Carina Ness"
     rating: 5
-    date: "2026-04-17"
     comment: |
       Flex Chiropractic is awesome! All of the chiropractors are so knowledgeable and help me when I need adjustments. I have seen most of the chiropractors in the office and each expertise is amazing. I’ve also brought my daughter for adjustments.
       
@@ -52,16 +51,13 @@ reviews:
       The massage therapists especially April is wonderful to work out the kinks.
       
       Great office and people who work there!
+  - name: "Rachel Glendenning"
+    rating: 5
+    comment: |
+      Best chiropractor and massage experience in town! 🌟 The team at Flex Chiropractic is amazing. They helped me with pain after just a few visits. Friendly staff, relaxing environment, and outstanding results. I left feeling completely stress-free and aligned. 10/10!
+      I was seen by Dr. Jesse Schryver in another town and when I moved here I knew I had to come to this practice and most of my colleagues do too! They have a full understanding of what tolls different jobs have on people and set you up to be the best you can be!
   - name: "Kendra Kashi"
     rating: 5
-    date: "2026-06-02"
     comment: |
       I’ve been seeing Dr. Carissa for some time now. She is professional, provides exceptional care, and is so knowledge. It never feels like she is rushing to get through my appointment, and I always leave feeling better. I’m glad I found her to be my chiropractor!
-  - name: "Jordan Stanton"
-    rating: 5
-    date: "2026-03-17"
-    comment: |
-      I had an amazing experience at Flex Chiro! The team is incredibly friendly, professional, and genuinely cares about their patients. From the moment I walked in, I felt welcomed and comfortable. The jordan took the time to listen to my concerns and explained everything clearly before starting treatment.
-      
-      After just a few visits, I noticed a huge improvement in my mobility and overall comfort. The clinic is clean, modern, and very well run. I highly recommend Flex Chiro to anyone looking for quality chiropractic and massage care and a team that truly puts patients first!
 ---

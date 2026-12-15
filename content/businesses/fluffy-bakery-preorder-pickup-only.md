@@ -14,8 +14,8 @@ latitude: 53.437741
 longitude: -113.579276
 photos:
   - "/photos/fluffy-bakery-preorder-pickup-only-g1.jpg"
-rating: 4.9
-review_count: 52
+rating: 4.8
+review_count: 53
 price_range: "$$"
 amenities:
   - "Delivery"
@@ -23,19 +23,21 @@ tags: ["edmonton", "pastries"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Jason"
+    rating: 1
+    comment: |
+      An $85 fresh cream mango strawberry cake.
+      I ordered a fresh cream cake with mango and strawberry, but received a cake buried under cheap icing that tasted worse than something you'd get from Walmart.
+      I’ve never seen anyone make a genoise this poorly.
+      The sponge was absurdly thick and dry, the amount of fresh cream was barely a trace there was virtually no moisture to be found.
+      The decoration was painfully amateur, and the lettering was practically illegible, apparently because using another icing color was too much effort.
+      Bringing this and calling it a birthday cake felt worse than showing up without one.
   - name: "Michelle Lee"
     rating: 5
-    date: "2025-12-08"
     comment: |
       So happy with the cake we received from Fluffy Bakery for my daughter’s birthday!  The cake matched our 80s prom night theme perfectly and was even better than the inspo pic sent.  We requested a chocolate cake with salted caramel filling.  It was absolutely delicious, but after sitting on my counter for 3 hours, it started to droop and ooze out caramel so I would recommend serving directly out of the fridge if you choose the caramel filling.  I would get the exact same combination again next time, it was that good. 😋
-  - name: "Nikoo Najand"
-    rating: 5
-    date: "2026-03-25"
-    comment: |
-      I ordered the vegan chocolate cake with mango from Fluffy Bakery and the cake was beautiful and delicious! The cake was moist, light, and not too sweet and the vegan buttercream was the perfect balance against the mango filling. I'm thrilled to have found a bakery that offers vegan cakes and I will definately order again. They were even able to accommodate an earlier pick up time after an ordering glitch which I'm very thankful for
   - name: "Raman Sidhu"
     rating: 5
-    date: "2025-09-17"
     comment: |
       Very Disappointing Experience – Never Ordering Again
       
@@ -52,9 +54,12 @@ reviews:
       This shows how careless and shameless some home bakers can be. There is no customer service, no accountability, and no care for the customer’s health.
       
       ⚠️ I strongly caution anyone considering ordering from her – no matter how loyal you are, you cannot expect good service or safe food. Don’t waste your money or risk your family’s health. Baker, I don’t know with what audacity you would even try to respond to this. I am beyond disappointed.
+  - name: "Matilda Lasisi"
+    rating: 5
+    comment: |
+      What can I say, Rana 👏👏🥰the cake came out so beautiful and tasted goooodddddd. The delivery was on time. My Hubby was so happy because he's a Barcelona fan. Wonderful experience. Would definitely be calling again🤗
   - name: "Saja B"
     rating: 5
-    date: "2023-06-14"
     comment: |
       Definitely deserves a 5 stars! We were so happy and satisfied with our cake, it was so neat, elegant and delicious. Professional treatment and great customer service. We are very thankful for Fluffy Bakery & More ❤️
 ---

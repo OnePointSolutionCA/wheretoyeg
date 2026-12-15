@@ -29,10 +29,6 @@ reviews:
       The feedback across our team was remarkably consistent: people actually enjoyed the experience and loved their photos. That's a rare combination.
       
       If you're looking for someone who doesn't just take great photos but knows how to bring out the best in people, Andrei is an exceptional choice. We wouldn't hesitate to work with him again.
-  - name: "Elyse Dzenick"
-    rating: 5
-    comment: |
-      Andrei is great and makes you feel so at ease!! He did some dance photos and headshots for modelling and they turned out incredible. Highly recommend him for any of your headshots, events, or professional photography needs.
   - name: "La Connexional"
     rating: 5
     comment: |
@@ -41,6 +37,15 @@ reviews:
       His professionalism and dedication make him the best photographer we’ve ever worked with. If you’re looking for someone who can capture the unique atmosphere of your event, Andre is your guy. We highly recommend his services!
       
       Thank you, Andrei and Flux Media YEG, for your amazing work and for helping us preserve our event memories so beautifully.
+  - name: "Elyse Dzenick"
+    rating: 5
+    comment: |
+      Andrei is great and makes you feel so at ease!! He did some dance photos and headshots for modelling and they turned out incredible. Highly recommend him for any of your headshots, events, or professional photography needs.
+  - name: "Gina Murillo"
+    rating: 5
+    comment: |
+      Andrei is AMAZING. From our engagement to the wedding, he was incredible! I am obsessed with our entire gallery of
+      Photos ! we asked him to focus more on candid moments and he delivered ! Every guest noticed him working his butt off snapping pictures of everyone and capturing all those moments!  He had lots of fresh ideas for the portrait photos and captured a lot of candid moments, very professional, and helped us manage and organize family photos 10/10
   - name: "Ali Dahrouj"
     rating: 5
     comment: |
@@ -49,11 +54,6 @@ reviews:
       He has a very professional studio and gear, he had the headshot I wanted maybe within 30 minutes, and within 48 hours I had my edited cleaned up picture ready to go.
       
       He is great to work with no complaints I would go to him again.
-  - name: "Gina Murillo"
-    rating: 5
-    comment: |
-      Andrei is AMAZING. From our engagement to the wedding, he was incredible! I am obsessed with our entire gallery of
-      Photos ! we asked him to focus more on candid moments and he delivered ! Every guest noticed him working his butt off snapping pictures of everyone and capturing all those moments!  He had lots of fresh ideas for the portrait photos and captured a lot of candid moments, very professional, and helped us manage and organize family photos 10/10
 hours:
   monday: "9:00 AM–10:00 PM"
   tuesday: "9:00 AM–10:00 PM"

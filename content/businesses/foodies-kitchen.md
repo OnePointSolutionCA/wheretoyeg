@@ -14,17 +14,17 @@ latitude: 53.619480
 longitude: -113.611104
 hours:
   monday: "Closed"
-  tuesday: "9:00 AM–7:00 PM"
+  tuesday: "11:00 AM–7:00 PM"
   wednesday: "11:00 AM–7:00 PM"
   thursday: "11:00 AM–7:00 PM"
-  friday: "11:00 AM–7:00 PM"
-  saturday: "11:00 AM–7:00 PM"
+  friday: "Closed"
+  saturday: "11:00 AM–6:00 PM"
   sunday: "12:00 PM–3:00 PM"
 photos:
   - "/photos/foodies-kitchen-g1.jpg"
   - "/photos/foodies-kitchen-g2.jpg"
 rating: 4.8
-review_count: 147
+review_count: 150
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -38,12 +38,14 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Emz"
     rating: 5
-    date: "2026-05-21"
     comment: |
       Finally found the good tasting, and very authentic Lomi Batangas. The broth is the right thickness and flavorful. It is loaded with toppings, not salty and not oily. We also tried the Chicken Inasal and also rich in flavor. The owners very nice and welcoming. All foods are made to order and cooked to perfection. It is really worth a drive to try this restaurant. We are very satisfied with our experience, will definitely coming back.
+  - name: "Logan Irvine"
+    rating: 5
+    comment: |
+      Foodies Kitchen in St. Albert is fantastic! Their tapsilog is easily one of the best I’ve had. Great flavour, delicious food, and generous portions. If you’re craving authentic Filipino food, I highly recommend giving this place a try. Definitely worth coming back for!
   - name: "Mich reanz"
     rating: 5
-    date: "2026-07-10"
     comment: |
       The first Filipino catering service/restaurant in town, and we couldn't be happier with our experience! ❤️
       
@@ -54,19 +56,12 @@ reviews:
       Maraming salamat po once again! ❤️🙏
       
       Mich&Ren
-  - name: "Janine Arcilla"
-    rating: 5
-    date: "2025-10-26"
-    comment: |
-      Good food and great value! We ordered food trays for a party and requested a few restrictions for the dishes, they were very accommodating. Communication was easy, and the whole transaction went smoothly. We were greeted by the owner and the chef upon pickup, and they even let us borrow food storage containers for easier transport. Highly recommend!
   - name: "Aaron Denise"
     rating: 5
-    date: "2025-02-01"
     comment: |
       My friends and I had a wonderful experience in this restaurant. The atmosphere was warm and inviting, creating the perfect setting for a relaxed meal. The food was delicious, with a great variety of options that didn't disappoint especially if you’re craving for a Pinas experience. I am also from Batangas, so believe me when I say I know the taste of an authentic lomi. Definitely worth giving a shot!
-  - name: "Kimberly A"
+  - name: "Janine Arcilla"
     rating: 5
-    date: "2026-03-22"
     comment: |
-      We had such a great experience at this Filipino restaurant 🤍 Everything we ordered was amazing especially the lomi and chami, both were so flavourful and comforting. It honestly felt like home with every bite. Definitely coming back!
+      Good food and great value! We ordered food trays for a party and requested a few restrictions for the dishes, they were very accommodating. Communication was easy, and the whole transaction went smoothly. We were greeted by the owner and the chef upon pickup, and they even let us borrow food storage containers for easier transport. Highly recommend!
 ---
