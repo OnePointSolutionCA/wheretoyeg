@@ -21,6 +21,7 @@ WhereToYEG is a hand-picked directory of local businesses in Edmonton, Alberta, 
 - Blog: https://wheretoyeg.ca/blog
 - Neighborhoods: https://wheretoyeg.ca/neighborhoods
 - Collections: https://wheretoyeg.ca/collections
+- Events in Edmonton (today, this weekend and upcoming): https://wheretoyeg.ca/events
 - Get listed: https://wheretoyeg.ca/get-listed
 - About: https://wheretoyeg.ca/about
 - Contact: https://wheretoyeg.ca/contact

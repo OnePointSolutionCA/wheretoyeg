@@ -67,6 +67,7 @@ Blog index: https://wheretoyeg.ca/blog
 
 - Search: https://wheretoyeg.ca/search — Full-text search across all listings
 - Collections: https://wheretoyeg.ca/collections — Curated business collections by theme
+- Events in Edmonton: https://wheretoyeg.ca/events. Hockey, concerts, theatre, festivals and free family events, each with dates, times, venue and a link to the official page
 - Get Listed: https://wheretoyeg.ca/get-listed — Submit a business for inclusion
 - About: https://wheretoyeg.ca/about
 - Contact: https://wheretoyeg.ca/contact

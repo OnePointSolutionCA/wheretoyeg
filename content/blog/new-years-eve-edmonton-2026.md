@@ -66,4 +66,5 @@ If you would rather skip the crowds, these are easy ways to spend the day or eve
 
 - **Skate outside:** the [Victoria Park skating oval](/activities-fun/victoria-park-skating-oval), the [Rundle Park skating iceway](/activities-fun/rundle-park-outdoor-skating-iceway) or the [Ice District skating rink](/activities-fun/ice-district-skating-rink) downtown.
 - **Go see the lights:** Candy Cane Lane runs until January 2. Our [Christmas lights in Edmonton guide](/blog/christmas-lights-edmonton-2026) has the dates.
+- **See what else is on:** our [Edmonton events](/events) page has dates and times for the weeks around New Year's.
 - **Plan more winter fun:** see our [winter things to do in Edmonton](/blog/winter-things-to-do-edmonton-2026) and [things to do with kids in Edmonton](/blog/things-to-do-with-kids-edmonton).

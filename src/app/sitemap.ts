@@ -4,6 +4,8 @@ import { getBusinesses, getCategories } from "@/lib/content";
 import { getBlogPosts } from "@/lib/blog";
 import { COLLECTIONS } from "@/lib/collections";
 import { OCCASIONS, OCCASIONS_PATH } from "@/lib/occasions";
+import events from "@/data/events.json";
+import { EVENTS_PATH } from "@/lib/events";
 import { HUB_MIN, SUB_INDEX, allHubs, duplicateCanonicals, hubHref, hubIndexed, isRedundantSubHub, isThinListing } from "@/lib/areas";
 import { areaSlug } from "@/lib/place";
 import type { Business } from "@/lib/types";
@@ -101,6 +103,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         .map((s) => entry(`/${c.slug}/${s.slug}`, 0.7, bySub(`${c.slug}/${s.slug}`))),
     ),
     entry("/halal-restaurants", 0.8, halal),
+    entry(EVENTS_PATH, 0.9, newest(events.map((e) => day(e.checked, today)))),
     ...hubs.map((h) =>
       entry(
         hubHref(h.category, h.area, h.sub),

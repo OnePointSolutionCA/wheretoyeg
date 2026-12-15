@@ -1,0 +1,1098 @@
+[
+  {
+    "slug": "edmonton-oilers-home-games",
+    "name": "Edmonton Oilers home games",
+    "types": [
+      "hockey"
+    ],
+    "venue": "Rogers Place",
+    "address": "10220 104 Avenue NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.rogersplace.com/events/",
+    "summary": "NHL hockey in the ICE District. Doors open an hour before puck drop.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2026-12-17",
+        "s": "19:00",
+        "l": "vs. Stars"
+      },
+      {
+        "d": "2026-12-19",
+        "s": "14:30",
+        "l": "vs. Mammoth"
+      },
+      {
+        "d": "2026-12-20",
+        "s": "18:00",
+        "l": "vs. Ducks"
+      },
+      {
+        "d": "2027-01-07",
+        "s": "19:00",
+        "l": "vs. Panthers"
+      },
+      {
+        "d": "2027-01-09",
+        "s": "14:30",
+        "l": "vs. Islanders"
+      },
+      {
+        "d": "2027-01-11",
+        "s": "19:30",
+        "l": "vs. Lightning"
+      },
+      {
+        "d": "2027-01-13",
+        "s": "20:00",
+        "l": "vs. Sharks"
+      },
+      {
+        "d": "2027-01-15",
+        "s": "19:00",
+        "l": "vs. Blue Jackets"
+      },
+      {
+        "d": "2027-01-17",
+        "s": "18:00",
+        "l": "vs. Jets"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "edmonton-oil-kings-home-games",
+    "name": "Edmonton Oil Kings home games",
+    "types": [
+      "hockey",
+      "family"
+    ],
+    "venue": "Rogers Place",
+    "address": "10220 104 Avenue NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.rogersplace.com/events/",
+    "summary": "WHL junior hockey in the same rink the Oilers play in.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2026-12-18",
+        "s": "19:00",
+        "l": "vs. Rebels"
+      },
+      {
+        "d": "2027-01-10",
+        "s": "16:00",
+        "l": "vs. Hitmen"
+      },
+      {
+        "d": "2027-01-16",
+        "s": "14:00",
+        "l": "vs. Rockets"
+      },
+      {
+        "d": "2027-01-17",
+        "s": "12:00",
+        "l": "vs. Warriors"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "world-juniors-2027",
+    "name": "2027 World Junior Hockey Championship",
+    "types": [
+      "hockey"
+    ],
+    "venue": "Rogers Place",
+    "address": "10220 104 Avenue NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.rogersplace.com/2027-iihf-world-junior-championship/",
+    "summary": "The world's best under 20 players, with Canada's group games and both medal games at Rogers Place. Red Deer hosts the other group.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2026-12-22",
+        "s": "17:00",
+        "l": "Canada vs. Sweden, pre tournament"
+      },
+      {
+        "d": "2026-12-26",
+        "s": "12:00",
+        "l": "Czechia vs. Norway"
+      },
+      {
+        "d": "2026-12-26",
+        "s": "17:00",
+        "l": "Canada vs. Switzerland"
+      },
+      {
+        "d": "2026-12-27",
+        "s": "12:00",
+        "l": "Latvia vs. Czechia"
+      },
+      {
+        "d": "2026-12-27",
+        "s": "17:00",
+        "l": "Switzerland vs. Norway"
+      },
+      {
+        "d": "2026-12-28",
+        "s": "17:00",
+        "l": "Canada vs. Latvia"
+      },
+      {
+        "d": "2026-12-29",
+        "s": "12:00",
+        "l": "Switzerland vs. Czechia"
+      },
+      {
+        "d": "2026-12-29",
+        "s": "17:00",
+        "l": "Norway vs. Canada"
+      },
+      {
+        "d": "2026-12-30",
+        "s": "13:00",
+        "l": "Norway vs. Latvia"
+      },
+      {
+        "d": "2026-12-31",
+        "s": "12:00",
+        "l": "Latvia vs. Switzerland"
+      },
+      {
+        "d": "2026-12-31",
+        "s": "17:00",
+        "l": "Czechia vs. Canada"
+      },
+      {
+        "d": "2027-01-02",
+        "s": "10:00",
+        "l": "Relegation game"
+      },
+      {
+        "d": "2027-01-02",
+        "s": "14:30",
+        "l": "Quarter final"
+      },
+      {
+        "d": "2027-01-02",
+        "s": "19:30",
+        "l": "Quarter final"
+      },
+      {
+        "d": "2027-01-04",
+        "s": "15:30",
+        "l": "Semi final"
+      },
+      {
+        "d": "2027-01-04",
+        "s": "19:30",
+        "l": "Semi final"
+      },
+      {
+        "d": "2027-01-05",
+        "s": "15:30",
+        "l": "Bronze medal game"
+      },
+      {
+        "d": "2027-01-05",
+        "s": "19:30",
+        "l": "Gold medal game"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "celebrate-the-season-legislature",
+    "name": "Celebrate the Season at the Alberta Legislature",
+    "types": [
+      "holiday",
+      "music",
+      "family"
+    ],
+    "venue": "Legislature Building Rotunda",
+    "address": "Alberta Legislature grounds, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.assembly.ab.ca/visit/events/celebrate-the-season",
+    "summary": "Local choirs and bands perform under the dome. Go in by the West Doors and allow time for security. Seating is limited, so plan to stand.",
+    "price": "Free",
+    "free": true,
+    "sessions": [
+      {
+        "d": "2026-12-16",
+        "s": "12:00",
+        "e": "13:00"
+      },
+      {
+        "d": "2026-12-17",
+        "s": "12:00",
+        "e": "13:00"
+      },
+      {
+        "d": "2026-12-18",
+        "s": "12:00",
+        "e": "13:00"
+      },
+      {
+        "d": "2026-12-18",
+        "s": "18:30",
+        "e": "19:30"
+      },
+      {
+        "d": "2026-12-19",
+        "s": "18:30",
+        "e": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "edmonton-christmas-market",
+    "name": "Edmonton Christmas Market",
+    "types": [
+      "holiday",
+      "family",
+      "market"
+    ],
+    "venue": "Fort Edmonton Park",
+    "address": "7000 143 Street NW, Edmonton",
+    "area": "Southwest Edmonton",
+    "url": "https://www.yegxmasmarket.com/",
+    "summary": "The last weekend of the season: market huts, live shows and a carousel along the park's old streets.",
+    "price": "Adults $21.95 online",
+    "listing": "/activities-fun/fort-edmonton-park",
+    "sessions": [
+      {
+        "d": "2026-12-17",
+        "s": "16:00",
+        "e": "21:00"
+      },
+      {
+        "d": "2026-12-18",
+        "s": "16:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-19",
+        "s": "12:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-20",
+        "s": "12:00",
+        "e": "20:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "a-very-merry-pops",
+    "name": "A Very Merry Pops with the Edmonton Symphony",
+    "types": [
+      "holiday",
+      "music",
+      "family"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/eso/2026/a-very-merry-pops/",
+    "summary": "Christmas carols and holiday favourites played by the full orchestra. Bob Bernhardt conducts.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2026-12-18",
+        "s": "19:30"
+      },
+      {
+        "d": "2026-12-19",
+        "s": "14:00"
+      },
+      {
+        "d": "2026-12-19",
+        "s": "19:30"
+      },
+      {
+        "d": "2026-12-22",
+        "s": "19:30"
+      },
+      {
+        "d": "2026-12-23",
+        "s": "14:00"
+      },
+      {
+        "d": "2026-12-23",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "ukrainian-nutcracker-shumka",
+    "name": "Canada's Ukrainian Nutcracker by Shumka",
+    "types": [
+      "holiday",
+      "theatre",
+      "family"
+    ],
+    "venue": "Northern Alberta Jubilee Auditorium",
+    "address": "11455 87 Avenue NW, Edmonton",
+    "area": "University area",
+    "url": "https://www.jubileeauditorium.com/edmonton/canadas-ukrainian-nutcracker-presented-shumka",
+    "summary": "The Nutcracker told through Ukrainian folk dance, with a cast of more than 70 from Edmonton's Shumka company and school.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2026-12-19",
+        "s": "14:00"
+      },
+      {
+        "d": "2026-12-19",
+        "s": "19:30"
+      },
+      {
+        "d": "2026-12-20",
+        "s": "14:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "free-skate-with-santa-st-albert",
+    "name": "Free Skate with Santa",
+    "types": [
+      "holiday",
+      "family"
+    ],
+    "venue": "Servus Place",
+    "address": "400 Campbell Road, St. Albert",
+    "area": "St. Albert",
+    "url": "https://stalbert.ca/events/calendar/recreation/free-santa-skate/?date=1797699600",
+    "summary": "Drop in skating with Santa, games and candy canes. No registration. Bring a helmet, and note that skate aids are not allowed on the ice.",
+    "price": "Free",
+    "free": true,
+    "sessions": [
+      {
+        "d": "2026-12-19",
+        "s": "11:00",
+        "e": "14:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "little-match-girl-passion",
+    "name": "The Little Match Girl Passion by Pro Coro Canada",
+    "types": [
+      "holiday",
+      "music"
+    ],
+    "venue": "All Saints' Anglican Cathedral",
+    "address": "10035 103 Street NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.procoro.ca/",
+    "summary": "Edmonton's professional choir sings David Lang's piece, based on the Hans Christian Andersen story.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2026-12-20",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "hollywood-for-the-holidays",
+    "name": "Hollywood for the Holidays with the Edmonton Symphony",
+    "types": [
+      "music",
+      "family"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/eso/2026/hollywood-for-the-holidays/",
+    "summary": "Movie music played live, from Beauty and the Beast to Superman and La La Land.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2026-12-28",
+        "s": "19:30"
+      },
+      {
+        "d": "2026-12-29",
+        "s": "14:00"
+      },
+      {
+        "d": "2026-12-29",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "new-years-eve-downtown-edmonton",
+    "name": "New Year's Eve Downtown Festival and Fireworks",
+    "types": [
+      "holiday",
+      "family",
+      "festival"
+    ],
+    "venue": "Sir Winston Churchill Square and City Hall",
+    "address": "1 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.edmonton.ca/attractions_events/schedule_festivals_events/new-years-eve",
+    "summary": "Live music and activities from 6 PM, then two fireworks shows, at 8:30 PM and midnight. City buses and the LRT are free from 6 PM.",
+    "price": "Free",
+    "free": true,
+    "sessions": [
+      {
+        "d": "2026-12-31",
+        "s": "18:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "new-years-festival-sherwood-park",
+    "name": "Strathcona County New Year's Festival",
+    "types": [
+      "holiday",
+      "family",
+      "festival"
+    ],
+    "venue": "Broadmoor Lake Park area",
+    "address": "Sherwood Park",
+    "area": "Sherwood Park",
+    "url": "https://strathcona.ca/recreation-events/festivals-and-events/new-years-eve-festival",
+    "summary": "An early night for families, with activities from 6 PM and fireworks over Broadmoor Lake Park at 8 PM. Food bank donations are collected.",
+    "price": "Free",
+    "free": true,
+    "sessions": [
+      {
+        "d": "2026-12-31",
+        "s": "18:00",
+        "e": "20:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "new-years-eve-fireworks-st-albert",
+    "name": "St. Albert New Year's Eve Fireworks",
+    "types": [
+      "holiday",
+      "family"
+    ],
+    "venue": "Meadowview Ball Diamonds launch site",
+    "address": "St. Albert",
+    "area": "St. Albert",
+    "url": "https://stalbert.ca/events/calendar/community/new-years-eve-fireworks/",
+    "summary": "Fireworks at 8:30 PM. The launch site itself is closed to the public, so check the city's page for the best places to watch.",
+    "price": "Free",
+    "free": true,
+    "sessions": [
+      {
+        "d": "2026-12-31",
+        "s": "20:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "new-years-eve-beach-ball",
+    "name": "New Year's Eve Beach Ball",
+    "types": [
+      "holiday",
+      "family"
+    ],
+    "venue": "World Waterpark, West Edmonton Mall",
+    "address": "8882 170 Street NW, Edmonton",
+    "area": "West Edmonton",
+    "url": "https://www.wem.ca/events/new-years-eve-beach-ball-2027/",
+    "summary": "Swap the parka for the wave pool, with a live DJ and an indoor fireworks finale at midnight.",
+    "price": "Ticketed",
+    "listing": "/activities-fun/world-waterpark",
+    "sessions": [
+      {
+        "d": "2026-12-31",
+        "s": "18:00",
+        "e": "24:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "salute-to-vienna",
+    "name": "Salute to Vienna New Year's Concert",
+    "types": [
+      "music"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/other/2027/salute-to-vienna-new-years-concert/",
+    "summary": "Waltzes, overtures and arias with the Strauss Symphony of Canada.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-01-03",
+        "s": "14:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "undertale-determination-symphony",
+    "name": "UNDERTALE: The Determination Symphony",
+    "types": [
+      "music"
+    ],
+    "venue": "Northern Alberta Jubilee Auditorium",
+    "address": "11455 87 Avenue NW, Edmonton",
+    "area": "University area",
+    "url": "https://www.jubileeauditorium.com/edmonton/undertale-determination-symphony",
+    "summary": "A 25 piece orchestra plays the music of the indie game while gameplay runs on a big screen.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-01-09",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "mrs-doubtfire-musical",
+    "name": "Mrs. Doubtfire, the musical",
+    "types": [
+      "theatre",
+      "family"
+    ],
+    "venue": "Northern Alberta Jubilee Auditorium",
+    "address": "11455 87 Avenue NW, Edmonton",
+    "area": "University area",
+    "url": "https://www.jubileeauditorium.com/edmonton/mrs-doubtfire",
+    "summary": "The stage musical based on the film, here for one week.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-01-12",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-01-13",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-01-14",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-01-15",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-01-16",
+        "s": "14:00"
+      },
+      {
+        "d": "2027-01-16",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-01-17",
+        "s": "14:00"
+      },
+      {
+        "d": "2027-01-17",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "the-stranger-classic-albums-live",
+    "name": "Billy Joel's The Stranger by Classic Albums Live",
+    "types": [
+      "music"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/other/2027/joel-the-stranger/",
+    "summary": "Classic Albums Live performs the 1977 album on stage. Billy Joel himself does not appear.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-01-15",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "rivercity-bluegrass-festival",
+    "name": "RiverCity Bluegrass Festival",
+    "types": [
+      "music",
+      "festival"
+    ],
+    "venue": "Edmonton Inn and Conference Centre",
+    "address": "11834 Kingsway NW, Edmonton",
+    "area": "Central Edmonton",
+    "url": "https://exploreedmonton.com/event-calendar/rivercity-bluegrass-festival",
+    "summary": "A weekend of bluegrass, with Lonesome Ace Stringband and Amanda Cook on the bill.",
+    "price": "Ticketed",
+    "from": "2027-01-15",
+    "to": "2027-01-17",
+    "hours": "See the event page for set times",
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "deep-freeze-festival",
+    "name": "Deep Freeze: A Byzantine Winter Festival",
+    "types": [
+      "festival",
+      "family"
+    ],
+    "venue": "Alberta Avenue",
+    "address": "118 Avenue NW between 90 and 95 Street, Edmonton",
+    "area": "North Edmonton",
+    "url": "https://www.deepfreezefest.ca/",
+    "summary": "Ice carving, deep freezer races, music, food trucks and an artisan market on 118 Avenue, for the festival's 20th year. Saturday ends with fireworks at 9 PM.",
+    "price": "Free",
+    "free": true,
+    "sessions": [
+      {
+        "d": "2027-01-16",
+        "s": "12:00",
+        "e": "21:00"
+      },
+      {
+        "d": "2027-01-17",
+        "s": "12:00",
+        "e": "18:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "edmonton-pet-expo",
+    "name": "Edmonton Pet Expo",
+    "types": [
+      "market",
+      "family"
+    ],
+    "venue": "Edmonton EXPO Centre",
+    "address": "7515 118 Avenue NW, Edmonton",
+    "area": "North Edmonton",
+    "url": "https://edmontonexpocentre.com/events/edmonton-pet-expo-2027/",
+    "summary": "Meet animals from local rescues, clubs and breeders, and ask the experts about care and training. Leave your own pets at home.",
+    "price": "$18.50 for ages 16 and up, 5 and under free, plus fees",
+    "sessions": [
+      {
+        "d": "2027-01-16",
+        "s": "10:00",
+        "e": "17:00"
+      },
+      {
+        "d": "2027-01-17",
+        "s": "10:00",
+        "e": "17:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "firebird-and-friends",
+    "name": "The Firebird and Friends, Symphony for Kids",
+    "types": [
+      "music",
+      "family"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/eso/2027/the-firebird-and-friends/",
+    "summary": "An orchestra concert made for children, conducted by Shah Sadikov.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-01-17",
+        "s": "14:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "seong-jin-cho-piano",
+    "name": "Seong-Jin Cho piano recital",
+    "types": [
+      "music"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/other/2027/seong-jin-cho-solo-piano-recital/",
+    "summary": "A solo evening with the pianist who won the International Chopin Piano Competition in 2015.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-01-17",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "the-waltz-shadow-theatre",
+    "name": "The Waltz by Shadow Theatre",
+    "types": [
+      "theatre"
+    ],
+    "venue": "Varscona Theatre",
+    "address": "83 Avenue NW, Edmonton",
+    "area": "Old Strathcona",
+    "url": "https://www.shadowtheatre.org/shows/the_waltz",
+    "summary": "A Filipino Canadian love story set over one prairie evening in 1993. 80 minutes, recommended for ages 10 and up.",
+    "price": "Ticketed",
+    "from": "2027-01-20",
+    "to": "2027-02-07",
+    "daysVary": true,
+    "hours": "Show days vary, check the theatre's page",
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "edmonton-renovation-show",
+    "name": "Edmonton Renovation Show",
+    "types": [
+      "market"
+    ],
+    "venue": "Edmonton EXPO Centre",
+    "address": "7515 118 Avenue NW, Edmonton",
+    "area": "North Edmonton",
+    "url": "https://edmontonexpocentre.com/events/edmonton-renovation-show/",
+    "summary": "More than 150 local exhibitors in one place if you are planning work on your home.",
+    "price": "Adults $14, ages 12 and under free",
+    "sessions": [
+      {
+        "d": "2027-01-29",
+        "s": "12:00",
+        "e": "20:00"
+      },
+      {
+        "d": "2027-01-30",
+        "s": "10:00",
+        "e": "20:00"
+      },
+      {
+        "d": "2027-01-31",
+        "s": "10:00",
+        "e": "18:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "edmonton-opera-magic-flute",
+    "name": "The Magic Flute by Edmonton Opera",
+    "types": [
+      "music",
+      "theatre"
+    ],
+    "venue": "Northern Alberta Jubilee Auditorium",
+    "address": "11455 87 Avenue NW, Edmonton",
+    "area": "University area",
+    "url": "https://www.jubileeauditorium.com/edmonton/edmonton-opera-magic-flute",
+    "summary": "Mozart's fairy tale opera in a new production with the Edmonton Symphony Orchestra.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-02-04",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-02-06",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "edmonton-rv-show",
+    "name": "Edmonton RV Adventure Sale and Show",
+    "types": [
+      "market"
+    ],
+    "venue": "Edmonton EXPO Centre",
+    "address": "7515 118 Avenue NW, Edmonton",
+    "area": "North Edmonton",
+    "url": "https://edmontonexpocentre.com/events/rv-adventure-sale-show/",
+    "summary": "Walk through new RVs and compare dealers under one roof before camping season.",
+    "price": "$20",
+    "sessions": [
+      {
+        "d": "2027-02-04",
+        "s": "12:00",
+        "e": "20:00"
+      },
+      {
+        "d": "2027-02-05",
+        "s": "12:00",
+        "e": "20:00"
+      },
+      {
+        "d": "2027-02-06",
+        "s": "10:00",
+        "e": "20:00"
+      },
+      {
+        "d": "2027-02-07",
+        "s": "10:00",
+        "e": "17:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "musical-mornings-we-are-family",
+    "name": "Musical Mornings: We Are Family",
+    "types": [
+      "music",
+      "family"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/eso/2027/musical-mornings-we-are-family/",
+    "summary": "A short concert made for ages 1 to 5.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-02-13",
+        "s": "09:00"
+      },
+      {
+        "d": "2027-02-13",
+        "s": "11:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "candy-cane-lane",
+    "name": "Candy Cane Lane",
+    "types": [
+      "holiday",
+      "family"
+    ],
+    "venue": "148 Street, Crestwood",
+    "address": "148 Street NW from 92 to 99 Avenue, Edmonton",
+    "area": "West Edmonton",
+    "url": "https://www.crestwoodcommunityleague.ca/candycanelane",
+    "summary": "A whole street of decorated homes, a tradition for more than 50 years. The street is closed to cars on December 23 so you can walk it. Bring something for the food bank.",
+    "price": "Free",
+    "free": true,
+    "from": "2026-12-11",
+    "to": "2027-01-02",
+    "hours": "Dusk to 11 PM nightly",
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "glow-christmas-festival",
+    "name": "Glow Christmas Festival: The Magic Toy Shop",
+    "types": [
+      "holiday",
+      "family"
+    ],
+    "venue": "Edmonton EXPO Centre",
+    "address": "7515 118 Avenue NW, Edmonton",
+    "area": "North Edmonton",
+    "url": "https://glowyeg.ca/",
+    "summary": "More than a million lights indoors, with a big play zone, mini golf and Santa. A good pick for a very cold day.",
+    "price": "From $17.99 plus fees, 3 and under free",
+    "from": "2026-12-03",
+    "to": "2026-12-31",
+    "skip": [
+      "2026-12-25"
+    ],
+    "hours": "Opening times vary by day, closed December 25",
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "zoominescence",
+    "name": "Zoominescence at the Edmonton Valley Zoo",
+    "types": [
+      "holiday",
+      "family"
+    ],
+    "venue": "Edmonton Valley Zoo",
+    "address": "13315 Buena Vista Road NW, Edmonton",
+    "area": "West Edmonton",
+    "url": "https://www.buildingourzoo.com/events/zoominescence/",
+    "summary": "Walk the zoo after dark past animal light sculptures made by local artists.",
+    "price": "Adults $16.95, ages 2 to 12 $10.50 online, under 2 free",
+    "season": true,
+    "hours": "5 to 10 PM, last entry 9 PM, closed December 24 and 25",
+    "sessions": [
+      {
+        "d": "2026-12-18",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-19",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-20",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-21",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-22",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-23",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-26",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-27",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-28",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-29",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-30",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2026-12-31",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2027-01-01",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2027-01-02",
+        "s": "17:00",
+        "e": "22:00"
+      },
+      {
+        "d": "2027-01-03",
+        "s": "17:00",
+        "e": "22:00"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "magic-of-lights",
+    "name": "Magic of Lights drive through",
+    "types": [
+      "holiday",
+      "family"
+    ],
+    "venue": "RAD Torque Raceway",
+    "address": "50342 Range Road 253, Leduc County",
+    "area": "Near the airport",
+    "url": "https://magicoflights.com/locations/edmonton-ab/",
+    "summary": "A 2.7 km drive past more than 2 million lights without leaving the car.",
+    "price": "From $37 per vehicle online",
+    "from": "2026-11-20",
+    "to": "2027-01-02",
+    "hours": "Sunday to Thursday 5 to 9 PM, Friday and Saturday 5 to 10 PM, check the page for December 24 and 25",
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "classic-christmas-muttart",
+    "name": "Classic Christmas at the Muttart Conservatory",
+    "types": [
+      "holiday",
+      "family"
+    ],
+    "venue": "Muttart Conservatory",
+    "address": "9626 96A Street NW, Edmonton",
+    "area": "Central Edmonton",
+    "url": "https://www.edmonton.ca/attractions_events/muttart-conservatory",
+    "summary": "Trees, poinsettias and a wooden train inside the warm feature pyramid, with a Santa's chair for photos. Wednesdays after 5 PM are adults only.",
+    "price": "Regular admission",
+    "listing": "/activities-fun/muttart-conservatory",
+    "from": "2026-11-21",
+    "to": "2027-01-03",
+    "skip": [
+      "2026-12-25"
+    ],
+    "hours": "10 AM to 5 PM, Wednesday and Thursday to 9 PM",
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "a-christmas-carol-citadel",
+    "name": "A Christmas Carol at the Citadel Theatre",
+    "types": [
+      "holiday",
+      "theatre",
+      "family"
+    ],
+    "venue": "Citadel Theatre",
+    "address": "9828 101A Avenue NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://citadeltheatre.com/productions/a-christmas-carol-26/",
+    "summary": "The Citadel's holiday staging of the Dickens ghost story. Recommended for ages 6 and up.",
+    "price": "Ticketed",
+    "from": "2026-11-21",
+    "to": "2026-12-24",
+    "daysVary": true,
+    "hours": "Show days vary, check the theatre's page",
+    "checked": "2026-12-15"
+  },
+  {
+    "slug": "jack-and-the-beanstalk-panto",
+    "name": "Jack and the Beanstalk: An E-Town Panto",
+    "types": [
+      "holiday",
+      "theatre",
+      "family"
+    ],
+    "venue": "The Roxy Theatre",
+    "address": "10708 124 Street NW, Edmonton",
+    "area": "124 Street",
+    "url": "https://theatrenetwork.ca/mainstage/",
+    "summary": "A rock and roll pantomime with Edmonton jokes and 22 hit songs.",
+    "price": "Ticketed",
+    "from": "2026-12-01",
+    "to": "2026-12-20",
+    "daysVary": true,
+    "hours": "Show days vary, check the theatre's page",
+    "checked": "2026-12-15"
+  }
+]

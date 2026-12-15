@@ -87,6 +87,7 @@ export function Navbar({ categories = [] }: { categories?: NavCategory[] }) {
             Browse
           </a>
           <Link href="/halal-restaurants" className={navLink}>Halal</Link>
+          <Link href="/events" className={navLink}>Events</Link>
           <Link href="/collections" className={navLink}>Vibes</Link>
           <Link href="/neighborhoods" className={navLink}>Neighborhoods</Link>
           <Link href="/blog" className={navLink}>Blog</Link>
@@ -131,6 +132,7 @@ export function Navbar({ categories = [] }: { categories?: NavCategory[] }) {
         <nav className="flex flex-wrap gap-1.5 border-b border-line px-3 py-3" aria-label="Main">
           <Link href="/categories" className={mobilePill(pathname === "/categories")}>All categories</Link>
           <Link href="/halal-restaurants" className={mobilePill(pathname === "/halal-restaurants")}>Halal</Link>
+          <Link href="/events" className={mobilePill(pathname === "/events")}>Events</Link>
           <Link href="/collections" className={mobilePill(pathname === "/collections")}>Vibes</Link>
           <Link href="/neighborhoods" className={mobilePill(pathname === "/neighborhoods")}>Areas</Link>
           <Link href="/blog" className={mobilePill(pathname === "/blog")}>Blog</Link>

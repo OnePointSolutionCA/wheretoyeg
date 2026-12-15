@@ -14,6 +14,7 @@ import { FaqSection, type FaqEntry } from "@/components/FaqSection";
 import { postCategory, postCover } from "@/lib/blogMedia";
 import { COLLECTIONS, getBusinessesForCollection } from "@/lib/collections";
 import { OCCASIONS_PATH } from "@/lib/occasions";
+import { HomeEvents } from "@/components/HomeEvents";
 import { Carousel } from "@/components/Carousel";
 import { Marquee } from "@/components/home/Marquee";
 import { SectionHead } from "@/components/home/SectionHead";
@@ -232,6 +233,8 @@ export default function HomePage() {
           <CategoryGrid />
         </div>
       </section>
+
+      <HomeEvents />
 
       <PartnersStrip />
 

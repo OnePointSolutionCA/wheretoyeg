@@ -23,6 +23,7 @@ const DEFAULT_PATHS = [
   '/get-listed',
   '/blog',
   '/collections',
+  '/events',
   '/neighborhoods',
   '/search',
   '/restaurants',

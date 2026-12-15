@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "check:events": "node scripts/check-events.mjs",
     "refresh": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/refresh-listings.mjs",
     "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test 'tests/*.test.mts'"
   },
