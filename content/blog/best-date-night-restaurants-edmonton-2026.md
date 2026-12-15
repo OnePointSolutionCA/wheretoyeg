@@ -5,6 +5,22 @@ slug: "best-date-night-restaurants-edmonton-2026"
 description: "Edmonton's best restaurants for date night, intimate lighting, great food, and an atmosphere that doesn't try too hard. First dates, anniversaries, and everything in between."
 publishedDate: "2025-08-26"
 tags: ["date-night", "restaurants", "romantic", "dining", "guides"]
+faq:
+  - q: "Where should I go for a first date in Edmonton?"
+    a: "Keep it casual. Fattoush on Whyte Ave has shareable Mediterranean plates and an easy walk afterwards. Blue Marlin is a small, relaxed seafood spot."
+    links:
+      - { label: "Fattoush", href: "/restaurants/fattoush" }
+      - { label: "Blue Marlin", href: "/restaurants/blue-marlin" }
+  - q: "What are good halal date night restaurants in Edmonton?"
+    a: "Tajine House serves Moroccan tagines made for sharing, Caspian Kebabs does Persian and Mediterranean platters, and Turquaz Kebab House suits an anniversary or special occasion."
+    links:
+      - { label: "Tajine House", href: "/restaurants/tajine-house-restaurant-moroccan-and-mediterranean-cuisine" }
+      - { label: "Caspian Kebabs", href: "/restaurants/caspian-kebabs---persian-mediterranean-cuisine" }
+      - { label: "Turquaz Kebab House", href: "/restaurants/turquaz-kebab-house" }
+  - q: "Do I need a reservation for date night in Edmonton?"
+    a: "For a Friday or Saturday, book 5 to 7 days ahead. Walk ins usually work Tuesday through Thursday."
+  - q: "How much does date night cost in Edmonton?"
+    a: "Budget about $60 to $140 for two. That covers starters, mains and dessert at most places in this guide. Check the menu before you go, since prices change."
 ---
 
 A good date night restaurant does three things: the food is good enough that you're not distracted by disappointment, the noise level lets you actually talk, and the lighting makes everyone look better than they do under fluorescent tubes.

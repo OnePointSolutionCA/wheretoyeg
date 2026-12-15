@@ -217,13 +217,17 @@ export default function HalalRestaurantsPage() {
       <section className="container-page mt-12">
         <div className="rounded-2xl border border-line bg-mist p-6">
           <p className="eyebrow">More halal in Edmonton</p>
-          <h2 className="mt-1 font-display text-xl font-bold text-teal">Butchers, bakeries and caterers</h2>
+          <h2 className="mt-1 font-display text-xl font-bold text-teal">Butchers, bakeries, caterers and guides</h2>
           <div className="mt-4 flex flex-wrap gap-2">
             {halalMeat.length > 0 && <Link href="/grocery-markets/halal-meat" className="chip">Halal butchers <span className="text-teal-300">{halalMeat.length}</span></Link>}
-            {halalBakeries.length > 0 && <Link href="/bakeries?amenity=Halal" className="chip">Halal bakeries <span className="text-teal-300">{halalBakeries.length}</span></Link>}
+            <Link href="/bakeries/halal-bakeries" className="chip">Halal bakeries</Link>
+            {halalBakeries.length > 0 && <Link href="/bakeries?amenity=Halal" className="chip">All bakeries marked halal <span className="text-teal-300">{halalBakeries.length}</span></Link>}
             <Link href="/catering/halal-catering" className="chip">Halal catering</Link>
             <Link href="/collections/halal-foodie-tour" className="chip">Halal foodie tour</Link>
+            <Link href="/restaurants/halal-chicken" className="chip">Halal chicken</Link>
             <Link href="/blog/halal-food-guide-edmonton-2026" className="chip">Halal food guide</Link>
+            <Link href="/blog/halal-sushi-edmonton" className="chip">Halal sushi guide</Link>
+            <Link href="/blog/edmonton-halal-smash-burgers" className="chip">Halal smash burger guide</Link>
             {kosher.length + kosherGroceries.length > 0 && <a href="#kosher" className="chip">Kosher spots <span className="text-teal-300">{kosher.length + kosherGroceries.length}</span></a>}
           </div>
         </div>

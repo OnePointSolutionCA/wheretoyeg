@@ -5,6 +5,21 @@ slug: "halal-food-guide-edmonton-2026"
 description: "Complete guide to halal food in Edmonton, restaurants, cafes, bakeries, meat markets, and catering. Every cuisine covered, every neighborhood mapped."
 publishedDate: "2025-04-22"
 tags: ["halal", "restaurants", "food-guide", "muslim-friendly", "guides"]
+faq:
+  - q: "What is the difference between halal certified and halal friendly?"
+    a: "Halal certified means the restaurant holds a certification, usually from HMA or a similar body, and every meat product is halal. Halal friendly means some options are halal but the kitchen is not fully halal. Ask to see the certificate, because reputable places display it. If you are unsure, ask the restaurant before you order."
+  - q: "How do I find halal restaurants on WhereToYEG?"
+    a: "Use the Halal filter. Only businesses that list Halal in their amenities show up. You can also browse the halal restaurants page, which lists every halal restaurant by name, or pick a guide by cuisine such as shawarma, Pakistani, Lebanese or Afghan. Confirm with the restaurant before you go."
+    links:
+      - { label: "Halal restaurants in Edmonton", href: "/halal-restaurants" }
+  - q: "Which part of Edmonton has the most halal food?"
+    a: "South Edmonton, around Ellerslie and Mill Woods, has the densest halal scene in the city. The north side around 137 Ave and Castle Downs is growing, and downtown is handy for a halal lunch."
+  - q: "Where can I get halal coffee and dessert in Edmonton?"
+    a: "Mokha Coffee House pours Yemeni coffee and stays open late, Kahwa Raw Cafe is a late night Middle Eastern cafe on the north side, and Cedar Sweets makes baklava and kanafeh."
+    links:
+      - { label: "Mokha Coffee House", href: "/cafes-coffee-shops/mokha-coffee-house" }
+      - { label: "Kahwa Raw Cafe", href: "/cafes-coffee-shops/kahwa-raw-cafe" }
+      - { label: "Cedar Sweets", href: "/bakeries/cedar-sweets" }
 ---
 
 Edmonton's halal food scene has quietly become one of the strongest in Canada. From Yemeni coffee houses to Pakistani karahi joints to halal Lebanese charcoal grills, the range is real. Here's the guide, organized by what you actually want to eat.

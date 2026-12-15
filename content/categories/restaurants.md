@@ -27,6 +27,16 @@ guides:
   - { label: "Large groups", href: "/blog/best-restaurants-large-groups-edmonton-2026" }
   - { label: "Best bakeries", href: "/blog/best-bakeries-edmonton-2026" }
   - { label: "Dessert spots", href: "/blog/best-dessert-spots-edmonton-2026" }
+faq:
+  - q: "How can I find family friendly, delivery or takeout restaurants?"
+    a: "Each restaurant listing shows tags when the business lists them, such as Halal, Dine-In, Takeout, Delivery, Family Friendly and Wheelchair Accessible. Open a listing to see its tags, hours and contact details. Tags come from the business, so call the restaurant to confirm before you go, especially for access needs or allergies."
+    links:
+      - { label: "Family restaurants", href: "/restaurants/family" }
+      - { label: "Restaurants by occasion", href: "/collections/restaurants-by-occasion" }
+  - q: "How can I tell if a restaurant is open right now?"
+    a: "Each listing shows an open or closed badge and the hours for today. Hours can change on holidays, so it is worth calling ahead before a special trip. If a listing looks out of date, tell us through the contact page."
+    links:
+      - { label: "Contact us", href: "/contact" }
 order: 1
 active: true
 subcategories:

@@ -5,6 +5,18 @@ slug: "where-to-eat-downtown-edmonton-2026"
 description: "Downtown Edmonton restaurants worth walking to. Lunch spots for office workers, dinner for a date, late-night eats after events at Rogers Place."
 publishedDate: "2025-05-20"
 tags: ["downtown", "restaurants", "lunch", "dinner", "guides"]
+faq:
+  - q: "Where can I eat late downtown after a Rogers Place event?"
+    a: "Marco's Famous on 112 St NW lists hours until midnight Sunday to Wednesday and until 3 AM Thursday to Saturday. Check the listing before you go, since late hours change."
+    links:
+      - { label: "Marco's Famous", href: "/restaurants/marcos-famous" }
+      - { label: "Late night eats", href: "/collections/late-night-eats" }
+  - q: "Do I need a reservation to eat downtown?"
+    a: "For a sit down dinner on Friday or Saturday night, yes. Walk ins usually work for lunch and for weeknight dinners before 7 PM."
+  - q: "Where can I see all downtown Edmonton restaurants?"
+    a: "Our downtown restaurants page lists every downtown restaurant on WhereToYEG with its Google rating. Open a listing for hours and directions."
+    links:
+      - { label: "Downtown restaurants", href: "/restaurants/downtown" }
 ---
 
 Downtown Edmonton has quietly become a legitimate food neighborhood. Rogers Place brought foot traffic. Ice District brought development. And a wave of new restaurants, plus long-standing institutions, means you can eat well from morning coffee to post-hockey late-night snacks.

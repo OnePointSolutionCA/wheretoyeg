@@ -7,6 +7,7 @@ import { postBusinesses, postCategory, postCover } from "@/lib/blogMedia";
 import { relatedPosts } from "@/lib/related";
 import { breadcrumbSchema, JsonLd } from "@/lib/schema-extra";
 import { BusinessCard } from "@/components/BusinessCard";
+import { FaqSection } from "@/components/FaqSection";
 import { RelatedGuides } from "@/components/RelatedGuides";
 import { OnePointAd } from "@/components/OnePointAd";
 import { pickAdvertiser, relevantAdvertiser } from "@/lib/advertisers";
@@ -157,6 +158,8 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
           </div>
         </section>
       )}
+
+      {p.faq && p.faq.length > 0 && <FaqSection title="Frequently asked questions" items={p.faq} />}
 
       <section className="container-page mt-16 sm:mt-20">
         <OnePointAd placement="blog-footer" variant="banner" advertiser={adAdvertiser} rotate={adRotate} />

@@ -3,10 +3,13 @@ import { SITE } from "@/lib/site";
 import { getBusinesses, getCategories } from "@/lib/content";
 import { getBlogPosts } from "@/lib/blog";
 import { COLLECTIONS } from "@/lib/collections";
+import { OCCASIONS, OCCASIONS_PATH } from "@/lib/occasions";
 import { HUB_MIN, SUB_INDEX, allHubs, duplicateCanonicals, hubHref, hubIndexed, isRedundantSubHub, isThinListing } from "@/lib/areas";
 import { areaSlug } from "@/lib/place";
 import type { Business } from "@/lib/types";
 import { NEIGHBORHOOD_MIN } from "@/lib/neighborhoods";
+
+const OCCASION_SLUGS = new Set(OCCASIONS.flatMap((o) => o.picks));
 
 const toSlug = areaSlug;
 
@@ -112,6 +115,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .filter((n) => businesses.filter((b) => b.neighborhood === n).length >= NEIGHBORHOOD_MIN)
       .map((n) => entry(`/neighborhoods/${toSlug(n)}`, 0.7, byArea(n))),
     ...posts.map((p) => entry(`/blog/${p.slug}`, 0.8, postDate(p))),
+    entry(OCCASIONS_PATH, 0.7, newestOf(businesses.filter((b) => OCCASION_SLUGS.has(b.slug)))),
     ...COLLECTIONS.map((c) => entry(`/collections/${c.slug}`, 0.7, newestOf(businesses.filter(c.match)))),
   ];
 }

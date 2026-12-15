@@ -5,6 +5,17 @@ slug: "best-restaurants-large-groups-edmonton-2026"
 description: "Planning dinner for 10, 15, or 20 people in Edmonton? These restaurants handle big groups without making you wait two hours or split the bill by hand."
 publishedDate: "2025-07-15"
 tags: ["restaurants", "groups", "dining", "family", "guides"]
+faq:
+  - q: "How far ahead should I book a large group dinner in Edmonton?"
+    a: "Book at least 2 weeks ahead for 10 or more people. Call the restaurant directly instead of using an app, then confirm 48 hours before."
+  - q: "Which Edmonton restaurants work for 10 to 15 people?"
+    a: "Turquaz Kebab House, Khan Kebabs & Karahi and Taste of Pakistan all serve halal food that is easy to share. Call ahead so they can plan the table."
+    links:
+      - { label: "Turquaz Kebab House", href: "/restaurants/turquaz-kebab-house" }
+      - { label: "Khan Kebabs & Karahi", href: "/restaurants/khan-kebabs-karahi" }
+      - { label: "Taste of Pakistan", href: "/restaurants/taste-of-pakistan" }
+  - q: "How do we split the bill for a big group?"
+    a: "Some restaurants will not split a bill more than 4 ways, so ask before you sit down. Decide early if you will use one card, split evenly or send e-Transfers."
 ---
 
 Organizing dinner for a big group in Edmonton is a project. Half the restaurants can't seat more than 8, the other half need a deposit and three weeks notice, and somebody always shows up late and throws off the reservation. Here's what actually works.

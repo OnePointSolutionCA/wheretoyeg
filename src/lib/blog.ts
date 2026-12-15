@@ -11,6 +11,7 @@ export type BlogPost = {
   tags?: string[];
   body: string;
   readingMinutes: number;
+  faq?: { q: string; a: string; links?: { label: string; href: string }[] }[];
 };
 
 const DIR = path.join(process.cwd(), "content", "blog");
@@ -34,6 +35,7 @@ export function getBlogPosts(): BlogPost[] {
         tags: (data.tags as string[]) || [],
         body: content.trim(),
         readingMinutes: Math.max(2, Math.round(words / 220)),
+        faq: (data.faq as BlogPost["faq"]) || undefined,
       };
     })
     .filter((p): p is BlogPost => p !== null)

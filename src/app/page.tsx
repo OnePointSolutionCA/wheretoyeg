@@ -13,6 +13,7 @@ import { HomeIntro } from "@/components/HomeIntro";
 import { FaqSection, type FaqEntry } from "@/components/FaqSection";
 import { postCategory, postCover } from "@/lib/blogMedia";
 import { COLLECTIONS, getBusinessesForCollection } from "@/lib/collections";
+import { OCCASIONS_PATH } from "@/lib/occasions";
 import { Carousel } from "@/components/Carousel";
 import { Marquee } from "@/components/home/Marquee";
 import { SectionHead } from "@/components/home/SectionHead";
@@ -422,6 +423,13 @@ export default function HomePage() {
               ))}
             </Carousel>
           </div>
+          <p className="mt-8 text-teal-500">
+            Planning a meal?{" "}
+            <Link href={OCCASIONS_PATH} className="font-semibold text-teal underline hover:text-coral">
+              See Edmonton restaurants by occasion
+            </Link>
+            , from date night to big groups.
+          </p>
         </div>
       </section>
 

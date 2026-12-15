@@ -120,6 +120,12 @@ export function AreaHub({ category: c, sub, area, businesses }: HubProps) {
     { name: area },
   ];
 
+  // A guide written for this area ("where-to-eat-downtown") leads, then the usual picks for the category.
+  const areaKey = `-${areaSlug(area)}-`;
+  const categoryPosts = relatedPosts(c.slug, 100);
+  const areaGuides = categoryPosts.filter((p) => `-${p.slug}-`.includes(areaKey));
+  const guides = [...areaGuides, ...categoryPosts.filter((p) => !areaGuides.includes(p))].slice(0, 3);
+
   return (
     <>
       <JsonLd data={breadcrumbSchema(breadcrumbs)} />
@@ -215,7 +221,7 @@ export function AreaHub({ category: c, sub, area, businesses }: HubProps) {
       </section>
 
       <div className="mt-12 bg-mist pb-14 pt-2 sm:pb-20">
-        <RelatedGuides posts={relatedPosts(c.slug)} title="Related Edmonton guides" />
+        <RelatedGuides posts={guides} title="Related Edmonton guides" />
         <FaqSection
           title={`${label} in ${where}: FAQ`}
           items={categoryFaq(c, ranked, { noun, basePath: path, place: area, placeFull: whereFull })}

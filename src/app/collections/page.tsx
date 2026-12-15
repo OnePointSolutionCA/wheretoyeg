@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import { COLLECTIONS } from "@/lib/collections";
+import { OCCASIONS_PATH } from "@/lib/occasions";
 import { getBusinesses } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
@@ -35,6 +36,13 @@ export default function CollectionsIndexPage() {
       </section>
 
       <section className="container-page mt-10 mb-16">
+        <Link href={OCCASIONS_PATH} className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-white p-6 shadow-card transition hover:shadow-lift">
+          <span>
+            <span className="block font-display text-2xl font-extrabold text-teal">Restaurants by Occasion</span>
+            <span className="mt-1 block text-teal-500">Date night, kids, big groups, brunch, late night and more, with places to start for each.</span>
+          </span>
+          <span className="text-sm font-bold text-coral">Pick an occasion <span aria-hidden>→</span></span>
+        </Link>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {COLLECTIONS
             .map((c) => ({ c, count: all.filter(c.match).length }))

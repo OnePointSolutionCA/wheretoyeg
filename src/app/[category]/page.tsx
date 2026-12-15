@@ -22,6 +22,7 @@ import { RelatedGuides } from "@/components/RelatedGuides";
 import { OnePointAd } from "@/components/OnePointAd";
 import { pickAdvertiser, relevantAdvertiser } from "@/lib/advertisers";
 import { categoryFaq } from "@/lib/faq";
+import { OCCASIONS_PATH } from "@/lib/occasions";
 import { relatedPosts } from "@/lib/related";
 import { toListItem } from "@/lib/slim";
 import { edmontonDay } from "@/lib/daily";
@@ -189,6 +190,10 @@ export default function CategoryPage({ params }: { params: { category: string } 
                 Planning a food crawl? Try our tour of the best{" "}
                 <Link href="/collections/halal-foodie-tour" className="font-semibold text-coral underline-offset-2 hover:underline">
                   halal restaurants in Edmonton
+                </Link>
+                . Have a plan already? See{" "}
+                <Link href={OCCASIONS_PATH} className="font-semibold text-coral underline-offset-2 hover:underline">
+                  restaurants by occasion
                 </Link>
                 .
               </p>
