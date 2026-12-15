@@ -9,9 +9,9 @@ tags: ["new years eve", "holiday", "fireworks", "winter", "activities", "familie
 
 For a family New Year's Eve in Edmonton in 2026, the surest bet is Strathcona County's free New Year's Festival in Sherwood Park on Thursday, December 31, from 6 to 8 PM, with fireworks over Broadmoor Lake Park at 8 PM. For a warm indoor night, World Waterpark at West Edmonton Mall holds its New Year's Eve Beach Ball from 6 PM to midnight.
 
-The City of Edmonton's downtown festival and fireworks at Churchill Square is on the City's website, but its 2026 times were not posted yet when we checked.
+Downtown, the City of Edmonton's festival starts at 6 PM at Churchill Square and City Hall, with live music, family activities, free skate rentals and fireworks at 8:30 PM and again at midnight. St. Albert has free fireworks at 8:30 PM.
 
-Every detail below comes from the organizer's own website, checked on November 18, 2026. Where a 2026 date or time was not posted yet, we say so instead of guessing. This list is family friendly: we left out anything at bars, lounges or adult only parties.
+Every detail below comes from the organizer's own website, checked on December 15, 2026. Where something was not posted yet, we say so instead of guessing. This list is family friendly: we left out anything at bars, lounges or adult only parties.
 
 ## New Year's Eve 2026 in and around Edmonton at a glance
 
@@ -19,8 +19,8 @@ Every detail below comes from the organizer's own website, checked on November 1
 |---|---|---|---|
 | Strathcona County New Year's Festival | Broadmoor Lake Park area, Sherwood Park | 6 to 8 PM, fireworks at 8 PM | Free, food bank donations welcome |
 | New Year's Eve Beach Ball | World Waterpark, West Edmonton Mall | 6 PM to midnight | Ticketed, check the WEM page |
-| New Year's Eve Downtown Festival and Fireworks | Churchill Square, downtown Edmonton | Times not posted yet | Check the City page |
-| St. Albert New Year's Eve Fireworks | Seen from parks around downtown St. Albert | 2026 not posted yet | Free in 2025 |
+| New Year's Eve Downtown Festival and Fireworks | Churchill Square and City Hall, downtown Edmonton | Starts at 6 PM, fireworks at 8:30 PM and midnight | Skate rentals are free |
+| St. Albert New Year's Eve Fireworks | Seen from parks around downtown St. Albert | Fireworks at 8:30 PM | Free |
 
 ## What is happening at the Sherwood Park New Year's Festival?
 
@@ -43,11 +43,22 @@ The 8 PM fireworks make this the easiest one for younger kids who will not make 
 
 ## Are there New Year's Eve fireworks in downtown Edmonton?
 
-Yes, the City of Edmonton's website invites families to its [New Year's Eve Downtown Festival and Fireworks](https://www.edmonton.ca/attractions_events/schedule_festivals_events/new-years-eve) at Sir Winston Churchill Square. As of November 18, 2026, the City's page did not list the 2026 schedule or fireworks times yet. We will update this guide when the City posts them.
+Yes, there are two shows on December 31, 2026: one at 8:30 PM and one at midnight. They are part of the City of Edmonton's [New Year's Eve Downtown Festival and Fireworks](https://www.edmonton.ca/attractions_events/schedule_festivals_events/new-years-eve) at Sir Winston Churchill Square and City Hall, which starts at 6 PM with roving performances, live music and interactive activities. Skate rentals are free. The City had not released the full schedule when we checked.
+
+- **Where to watch:** the City says the best views are from Churchill Square and City Hall Plaza. The fireworks go off on 103A Avenue between 99 Street and 100 Street.
+- **Free transit:** Edmonton Transit Service buses and LRT are free from 6 PM on December 31 until the end of service, around 3 AM on January 1.
+- **Parking:** EPark has $5 evening parking at the Canada Place and Stanley A. Milner Library parkades. The City Hall parkade is closed.
+- **Road closures:** 103A Avenue closes between 99 Street and 100 Street at 8 AM. At 5 PM the closure grows to 103A Avenue from 97 Street to 101 Street, plus parts of 99 Street and 100 Street beside the square.
 
 ## Does St. Albert have New Year's Eve fireworks?
 
-St. Albert held free [New Year's Eve fireworks](https://stalbert.ca/events/calendar/community/new-years-eve-fireworks/) on December 31, 2025, starting at 8:30 PM from the Meadowview Ball Diamonds. That site itself is closed to the public, and the City suggested watching from spots like Lions Park and Millennium Park. The 2026 show was not posted yet when we checked.
+Yes, St. Albert's free [New Year's Eve fireworks](https://stalbert.ca/events/calendar/community/new-years-eve-fireworks/) start at 8:30 PM on Thursday, December 31, 2026. They are launched from the Meadowview Ball Diamonds, and that site is closed to the public. The City of St. Albert suggests watching from one of these spots:
+
+- **Red Willow Trails near the Children's Bridge**, or behind St. Albert Place on the south bank of the Sturgeon River. Both use the parking lot at St. Albert Place, 5 St. Anne Street.
+- **Lions Park**, 21 Sir Winston Churchill Avenue, with a parking lot beside the park.
+- **Millennium Park**, at St. Anne Promenade and Tache Street, with street parking.
+
+**Getting there:** St. Albert Transit is free after 6 PM, with Route 201 and Book-A-Bus running until 2 AM. There is no street parking along Mission Avenue, and the Red Willow Trail is closed from the St. Albert Trestle Bridge to just east of Meadowview Lane from 6 to 9 PM.
 
 ## Other family things to do on New Year's Eve in Edmonton
 
