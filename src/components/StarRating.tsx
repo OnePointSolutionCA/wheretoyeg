@@ -25,7 +25,7 @@ export function StarRating({
 
   const stars = Array.from({ length: 5 }, (_, i) => Math.max(0, Math.min(1, value - i)));
   return (
-    <span className="inline-flex items-center gap-1.5 align-middle" aria-label={`${value} out of 5, ${count} reviews`}>
+    <span className="inline-flex items-center gap-1.5 align-middle" role="img" aria-label={`${value} out of 5, ${count} reviews`}>
       <span className="inline-flex">
         {stars.map((f, i) => (
           <Star key={i} id={`${baseId}-${i}`} fill={f} size={size} />

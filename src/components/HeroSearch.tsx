@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import Fuse from "fuse.js";
 import { useRemoteJson } from "./useRemoteJson";
 import { sponsorMatch } from "@/lib/sponsorMatch";
@@ -25,6 +25,7 @@ export function HeroSearch({ neighborhoods, categories = [] }: { neighborhoods: 
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
   const wrapRef = useRef<HTMLDivElement>(null);
+  const listId = useId();
 
   const fuse = useMemo(
     () =>
@@ -73,8 +74,8 @@ export function HeroSearch({ neighborhoods, categories = [] }: { neighborhoods: 
     return () => document.removeEventListener("mousedown", onDoc);
   }, []);
 
-  function submit() {
-    if (open && suggestions[active]) {
+  function submit(all = false) {
+    if (!all && open && suggestions[active]) {
       router.push(suggestions[active].href);
       return;
     }
@@ -112,18 +113,25 @@ export function HeroSearch({ neighborhoods, categories = [] }: { neighborhoods: 
           placeholder="What are you looking for?"
           className="w-full bg-transparent text-teal placeholder:text-teal-300 focus:outline-none"
           aria-label="What are you looking for"
+          role="combobox"
           aria-autocomplete="list"
           aria-expanded={open && suggestions.length > 0}
+          aria-controls={open && suggestions.length > 0 ? listId : undefined}
+          aria-activedescendant={open && suggestions[active] ? `${listId}-${active}` : undefined}
         />
         {open && suggestions.length > 0 && (
-          <ul className="dropdown-anim absolute left-0 right-0 top-full z-50 mt-3 overflow-hidden rounded-2xl border border-line bg-white shadow-lift">
-            <li className="px-4 py-2 text-[10px] font-bold uppercase tracking-wider text-teal-300">
+          <div className="dropdown-anim absolute left-0 right-0 top-full z-50 mt-3 overflow-hidden rounded-2xl border border-line bg-white shadow-lift">
+            <div className="px-4 py-2 text-[10px] font-bold uppercase tracking-wider text-teal-300">
               Suggestions
-            </li>
+            </div>
+            <ul id={listId} role="listbox" aria-label="Suggestions">
             {suggestions.map((s, i) => (
-              <li key={s.href}>
+              <li key={s.href} role="presentation">
                 <button
                   type="button"
+                  role="option"
+                  id={`${listId}-${i}`}
+                  aria-selected={i === active}
                   onMouseEnter={() => setActive(i)}
                   onClick={() => { router.push(s.href); setOpen(false); }}
                   className={
@@ -140,16 +148,15 @@ export function HeroSearch({ neighborhoods, categories = [] }: { neighborhoods: 
                 </button>
               </li>
             ))}
-            <li>
-              <button
-                type="button"
-                onClick={() => { setOpen(false); submit(); }}
-                className="flex w-full items-center justify-center gap-2 border-t border-line bg-mist/50 px-4 py-3 text-sm font-semibold text-coral transition hover:bg-mist"
-              >
-                See all results for &ldquo;{q}&rdquo; <span aria-hidden>→</span>
-              </button>
-            </li>
-          </ul>
+            </ul>
+            <button
+              type="button"
+              onClick={() => { setOpen(false); submit(true); }}
+              className="flex w-full items-center justify-center gap-2 border-t border-line bg-mist/50 px-4 py-3 text-sm font-semibold text-coral transition hover:bg-mist"
+            >
+              See all results for &ldquo;{q}&rdquo; <span aria-hidden>→</span>
+            </button>
+          </div>
         )}
       </div>
       {categories.length > 0 && (

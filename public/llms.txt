@@ -16,13 +16,14 @@ WhereToYEG is a hand-picked directory of local businesses in Edmonton, Alberta, 
 
 ## Pages
 
-- Homepage: https://wheretoyeg.ca
-- Search: https://wheretoyeg.ca/search
-- Blog: https://wheretoyeg.ca/blog
-- Neighborhoods: https://wheretoyeg.ca/neighborhoods
-- Collections: https://wheretoyeg.ca/collections
-- Events in Edmonton (today, this weekend and upcoming): https://wheretoyeg.ca/events
-- Get listed: https://wheretoyeg.ca/get-listed
-- About: https://wheretoyeg.ca/about
-- Contact: https://wheretoyeg.ca/contact
-- Full details: https://wheretoyeg.ca/llms-full.txt
+- [Homepage](https://wheretoyeg.ca/): the Edmonton directory, all categories and areas
+- [Search](https://wheretoyeg.ca/search): find a business by name, category or neighborhood
+- [Categories](https://wheretoyeg.ca/categories): every business category
+- [Neighborhoods](https://wheretoyeg.ca/neighborhoods): businesses by area of Edmonton and nearby towns
+- [Collections](https://wheretoyeg.ca/collections): themed lists of local places
+- [Events in Edmonton](https://wheretoyeg.ca/events): today, this weekend and upcoming
+- [Blog](https://wheretoyeg.ca/blog): local Edmonton guides
+- [Get listed](https://wheretoyeg.ca/get-listed): how a business asks to be added
+- [About](https://wheretoyeg.ca/about): what WhereToYEG is and how listings are added
+- [Contact](https://wheretoyeg.ca/contact): send a question or a correction
+- [Full details](https://wheretoyeg.ca/llms-full.txt): longer version of this file
