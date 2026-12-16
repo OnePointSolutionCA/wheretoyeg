@@ -16,7 +16,7 @@ photos:
   - "/photos/fort-station-mall-g1.jpg"
   - "/photos/fort-station-mall-g2.jpg"
 rating: 4.2
-review_count: 10
+review_count: 11
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "walk-in-clinics"]
@@ -25,7 +25,14 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Suzanne Doucette"
     rating: 5
-    date: "2022-05-15"
     comment: |
       AWESOME  My first time going to Millers Ice Cream and I splurged with a 2 scoop sundae!
+  - name: "Randell Wilson"
+    rating: 4
+    comment: |
+      Great
+  - name: "Alberta Clean Chimney Inc."
+    rating: 1
+    comment: |
+      NOT a walk-in clinic as advertised.
 ---

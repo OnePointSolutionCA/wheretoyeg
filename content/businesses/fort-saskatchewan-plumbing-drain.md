@@ -23,36 +23,31 @@ hours:
 photos:
   - "/photos/fort-saskatchewan-plumbing-drain-g1.jpg"
   - "/photos/fort-saskatchewan-plumbing-drain-g2.jpg"
-rating: 4.8
-review_count: 26
+rating: 5
+review_count: 27
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Potato Fred"
+  - name: "Ishaaq"
     rating: 5
-    date: "2026-07-11"
     comment: |
-      Good people good service, Highly reccomend
+      Jhon was very nice and he took no time getting to my house and do the job I would recommend him
   - name: "Ayoub Sabry"
     rating: 5
-    date: "2026-07-11"
     comment: |
       thankou so much for he great service!!
-  - name: "Just 30s"
-    rating: 5
-    date: "2026-07-11"
-    comment: |
-      They did a super amazing job
   - name: "Younis Al Naqshabandi"
     rating: 5
-    date: "2026-07-11"
     comment: |
       Great service and good guy
-  - name: "Hussein Abouzeid"
+  - name: "Potato Fred"
     rating: 5
-    date: "2026-07-11"
     comment: |
-      10/10 plumbing ong, great guy as well
+      Good people good service, Highly reccomend
+  - name: "Griffin"
+    rating: 5
+    comment: |
+      Great service thanks a lot John!
 ---

@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/forum-law-llp-business-family-and-litigation-lawyer-1.jpg", "/photos/forum-law-llp-business-family-and-litigation-lawyer-2.jpg", "/photos/forum-law-llp-business-family-and-litigation-lawyer-3.jpg"]
 rating: 4.8
-review_count: 224
+review_count: 234
 price_range: "$$"
 amenities:
 
@@ -28,34 +28,29 @@ tags: ["edmonton", "legal"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Rahaf Kassm"
+  - name: "Imz Aboudib"
     rating: 5
     comment: |
-      I contacted Forum law for assistance with the sale of our house and we were transferred to Muhammad Yassin. I would like to sincerely thank Muhammad as he was just great to work with and he placed so much care and detail in the work he did. The buyers wanted possession fairly quickly and Muhammad made sure the deal closes ASAP. I will definitely contact Forum Law again in the future. Thank you to Muhammad and the Forum Law team!
-  - name: "Queen Alexandra Apartment"
+      I had a great experience dealing with Forum Law, particularly Muhammed Yassin. Muhammed was excellent to work with throughout the entire process. He was transparent, professional, and incredibly efficient in helping us secure a loan through the bank. All documentation was handled swiftly and accordingly, and communication was clear every step of the way. It's refreshing to work with someone who is responsive, knowledgeable, and genuinely makes the process easy. I would highly recommend Muhammed and Forum Law to anyone looking for reliable and professional service!
+  - name: "Roma Lombardo"
     rating: 5
     comment: |
-      Fisnik (our lawyer) was very knowledgeable and handled everything professionally. He was helpful, fair, and genuinely cared about his clients. He responded to us quickly and was always willing to answer our questions. We truly appreciated his kindness, professionalism, and excellent service. We highly recommend Forum Law!
-  - name: "Red Chair Property Management"
+      I cannot recommend Halina highly enough. She was professional, knowledgeable, compassionate, and incredibly supportive throughout one of the most difficult times in my life. She always took the time to explain things, answer my questions, and make sure I understood my options. I felt heard, respected, and confident knowing she was in my corner. Her dedication, attention to detail, and genuine care made a stressful process much easier to navigate. If you are looking for a divorce lawyer who truly goes above and beyond, I would highly recommend Halina!
+  - name: "Hadi Aboudib"
     rating: 5
     comment: |
-      Forum Law has helped me so much with my personal situations and business needs. I've texted and emailed late at night with situations and I received quick response the next morning.  Not only is my lawyer a good one but his support staff have been remarkable and easy to work with.  Nothing worse than needing a lawyer but you can count that the team at Forum Law will help you through the entire situation you are facing.  I have used them for 3 years and will continue in all of my future needs.  Thanks!
-  - name: "Panda Cub House"
+      I highly recommend Muhammed Yassin for top notch legal support, as he is a dedicated and highly knowledgeable lawyer who provided clear guidance throughout my case. His professionalism, responsiveness, and genuine care made the process much easier, and I appreciate all the hard work him and his team did for me.
+  - name: "Moussa Karam"
     rating: 5
     comment: |
-      ⭐⭐⭐⭐⭐ Exceptional Legal Expertise – Highly Recommended
-      
-      We have had the privilege of working with our commercial lawyer, Jennifer Bou-Yazbek, on multiple occasions such as for the purposes of lease agreements, incorporations, unanimous shareholder's agreements among other things, and she has consistently exceeded our expectations in every aspect of her work. Jennifer is an exceptionally intelligent, fast-thinking, and highly detail-oriented lawyer who brings both precision and strategic insight to every matter she handles.
-      
-      Her ability to quickly understand complex commercial business situations and provide clear, thorough, and practical legal guidance is truly impressive. She does not just address the immediate issue—she anticipates risks, identifies opportunities, and ensures that everything is structured properly for long-term success.
-      
-      Jennifer’s work is always meticulous, well-researched, and executed with a high level of professionalism. She communicates clearly, responds promptly, and ensures that we fully understand our options before making decisions. This level of care and diligence has given us tremendous confidence in navigating important business matters.
-      
-      She has become our go-to lawyer for all commercial and business-related legal needs, and we genuinely value her expertise, reliability, and commitment to excellence.
-      
-      We highly recommend Jennifer Bou Yazbek to anyone looking for a top-tier commercial lawyer who delivers results with integrity, precision, detailed analysis and transparency.
-  - name: "Ashley Halabi"
+      I cannot thank Ahmed Attwi and the team at Forum Law enough for their help.
+      After my car was stolen, I spent almost a year going back and forth with my insurance company. They made the process incredibly stressful, gave me constant headaches, and made it very clear they were trying to avoid paying out what I was owed.
+      Once I reached out to Ahmed, everything changed. Within just a month, he completely resolved the entire situation for me. Ahmed is exceptionally honest, transparent, and genuinely trustworthy—he is definitely not the type of lawyer who is just trying to take advantage of your situation. He truly cares about doing right by his clients and getting results.
+      If you are dealing with a difficult insurance company or need a lawyer in Edmonton who is direct, efficient, and holds your best interests at heart, I highly recommend Ahmed Attwi at Forum Law!
+  - name: "Mark Shtay"
     rating: 5
     comment: |
-      My husband and I worked with Muhammed-Ali Yassin to create our will, and the experience was excellent. He and his team were incredibly helpful in guiding us through the decisions we needed to make. They were knowledgeable, informative, and made the entire process clear and straightforward. Everything was handled efficiently and with great attention to detail. We highly recommend!
+      I’ve had the pleasure of working with Muhammed at Forum Law on multiple matters over the years, and he has always been professional, knowledgeable, and great to work with. Most recently, he assisted us with the purchase of our home and made the entire process smooth and straightforward. He was responsive, thorough, and always took the time to answer any questions we had.
+      
+      I’ve consistently had a great experience working with Muhammed and would highly recommend him and the team at Forum Law to anyone looking for reliable and professional legal services.
 ---

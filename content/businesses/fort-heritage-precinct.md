@@ -24,7 +24,7 @@ photos:
   - "/photos/fort-heritage-precinct-g1.jpg"
   - "/photos/fort-heritage-precinct-g2.jpg"
 rating: 4.6
-review_count: 168
+review_count: 169
 amenities:
   - "Family Friendly"
   - "Wheelchair Accessible"
@@ -32,29 +32,24 @@ tags: ["edmonton", "outdoor"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Christine Ogden"
+  - name: "Melissa Masse"
     rating: 5
-    date: "2026-07-18"
     comment: |
-      LOVED IT! The tour guide had a wealth of knowledge about all of the displays and buildings on site. Coming from the east coast of Canada it is nice to learn about the people, history and culture from other parts of Canada.
-  - name: "L.E. John"
-    rating: 5
-    date: "2026-05-05"
-    comment: |
-      Just moved here. First place in Fort Sascketchwan we visited. We went for a post Easter activity. It was set up so well with face painting, scavenger hunt,  and crafts. Definitely want to come back to explore and learn more about the history.
+      We went on the tour to hear about the murders at gaol. Good tour woth great tour guide. Several washrooms along the route and a good mix of standing and sitting for accessibility. Tour guide was a great storyteller.
   - name: "Kirk Dewhurst"
     rating: 5
-    date: "2020-10-06"
     comment: |
       I had no idea of the history in Fort Saskatchewan about the Fort Heritage Precinct. Great place for a walk with the family.  The area is open and is like a park although I did not see any picnic benches.  There is washroom facilities and are well kept and clean.  There are guided tours available.  There is a Fort to see and a little village. It’s really cool.
-  - name: "debbie black"
+  - name: "Christine Ogden"
     rating: 5
-    date: "2026-08-06"
     comment: |
-      Senior bus trip and your, absolutely great, our your guide was amazing and interactive. Lots of history, definitely worth visiting!
+      LOVED IT! The tour guide had a wealth of knowledge about all of the displays and buildings on site. Coming from the east coast of Canada it is nice to learn about the people, history and culture from other parts of Canada.
   - name: "H A"
     rating: 5
-    date: "2024-07-26"
     comment: |
       This place is closed right now, but such a wonderful area to visit.  Lots of green fields, an historic playground for kids, designated pathways and trails, and lots of info on the Fort itself.  A great place to exercise your dog   AND visit the sheep that are kept for "mowing" the massive grassy areas.
+  - name: "Jada-Lynn Muncaster"
+    rating: 5
+    comment: |
+      Beautiful facility to walk around and discover some of Alberta’s history. Good price point to go for a couple hours. Beautiful staged rooms. Good for kids and very educational.
 ---

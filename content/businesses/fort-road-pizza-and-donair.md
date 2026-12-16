@@ -23,7 +23,7 @@ hours:
 photos:
   - "/photos/fort-road-pizza-and-donair-g2.jpg"
 rating: 4.6
-review_count: 48
+review_count: 66
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -35,37 +35,31 @@ date_listed: "2026-10-02"
 reviews:
   - name: "IG:Foodieedwin"
     rating: 5
-    date: "2026-07-08"
     comment: |
       One of the most underrated spots I’ve tried lately. The goat curry completely surprised me! it was actual goat with a mix of tender meat and fall-off-the-bone pieces, not filler meats like some places use. The butter chicken was incredibly juicy, and you can tell they put time into marinating and slow-cooking it instead of rushing it.
       
       The chicken shawarma was packed with flavor, especially with their house-made sweet and garlic sauces, and the poutine was loaded with plenty of toppings instead of just fries.
       
       The portions were generous, the prices were hard to beat, and they even have a large pizza special for $9.99 until July 15. Definitely worth checking out if you’re in the area.
+  - name: "Santana Cowston"
+    rating: 5
+    comment: |
+      Amazing service, friendly owners! First customer to buy a slice! And it was delicious 😋
+  - name: "Sandy K"
+    rating: 5
+    comment: |
+      This place is an absolute banger.
+      
+      I was in the neighbourhood so i went on a whim and was ecstatic to see this location. Surbhi and Sunita were a delight to talk to. They recommended some yummy food options. I tried donair and pizza and they were both delicious.
+      Would definitely visit again, already planning on it lol.
+      
+      Thank you to both sweet girls for keeping me company while the food was being prepared!! ❤️
   - name: "tim brown"
     rating: 5
-    date: "2026-06-29"
     comment: |
       Awesome pizza great value and service they have a great menu lots of choices
-  - name: "Bezalel's motivational speaking"
+  - name: "Andrew Fildey"
     rating: 5
-    date: "2026-06-07"
     comment: |
-      ⭐⭐⭐⭐⭐
-      
-      Fort Road Pizza is an amazing place to eat! The hospitality is top-notch, and the customer service is absolutely fantastic. From the moment you walk in, you are treated with warmth and respect.
-      
-      They offer a wide variety of delicious food options, all at very affordable prices. The food is fresh, flavorful, and incredibly tasty. What truly stands out is the owner’s excellent customer relationship skills—he genuinely cares about his customers and goes the extra mile to ensure everyone has a great experience.
-      
-      If you're looking for great food, outstanding service, and a welcoming atmosphere, Fort Road Pizza is definitely the place to visit. Highly recommended!
-  - name: "Danielle Ray"
-    rating: 5
-    date: "2026-06-18"
-    comment: |
-      We ordered their pizza deal and donair deal! Great food and even better price. Highly recommend.
-  - name: "Evan Henry"
-    rating: 5
-    date: "2026-06-15"
-    comment: |
-      Very friendly & professional staff, Food was actually incredible as well, Give this place a try & support local buisness, you will not be dissapointed,
+      They have the BEST Pizza I have had in a very long time. It's deffinetly got the home made vibe I tried many diff kinds ALL great!!! Everything else I have tried also amazing!! Deffinetly order here if you like amazing food
 ---

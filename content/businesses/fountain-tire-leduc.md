@@ -24,32 +24,45 @@ photos:
   - "/photos/fountain-tire-leduc-g1.jpg"
   - "/photos/fountain-tire-leduc-g2.jpg"
 rating: 4.5
-review_count: 408
+review_count: 423
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "wj mckersie"
+  - name: "Adam"
     rating: 5
-    date: "2026-06-21"
     comment: |
-      I am very happy with the service provided at Fountain Tire Leduc.  I bring my truck here for regular maintenance and when specific issues arise.  Anthony is always friendly and easy to deal with.  He explains the work that needs to be done and what can wait.  I never feel pressured to complete work that is not necessary. He answers questions in simple, understandable language and that is appreciated as I am not knowledgeable in vehicle repairs.  I would highly recommend anyone to bring their vehicle here for maintenance.
-  - name: "steven Naccarato"
+      My wife and I had both of our vehicles at the Fountain Tire in Leduc to get our winter tires installed. Both vehicles were taken care of professionally, and Mike went above and beyond to get my vehicle completed after I realized I had forgotten to bring the wheel lock.
+      It's great to see a team that takes pride in their customer service and is willing to go the extra mile. I would highly recommend giving this location a chance for your next tire service or mechanical needs.
+      
+      Thanks again to Mike and the team!
+  - name: "Ben Bunce"
     rating: 5
-    date: "2026-04-14"
     comment: |
-      This group is fantastic, drove in with emergency tire repair, ended up needing to replace tire which was a winter. Told them summers are in garage, they went all out to support pick up of my summer tires at my home 35km away and install them. Incredible group highly recommend them
+      Absolutely fantastic customer service from Fountain Tire!
+      
+      I needed to get a tire repaired the same day, which seems almost impossible with tire shops lately. I had already called three other places, and everyone was too busy to help.
+      
+      When I called Fountain Tire, I explained my situation and even asked if they could recommend somewhere else that might be able to help me that day. Instead of turning me away, they stepped up, found a way to fit me into their busy schedule, and got my tire fixed!
+      
+      It’s refreshing to find a business that genuinely cares about helping its customers and is willing to go the extra mile.
+      
+      A huge thank you to the team at Fountain Tire! You’ve definitely earned my business and my recommendation. Outstanding service!
+  - name: "Alexandra Galleguillos"
+    rating: 5
+    comment: |
+      Mike was so fantastic! Really helped me out with selecting good quality tires and the service was so friendly and quick. I’ll definitely be coming here to get my tires done from now on! Couldn’t recommend them enough
+  - name: "Emma Bauer"
+    rating: 5
+    comment: |
+      A huge thank you to the team at Fountain Tire!
+      My daughter had the sidewall of her tire blow out yesterday on highway 2 just outside of Leduc.
+      They not only managed to squeeze her into a fully packed schedule (snow tire season), but they even had a team member pick up a new matching tire from their warehouse in Edmonton.
+      Amazing service!!
   - name: "Donna Cygan"
     rating: 5
-    date: "2026-08-26"
     comment: |
       My 1984 Motorhome was towed in on Sunday as she refused to start. Received a call from the guys at Fountain Tire Monday morning to discuss the issue, and drove away Tuesday night! Fuel pump replaced and the issue resolved. Special thanks to  Marcel for getting me in so quickly, Lonnie for diagnosing the issue and the rest of the team at Fountain Tire. Now I can continue my camping season. I will definitely be coming back for any future repairs!
-  - name: "Cathy Harper"
-    rating: 5
-    date: "2026-03-18"
-    comment: |
-      So grateful to Darryl and all the staff for all they did for me. With only an hour until close they assured me that they would make sure I was back on the road if I could get my vehicle towed there.
-      Many thanks to all of you. You run an exceptional business.
 ---

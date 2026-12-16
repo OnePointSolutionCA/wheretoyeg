@@ -24,38 +24,33 @@ photos:
   - "/photos/fountain-tire-fort-saskatchewan-g1.jpg"
   - "/photos/fountain-tire-fort-saskatchewan-g2.jpg"
 rating: 4.5
-review_count: 316
+review_count: 326
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Gabriel Pereira"
+    rating: 5
+    comment: |
+      I came in today after work with a steady leak in my f350 tire. I knew it was end of day and that there was no time to expect that I was going to get a repair. I asked if I could get some air as I had my own repair kit, while parked out back getting air the lady at the front came out back on her own and checked in with me and her techs to see if they could squeeze me in, I was so grateful I could have gave her a big squeeze. Unbeknownst to her had that Truck tire been flat by morning, me and my whole crew would have been in a pickle. And turns out the bolt that was stuck in there would have not been an easy fix for me with the tools I had.  Great experience and so happy I didn’t have to get in to a half ass road side tire repair.
+  - name: "Alexis Green"
+    rating: 5
+    comment: |
+      Jen at the service desk was so fantastic to deal with! Got a flat tire an hour outside of edmonton and had a hard time finding a place that had tires in stock/would help me at all, but jen was on it! She was able to help me repair the front tires and fit me in the next day for a wheel alignment. I ended up buying 4 brand new tires and I'm super happy with the outcome. Truly the service i received was so fantastic I’ll be a returning fountain tire customer for sure! Thanks for making a bad day better Jen!!
+  - name: "Leo Hall-Hoffarth"
+    rating: 5
+    comment: |
+      Jen was amazing! This is what you call customer focused. If you need tires, ore a tire repair you should drop in and see Jen, she will amaze you with her service, knowledge, and experience. We cannot say enough good things about this place. Thank You!
   - name: "Richard Pratch"
     rating: 5
-    date: "2026-07-14"
     comment: |
       Have been dealing with the Fountain Tire in Fort Sask for about 3 years. The service has been excellent every time I go in. Their front desk team, especially Eric, is first rate. I have finally found a place that is responsive to my requests and who I feel very comfortable when I send my children to get work done on their vehicles. I don’t worry about excessive pricing, or suggesting work that does not need to be done. This goes for tires and all of the mechanical work, even the oil changes. Thanks Fountain Tire.
       
       No I don’t work at this location nor do I have any personal or professional relationships with the business. Just someone who appreciates the service this team provides.
-  - name: "Don R"
-    rating: 5
-    date: "2026-07-17"
+  - name: "Chris Smith"
+    rating: 1
     comment: |
-      Drove in with 34 ft class A motorhome with flat inner dual passenger side tire, called from the motorhome to  front desk explained my problem, directed me into the back shop went to work, removed both wheels tested flat tire no nails or leaks changed valve stem to a high pressure one reinstalled and check tire pressure on all 6 tires..Awesome service, great techs and front end, GUESS the bill??   $50 +GST.. CAN'T BELIEVE IT..
-      HIGHLY RECOMMEND THIS COMPANY AND THE BRANCH IN FORT SASKATCHEWAN..
-      YOU have my business from now on
-      THANK YOU
-  - name: "Tamerii Fushtey"
-    rating: 5
-    date: "2026-06-11"
-    comment: |
-      Hannah gave us a beautiful experience. She understood our situation and our struggle! Acommodated as quickly as possible. She went over and beyond which is not expected from most tire shops or body shops she did both.
-      She is a sales person, sales person to sales person she deserves the best
-  - name: "Scc"
-    rating: 5
-    date: "2026-06-25"
-    comment: |
-      Just have to thank and rave a little about this fountain tire. They're amazing. The staff is the best. Always so helpful. I honestly can't say enough: If you need work done - please take your business here!!
-      Once again- so much appreciation for the help guys and gals at Fountain Tire Fort Sask!
+      Look how unsafe and stupid of this picker driver 03 unit . Buddy is parked infront of the exit and a entrance of two different drive through. Buddy wasnt smart enough to look around before he parked ? The answer is now he saw the unit he needed and parked 6- 8 feet away in the most traffic busy spot ! Pretty unsafe he should be retaught !
 ---

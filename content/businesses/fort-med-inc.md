@@ -17,13 +17,13 @@ hours:
   wednesday: "9:00 AM–5:00 PM"
   thursday: "9:00 AM–5:00 PM"
   friday: "9:00 AM–2:00 PM"
-  saturday: "Closed"
+  saturday: "9:00 AM–2:00 PM"
   sunday: "Closed"
 photos:
   - "/photos/fort-med-inc-g1.jpg"
   - "/photos/fort-med-inc-g2.jpg"
 rating: 4.2
-review_count: 59
+review_count: 56
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "walk-in-clinics"]
@@ -32,12 +32,10 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Marisa Scarbeau"
     rating: 5
-    date: "2023-08-18"
     comment: |
       Dr. Johnson is kind, compassionate, and attentive. I recently had to go on a search for a new family doctor, and I was admittedly devastated because I had been with my previous physician for over 30 years. As I went through the process of several meet & greets, I was feeling hopeless at the prospect of finding a new doctor that I could build a great relationship with. Enter Dr. Johnson! I am so happy to have found him while he was accepting new patients. He has been just wonderful. His receptionists/nursing assistants are always kind and helpful. His office is bright and clean. There is plenty of parking outside and seating in the waiting room.
   - name: "yawd man"
     rating: 5
-    date: "2025-11-09"
     comment: |
       It pain my heart to write this review. My family love Dr. Johnson and his wife. Such a kind gentleman and His wife is amazing.
       Our first visit saw our toddler being upset because she didn't want to remove her shoes. The receptionist was un-accommodating and insisted that she had to remove them though the base of her shoes were clean.
@@ -53,21 +51,18 @@ reviews:
       Get rid of the older staff as they're corrupting the new ones.
       Please take these reviews seriously as patients are leaving.
       I still gave 5 stars for Dr. Johnson.
+  - name: "Dorcas shittu"
+    rating: 5
+    comment: |
+      I have been a patient at Fort Med, Inc. for five years, and my experience has been outstanding. Dr. Johnson is a fantastic physician who consistently provides excellent care. The attention to detail is remarkable, and I always receive quick referrals when needed. The clinic staff is friendly and professional. I highly recommend Dr. Johnson and Fort Med, Inc. to anyone seeking attentive medical care.
   - name: "Olumide Aliu"
     rating: 5
-    date: "2024-06-27"
     comment: |
       Dr Johnson is a great, skillful, well cultured, empathetic and diligent doctor who treats you like his only patient anytime you have an appointment with him.
       
       My family and I have been attending Dr. Johnson’s clinic for more than 3 years all now, and we have not for once struggled to get appointment at the clinic. He is a good listener, and very accurate with the diagnosis so far with my family and me.
-  - name: "Dorcas shittu"
-    rating: 5
-    date: "2024-06-05"
-    comment: |
-      I have been a patient at Fort Med, Inc. for five years, and my experience has been outstanding. Dr. Johnson is a fantastic physician who consistently provides excellent care. The attention to detail is remarkable, and I always receive quick referrals when needed. The clinic staff is friendly and professional. I highly recommend Dr. Johnson and Fort Med, Inc. to anyone seeking attentive medical care.
   - name: "'seun Idowu"
     rating: 5
-    date: "2024-06-07"
     comment: |
       Dr Johnson is a highly experienced doctor. He takes great care of his patients. He has been my dad’s doctor for about 3 years and he is always patient to listen to him and understand his health challenges. Appointments don’t feel rushed. He also takes his time to answer his questions. Great clinic.
 ---

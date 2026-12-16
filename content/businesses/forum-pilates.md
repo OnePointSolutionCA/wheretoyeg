@@ -32,24 +32,20 @@ reviews:
     rating: 5
     comment: |
       Started coming almost a year ago and I can’t see myself stopping. I love this place and the instructors! If you’re new to reformer Pilates or an enthusiast, I highly recommend Forum. I’ve been coming consistently 4-5 times a week and have adopted it to my routine. It’s a workout I genuinely look forward to and feel supported by both the instructors and people in class. The studio is beautiful but it’s the people that come and teach that make it feel warm, inviting and a safe environment to move your body.
+  - name: "Michelle Oursov"
+    rating: 5
+    comment: |
+      Absolutely loved my experience here! The studio is absolutely gorgeous, so modern, clean and welcoming. The employees are all so friendly and fun, and the atmosphere makes the whole experience even better. And of course, the cutest most grippy  socks are an added bonus! 😂 Such a beautiful studio with such a great vibe. Highly recommend!
+  - name: "Sarah Jurkschat"
+    rating: 5
+    comment: |
+      I’m totally new to Pilates so when I saw they were having a new members event I nervously signed up. The class was with Sarah and was a 45 minute beginner friendly workout on the reformer. I honestly had a great time! Sarah was so helpful with showing me how to use the machine and I would definitely try a class here again.
+  - name: "Tate Bruggeman"
+    rating: 5
+    comment: |
+      I am a weekly user of Forum Pilates and there classes are great. It is a Lovley and inviting space and a good full body workout. Ali is a great instructor as well!
   - name: "Chewy"
     rating: 5
     comment: |
       The studio is on the smaller side which is nice, it allows the instructors to focus on making sure everyone’s form is correct. The studio itself is simple yet elegant. They also offer extended length reformers for people who are a little taller.
-  - name: "Colby Wagar"
-    rating: 5
-    comment: |
-      I absolutely love going to Forum. Tyra is my favorite instructor—her classes are the perfect mix of challenging and fun. She always provides options for modifications, as well as opportunities to improve and grow for those who want an extra challenge, which I really appreciate. She is encouraging and creates a welcoming environment whether it’s your first class or your fiftieth. I look forward to attending her classes every week and have seen real improvements in my strength and balance. Her classes are the best I’ve attended at any studio. I also love the studio’s large windows and open, airy atmosphere.
-  - name: "Erika"
-    rating: 5
-    comment: |
-      Forum is a beautiful space with a variety of excellent instructors. It is warm and welcoming and I find the classes are a great range, from beginner to advanced. Love support amazing locally FEMALE owned business 🤍🤍
-  - name: "Kim Sievers"
-    rating: 5
-    comment: |
-      Forum Pilates is truly something special! Every instructor here is incredible -  knowledgeable, supportive, and genuinely invested in helping you move and feel your best. The atmosphere is so warm and welcoming that it instantly feels like more than just a workout studio …. it’s a real community.
-      
-      They offer classes for every skill level, so whether you’re brand new to Pilates or have been practicing for years, you’ll always feel challenged and encouraged. The playlists are always on point too - such great energy!
-      
-      I’m so grateful to have found this space. Forum has completely changed the way I look at working out … it’s become one of my favorite parts of the week!
 ---

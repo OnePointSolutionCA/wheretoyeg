@@ -24,7 +24,7 @@ photos:
   - "/photos/fort-dental-health-group-g1.jpg"
   - "/photos/fort-dental-health-group-g2.jpg"
 rating: 4.8
-review_count: 340
+review_count: 341
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
@@ -43,6 +43,11 @@ reviews:
       All the assistants and hygienists here are also amazing. They're so patient, informative and kind.
       The receptionists are also super friendly and always greet you with a smile.
       10/10
+  - name: "Janitt Strachan"
+    rating: 5
+    comment: |
+      My experience  with The Fort Dental group is always 5 star from the reception girls and especially  the dental hygienist  Marla.  She always makes my husband and I feel that we are the most important patients she has.  We recently moved from Fort  Sask  to Sherwood  Park  but will continue to  travel to the Fort for our dentist. We have been patients at Fort Dental for approximately  40 years
+      Graham and Jan Strachan.
   - name: "Amanpreet Kaur"
     rating: 5
     comment: |
@@ -52,8 +57,4 @@ reviews:
     rating: 5
     comment: |
       I have been going here for years. All the staff are great from the front desk reception, the hygienists and the dentists. No better place to go. Everyone is very friendly and they want to provide you with the best service and treatment possible.
-  - name: "Dinah Miller"
-    rating: 5
-    comment: |
-      I have been going to Fort Dental for years and would recommend them to anyone. They are courteous, friendly and efficient! I have never had a problem with them and I love my hygienist because she’s always so gentle with cleaning my teeth!Go here if you want great dental care for your family!
 ---

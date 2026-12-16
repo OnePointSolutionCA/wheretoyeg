@@ -19,21 +19,24 @@ hours:
   thursday: "5:30 AM–9:00 PM"
   friday: "5:30 AM–9:00 PM"
   saturday: "7:30 AM–1:00 PM"
-  sunday: "7:30 AM–1:00 PM"
+  sunday: "7:30 AM–1:00 PM, 6:00 PM–9:00 PM"
 photos:
   - "/photos/forza-yoga-pilates-g1.jpg"
   - "/photos/forza-yoga-pilates-g2.jpg"
 rating: 4.9
-review_count: 187
+review_count: 208
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "pilates"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Tooba Ali"
+    rating: 5
+    comment: |
+      The classes are amazing, the studio is gorgeous, and the overall aesthetic is unreal. Everything feels so luxurious and thoughtfully put together. I also love all the little details, especially the change rooms, which have everything you could need, including Dyson hair tools and a variety of hair products. The free parking is also such a huge bonus and makes the whole experience even better. You can tell they put so much effort into making their clients feel comfortable and taken care of. Definitely one of my favourite Pilates studios!
   - name: "Katie Pilkey"
     rating: 5
-    date: "2026-04-30"
     comment: |
       Forza has honestly become my little escape 🤍 The studio is so beautiful inside, every detail just feels calming and intentional. But what really makes it special is the people. The instructors are unreal (like actually next level), and everyone is so kind and welcoming from the moment you walk in.
       
@@ -42,32 +45,17 @@ reviews:
       I started going to reformer pilates at Forza about 4 months after they opened, and just fell in love with the space. I truly try to go as much as I can fit into my schedule and I can’t recommend this space enough. If you’ve ever been interested in pilates or yoga please just go try it! I promise you’ll love it.
       
       It’s more than just a workout for me… getting to go with friends and make connections wit the women here makes it a happy space 🫶
+  - name: "Alexandra Tarcu"
+    rating: 5
+    comment: |
+      I have so much admiration for this studio. Coming here has made me feel really good. I think Dani has created an amazing space full of only the best teachers. And I so love the club bambino. It really allows moms to come at any time of the day and it just opens up more possibilities for those of us with kids. Thank you so much ❤️🥳🍀 what an inspiring place to train!
+      Moreover, the space is very clean, elegant tastefully designed and just so beautiful. They are also very generous in providing tea, showers with amazing soap, lotion and shampoo as well as tampons! I also appreciate that they are watching the kids an extra 10 minutes so moms can shower. Really amazing, thank you Dani and all the wonderful teachers and staff who work here ! A true 5 star business.
   - name: "Ashley Balaneski"
     rating: 5
-    date: "2026-04-17"
     comment: |
       Beautiful studio and amazing girls. The studio is so homey and welcoming. Such cute clothes and trinkets you can buy at the front. Atmosphere is so pretty and so much room! Love the aesthetic of the place. Very cozy. 10/10
-  - name: "Laurel R"
+  - name: "Nava"
     rating: 5
-    date: "2026-03-21"
     comment: |
-      The wild thing is that I was reluctant to try a new studio before I took my first class here and now I literally can't imagine my life without this community of amazing women!
-      
-      I've never felt so invited or valued in a space as I do at Forza, and Dani is the magic here! She's one of the most heart-centered, inspiring humans I've ever had the pleasure to know.
-      
-      And the instructors are all so knowledgeable and caring. You can never go wrong taking any class led by Coral, and Amber's Aromatherapy class is my favorite midweek reset. Plus, the Espirare room will make you feel like you're on a (really sweaty) vacation on a cold day!
-      
-      If it sounds like I'm gushing...I am.
-      
-      Forza is my safe place to land on the heavy days where I can find a little grounding or take away the energy I need to keep going
-  - name: "Nathalie Armitage"
-    rating: 5
-    date: "2026-05-05"
-    comment: |
-      I’ve been coming to Forza for about a year and it’s been an amazing experience ✨ The classes are both challenging and fun 💪🧘‍♀️ and the instructors are incredibly welcoming and supportive 🤍 No matter your level, you always feel comfortable and encouraged. The studio itself is absolutely beautiful and creates such a peaceful atmosphere. Highly recommend to anyone looking for quality yoga and pilates classes!
-  - name: "Nicole Koch"
-    rating: 5
-    date: "2026-07-22"
-    comment: |
-      Forza is my favourite place for Pilates. The classes have such a good mixture of doable and challenging sequences. Everyone is friendly and the studio is so beautiful. All of the spaces are thoughtfully designed and very clean. I took a mat teacher training and I can’t say enough good things even the manuals were good quality 🤌. I learned so much.
+      Forza exceeded my expectations on all accounts. All staff were very friendly and welcoming, change room was super clean and equipped with everything you need, and the studio itself is stunning. Went to a hot gentle flow class on Sat morning and the instructor was awesome - I loved her energy, music was so fitting from start to finish, and the room had the perfect ambiance. I already go to a gym I love that offers a variety of classes, but I will be going to Forza additionally on a regular basis, as I dont believe I can get this experience anywhere else. Thank you ❤️
 ---

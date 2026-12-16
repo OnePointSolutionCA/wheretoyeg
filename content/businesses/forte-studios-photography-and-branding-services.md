@@ -6,7 +6,7 @@ subcategory: "portraits"
 neighborhood: "Edmonton"
 address: "10301 109 St NW #203, Edmonton, AB T5J 1N4"
 rating: 5
-review_count: 181
+review_count: 189
 tier: "featured"
 phone: "(780) 707-6932"
 website: "http://www.kmhforte.com/"
@@ -14,6 +14,28 @@ google_maps: "https://maps.google.com/?cid=13588858989799501525&g_mp=Cidnb29nbGU
 photos:
   - "/photos/forte-studios-photography-and-branding-services-g0.jpg"
 reviews:
+  - name: "Leanne Zurbyk"
+    rating: 5
+    comment: |
+      Kristen is absolutely amazing to work with! She is so professional and makes the entire process incredibly easy, from booking to the actual photoshoot. She always comes prepared with so many great ideas and has a way of making you feel completely comfortable in front of the camera.
+      
+      She’s done a couple of photoshoots for us now, and every experience has been so much fun and effortless. I especially love that I can trust her creativity, she always knows what will look good and somehow brings our vision to life even better than we imagined.
+      
+      Highly recommend Kristen if you’re looking for someone professional, creative, organized, and genuinely easy to work with!
+  - name: "Farah Le"
+    rating: 5
+    comment: |
+      Kristen is so fun to work with! We’ve done 3 lifestyle shoots with her now and each one has turned out sooo good! She’s done shoots with our dogs and baby and no matter how chaotic the shoot feels in the moment, the photos do not reflect it at all lol. She is kind, accommodating, communicative and professional. We’ll be having her take our photos any chance we get. Book the photos with Kristen if you have been thinking about it! You won’t regret it!
+  - name: "Luciana Cogalniceanu"
+    rating: 5
+    comment: |
+      Kristen is basically our family photographer at this point, and we wouldn’t have it any other way! ❤️📸
+      
+      We’ve used her for everything from family photos and Christmas shoots to birthday parties, and she has been absolutely amazing every single time. One of the things we love most about Kristen is how comfortable she makes us feel.
+      
+      She has captured so many different stages and special moments for our family, and looking back at those photos means so much to us. She’s incredibly talented, patient, kind, and just genuinely wonderful to work with.
+      
+      We trust her completely to capture our memories, and somehow she always delivers photos we absolutely love. We can’t recommend Kristen enough, and we already know she’ll be photographing our family for many more years to come. ❤️
   - name: "Kirstyn Burkholder"
     rating: 5
     comment: |
@@ -34,25 +56,4 @@ reviews:
       The final delivery exceeded my expectations. Everything was delivered on time, and the entire gallery looks beautiful. I couldn’t be happier with the results.
       
       I highly recommend Kristen to anyone looking for a talented, professional, and thoughtful photographer. I can’t wait to work with her again! ✨
-  - name: "BrieAnn Bader"
-    rating: 5
-    comment: |
-      We had the absolute best experience with Kristen for our headshot branding shoot. From start to finish, everything was seamless. She made every single one of us feel so comfortable and confident in front of the camera (which is not easy!), kept the shoot running perfectly on time, and her communication was amazing throughout the entire process.
-      We were blown away when she sent preview photos the very next day—such a thoughtful touch and so appreciated. She is professional, kind, organized, and truly lovely to work with. We couldn’t be happier with the experience or the results and would recommend her 1000% to anyone looking for branding or headshot photography. NOTE ** These pics are some of our unedited previews - we should receive our fully retouched shoot back soon and we are so excited!!
-  - name: "Elle Rosselli"
-    rating: 5
-    comment: |
-      I can't say enough great things about Kristen! When I started looking into new brand photos, I knew I wanted someone with a clean style who had their own studio space. (Because as much as I love working from home, it's not the most upscale photoshoot locale.)
-      
-      Kristen immediately put me at ease on our first call and I didn't hesitate to book.
-      
-      She pulled together the perfect set list out of my very limited description of a concept for our shoot and kept me feeling at ease with her excellent communication and directions for the day of. Her studio was exactly as I hoped and my props and work non-negotiables fit in seamlessly.
-      
-      I love that she cared enough to have a playlist with my preferred music and chatted with me throughout the shoot, making it so fun and easy.
-      
-      I've only seen the lightly edited preview shots and I am in AWE of the playful energy and personality she captured. I can't wait to see the rest of the gallery and am seriously thinking about how her (uniquely brilliant) subscription model might work for me in the future so I can have new, gorgeous brand photos like this all the time!
-  - name: "The Magoks"
-    rating: 5
-    comment: |
-      We absolutely adore working with Kristen! She never fails to deliver and always goes above and beyond. From the moment the shoot starts, she guides you every step of the way and makes sure you feel comfortable and confident in front of the camera. Her turnaround time is also incredible—we're always amazed at how quickly she gets our photos back. The quality of her work, professionalism, and attention to detail are unmatched. We would highly recommend Kristen to anyone looking for a talented and reliable photographer!
 ---

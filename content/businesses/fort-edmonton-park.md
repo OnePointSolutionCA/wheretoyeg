@@ -18,7 +18,7 @@ hours:
   sunday: "12:00 PM–4:00 PM"
 photos: ["/photos/fort-edmonton-park-1.jpg", "/photos/fort-edmonton-park-2.jpg", "/photos/fort-edmonton-park-3.jpg"]
 rating: 4.5
-review_count: 5378
+review_count: 5492
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -29,24 +29,33 @@ tags: ["history", "family-friendly", "museum", "kids", "seasonal"]
 active: true
 date_listed: "2026-08-18"
 reviews:
+  - name: "Francisca Gabarro"
+    rating: 5
+    comment: |
+      We went to the Christmas market and it was so fun! The activities were lots of fun and very inclusive. The food and beverages were good too.
+      I think the only suggestion that I jave is that the places at the front entrance were pretty bare.
   - name: "Clarence Cozier"
     rating: 5
     comment: |
       I toured this place with my wife and 2 good friends. We were truly impressed with the place. It is very well kept, clean, with all in the family able to tour. I hope this place will continue to be family oriented and taken care of as when we were there. I also learnt a lot about Canada's indigenous history along with how people lived and the tools that were used. The attendants were wonderful to deal with starting with the lady selling the entrance tickets. I rate this place 100% and a must for families with children to visit.
-  - name: "Bob Khater"
+  - name: "Aleksandra"
     rating: 5
     comment: |
-      Had a wonderful experience at Fort Edmonton Park! The park is beautiful, well maintained, and full of fun and educational experiences. The historical exhibits and interactive activities made the visit enjoyable and memorable. Staff were welcoming and created a great atmosphere for visitors of all ages. It’s a perfect place to spend quality time with family and friends while learning about local history. Highly recommend visiting — definitely a place worth coming back to!
+      I visited the Fort today with my brother and we had a really wonderful time! We found that there was lots to see, all of the staff was extremely friendly and everything was curated in a very visitor friendly way. Our favourite part was the Indigenous Experience! The exhibit and the movie presentation were done in a very educational as well as visually captivating way. We really appreciated the gentleman sharing his own experience after the film presentation. The resilience and strength of the said presenter and of the indigenous people as a whole were very palpable through the entire exhibit. We felt that we learned a lot today.
+  - name: "YEGShopper"
+    rating: 5
+    comment: |
+      The Perfect Way to End Summer 2026!
+      Had such a wonderful day at Fort Edmonton Park!
+      There was something so special about stepping back in time and experiencing the history in such a fun and welcoming way.
+      One of my favourite parts was learning about the history of the trains and streetcars. Seeing them up close and hearing the stories behind them made the experience so much more meaningful.
+      And I have to give a huge thank you to all of the staff! Everyone we encountered were so friendly, welcoming and knowledgeable. They truly helped make the entire day feel even more magical. ❤️
+      We also had the brunch buffet at Johnson’s Café inside the Hotel Selkirk and it honestly couldn’t have been more perfect. It was such a lovely experience and the perfect way to enjoy a meal before the adventure.
+      Butttt my absolute favourite part? The animals! Getting to see and actually pet the horses, pigs, chickens, and turkeys was such a highlight for me. I could have stayed there forever!
+      From the history, the beautiful surroundings, the incredible staff, the delicious brunch and all the animals, we truly had the perfect day.
+      Thank you, Fort Edmonton Park, for such a memorable experience and the perfect way to end summer 2026! ❤️
   - name: "IVAN DEKHTIARENKO"
     rating: 5
     comment: |
       Fort Edmonton Park is an absolutely incredible destination where every single generation will undoubtedly find something special for themselves! It perfectly balances fun and education in a beautifully immersive environment. There are wonderful vintage amusement rides that keep the kids fully entertained, while adults can enjoy a profound and fascinating touch of history as they stroll through the beautifully recreated streets. The entire atmosphere is incredibly interesting, deeply authentic, and highly educational. It is absolutely worth visiting to dive headfirst into the different historical eras and see how people used to live. One of the absolute highlights of the experience is getting to ride around the massive park on an authentic steam train or a vintage streetcar — it truly transports you back in time and adds so much charm to the visit. I highly recommend that you must visit this place and check out this amazing experience for yourself!
-  - name: "M. Emre Aydin"
-    rating: 5
-    comment: |
-      Great place to spend the day. Taking the train(s) was great, recommend starting from the Indigenous Peoples Experience, I think it was the highlight. Also the kids enjoyed the games, it was fun.
-  - name: "Jeremy Nelson"
-    rating: 5
-    comment: |
-      What a great historical park of Edmonton. We took the train from the entrance to the 1846 Fort and what an amazing experience that was. They have workers with a lot of knowledge about the entire park. They even have a farm with chickens, pigs and horses which is more animals than when we visited the edmonton zoo. There are different eras from 1885 to 1920’s and every building is filled with historical artifacts and workers dressed up in those eras to make it feel like your living in the past. I recommend it to anyone visiting. They have rides and refreshments for the kids and trolleys to take you to different areas of the park. They have pony rides and wagon rides as well.
 ---

@@ -30,29 +30,24 @@ tags: ["edmonton", "bulk-health"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Fort Protection Service Corp."
+    rating: 5
+    comment: |
+      A great variety of vendors.
   - name: "Serina Langlois"
     rating: 5
-    date: "2024-08-01"
     comment: |
       Lots of great homemade products! Produce from Riverbend farms is great and found some great local unpasteurized honey. Unfortunately this year the stone fruit was hit hard from the frost damage last year. But there was still selection of cherries , peaches, and nectarines.
-  - name: "kevin Hord"
-    rating: 4
-    date: "2023-09-01"
-    comment: |
-      It's good enough, I can never find anything for myself. A lot of useless items but some good fresh fruit and vegetables; some services as well such as knife sharpening
   - name: "F. P."
     rating: 5
-    date: "2017-08-22"
     comment: |
       a well organized Farmer's Market. loads of fresh produce, loads of stuff you won't usually find in a retail store. most stands have really good prices too
+  - name: "Leave me out of your mouth"
+    rating: 4
+    comment: |
+      It's good enough, I can never find anything for myself. A lot of useless items but some good fresh fruit and vegetables; some services as well such as knife sharpening
   - name: "Andys Beef Jerky"
     rating: 5
-    date: "2022-07-01"
     comment: |
       Friendly staff and always organize and operate excellent Farmers Market and Canada Day Market.  Thanks for all your hard work
-  - name: "Bob Washington"
-    rating: 4
-    date: "2020-07-12"
-    comment: |
-      Nice park, good for a farmer's market, Thursdays 4-7, Thai food is great
 ---
