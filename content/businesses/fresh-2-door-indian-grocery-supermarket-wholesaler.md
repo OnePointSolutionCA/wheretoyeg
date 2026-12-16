@@ -18,8 +18,8 @@ hours:
   saturday: "11:00 AM–8:00 PM"
   sunday: "11:00 AM–8:00 PM"
 photos: ["/photos/fresh-2-door-indian-grocery-supermarket-wholesaler-1.jpg", "/photos/fresh-2-door-indian-grocery-supermarket-wholesaler-2.jpg", "/photos/fresh-2-door-indian-grocery-supermarket-wholesaler-3.jpg"]
-rating: 4.4
-review_count: 60
+rating: 4.3
+review_count: 63
 price_range: "$$"
 amenities:
 
@@ -31,14 +31,14 @@ reviews:
     rating: 5
     comment: |
       Well managed South Indian store where you can find all South Indian products under one roof . Snacks,frozen fish , vegetables and frozen wide range of ready to eat products . They keep best quality with best price .
-  - name: "NITHIN RAJ"
-    rating: 1
-    comment: |
-      I did visit yesterday and it was not open. It says in website and store hours written as opening 11 am on Tuesdays. But when i reached there at 11.20 , it was still closed. I called the number and none answered. So bad. It was -25 yesterday and I had to walk down all the place for nothing. Worst experience. They dont know the value of time and effort. Never recommended.
-  - name: "christo k b"
+  - name: "L S"
     rating: 5
     comment: |
-      Best indian store in Edmonton ❤️‍🔥 friendly customer service 💯⚡️
+      Fair prices, good selection, when they didn't have one ingredient the told me where I could go. Support small business
+  - name: "Ananyas Raju"
+    rating: 5
+    comment: |
+      Excellent shop. Can find all indian grocery products you want. Highly recommended.
   - name: "shardul soni"
     rating: 1
     comment: |
@@ -46,11 +46,8 @@ reviews:
       Today is 30th march time: 7:51
       Online they say that they are open until 8PM, I drove for 25min and they close 10min before the store hours.
       Even in the picture you can see it says that they are open until 8PM
-  - name: "noble newt"
+  - name: "SEBIN IYPE"
     rating: 5
     comment: |
-      Great selection of healthy ingredients!
-      
-      Boney was extremely helpful in finding for me all sorts of ingredients and dishes, I'm Anglo Saxon Albertan and been enjoying experimenting with Indian food so needed help for translation and finding things, felt very accommodated. He was very patient friendly and the store had awesome variety , some customers in the store even helped me out 😎
-      I'm very excited as I love food and I live 2 hours away where we don't have these food options. I'll be coming back when I'm next in town Thanks!
+      Good customer service and a super shop for a South Indian groceries
 ---

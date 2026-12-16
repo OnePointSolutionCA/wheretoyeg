@@ -13,18 +13,18 @@ google_maps_url: "https://maps.google.com/?cid=11140185659257732401&g_mp=Cidnb29
 latitude: 53.454854
 longitude: -113.407475
 hours:
-  monday: "6:30 AM–9:30 PM"
-  tuesday: "9:00 AM–9:30 PM"
-  wednesday: "6:30 AM–9:30 PM"
-  thursday: "6:30 AM–9:30 PM"
-  friday: "7:00 AM–9:30 PM"
-  saturday: "6:30 AM–9:30 PM"
-  sunday: "9:00 AM–8:00 PM"
+  monday: "6:30 AM–12:00 AM"
+  tuesday: "9:00 AM–12:00 AM"
+  wednesday: "6:30 AM–12:00 AM"
+  thursday: "6:30 AM–12:00 AM"
+  friday: "7:00 AM–12:00 AM"
+  saturday: "6:30 AM–12:00 AM"
+  sunday: "9:00 AM–9:00 PM"
 photos:
   - "/photos/fresh-homemade-tiffin-service-g1.jpg"
   - "/photos/fresh-homemade-tiffin-service-g2.jpg"
 rating: 4.4
-review_count: 309
+review_count: 320
 price_range: "$"
 amenities:
   - "Takeout"
@@ -35,24 +35,26 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Official dc07"
     rating: 5
-    date: "2026-08-06"
     comment: |
       Must try 😮‍💨
       Had the sandwich from Fresh Homemade Tiffin Service, and it was absolutely delicious! The bread was perfectly toasted, and the filling was fresh, creamy, and generously packed with mayo and veggies. It tasted homemade, fresh, and satisfying. The chips on the side were a nice addition too. Great quality, good portion size, and definitely worth trying. I'll be ordering again
+  - name: "Harpreet K Mann"
+    rating: 5
+    comment: |
+      We recently ordered catering for a religious function with around 60–70 guests, and everything was excellent! The food was absolutely delicious, fresh, and enjoyed by everyone. The delivery was right on time, which made things so much easier for us. The quantity and quality were great, and the prices were very reasonable. Excellent food, reliable service, and great value for money. Highly recommended for any family gathering or special occasion. We will definitely order again!.
+      
+      Thank you
+      Harpreet &Hussan
+  - name: "KARAMVEER KAUR"
+    rating: 5
+    comment: |
+      Oh my god … that’s delicious… best thing I have ever tried in Edmonton… I talked to someone on call and said I am ordering for first time and I hope I won’t regret … and yes that’s something I won’t regret .. love it
   - name: "M Sreelaxmi"
     rating: 5
-    date: "2026-09-03"
     comment: |
       This is a pure veg take out only place. Very kind and friendly staff. They have  monthly tiffin services. Either pick up or delivery. I pick up whenever . This tiffin makes lives easier to go between works ! Give it a try. Food is delicious ! Thank you please keep being the same !
-  - name: "Harkamalpreet Singh"
-    rating: 5
-    date: "2026-07-24"
+  - name: "dilpreet singh brar"
+    rating: 1
     comment: |
-      One of the best tiffin in Edmonton area
-      They Always make the fresh, tasty and hot food. I recommend every one to get your tiffin from them even they also have a lot of options in the food
-  - name: "Mandeep Singh"
-    rating: 5
-    date: "2026-03-26"
-    comment: |
-      Really enjoyed the food from Fresh Homemade Tiffin Service! Tried their aloo paratha, gobi paratha, mixed paratha, aloo tikki noodle burger, and chole bhature — everything was delicious. They also make it properly spicy if you ask, which I loved. Definitely recommend!
+      I was disappointed with the tiffin service. There sabji was way too oily, making it unpleasant to eat. The quality and taste could be much better
 ---

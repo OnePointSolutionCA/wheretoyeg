@@ -24,7 +24,7 @@ photos:
   - "/photos/fresh-and-co-salons-windermere-g1.jpg"
   - "/photos/fresh-and-co-salons-windermere-g2.jpg"
 rating: 4.9
-review_count: 1134
+review_count: 1161
 price_range: "$$$$"
 amenities:
   - "Family Friendly"
@@ -33,34 +33,24 @@ tags: ["edmonton", "cuts-styling"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Olha Maliavchyk"
+  - name: "Juliette Reiman"
     rating: 5
-    date: "2026-03-28"
     comment: |
-      I had an amazing experience getting a bio-perm with Alevtina today! She is an absolute master of her craft with incredible experience. Not only did she perfectly follow the reference I brought, but she also gave great professional advice on what would look best on me. The service was excellent, and it’s clear she is a highly experienced stylist who knows exactly what she’s doing. I highly recommend booking with her!
-      
-      My before/after pics💅🏻💅🏻💅🏻
-  - name: "Suzy01"
+      This was my second time with Anna, and once again, she was absolutely amazing! She was so gentle and careful with my hair, and the whole experience was wonderful. The little head massage was SO relaxing that I was honestly about to fall asleep! 😂💕 I felt so comfortable and pampered throughout the appointment. I absolutely loved my haircut and the entire experience was 1000/10. I would definitely recommend Anna and will happily keep coming back! ❤️
+  - name: "Paria Salehi"
     rating: 5
-    date: "2026-07-04"
     comment: |
-      I had Anusha as my stylist, and she was absolutely wonderful. She was patient, professional, and provided outstanding customer service from start to finish.
-      
-      I had stopped going to this salon about 10 years ago after a very negative experience, so I was hesitant to come back. Since then, there has been new ownership, and it is clear that things have changed for the better. The atmosphere is welcoming, and the stylists are excellent.
-      
-      The only downside was my interaction with the person who answered the phone. She came across as quite rude and asked if I was even going to show up for my appointment. I understand that I had cancelled a few appointments many years ago after my previous bad experience, but I still felt the conversation could have been handled more professionally.
-      
-      That said, Anusha completely changed my perception of the salon. She did an amazing job, and I have found my new salon. Thank you, Anusha. You are truly amazing!
-  - name: "Jessica Miller"
+      I had an amazing experience with Anna. I explained to her how I was traumatized by another hairstylist and explained what I was going for. I had very long hair and a cut and blow out took a long time but This girl DELIVERED it perfectly! I’ve been getting so many compliments and I LOVE it! She is also a very sweet and genuine person and made the whole experience very pleasant for the whole 2.5 hours. Will definitely go back to her
+  - name: "Rumaiza Norova"
     rating: 5
-    date: "2026-08-29"
     comment: |
-      I had such an amazing experience with Jade! She did an incredible job on my son’s haircut, and her customer service was absolutely phenomenal. She was so kind, attentive, and made the whole experience enjoyable.
-      Everyone was polite, welcoming, and genuinely kind. The salon itself was nice, clean, and had such a friendly atmosphere.
-      I’m so happy with my experience and will definitely be coming back! Highly recommend Jade!
-  - name: "Abby Holdsworth"
+      Aseia was amazing! I hadn't had a haircut in a long time and decided to make a big change. She walked me through every step and followed my reference exactly, adjusting it to suit my hair texture. She also recommended great products in my price range. Overall an amazing experience, highly recommend!
+  - name: "Starryeyed-aaliyah lamb"
     rating: 5
-    date: "2026-07-15"
     comment: |
-      Jade was absolutely lovely! From the second I walked in, she knew me by name and made my curly hair cut experience wonderful! I gave her some creative freedom and she matched what I was going for perfectly. Not only is she amazing at her craft but so kind, personable and joyful. Her energy is infectious! If you are considering a curly cut for the first time I highly recommend allowing yourself to enjoy the journey with Jade. 10/10 experience😍☺️
+      Kisanet was amazing and did exactly what I described for my hair. Beautiful layers and styling . I highly recommend her and I will definitely book another appointment with her in the future! Great experience!
+  - name: "Suzanne Dilazzaro (SuzanneD)"
+    rating: 5
+    comment: |
+      1st time visiting the salon and hairdresser. What a beautiful unique salon design! Staff are busy but still friendly and welcoming. Iryna took the time to talk about my vision and works great with curly hair. Affordable and easy to work with. As a visitor to the area I was impressed with how well she managed my curls and texture.
 ---

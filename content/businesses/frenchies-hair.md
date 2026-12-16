@@ -13,14 +13,14 @@ google_maps_url: "https://maps.google.com/?cid=1682715000390895552&g_mp=Cidnb29n
 hours:
   monday: "Closed"
   tuesday: "10:00 AM–8:00 PM"
-  wednesday: "10:00 AM–8:00 PM"
-  thursday: "12:00 PM–8:00 PM"
+  wednesday: "9:00 AM–8:00 PM"
+  thursday: "12:00 PM–7:00 PM"
   friday: "9:00 AM–5:00 PM"
   saturday: "8:00 AM–5:00 PM"
   sunday: "Closed"
 photos: ["/photos/frenchies-hair-1.jpg", "/photos/frenchies-hair-2.jpg", "/photos/frenchies-hair-3.jpg"]
-rating: 4.9
-review_count: 169
+rating: 4.8
+review_count: 174
 price_range: "$$$"
 amenities:
 
@@ -38,21 +38,27 @@ reviews:
       I also love the products they carry. They have a fantastic selection of high-quality products, and I’ve been really impressed with how well they work. It’s great to be able to get professional recommendations and products that actually make a noticeable difference at home.
       
       I highly recommend Frenchies Hair to anyone looking for excellent service, talented professionals, great products, and an overall wonderful salon experience. Brittney and the whole team are absolutely amazing. I’ll definitely keep coming back!
-  - name: "Heather Laird"
+  - name: "Ashley Toner"
     rating: 5
     comment: |
-      Just had a haircut with Jordan, I picked her because of the reviews and I’m so glad it paid off! The salon and location are excellent, Jordan’s skill and like ability are amazing! My hair looks great, I could have wine and popcorn while we chatted away, I honestly felt like I went to my incredibly talented friends house. I will be back, this is my only salon, tell ur friends and bring ur friends. What a lovely spot, just sad I didn’t come when I moved here years ago!🤦‍♀️
+      I did a big chop and got a lovely, unique 90s style feathered pixie cut from Abbi. She was an excellent and communicative stylist and I will certainly be back! I highly recommend Abbi for anyone interested in short haircuts who has with thin, fine hair. Really great experience and Abbi’s expertise with short cuts definitely shows. Other staff members I interacted with were also super friendly and welcoming!
+  - name: "Aleks K"
+    rating: 5
+    comment: |
+      If you are currently browsing for a new salon and stylist - LOOK NO FURTHER! Coming here was the best decision I have made in the past year.
+      
+      It was an absolutely amazing, customized, non rushed service. Kari took time to go over my hair type and texture and made me feel heard and listened to. She also absolutely blew me away with her knowledge and skills when it came to my hair cut and colour. This is the best lived in blonde I have ever gotten and I’ve been too busy enjoying my hair to leave this review. That is how amazing it was.
+      
+      I felt nervous looking for a new stylist and came here and it was fantastic. I am genuinely looking forward to forward to coming back!
+      
+      Thank you Kari 💜
+  - name: "MC"
+    rating: 5
+    comment: |
+      Absolutely love this salon! Everyone is so friendly and welcoming. Kari is the best. A few years ago I came in with virgin hair and she got me to the perfect blonde and then when I wanted a change she blew my mind again lol. Seriously love this place so much. The whole team there is wonderful and I highly highly recommend this salon.
   - name: "Hannah K"
     rating: 5
     comment: |
       Had a life-changing haircut here and that is not an exaggeration. I don't think I can ever get a haircut elsewhere now! I have fine hair and have struggled to find a stylist who knew what to do with it and I'm so happy that I found Frenchie's. What I loved most about it was how my stylist Abbi explained why my previous haircut wasn't working for me, told me every change she was going to make and why. This is not a passive haircut, Abbi was engaging with me every step of the way. She taught me how to style my hair after my haircut. The head massage, beverages and snacks were all wonderful. This is a luxury experience that only costs a little more than a regular haircut, and they have a no tip policy.
       Hands down the best haircut I have ever had. I walked out feeling so confident and beautiful.
-  - name: "Samantha Boomer"
-    rating: 5
-    comment: |
-      Jordon did a phenomenal color correction on my hair! She was so attentive and skilled in her treatments, I highly recommend her to anyone needing some hair love. Frenchies offers elite customer service and care. They work beautifully as a team to reach your hair goals. Love those girls ✨️💜😇💙🩷🌟
-  - name: "jessi harris"
-    rating: 5
-    comment: |
-      Just wanted to drop a quick review To help anybody that’s looking for a really great salon and also anyone that has been considering the AlmaTed Treatment. I started going to Frenchies When I moved to Edmonton last fall after my previous hairstylist recommended Brittany and Frenchies. From my very first appointment, I absolutely loved everything about this salon. The staff are incredibly Friendly, welcoming and knowledgable (these girls are SMART), and the hair washing sanctuary is an experience In itself. I’m in my late 40s and have really been noticing my hair getting thinner and finer over the last few years. Brittany and her team have really helped me improve the health of my scalp and hair and most recently recommended the AlmaTed procedure which I had done yesterday. It was completely pain-free and I’m excited to see the results. I love Britney’s commitment to our common goal of increasing the fulness of my hair, improving my scalp health, and hopefully one day getting rid of my extensions. I’m down to one row now. If you’re looking for a great salon with knowledgable stylists and a first class experience look no further than frenchies.
 ---

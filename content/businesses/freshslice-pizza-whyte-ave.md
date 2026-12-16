@@ -24,7 +24,7 @@ photos:
   - "/photos/freshslice-pizza-whyte-ave-g1.jpg"
   - "/photos/freshslice-pizza-whyte-ave-g2.jpg"
 rating: 4.8
-review_count: 201
+review_count: 217
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -35,7 +35,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Nick"
     rating: 5
-    date: "2026-06-30"
     comment: |
       The staff were friendly and worked hard to make their place a nice sit down resturant.
       
@@ -44,25 +43,18 @@ reviews:
       Recommendation: Butter Chicken Pizza
   - name: "Jocelyne Arndt"
     rating: 5
-    date: "2026-07-27"
     comment: |
       Ill never not reccomend this place to anyone. Best pizza ive had from a pizza shop in a very long time. My favorite is definitely cheese because of the delicious white sauce they use instead of traditional tomato sauce
-  - name: "Daniel Renwick"
-    rating: 5
-    date: "2026-06-25"
+  - name: "Annfer Arokiasamy"
+    rating: 1
     comment: |
-      This is not crappy or crappy service.
-      There’s a few spots in the area you can go to, and by all means, good luck.
-      Justin runs a solid ship of people who are friendly, customer oriented and have a solid product.
-      I mean, just look at this Pizza. It taste as good as it looks.
+      Very disappointed with this order. Both pizzas were badly burnt, especially the crust, and the quality was not acceptable. I expected much better. Unfortunately, this was a very disappointing experience.
+  - name: "Maksim Mamlyuk"
+    rating: 5
+    comment: |
+      I photographed the opening. I absolutely love this place. The food is delicious, and the staff is friendly. I’d give it 10 stars if I could, but I’m only allowed 5! 😭
   - name: "Belle D"
     rating: 5
-    date: "2026-06-23"
     comment: |
       This opened up near my neighborhood and I was excited to try it! Subway but pizza? Yes plz! Syrat was working when I went and recommended the creamy garlic sauce and im so glad she did im not sure i can have another pizza without it!!!
-  - name: "Darryl Horness"
-    rating: 5
-    date: "2026-06-28"
-    comment: |
-      Pizza was good. Warm and Fresh definitely recommend coming here
 ---

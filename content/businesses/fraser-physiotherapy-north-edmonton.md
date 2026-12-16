@@ -24,37 +24,36 @@ photos:
   - "/photos/fraser-physiotherapy-north-edmonton-g1.jpg"
   - "/photos/fraser-physiotherapy-north-edmonton-g2.jpg"
 rating: 4.9
-review_count: 58
+review_count: 64
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Sheryll ann Hamilton"
+    rating: 5
+    comment: |
+      I would like to give a special thank you to Abby, my physiotherapist, for the amazing care and support she provided during my recovery from a workplace injury. When I injured my back at work, she was there to help me through the healing process. She was very patient, caring, professional, and understanding of my pain and struggles.
+      
+      Abby took the time to listen to my concerns, provided the right treatments and exercises, and encouraged me every step of the way. With her help and dedication, I was able to recover and return to work.
+      
+      I am truly grateful for everything she has done for me. She genuinely cares about her patients and their recovery. I would highly recommend Abby to anyone looking for a knowledgeable, compassionate, and dedicated physiotherapist. Thank you so much, Abby, for helping me get back on my feet and back to work!
+      Thank you
   - name: "Eleen Dayal"
     rating: 5
-    date: "2026-06-02"
     comment: |
       I had a great experience at Fraser Physio. The staff are very friendly, welcoming, understanding, and professional. The clinic is clean, comfortable, and well-maintained. I felt supported throughout my treatment, and I am healing well thanks to their care and guidance. I highly recommend Fraser Physio to anyone looking for quality physiotherapy services.
+  - name: "monaliza tababa"
+    rating: 5
+    comment: |
+      Staff's are very nice and helpful. I was still limping when I first came but after 3 sessions limping was gone and I can walk normal again as long as you religiously follow and do the exercises given. I didn't regret coming to their clinic and do my physio with them. The therapist is excellent, helpful and will guide you through your exercises patiently.
   - name: "Lanie Nicdao"
     rating: 5
-    date: "2026-02-27"
     comment: |
       Had an amazing experience at this Physiotherapy Clinic! The service is truly outstanding. The staff are very nice, friendly, and always willing to help. The clinic is super clean and well-maintained, which makes you feel comfortable right away. The therapists are highly skilled and genuinely care about your recovery.  Michelle is the one assigned to me, and she's the best! They use advanced and effective machines for therapy, and you can really feel the difference. I will definitely come back and will highly recommend this clinic to others!
-  - name: "Romit Kukreja"
+  - name: "Jeff W"
     rating: 5
-    date: "2026-06-01"
     comment: |
-      I had an ankle fracture and received physiotherapy from Abi and the team. Everyone was friendly, professional, and supportive throughout my recovery. Thanks to their help, I’m now able to walk again. Highly recommend this clinic. Thank you, Abi and team! 😊
-  - name: "Natalia 0"
-    rating: 5
-    date: "2025-11-25"
-    comment: |
-      My father and I have been coming here for months, and if you want a physiotherapy clinic that is knowledgeable and genuinely cares about you, I highly recommend this place. We are glad to be patients here because we feel like part of the family and genuinely enjoy coming in since everyone is so kind and truly cares. The front staff are genuine and warm, and every staff member takes the time to call you by name and check in with you at each appointment. They are also very responsive to emails and calls, always replying quickly and kindly. We always leave feeling supported and cared for. Overall, highly highly recommend this wonderful clinic 😁✨
-  - name: "Joy Lepak"
-    rating: 5
-    date: "2026-05-07"
-    comment: |
-      On Tuesday I tweaked my neck in the morning but had to go to work. Once I left work in agonizing pain and a neck spasm I drove directly to Fraser without an appointment, never been there before and walked in, head tilted to left side and asked “can somebody help me with this?” The receptionist went and got Abby and she said she could see me right then. Abby was so kind and knowledgeable got ice pack for neck, heat pad for back immediately, then did a number of physical maneuvers, pressure points and stretch. Then onto a tens machine then finished off with ultrasound. Gave clear instructions for home and made a second appt for today. Again all these ladies were friendly, accommodating and professional. Abby came in and could tell I was much better but did another full session with me explaining as she went along.
-      I would definitely and without hesitation recommend Fraser Physiotherapy to anyone requiring relief from discomfort.
+      Very friendly staff, welcoming environment.  I was suffering from joint pain and after 3 visits I'm able to move freely and with an exercise plan tailored to my needs. Fabulous!
 ---

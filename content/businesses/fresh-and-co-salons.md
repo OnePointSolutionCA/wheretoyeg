@@ -24,7 +24,7 @@ photos:
   - "/photos/fresh-and-co-salons-g1.jpg"
   - "/photos/fresh-and-co-salons-g2.jpg"
 rating: 4.8
-review_count: 1011
+review_count: 1026
 price_range: "$$$$"
 amenities:
   - "Family Friendly"
@@ -33,35 +33,26 @@ tags: ["edmonton", "cuts-styling"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Melisa"
+  - name: "Autumn Sunshine"
     rating: 5
-    date: "2026-08-08"
     comment: |
-      My hair feels like a million bucks! Healthier, softer, lighter. I am very happy I found such a knowledgeable hairstylist like Rafaillia. Very glad with my haircut I will be back for a hair color with her as well thank you !!
-  - name: "Sya Pkl"
+      I saw Angelica today and it was the BEST experience! I came in with super dry ends and needed a shaping and styling for curly hair. Angelica was amazing and educated me on how to take care of my long curls, and was super sweet in letting me vent about leaving my abusive partner! Such a sweetheart and super talented!
+  - name: "Rajdeep Randhawa"
     rating: 5
-    date: "2026-08-29"
     comment: |
-      ​I had a wonderful experience at Fresh & Co Salon (Ellerslie) with Angelica! I have long, fairly thick hair, and she did an absolutely excellent job with my haircut. Angelica was so patient and took the time to listen carefully to exactly what style I was looking for. On top of her skill, she is such a bubbly, friendly person with a contagious positive vibe that makes you feel comfortable right away. I couldn't be happier with how my hair turned out. Highly recommend Angelica @Fresh & Co salon , Ellerslie.
-  - name: "Kim van Steijn"
+      I’ve been visiting this salon (ellerslie) for a long time, and they never disappoint! They are my go to for hair highlighting and haircut and they always deliver. I’ve had fantastic experiences with Rafailia, Julie, Angelica, Avneet, and Riley. The owner is also very warm and welcoming.
+      A special shout-out to Rafailia for coming to the rescue today and fixing a bad hair situation. She did an absolutely amazing job! And she’s very kind.
+      Highly recommend! ❤️
+  - name: "Lindsey Leigh"
     rating: 5
-    date: "2026-06-06"
     comment: |
-      Carmen did my daughter’s hair for her grade 9 graduation and it looked amazing! The curls lasted in her hair all day and still even look great the day after. Highly recommend her.
-  - name: "Lorraine Artman"
+      I had a great experience being a model for Isla last weekend. She did a great job with some teammates creating a great grey blend for my hair to help me transition the growth out! She was friendly, kind and thorough and made sure I was happy in the end!
+  - name: "Marg M."
     rating: 5
-    date: "2026-06-20"
     comment: |
-      My daughter and I had such a wonderful experience at Fresh & Co! From the moment we walked in, everyone was so welcoming, friendly, and professional. The salon has a relaxing atmosphere, and we both felt so well taken care of.
-      
-      A huge thank you to Jemina, who did an amazing job on my hair! She really listened to what I wanted, gave thoughtful recommendations and delivered a haircut that exceeded my expectations. My hair feels healthier, looks so much more flattering and is so much easier to style. You can tell she’s incredibly talented and passionate about what she does.
-      
-      My daughter also had a fantastic experience, which made our mother-daughter salon day even more special.
-      
-      If you’re looking for a salon with exceptional service and talented stylists, I highly recommend Fresh & Co. We’ll definitely be coming back. Thank you, Jemina and the entire team, for making our visit such a great experience!
-  - name: "Sanela Catovic"
+      Booked a last-min special occasion styling and sooo lucky I got Angelica to do my updo. I didn’t really help much explaining what I wanted, but what she did was incredible!! I got compliments all night!!
+  - name: "Shanzay Rizwan"
     rating: 5
-    date: "2026-07-28"
     comment: |
-      I had my highlights done here and couldn’t be happier with the result. The colour turned out beautiful, natural, and exactly what I was hoping for. Rafalia was so welcoming and professional, and I felt well taken care of from start to finish. Thank you for such a great experience. I’ll definitely be back!
+      This salon is hijabi friendly which made the experience way more relaxing and gave me peace of mind. Julie is an excellent stylist and she did amazing with my hair and she could easily understand and tell what issues I was experiencing with my hair and why. I’ve worn the hijab for 10 years and get haircuts atleast once a year since it’s difficult to find good stylists who can handle my difficult hair type but with Julie, my scalp has never been cleaner. I’ll definitely be recommending to friends and family. Thank you so much!
 ---

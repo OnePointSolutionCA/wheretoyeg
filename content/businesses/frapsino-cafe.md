@@ -24,7 +24,7 @@ photos:
   - "/photos/frapsino-cafe-g1.jpg"
   - "/photos/frapsino-cafe-g2.jpg"
 rating: 4.7
-review_count: 144
+review_count: 145
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -36,29 +36,24 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Riju Roy"
     rating: 5
-    date: "2025-10-08"
     comment: |
       Great cafe/restaurant on 124st, their sandwiches are delicious highly recommend the fish and their veggie sandwich/panini. Their mixed fruit juice cocktail smoothie is delicious too. The owner was nice and gave me some lentil soup while I was waiting for my takeout order. Definitely check this place out if your in the area.
-  - name: "Julie Sinclair"
+  - name: "Ramandeep Kaur"
     rating: 5
-    date: "2024-04-07"
     comment: |
-      We were looking for a place to get a coffee and a snack on 124th and the vibrant green FRAPSINO sign called my name! The new owners have only had it for 4 days (check out the grand opening on Saturday, April 13th starting at 7pm!) so they’re still getting everything set up, but the menu is on point. Absolutely fabulous food and delicious coffee. Had a great conversation with the new owners and am going to go back and try out their specialty fish dishes (they owned restaurants before they came to Canada as well). All of the menu items sound great. Very high quality and good value for money. What another great addition to 124 St. Exciting!
+      I had a wonderful lunch at my first visit to the Frapsino cafe! I enjoyed a fish and veggie sandwich with salad, it was very delicious!
   - name: "LH in YEG"
     rating: 5
-    date: "2023-12-11"
     comment: |
       What a wonderful addition to the Westmount neighbourhood! Zeus has made a warm and welcoming cafe with simple yet delicious food at great prices. We first tried the coffee and were pleasantly surprised at how rich and robust a decaf could taste. Zeus obviously takes great pride in his coffee and sources quality beans. He treated us to baklava made locally - not too sweet and melt in your mouth flaky. We have returned a few times to try out the paninis, sandwiches and wraps, salads and soup. He manages to make everything just spot on - perfectly crispy when it should be, always fresh with great flavour combinations. Today we tried his new French fries. WOW! They are seriously the BEST FRIES I’ve ever had in a restaurant! (Even better than my favourite fish and chip shop). They are perfectly fried, crispy, not greasy, and the spice blend adds a delightful kick of flavour. If you are travelling down 124 Street, Frapsino is the place to stop for a coffee or quick bite. It is also fun to look at the different Greek/Turkish olives, oils, teas and cookies. We can hardly wait to see what treasure Zeus adds to his place. Welcome to the neighbourhood, Zeus. We are so glad you set up shop here.
       
       Update Dec 2023: Zeus is always adding special touches. We had a flavoured mineral water called Sarikiz. Incredibly fresh, lovely fruit flavour. Definitely better than other flavoured waters I have tried.
   - name: "Steve Ross"
     rating: 5
-    date: "2025-11-23"
     comment: |
       Absolutely truly amazing food and it's a small eatery but gives you that feeling your on a vacation while dining .   And they don't come to your table every 5min asking you how every thing is tasting .  Hahaha the food speaks for its self here and is soo fresh 😋 plus Great made on the spot speciality coffee ☕   it's true these little places off the beaten path really are the hidden gems of our very cultural city.   I love it ! 😀
-  - name: "Silas"
+  - name: "Layla Grey"
     rating: 5
-    date: "2025-11-09"
     comment: |
-      Came in for lunch and had a mocha latte and a beef panini. The bread on the panini was amazing. Both were delicious and the service was great. Loved all the plants inside as well. Great prices and portion size. I would recommend.
+      Ordered the chai tea latte, very tasty & I like the ambience of the store. Cute little gem of a coffee shop/deli 😊 was nice to wait here while I do laundry next door. The girl that took my order was also friendly! Thank you 🙏🏽
 ---

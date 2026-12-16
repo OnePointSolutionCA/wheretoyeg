@@ -24,7 +24,7 @@ photos:
   - "/photos/frankies-barbershop-fort-saskatchewan-g1.jpg"
   - "/photos/frankies-barbershop-fort-saskatchewan-g2.jpg"
 rating: 4.9
-review_count: 309
+review_count: 313
 price_range: "$"
 amenities:
   - "Family Friendly"
@@ -33,29 +33,24 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Maurice Aubin"
-    rating: 5
-    date: "2025-08-07"
+  - name: "Noyan Dugencili"
+    rating: 3
     comment: |
-      Just got the best haircut of my life at Frankie’s ! The vibe was chill, the barber Moe was a pro !  my guy nailed the look I asked for—sharp, clean, and perfectly blended. He took his time, and the attention to detail was unreal, from the crisp line-up to the smooth neck taper. Left feeling like a million bucks. 10/10, Thank you 🙏 from a visitor from Ottawa .
-  - name: "Alex McKinnon"
+      I just moved to the fort and was really skeptical to try a new place as to find a good barber is one in a million. The hair cut was mediocre at best, just mostly used the machine and no detail to layer or add texture like I had asked and showed a picture of. Barber didnt atleast give the effort to clean the hair off my face or neck during or after the cut. Just removed the apron and send me with a shirt full of hair. Im so sick of giving my money to people who put zero effort in customer satisfaction. Looks like I will be doing the 40 minute drive back to west edmonton mall for hair cuts from now on...
+  - name: "K 9"
     rating: 5
-    date: "2025-04-30"
     comment: |
-      Best barber shop in town!   Usually I like to shoutout my favourite, but every barber in this shop is incredibly talented, experienced, super friendly and for a great price!  I’ve been coming here once or twice a month for over a year and I just cant go anywhere else.    Get your haircut here,  support local business and get a great cut.  IMO it’s the ONLY barbershop in Fort Sask. 😎✌🏼
-  - name: "Natalya Hogan"
+      Over 20 years of cutting my hair and everytime I just walk in and am seated right away. My father used to go elsewhere but after going to Frankie's its his favorite spot. They do great work with short and long hair,  Frankie, Mo, and the rest of the great staff are awesome at what they do.
+  - name: "Vince Romick"
     rating: 5
-    date: "2025-12-13"
     comment: |
-      This place is the best! Alex and Frankie keep my boys looking so good. Super friendly, good vibes, great service and cuts!! Best place in the Fort!!
-  - name: "Eli Krahulec"
+      Great friendly service with attention to detail. Like a Salon for Dudes! 👈😁
+  - name: "Patrick Cayer"
     rating: 5
-    date: "2024-08-03"
     comment: |
-      Frankie's is my family's go to for hair. He has been absolutely rock solid the past few years. We know every stylist will give the same level of quality, and his prices are amazingly low. Always great conversation, lots of staff so the wait is never long. Feels like an old timey barber shop experience. Highly recommend trying him out.
-  - name: "Connor Tighe"
+      Great price, great style and always welcoming with the family. Great with kids.
+  - name: "Nicole Smith"
     rating: 5
-    date: "2024-07-17"
     comment: |
-      I’ve been going to Frankie’s barber since 2015 and have always had a good experience. Frankie and Moe are amazing barbers and very professional. I live about 30 minutes from fort Sask and still make the drive out as I won’t go anywhere else for a hair cut. Keep up the good work guys !
+      My son's turning 11 and he's been going for 10 years. Great staff and I have my nephew going there now.. Amazing place 😊
 ---

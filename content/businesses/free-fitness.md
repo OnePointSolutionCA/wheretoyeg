@@ -20,7 +20,7 @@ hours:
   sunday: "8:00 AM–12:00 PM"
 photos: ["/photos/free-fitness-1.jpg", "/photos/free-fitness-2.jpg", "/photos/free-fitness-3.jpg"]
 rating: 5
-review_count: 389
+review_count: 388
 price_range: "$$"
 amenities:
 
@@ -28,27 +28,17 @@ tags: ["edmonton", "gyms"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Chris Cottingham"
+  - name: "J Ng"
     rating: 5
     comment: |
-      F.R.E.E. Fitness is a special place that has cultivated an environment rich in community. All of their equipment is top notch, but the trainers that work here have played a huge role in my choice to stay a member and continuing to train here: everyone genuinely cares about their clients and wants to see them succeed. I came to F.R.E.E. Fitness unfamiliar with gym equipment and uncomfortable with gyms due to my lack of experience with working out. In large part due to my trainer Max and others that work at the gym, I now feel confident and capable in the gym and am in the best shape of my life. Whether you are looking for a new gym, or are considering going to the gym for the first time in your life like I was 6 months ago, I would highly recommend coming to F.R.E.E. Fitness. You will not be disappointed.
-  - name: "Clara Mtsigwah"
-    rating: 5
-    comment: |
-      Best thing about this gym is the atmosphere. Everyone is welcoming and very helpful. Trainers are great and thanks to Tony and staff for creating such safe, welcoming space.  Highly recommend it!
-  - name: "Jeremiah Kim"
-    rating: 5
-    comment: |
-      Exceptional Rehabilitation Team
+      I can’t recommend Tony highly enough. At 42, he has helped get me into the best running shape of my life. I’m stronger, faster, and fitter now than I was in my 20s.
+      I’ve worked with several personal trainers and coaches over the years, so I’ve experienced a lot of different coaching styles. Tony stands out by far. His level of knowledge, attention to detail, and ability to understand what an individual athlete needs are exceptional. He doesn’t just give you a generic workout plan there is a purpose behind everything he programs.
+      One of the biggest differences Tony has made is changing the way I view fitness, nutrition, and exercise altogether. He has helped me understand that becoming a better athlete isn’t just about training harder, it’s about training smarter, fueling properly, recovering well, and being consistent. That shift in mindset has completely changed the way I approach my training and has made me a stronger and more well-rounded athlete.
+      Tony knows when to push me, when to pull back, and how to challenge me in a way that continues to produce results. He is motivating, patient, and genuinely invested in the people he trains. He has also helped me become much more confident in what I’m capable of as an athlete.
+      I’m accomplishing things in my 40s that I never expected to be doing at this stage of my life, and Tony’s coaching has played a huge part in that.
+      If you’re looking for a personal trainer who truly cares about your goals, understands how to get results, and can bring out a level of performance you may not realize you have, I highly recommend Tony. I plan on continuing to train with him as I pursue new fitness goals and see just how far I can push myself.
       
-      Recovering from a complete patellar tear is a significant challenge, but this team has made the process seamless.
-      
-      Vincent’s physiotherapy expertise, combined with Tony’s targeted personal training and Ty’s mobility sessions, has been instrumental in my progress. They are true professionals who provide a coordinated, high-level approach to rehabilitation.
-      I highly recommend their services to anyone seeking expert care for serious injuries.
-  - name: "C C"
-    rating: 5
-    comment: |
-      It’s been a privilege for our family to work with Tony over the past year. I never would have thought that I would be at my strongest and fittest after having a baby, but it’s true, thanks to working with Tony! He is thoughtful with how he pushes and encourages you, as demonstrated by the different workouts and progressions for my mother, who is a senior, and me. The FREE community is lovely and welcoming to boot. Our baby loves the gym!
+      LOCK IN
   - name: "Altamish Lalani"
     rating: 5
     comment: |
@@ -61,4 +51,21 @@ reviews:
       I can’t wait to come back again. It’s totally worth a 300+ km drive for me, and when I’m remotely training. I’m happy to support this local business and totally recommend it to anyone in Edmonton or remotely abroad.
       
       Thank you to the F.R.E.E. Fitness team!!
+  - name: "Chris Cottingham"
+    rating: 5
+    comment: |
+      F.R.E.E. Fitness is a special place that has cultivated an environment rich in community. All of their equipment is top notch, but the trainers that work here have played a huge role in my choice to stay a member and continuing to train here: everyone genuinely cares about their clients and wants to see them succeed. I came to F.R.E.E. Fitness unfamiliar with gym equipment and uncomfortable with gyms due to my lack of experience with working out. In large part due to my trainer Max and others that work at the gym, I now feel confident and capable in the gym and am in the best shape of my life. Whether you are looking for a new gym, or are considering going to the gym for the first time in your life like I was 6 months ago, I would highly recommend coming to F.R.E.E. Fitness. You will not be disappointed.
+  - name: "Lynne Knox"
+    rating: 5
+    comment: |
+      Shout out to friends who introduced me to F.R.E.E.
+      The gym is well stocked with all you need to keep your body moving, flexible, conditioned and strengthened.  There are noon classes offered 3 times a week led by 3 different, very seasoned and knowledgeable trainers.  If you want a trainer that fits with your goals … this gym has very dedicated trainers to suit any of your wants or needs at a time fitting you.  Do you want to come in and just do your own exercise regimen?  This gym is for you!  All around great friendly vibe. I highly recommend this gym for any age your at.
+  - name: "Keyfer Cisek"
+    rating: 5
+    comment: |
+      FREE Fitness is hands down the most welcoming gym I’ve ever been to! The staff is friendly, the space is clean and well-equipped, and there’s a great community vibe.
+      
+      Tony, my personal trainer, has been incredible—knowledgeable, supportive, and always pushing me to be my best. He makes workouts challenging but fun, and I’ve seen real progress since training with him.
+      
+      If you’re looking for a gym where you’ll feel comfortable from day one and a trainer who truly cares, FREE Fitness and Tony are the way to go. Highly recommend!
 ---

@@ -23,34 +23,35 @@ hours:
 photos:
   - "/photos/freson-bros-fresh-market-fort-saskatchewan-g1.jpg"
   - "/photos/freson-bros-fresh-market-fort-saskatchewan-g2.jpg"
-rating: 4.4
-review_count: 1417
+rating: 4.5
+review_count: 1438
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "pastries"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Mitchell Calkins"
+  - name: "Nathan McLellan"
     rating: 5
-    date: "2026-08-26"
     comment: |
-      Last Friday I went there for some fresh cod to make fish and chips at home, and they promote FRESH seafood on the weekends. I got there, around noon, nothing was on display… I get it, it’s Friday and they are busy.
-      
-      But! When one of the butchers saw me looking around, he promptly asked what I was looking for. As previously mentioned I was looking for some fresh cod. He went out of his way to grab a case of fresh cod on ice, and wrap up a fillet up for me.
-      
-      Not only that. He grabbed a fresh cutting board and knife to cut it up and take out the pin bones for me. I mentioned that I’m an industry chef and I can do that at home.
-      
-      Long story long…. The cod was amazing, and the customer service was amazing. Was a very pleasant experience for such a simple purchase.
-  - name: "Matt Silvius"
+      Your ongoing support of the Fort Saskatchewan Scouts has not gone unnoticed or unappreciated. Thank you so much from all the Scouters, Beavers, Cubs, Scouts and Venturers.
+      Picture is from our Beavers' decorated pumpkins you donated. 😃 🎃
+  - name: "Sam Sung"
     rating: 5
-    date: "2025-06-14"
     comment: |
-      This was our first visit and I’ve been looking forward to trying the restaurant for some time. Our first impression was that we were spoiled for choice. We wandered from counter to counter noting the salad bar, pizza oven, butcher cookhouse, sandwich case and ice cream bar. I went with the combo of fried chicken, mac & cheese and onion rings. There was lots of chicken on the two pieces, the onion rings were crunchy and the mac & cheese tasted delicious even if a bit dry. I paid about $18 for my meal including a strawberry lemonade with actual fruit pieces.
-      My companion’s sandwich was $9 and a good value. As I write this, I can’t stop thinking about the milkshakes & may have to get one to go! Overall this was a great lunch experience and we enjoyed the large seating area with a table next to the window.
-  - name: "Drew"
-    rating: 5
-    date: "2025-12-12"
+      It takes me a while to get here, but this Freson Bros is the best in the area. There is something about the layout and shopping experience at this location that stands out above the rest in the region. The bakery, deli, and prepared foods are the reason you will keep coming back. Most of the other prices are outrageous, so don’t bother. Go to Superstore for the rest.
+  - name: "Raj Raja"
+    rating: 1
     comment: |
-      Nicest grocery store/restaurant/bar I've ever been to anywhere in Canada while traveling extensively! Free icecream for the little ones, I think you can drink while you shop... I didn't ask and no one's stopped me yet, just return the glass to the counter.
+      I came from Toronto to work in Fort sask, the store itself is alright but after shopping for whatever I needed. Once i got to the checkout the cashiers were extremely racist maybe because it’s their first time seeing a brown man in shalwar kameez ( traditional Pakistani clothes) when i handed her 100, 50, 10 bills to pay she called over a younger cashier for a bill check and the younger one couldn’t even verify they are real bills ( and was about to call other staff making a small scene in the store around me ) and at that point I felt disrespected and the racism flying in the air so I told them I’ll just pay with debit ( I don’t have time to sit around and wait and get embarrassed by these minimum wage employees and I’m born Canadian so their racial discrimination doesn’t affect me one bit) paid with debit, took my cash and left . Please train your employees and staff better!
+  - name: "Tracey McGonigal"
+    rating: 3
+    comment: |
+      After a few visits at other locations we thought we'd drive here to check it out as it was the closest one to us from N Edmonton. This location was clean, had good selection and quality products. Baked goods were wonderful and also the pizzas.
+      
+      Most of the staff we encountered yesterday afternoon were pleasant, however the young cashier with glasses seemed miserable. She came off cold, unhappy and just overall not friendly. With many other places to shop I think it's important to give shoppers a pleasant experience especially if they're choosing to spend money at your store.
+  - name: "Hayley Dawes"
+    rating: 2
+    comment: |
+      I use to love this store but lately its been slacking. I have had to return with multiple items that are past due sitting on shelves. It is awesome to have a store with so much selection but they need to take a serious look at the shelves. Today i picked up a pack of deli ham.. packed on august 23. It was slimy and disgusting. I grabbed bell peppers last week the three pack was rotting. Its sad to see such a beautiful store go to caca.
 ---

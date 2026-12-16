@@ -24,15 +24,22 @@ photos:
   - "/photos/freeflow-mechanical-ltd-g1.jpg"
   - "/photos/freeflow-mechanical-ltd-g2.jpg"
 rating: 4.9
-review_count: 265
+review_count: 278
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Krystyn S"
+    rating: 5
+    comment: |
+      I had a fantastic experience with Free Flow! Colin was able to fit me in even though he had a very busy day ahead of him. He arrived right on time and was super friendly and helpful from start to finish. He took the time to show me the exact issues, clearly explained what was included, and walked me through how he would proceed before getting to work. I definitely recommend Free Flow!
+  - name: "Jessica"
+    rating: 5
+    comment: |
+      Colin was super quick to come out and fix my furnace. He went above and beyond and tried his best to find the part on the weekend. He was friendly, professional, and easy to deal with. His pricing was also very reasonable. Excellent service from start to finish. 10/10 would absolutely recommend!
   - name: "Bonnie Heppner"
     rating: 5
-    date: "2026-04-03"
     comment: |
       We recently had a Colin come over to replace our hot water tank and service our 20 year old boiler, and I can honestly say the experience exceeded all expectations.
       
@@ -43,33 +50,16 @@ reviews:
       Everything is now running perfectly, and we have complete peace of mind knowing it was handled by someone so knowledgeable and detail-oriented.
       
       If you’re looking for someone reliable, hardworking, and highly skilled, I would recommend Colin/Freeflo without hesitation. Absolutely outstanding service!
-  - name: "Ga D"
+  - name: "Black Gold Kennels"
     rating: 5
-    date: "2026-05-22"
     comment: |
-      Collin from  Freeflow Mechanical  was over recently to replace 2 upstairs  toilets, and put a ceiling access panel in the front hall. He traced the leaks and fixed the ceiling damage, and did the toilets.
-      All work was immaculate. This guy is friendly, personable, and professional. He even went the extra mile in cleaning & vacuuming up after his work. We were Very impressed.
-      I wouldn't hesitate to invite him over for dinner! Such a nice guy.
-  - name: "Randy Garnett"
+      I highly recommend Freeflow. Colin and his staff are knowledgeable, professional, and extremely efficient. Colin did an emergency  water heater install today and his empathy to the situation was
+      remarkable. They always leave the workspace cleaner then it was. Amazing local company.
+  - name: "Linda Paton"
     rating: 5
-    date: "2026-07-05"
     comment: |
-      Colin provided exceptional service, diagnosing and resolving an unusual leak and performing a thorough boiler service. His expertise ensured our in-floor heating was running perfectly, and he expertly identified and repaired a hidden plumbing issue. Fast, clean, and highly professional!
-      Colin serviced the boiler system, ensuring the in-floor heating is running efficiently and safely.
-      He didn't just stop at routine maintenance; he carefully located and fixed a hidden plumbing problem.
-      He was punctual, explained the system clearly, and left the workspace incredibly tidy.
-      Provided honest assessments and reasonably priced repairs.
-  - name: "Arlene Chrunik"
-    rating: 5
-    date: "2026-07-05"
-    comment: |
-      Colin was very informative on the cost and explored all options on how to fix the problems. He was open to our ideas as well .
-      The office personnel were also very professional in setting up an appointment in a timely manner and Colin arrived for the appointment on time.
-      I recommend flowfree for your plumbing needs.
-      A.C.
-  - name: "Marlene Price"
-    rating: 5
-    date: "2026-06-19"
-    comment: |
-      We recently had Colin from Freeflow in to do some plumbing for us as we had remodeled our kitchen and needed some plumbing work completed. The sink was going to be moved to a different location so he was the plumber we chose. He was prompt, efficient, knowledgeable, and friendly. He came in and expertly did the job. Placed a cloth on the floor, laid out his tools, did the work, cleaned up, tested the system, and explained everything to us. We discussed other future potential jobs/upgrades in our home for which he was extremely helpful in sharing his knowledge and experience to guide us in making an informed decision. We are having him back next week to install a water softener. I highly recommend Freeflow for your plumbing needs. Freeflow has been in business for many, many years, which in itself, gives you peace of mind knowing they know their business. You will not be disappointed in choosing Freeflow.
+      I discovered that I had water in my basement on Saturday .i called Colin who made time to come and fix the problem that afternoon.
+      I also had a water issue on Christmas Eve 2 years ago and again Colin promptly came
+      And resolved the problem.
+      I have also had Free Flow do other maintenance and installation of a hot water tank as well as other bathroom fixtures.The service was  always excellent and the prices  very reasonable . I have no hesitation highly recommending Colin/ Freeflow .
 ---

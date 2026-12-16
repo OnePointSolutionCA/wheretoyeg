@@ -6,7 +6,7 @@ subcategory: "tires"
 neighborhood: "Beaumont"
 address: "6201 29 Ave, Beaumont, AB T4X 0H5"
 rating: 4.5
-review_count: 280
+review_count: 286
 tier: "featured"
 phone: "(780) 737-7727"
 website: "https://www.fountaintire.com/stores/beaumont-ab"
@@ -14,6 +14,10 @@ google_maps: "https://maps.google.com/?cid=8312076828435434980&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/fountain-tire.jpg"
 reviews:
+  - name: "Lucas"
+    rating: 5
+    comment: |
+      Brent, Jeff & their team have been great to deal with. I was I need of tires for my pickup, they had a great price on the size I was after, and were in stock next day. They got me in right away, and replaced some bad tire pressure sensors. I am satisfied with the work they performed and will be using them again!
   - name: "Georgina Dalton"
     rating: 5
     comment: |
@@ -40,6 +44,10 @@ reviews:
       Excellent service at Fountain Tire Beaumont! The staff were professional, honest, and very easy to deal with from start to finish. They took the time to explain everything clearly, completed the work quickly, and made sure our vehicle was taken care of properly.
       
       It’s hard to find an auto shop you can truly trust, but the team here goes above and beyond with customer service and quality workmanship. Fair pricing, great communication, and a welcoming atmosphere. Highly recommend Fountain Tire Beaumont for tires, maintenance, and repairs!
+  - name: "Harprit Aujla"
+    rating: 1
+    comment: |
+      I came in and asked how much to tighten a few skid plate bolts (it was rattling a bit) and the guy said $160. I went to Mr. Lube and they did fot free, it took five minutes.  Don't go here, what a scam.
   - name: "Rick Bengle"
     rating: 5
     comment: |
@@ -48,14 +56,6 @@ reviews:
       They can even get Amsoil Oil which is liquid gold!!
       
       What a team at Fontain!!!
-  - name: "Robin Clark"
-    rating: 5
-    comment: |
-      Brent and his team are consistently friendly and responsive. I trust that when I leave my vehicle with them, it will be handled professionally and with care. Their reliability and service quality make them a standout. We are fortunate to have such a dependable business in our community.
-  - name: "Lisa Barabash"
-    rating: 5
-    comment: |
-      Thanks to Jeffery and the crew at Fountain Tire for the emergency flat repair today! Excellent, quality service. They even arranged a ride home for me so I didn’t have to sit around and wait. I appreciate the service!
 hours:
   monday: "8:00 AM–5:00 PM"
   tuesday: "8:00 AM–5:00 PM"

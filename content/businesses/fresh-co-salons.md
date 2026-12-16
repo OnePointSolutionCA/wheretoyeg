@@ -24,7 +24,7 @@ photos:
   - "/photos/fresh-co-salons-g1.jpg"
   - "/photos/fresh-co-salons-g2.jpg"
 rating: 4.7
-review_count: 705
+review_count: 719
 price_range: "$$$$"
 amenities:
   - "Family Friendly"
@@ -33,24 +33,30 @@ tags: ["edmonton", "cuts-styling"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Alison Stadt"
+  - name: "jotnain bachhal"
     rating: 5
-    date: "2026-05-02"
     comment: |
-      I got my curly hair cut by Lin, and my experience was wonderful! The staff were all very welcoming, and Lin was a great stylist. She really took the time to talk about what I wanted my hair to look like, and gave me great suggestions, and cut my curls expertly! I'm really happy with how my hair turned out. I'll definitely be coming back here!
-  - name: "Uma M"
+      Five stars for Lin at Fresh and Co Salons! Lin listened carefully to what I wanted, offered helpful input without being pushy and paid great attention to detail. She gave me an amazing haircut and really took the time to make sure the cut suited me. Left feeling refreshed and genuinely happy with the result.
+  - name: "M J"
     rating: 5
-    date: "2026-08-08"
     comment: |
-      Firstly They inspect my hair and gave me a good consultation to get the best thing done for my hair. Then Abigail did a great job. She patiently did a professional job throughout the process.  I will definitely come here and get the service done by her again.
-  - name: "David Nette"
+      Iryna at the Windermere location is simply phenomenal for bridal hair! We had hair trials with TWO other stylists at other salons (not related to Fresh & Co) and gave the same instructions and photos, but they simply did not compare. We are glad we did not give up and found Incredible Iryna. She is absolutely meticulous and a perfectionist. On top of that, she is friendly, listens well, and has great suggestions and ideas. Thank you so much!
+  - name: "Laya kamaleddine"
     rating: 5
-    date: "2026-06-16"
     comment: |
-      Fabulous,kind and caring staff! Owner Joanna went out of her way to accommodate our special wheelchair and health needs. This is such a classy salon and they truly make every client feel appreciated and special. Natallia gave my wife one of the nicest cut and styles she's ever had! We will definitely be back! Wish I could give more stars!!!
-  - name: "Skyla Armstrong"
+      This review is long overdue! I got my hair highlighted for the first time last year, and I was really nervous going in because I have curly hair and had never had my hair coloured before. Aseia was my stylist, and I absolutely loved the results!
+      
+      As I mentioned, I was quite nervous at first, but she made me feel so comfortable by explaining every step of the process and even giving me helpful advice on how to care for my hair. I couldn’t be happier with how my hair turned out, and I’ll definitely continue getting my hair coloured by her.
+      
+      Thank you so much, Aseia! ❤️
+  - name: "Lydia Parker"
     rating: 5
-    date: "2026-05-12"
     comment: |
-      Absolutely blown away with the transformation Kate did with my hair. The atmosphere in this salon is a vibe. Will definitely continue going here! Thanks so much ladies! 💕👌before and after pic!!!
+      Beckie is the best! Amazing hair wash with such a relaxing scalp massage. The treatment she used made my hair so soft and refreshed. She gave me a perfect trim and the cutest style to finish my appointment off. I love visiting Fresh Co Windermere to see Beckie, I always walk away obsessed with my new hair!
+  - name: "Lawna Anderson"
+    rating: 5
+    comment: |
+      I took my adult daughter who has autism to sew Madison. My daughter struggles with matting in her hair. I took her to this salon hopping to change her hair to help prevent the mats. Madison was professional and kind. We felt supported and not judged. My daughter loves her new look. I was so very grateful that we were treated so kindly.
+      
+      Thank you so much Madison.
 ---

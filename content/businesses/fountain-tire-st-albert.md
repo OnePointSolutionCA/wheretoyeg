@@ -24,7 +24,7 @@ photos:
   - "/photos/fountain-tire-st-albert-g1.jpg"
   - "/photos/fountain-tire-st-albert-g2.jpg"
 rating: 4.2
-review_count: 418
+review_count: 433
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -32,28 +32,36 @@ tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Sarah Mason"
+  - name: "adam drost"
     rating: 5
-    date: "2026-05-25"
     comment: |
-      We can't say enough about Fountain Tire in St. Albert!
-      The experience from start to finish was 5 star. Brandon, Christopher and the rest of the team are stellar. We took our 2007 BMW in for an inspection. They explained what needed doing and kept us informed along the way.
-      The work done was great and it's like we have a new car.  The price was very reasonable and the work was done in a timely and efficient manner.
-      Everyone was very friendly and made us feel welcome.
-      They went above and beyond. We live in Morinville and they even picked us up because we had no other transport.
-      We have no hesitation in recommending them and should we need them again, we will definitely be going back.
-      Thank you!
-  - name: "Robert's reviews"
+      Had to get some tires swapped over and I ended up bringing the wrong size tires. The guys here were super nice and offered to swap back to my original tires for no charge! They then gave me multiple options at different price points to get new winter tires and were not pushy. Felt like they genuinely wanted to help me out. They now have a lifelong customer due to their excellent customer service.
+  - name: "Daniel Hobbs"
+    rating: 4
+    comment: |
+      Giving company a four star instead of five because they were unable to install my vehicle tires. Not trying to knock the company, just wanting to get this out there so others don’t experience the situation I did. Over a month ago I booked online to do a full tire swap on my Mitsubishi outlander. It’s a new vehicle so I was putting new winter tires on. When I got to the dealership, the owner explained he would not put on tires and rims that were not purchased through his business. This is his prerogative, and I understand as a self-employed business owner, we all have operational cost to cover. However, I was caught quite surprised as there was no way for me to anticipate this policy. He thought multiple other businesses had the same policy. I reached out to Kal Tire on the trail. They do not have the same policy. They are willing to install my new rims and tires even though I did not purchase from their business. Just FYI, for anyone who may be in a similar situation. Thank you.
+  - name: "Adrian Taylor"
     rating: 5
-    date: "2025-12-27"
     comment: |
-      Awesome place to get your vehicle winterized. Fantastic people. I have been going now to fountain tire because I really like nitrogen in my tires and am also a fan of Goodyear tires. I went to get my winter tires and battery for winter knowing I had the peace of mind from my tire and wheel provider.
-      I had the work completed and an unfortunate circumstance arose.
-      I'm very fortunate I had some money on me and also little history with the manager. But Fountain tire is the best place to get your vehicle winterized and peace of mind. They also have a turtle named Graffiti and a lot of fish as well which is very well kept and clean.
-      Unfortunately this location does not offer nitrogen but they still get 5 stars from me .
-  - name: "Brody Peacock"
+      Honest shop! Braden is a great mechanic and gave fantastic customer service. Will be a long term client and would recommend their shop 🤙
+  - name: "jc delo50"
+    rating: 1
+    comment: |
+      Yesterday (05/07/26), I called to arrange the purchase of four tires, and someone booked me an appointment for the next day at 2:30 PM. I confirmed that the schedule worked for me, since my daughter initially thought the tire change would happen that same day, but I clarified that the appointment was actually for the following day.
+      
+      Later, I called back to let them know that the vehicle would not be available for the appointment. Instead, I asked if I could simply drop off the loose rims and tires so they could complete the tire change, and they told me that would be fine.
+      
+      The next day (05/08/26), I dropped off the rims and tires around 12:00 PM—two and a half hours before my scheduled 2:30 PM appointment. By 4:00 PM, I had not received any call or message, so I followed up to ask about the status. To my surprise, I was told that the tires would not be ready for another hour and a half.
+      
+      Honestly, this was very frustrating. I dropped everything off well in advance of my scheduled appointment, yet the work still had not even been completed. Because of the delay, I asked if I could simply bring in the vehicle and have the tires installed once they were ready. However, they refused, saying they had expected me to bring the vehicle at 2:30 PM—even though I had already explained to the staff member at drop-off that I was keeping my appointment but dropping off loose tires instead.
+      
+      What disappointed me most was the complete lack of customer recovery or effort to resolve the situation. No accommodation, no attempt to make things right—nothing.
+      
+      Very poor communication and customer service. Unfortunately, I will not be doing business at this location again.
+      
+      Update: When I tried to cancel the purchase they said the tire is done and they put it into rush ang guess what? now one of the rim is damage! (look how new the damage is its, shinier than my teeth!!😡😡 oh! and the name? Its Jay ask the owner I even talked to him!)
+  - name: "Andrea Klotz"
     rating: 5
-    date: "2026-05-27"
     comment: |
-      I can't thank everyone there enough! They saved me hundreds on a very expensive bill. I could see the joy on their faces when they told me too, which is crazy. So many shops would have just taken the extra and probably thrown more on top, but this Fountain Tire seems to be actually doing it for the customer. So rare these days. I spoke with Chris, Neil, Brandin and Michael and all of them were friendly and honest. Everyone around the shop (including Graffiti the turtle) looked to be having a good time too. I'm happy to support a good work environment like that. Thanks again everyone!
+      My experience was excellent.  In addition to getting my tire replaced due to a serious bulge on short notice,  I was warmly welcomed and well informed on what I needed. The service provided by Yildirim was exceptional. Thank you!
 ---

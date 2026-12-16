@@ -10,18 +10,18 @@ neighborhood: "Edmonton"
 phone: "(780) 760-2887"
 google_maps_url: "https://maps.google.com/?cid=11166074918587217834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "Closed"
-  tuesday: "10:30 AM–6:00 PM"
-  wednesday: "10:30 AM–6:00 PM"
-  thursday: "10:30 AM–6:00 PM"
-  friday: "10:30 AM–6:00 PM"
-  saturday: "10:30 AM–5:00 PM"
-  sunday: "11:00 AM–5:00 PM"
+  monday: "10:30 AM–8:00 PM"
+  tuesday: "10:30 AM–8:00 PM"
+  wednesday: "10:30 AM–8:00 PM"
+  thursday: "10:30 AM–8:00 PM"
+  friday: "10:30 AM–8:00 PM"
+  saturday: "10:30 AM–8:00 PM"
+  sunday: "12:00 PM–5:00 PM"
 photos:
   - "/photos/fresh-fades-barbershop-inc-g4.jpg"
   - "/photos/fresh-fades-barbershop-inc-2.jpg"
 rating: 4.6
-review_count: 112
+review_count: 115
 price_range: "$$"
 amenities:
 
@@ -29,6 +29,10 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Enoch Schizkoske"
+    rating: 5
+    comment: |
+      I appreciate a barber who cares and makes sure his work is done right. That's exactly what I got with Abe! Very happy with my cut, I will be back. Also the price is better than any other place I have been to. Thank you.
   - name: "Carrie stoddart"
     rating: 1
     comment: |
@@ -52,10 +56,6 @@ reviews:
     comment: |
       Mike is the perfect barber!
       I’ve been to many barbers, but none compare to Mike’s professionalism, skill, and attention to detail. He takes the time to understand exactly what you want and always delivers a flawless cut every single time. The fade is always sharp, the styling is on point, and he makes sure you leave looking your absolute best. On top of that, he’s friendly, punctual, and keeps his station clean and welcoming. If you’re looking for someone who truly cares about his craft, Mike is the one. Highly recommended! 💈✂️
-  - name: "Maram Hobi"
-    rating: 5
-    comment: |
-      Best Berber he did the best skin fade and Beard highly recommend it 10 / 10
   - name: "LUCAS BEAVIS"
     rating: 1
     comment: |

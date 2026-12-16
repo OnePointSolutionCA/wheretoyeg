@@ -19,8 +19,8 @@ hours:
   saturday: "11:00 AM–7:00 PM"
   sunday: "11:00 AM–7:00 PM"
 photos: ["/photos/fred-broadstock-swimming-pool-1.jpg", "/photos/fred-broadstock-swimming-pool-2.jpg", "/photos/fred-broadstock-swimming-pool-3.jpg"]
-rating: 4.3
-review_count: 479
+rating: 4.4
+review_count: 475
 price_range: "$$"
 amenities:
 
@@ -50,18 +50,29 @@ reviews:
       
       I honestly dont have anything bad to say since coming here and hopefully it continues to be a great experience haha
       Although it would be cool if it was open later than 7pm >.
-  - name: "Julia Davis"
+  - name: "Caterina Snyder"
     rating: 5
     comment: |
-      A wonderful outdoor pool.  Polite and smiling staff.  A large area in a quiet area, available parking.  Large showers, changing rooms.  At the entrance, drinks, snacks, and ice cream are available at reasonable prices.  On a weekday, there are not many people, there are many free sunbeds.  The pool is deep, the water temperature is comfortable, the diving towers are working.  Attentive and friendly lifeguards.
-  - name: "Morgan M"
-    rating: 1
+      Fred Broadstock is my favorite outdoor pool in the city WHEN IT'S NOT SUPER BUSY. It's in a lovely quiet neighborhood surrounded by big, mature trees.
+      
+      Here's what to expect:
+      1. If the temperature is 18°-22° and partly/fully cloudy you don't need a reservation and will likely not have to wait to get in. You will likely get a lounge chair and there's plenty of room in the pool. Expect 15-30 people. If it's a cloudless day, you may get more but it's still enjoyable. It feels like a friendly neighborhood pool.
+      
+      2. If it’s 24° or higher and sunny expect to feel like a sardine, IF you can get in. If it's 30° and sunny on a weekend, you need a reservation (made days or a week in advance) and if you're not near the front of the line 30 minutes before they open (yes, even WITH a reservation) you won't get a lounge chair. You may also have to wait in line for a while. Expect it to be PACKED to capacity from open to close. Sometimes there is a bit of a lull in the hour or two before they close. It feels like being in a sea of wall to wall humans.
+      
+      3. If you bring a bag they will search it. They search EVERY bag. It's policy.
+      
+      4. If you have an open drink or water bottle you will be asked to dump it out. It's policy.
+      
+      5. They may not open at 11 am like they are supposed to if the people from swim lessons are slow to get out. Sometimes they'll open a full 20-30 minutes late.
+      
+      6. You'll probably get your own lane if you drop in for the lane swim but sometimes you'll have to share.
+      
+      7. If you dislike the meat market/tough teenager vibe you sometimes get at Mill Creek and Queen E pools you'll like Fred Broadstock. Its much more family oriented and people are fairly friendly.
+  - name: "Steve Doring"
+    rating: 5
     comment: |
-      Came in on a Saturday at 4. Security was checking people in because stupid idiots got drunk at the pool earlier.
-      The only lane swim is 8 to 9 am. Every other time is crawling with children. And the adults can't follow the rules of the pool, leaving me and my friend terrified when a women started taking pictures of the entire pool, and lifeguard staff were so busy with the other adult idiots that they couldn't do anything. It was chaos with the poor lifeguards trying to help this woman find one of her multiple children. If you can't handle 6 children don't bring 6 children.
+      Great outdoor pool tucked away in the west end.
       
-      Every adult should sign a form consenting to following the rules and be immediately kicked out for breaking them.
-      Kids/family time should be seperate from adult time.
-      
-      Clean pool. Good staff. We need harsher rules for the idiots.
+      Main pool has multiple lap lanes and two diving boards. Kids area has a slide and two water features to play under. Only 50 lounge chairs to sit at, so get there early on hot days! $10 admission for adults. Lifejackets and flutter boards available on-site 🏊🛟
 ---

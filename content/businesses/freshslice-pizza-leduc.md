@@ -23,8 +23,8 @@ hours:
 photos:
   - "/photos/freshslice-pizza-leduc-g1.jpg"
   - "/photos/freshslice-pizza-leduc-g2.jpg"
-rating: 5.0
-review_count: 42
+rating: 4.8
+review_count: 76
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -34,30 +34,30 @@ tags: ["edmonton", "pizza"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "abir sen"
-    rating: 5
-    date: "2026-09-04"
+  - name: "sootay"
+    rating: 1
     comment: |
-      What a wonderful aroma as soon as you walk into the store!
-      
-      We tried the butter chicken pizza, and it was delicious—perfectly baked, full of flavour, and really enjoyable. My kids absolutely loved the cheese pizza too—yes, it’s definitely a kids’ favourite! 😊🍕
-      
-      The staff were very friendly, welcoming, and made the whole experience even better.
-      
-      Great pizza, great atmosphere, and great service. We’ll definitely be back!
-  - name: "Alyssa Joie Henson"
+      This was my first time ordering, and I wondered why the ratings were so high—now I see why. It turns out they offer a free small dipping sauce in exchange for a positive review. The pizza itself is completely flavorless; it’s like chewing on cardboard.
+      I’m sorry, but this just isn’t the kind of pizza I like.
+      Since no one else in my family wants to eat it either, I think I’ll try adding some extra cheese from my fridge and baking it again.
+  - name: "Mandy Dhand"
     rating: 5
-    date: "2026-09-29"
     comment: |
-      Sarah is very friendly and approachable to ALL the customers. She also exceed my expectation and satisfaction as a customer in her store. Definitely my new faveee. Like the whole fam favee. 🫶🏻 Good taste of pizza, we love it!!!
-  - name: "Kashif"
+      Great pizza and even better value. Got the medium unlimited toppings and it came out fresh, hot, and properly loaded. Crust had a nice crisp on the outside while staying soft inside. Staff were friendly and quick, the place was clean, and the price is hard to beat. Not trying to be fancy Italian, just consistently good pizza that delivers. Happy to give it 5 stars and will definitely be back.
+  - name: "Min Him"
     rating: 5
-    date: "2026-09-27"
     comment: |
-      Great service, food and prices.
-  - name: "R S"
+      Tried Freshslice Pizza in Leduc, and I absolutely loved it! 🍕😍 It’s newly opened and the pizza was so fresh, hot, and delicious. The crust was perfectly baked, the toppings were generous, and every bite was full of flavour. Everything tasted fresh and satisfying. And staff was pretty nice and kind.
+      
+      Really happy to have a new Freshslice location in Leduc! Definitely a place I would recommend to pizza lovers. 🍕❤️
+  - name: "Jordan Jennings"
+    rating: 2
+    comment: |
+      Second time trying it in Edmonton and I'm so disappointed. It was so delicious in vancouver, and flavorful. Both times once here and once downtown it just tastes like it's been sitting in a warmer for hours. It's super cheap but man how disappointing. This was embarrassing bringing friends to after I told him how delicious it was
+  - name: "Arezo Samay"
     rating: 4
-    date: "2026-09-26"
     comment: |
-      First time going. Pizza was great but toppings were a bit sparse (which was reflected in the price I think)
+      First time ordered and we absolutely loved our Tandoori Paneer, and cheesy bread, mouthwatering.
+      Pizza bread is just perfect like home made,
+      Please bring more Halal meat  so we can enjoy all options
 ---

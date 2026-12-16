@@ -23,39 +23,37 @@ hours:
 photos:
   - "/photos/fountain-tire-spruce-grove-g1.jpg"
   - "/photos/fountain-tire-spruce-grove-g2.jpg"
-rating: 4.4
-review_count: 173
+rating: 4.3
+review_count: 180
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Stephanie Barnbrook"
+  - name: "Iryna Sliusar"
     rating: 5
-    date: "2026-05-21"
     comment: |
-      Brought my Mazda in for brake repairs and honestly had a really good experience. They got it looked at quickly, kept me updated, and had everything done faster than I expected. The brakes feel great now and the car drives so much smoother. Staff members were super friendly. Definitely will be bringing my car in for repairs again.
-  - name: "Christine Green"
+      Our family had great experience with Fountain Tire in Spruce Grove. My husband was there last week for fixing a tire. I went there today to add nitrogen to my tires, they helped me right away and didn’t charge me for it. I really appreciate your help and great service. Thank you so much.
+  - name: "Ron Jackson"
+    rating: 1
+    comment: |
+      I recently called this location on Thursday November 26th at approx. 11:00am with the intention of purchasing a new set of tires. Before finalizing my booking online, I wanted to clarify what services were included with the purchase, as I have difficulty reading small print on the website.
+      
+      Unfortunately, the representative I spoke with cut me off mid-sentence before I could even finish asking my question, snapping in a very rude tone, "I cannot see your screen or the website." Being interrupted and spoken to so dismissively while politely trying to give a business my money was completely unacceptable.
+      
+      I informed the representative that interrupting a customer and making assumptions before letting them speak is poor customer service, and that I would be taking my business elsewhere. I cannot recommend this location if this is how potential customers are treated over the phone. I hope management addresses this behavior.
+  - name: "Melissa Cee"
     rating: 5
-    date: "2026-05-20"
     comment: |
-      I needed a tire repair on the long weekend and the guys at Fountain Tire were able to fit me in last minute. The staff members were super friendly and had it fixed quickly. Really appreciated them helping me out on short notice. Great service and I’d definitely go back!
-  - name: "Jaden Thompson"
+      The service received for a flat tire that needed to be foxed promptly was AMAZING! The process from my initial phone call to bringing my flat tire in for repairs, to having it put back on my vehicle so I could make it to work in the morning was seamless. Staff was so helpful and so friendly! I will 100% be going back to Fountain Tire, Stony Plain for all my tire needs moving forward.
+  - name: "Robert Groome"
     rating: 5
-    date: "2026-06-11"
     comment: |
-      Had to replace a tire after getting a flat and the team at Fountain Tire made the whole process easy. They helped me find the right tire, got it installed quickly, and had me back on the road in no time. Friendly staff, great service, and a hassle-free experience. Thanks again!
-  - name: "Jeff S"
+      We had a screw in the sidewall of our tire, cannot repair. They had to get a tire from the warehouse in edmonton. They got and back to the shop in under an hour, and we were on our way in about 1 1/2 hrs. Excellent service, not sure of tge fellows name but sat in the middle of the counter.
+  - name: "Lisa Mitchell"
     rating: 5
-    date: "2026-07-02"
     comment: |
-      Very happy with the service I received.
-      Did work on my car while I was out of town and charged me a very fair price, where some places might have taken advantage, they did not . They will get all my business moving forward.
-  - name: "Jenny Zaporosky"
-    rating: 5
-    date: "2026-06-30"
-    comment: |
-      Had an issue with my tire pressure and stoped for help. Everyone was extremely helpful and made sure I was safe to continue on my drive before leaving.
-      Thank you!!
+      I had a mechanical issue with my car. When I arrived it stalled. They got me in right away, fixed the issue and away I went. Mark is an awesome guy and super good to deal with. The staff were great!
+      I am so very satisfied with my over all experience! Thank you again Mark!
 ---

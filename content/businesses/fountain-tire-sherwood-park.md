@@ -23,48 +23,36 @@ hours:
 photos:
   - "/photos/fountain-tire-sherwood-park-g1.jpg"
   - "/photos/fountain-tire-sherwood-park-g2.jpg"
-rating: 4.4
-review_count: 346
+rating: 4.5
+review_count: 356
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Jason Makarchuk"
+  - name: "Preben n' Adrienne"
     rating: 5
-    date: "2026-09-03"
     comment: |
-      My tire experience with this team was stellar. They were very patient with me since I don't know much about cars. I was given the tire options and I was pleasantly surprised by the price. They installed my tire at my appointment on time and it was completed 30 minutes later 👏. While I was waiting I inquired for my wifes SUV and I will be bringing it in next Saturday. By the way, the tires I purchased are awesome. Thank you so much to the team at this location and a special shout out to Ro.
-  - name: "Derek Bolz"
+      Great service and selection. They helped me find tires and rims for my Jeep and treated me like gold when I showed up for the tire installation. We have been here many times for all our vehicles and will never go anywhere else because of the stellar service.
+  - name: "Ryan Pietrucki"
     rating: 5
-    date: "2026-07-05"
     comment: |
-      I had a really awesome experience here a little over a week ago. A sidewall blew out on one of the tires on my wife's vehicle late in the afternoon. We were supposed to head out on a big road trip the next morning, so the situation was rather dire.
+      Excellent experience with Fountain Tire in Sherwood Park! The staff are always friendly, professional, and provide honest, trustworthy advice. Service was prompt and efficient, and I really appreciated them fitting me in on such short notice. It’s refreshing to deal with a business that genuinely cares about its customers and takes pride in its service. Thanks again to the team! I’ll definitely be back and wouldn’t hesitate to recommend them.
+  - name: "Justen Dmytriw"
+    rating: 5
+    comment: |
+      Needed new tires sooner than we expected on our SUV and started calling around and researching tire options. Decided to call Fountain Tire in Sherwood Park kind of last minute. Spoke to Ro and received awesome service from choosing the right tire, pricing, and overall made me feel confident in the purchase. Dropped off in the morning and they had the new tires on and wheel alignment done way faster than I expected. Will for sure be coming back when needed! Thanks Ro!
+  - name: "Dean Omac"
+    rating: 5
+    comment: |
+      I have been using this Fountain Tire location for years and the service was great as usual, the staff was friendly and informative, And the whole process of checking in And checking out was hassle-free and smooth as always
       
-      This Fountain Tire was the only shop nearby that wasn't closing right away. I gave them a call, explained the situation, and asked if they had anything in stock in the size we needed. They found a set of tires and got us in right away.
-      
-      Less than an hour later they called to tell me it was all done. The service was fantastic throughout this entire process and I felt like the price was fair for the tires we got. Dustin was great to deal with and didn't make me feel like an inconvenience at all despite the urgency of our situation. I would definitely come back here in the future.
-  - name: "Gabriela Nef Ojeda"
+      Keep up the good work, from a very satisfied customer
+  - name: "Brandon Funston"
     rating: 5
-    date: "2026-07-21"
     comment: |
-      Had a great experience at Fountain Tire - Kaska Road! Was in a bit of a pickle with a sudden hole/leak in one of my tires. I came in and spoke to Dustin who was very welcoming, explained the process and told me where I could wait with my dog. The service was quick and I was out in no time. Special shout out to the owner Ro for chatting with us and also making us feel welcome in the shop.
+      Ended up with a flat tire at work, luckily I work close to here. They are absolutely fantastic. Had me in within 10 minutes, and out within the hour. They suggested things I need to fix on the car that actually are helpful, and the owner of the shop even came to chat with my about the car and what should be done.
       
-      Thank you! Highly recommend for excellent communication and professional service.
-  - name: "Mark Stevens"
-    rating: 5
-    date: "2026-03-18"
-    comment: |
-      Great service from this location !!!!!  I have a friend who had a concern but no car knowledge. I have car knowledge. Reached out to the store and the owner handled it personally and quickly. When a business understands and looks after its customers it's definitely a win - win. I have no reservations recommending this location after this experience and reading the other very positive reviews.
-  - name: "Luc Cassivi"
-    rating: 5
-    date: "2026-05-20"
-    comment: |
-      I have now taken my son’s car and my daughter’s car and my wife’s minivan to this place to get repaired. They have done an amazing job on all the vehicles I’ve brought here for the past six years.
-      A person I dealt for my daughter’s car this past week Cory has been amazing. If
-      Anyone is looking to get their vehicle vehicles repaired definitely bring it to this place
-      
-      Thank you, Guys. Good job Job.
-      Support local
+      Overall such a great experience compared to other places in the city. Highly recommend here.
 ---
