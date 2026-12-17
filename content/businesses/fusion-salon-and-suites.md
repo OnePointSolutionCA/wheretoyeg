@@ -13,6 +13,10 @@ google_maps: "https://maps.google.com/?cid=3029873597734138988&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/fusion-salon-and-suites.jpg"
 reviews:
+  - name: "Dark Horse"
+    rating: 5
+    comment: |
+      Allison here! I just had a hair transformation by amazing Jackie! I came in with a way too dark hair color that was very aging. I left looking 10 years younger! A red haired vixen. I LOVE it!!! Jackie is an artist. An the salon is beautiful!
   - name: "Terri-Lynn Anderson"
     rating: 5
     comment: |
@@ -26,10 +30,6 @@ reviews:
     rating: 5
     comment: |
       I currently see Andrea here, she has been such a light in helping me with my hair. She knows a lot of science behind hair and now mine feels better after I stopped using some products! Love the suites too!
-  - name: "June Wilkie"
-    rating: 2
-    comment: |
-      Very nice salon. However   I had a pre meeting to explain what I wanted done with my hair color and the stylist was good with that. I went in strawberry light blond looking to go white and grey. However came out browner and darker than it was when I went in. Very disappointed,  The excuse given was my hair was reddish and would need multiple dye. I showed her a picture of my previous color which I have had done there before and never ever have I not lifted my hair light. Over 40years never not lifted. Still charged me a fortune.
   - name: "R R"
     rating: 5
     comment: |

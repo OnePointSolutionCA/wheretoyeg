@@ -34,27 +34,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Troy"
     rating: 4
-    date: "2022-07-17"
     comment: |
       Great place though its located in a school yard in the summer there is no issue. Playground and water park close proximity to each other which is nice to watch kids play. I will definitely bring the kids back to this location, good energy here.
   - name: "kevin davis"
     rating: 5
-    date: "2024-07-29"
     comment: |
       Lovely playground and spray park for the kids. One of the better spray parks in the city.
   - name: "Coleen McNeil"
     rating: 5
-    date: "2019-07-31"
     comment: |
       My kids had lots of fun here! The splash park is wonderful and the sand park is just as good. My kids really liked the big twirly slide and the tire swing!
   - name: "Theo Yates-Flynn"
     rating: 4
-    date: "2023-06-10"
     comment: |
       The splash pad is so cool! The water is pretty cold, so if the day is cooler it might not be the most comfortable, but on hot days it’s perfect for letting kids cool off and get their energy out. The park is pretty good, some areas are a little old but overall it’s a great place for a summer day!
   - name: "BX Bee"
     rating: 4
-    date: "2021-07-23"
     comment: |
       Splash park and a regular park right next to it! Not very much shade.
 ---

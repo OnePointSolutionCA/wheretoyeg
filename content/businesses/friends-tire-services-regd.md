@@ -6,7 +6,7 @@ subcategory: "tires"
 neighborhood: "Edmonton"
 address: "1106 37A Ave NW, Edmonton, AB T6T 0E7"
 rating: 5
-review_count: 153
+review_count: 175
 tier: "featured"
 phone: "(780) 850-1350"
 website: "https://friendstires.ca/"
@@ -14,32 +14,28 @@ google_maps: "https://maps.google.com/?cid=5876978465162206248&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/friends-tire-services-regd.jpg"
 reviews:
-  - name: "Arshdeep Brar"
+  - name: "Gurdeep Sarao"
     rating: 5
     comment: |
-      Great service ​"Fantastic service! Dropped in for a tire repair/replacement, and they had me back on the road in no time. The crew was professional, straightforward, and didn't try to upsell me on things I didn't need. Highly recommend them for anyone needing fast, reliable tire work."
+      I just had a wonderful experience with Freinds tire Service...Awesome service in very reasonable price ..Must visit
+  - name: "Harfateh Singh"
+    rating: 5
+    comment: |
+      Great people, quick service, reasonable price.
   - name: "Emmanuel E."
     rating: 5
     comment: |
       Sani provided an excellent service without being too concerned about making extra cost off me. He helped balance and switch tires on my car at no cost. I’m definitely using him for all my tire needs henceforth.
-  - name: "Jawni"
+  - name: "Harsan******6000"
+    rating: 5
+    comment: |
+      I needed an emergency tire change, and he was able to fit me in on very short notice. The service was super quick, and he did a great job in very reasonable cost .  He also offers other services like oil changes and general repairs, which is really convenient. I really appreciate his help and excellent service. Highly recommend!
+  - name: "J&J CEO"
     rating: 5
     comment: |
       Originally there had been a bit of a setback on one of my vehicles and I had to call on them short notice for help, which they were quick to help with. All in all, they were able to get things right and went above and beyond to ensure I'd be leaving as a satisfied customer. I commend these guys for their honesty and willing to deliver quality service.
       
       As a small business owner, I admire their ability to go out of their way to work at a quality level and be professional.
-  - name: "Shabby Fitnesss"
-    rating: 5
-    comment: |
-      ⭐⭐⭐⭐
-      “Outstanding customer service and quality work. The staff was friendly, honest, and efficient. I’ll definitely come back for any tire repairs or tire changes.
-      Thanks Mr.Gill
-  - name: "varinder singh"
-    rating: 5
-    comment: |
-      Great Service
-      
-      Excellent service! They quickly found a tiny hole caused by a long nail that was hard to spot. Very professional, honest, and thorough. Highly recommend!
 hours:
   monday: "8:00 AM–9:30 PM"
   tuesday: "8:00 AM–9:30 PM"

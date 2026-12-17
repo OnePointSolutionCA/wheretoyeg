@@ -22,16 +22,27 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 4.8
-review_count: 104
+review_count: 105
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tutoring"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Amaan S."
+    rating: 5
+    comment: |
+      We had a great experience with Oxford Learning Edmonton Tamarack. The team is welcoming, friendly, and professional. I really appreciate their focus on providing customized learning programs and building children’s confidence through effective teaching methods.
+      
+      The centre looks inviting, and it’s wonderful to see an environment where children can learn, explore, and enjoy educational activities. Looking forward to seeing my children grow and develop their learning skills with Oxford Learning.
+      
+      Highly recommended!
+  - name: "Prapti Rawal"
+    rating: 5
+    comment: |
+      I had a good time learning with tanureet pandher. She is a fantastic and awesome tutor. I would recommend her having as a tutor. But the only thing she needs to change is her timings. She can be available when she is free by the time teaching.
   - name: "Shbaz Grewal"
     rating: 5
-    date: "2026-04-11"
     comment: |
       I’ve had a great experience with Fundamentals First Learning Center.
       
@@ -40,24 +51,12 @@ reviews:
       The environment is welcoming and supportive, and you can tell they’re passionate about what they do. Communication with parents is also clear and consistent, which I really appreciated.
       
       Overall, a very positive experience—I would definitely recommend Fundamentals First to anyone looking for quality academic support.
-  - name: "Adisen W"
-    rating: 5
-    date: "2025-10-24"
-    comment: |
-      A friend of mine came here a couple of years ago to upgrade their courses, and after hearing about their great experience, I decided to do the same. Especially with the teacher strike and being a diploma-writing student, I wanted to keep up at the same pace. I’m am so glad I did! Tanu has been amazing to work with. She’s incredibly patient, easygoing, and always motivates her students to achieve their goals. She also does a wonderful job of accommodating each student’s pace, making learning feel comfortable, personalized, and encouraging. I’ve had such a positive experience here and would highly recommend Tanu to anyone upgrading their courses or simply just needing a little extra help.
   - name: "Elizabeth Snaggs"
     rating: 5
-    date: "2025-11-06"
     comment: |
       Fundermantel Learning demonstrates exceptional expertise in matching children with tutors who align with their individual needs and personalities. When my daughter was in grade 2, I utilized their services, and by grade 5, she had made sufficient progress, eliminating the need for further assistance. However, now that she's in grade 9, I re-enrolled her due to difficulties with her math teacher's instructional approach, which led to her falling behind and experiencing decreased confidence and grades. We're thoroughly impressed with our tutor, and our child finds the sessions enjoyable and interactive, leading to notable improvements in her confidence and academic achievement. She's now confident going into exams. It's been a great experience, and I highly recommend Fundermantel Learning.
-  - name: "mystery889"
+  - name: "Adisen W"
     rating: 5
-    date: "2023-07-15"
     comment: |
-      Ive been working with Tanu for about a year now and I can say she is amazing, patient, and really cares about helping and making sure you are understanding what you are learning. She has helped build my confidence and understanding in what I was learning.  She was also very flexible with when we did our classes and quick to make sure any missed classes where made up. I highly, highly recommend Fundamental Learning Center if you are looking for a place to get some extra help.
-  - name: "Kawaljit kaur"
-    rating: 5
-    date: "2023-01-21"
-    comment: |
-      Since joining Fundamentals First I have noticed a significant confidence boost in my daughter while she does math. She is no longer worried about tests or assignments because Tanu has done an amazing job prepping her. Tanu is truly a gifted tutor who is able to curate an Individualized teaching style and is focused on helping every student reach their academic potential. Her service allows for flexible times with online and in-person options. Fundamentals first has by far been the best tutoring service I have come across and will definitely be registering my son for the fall. Recommending this to all parents who are looking for the best tutors and service available!
+      A friend of mine came here a couple of years ago to upgrade their courses, and after hearing about their great experience, I decided to do the same. Especially with the teacher strike and being a diploma-writing student, I wanted to keep up at the same pace. I’m am so glad I did! Tanu has been amazing to work with. She’s incredibly patient, easygoing, and always motivates her students to achieve their goals. She also does a wonderful job of accommodating each student’s pace, making learning feel comfortable, personalized, and encouraging. I’ve had such a positive experience here and would highly recommend Tanu to anyone upgrading their courses or simply just needing a little extra help.
 ---

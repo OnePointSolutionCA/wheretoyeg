@@ -22,37 +22,33 @@ hours:
   sunday: "Closed"
 photos:
   - "/photos/fyidoctors-fort-saskatchewan-g2.jpg"
-rating: 4.8
-review_count: 370
+rating: 4.7
+review_count: 409
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "eye-care"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Audrey Tessier"
+  - name: "Vasyl Harhol"
     rating: 5
-    date: "2026-06-24"
     comment: |
-      I have had really good experiences going to F.Y.I.doctors in Fort Saskatchewan. Due to a number of issues with my vision I need care more often than a once a year checkup. FYI is always very accommodating in getting me in to see someone as soon as possible. Dr. Constantine is my regular eye doctor but with my vision issues there are times when I need to see someone right away so have had to see one of the other doctors in the office. All of them and the support staff and techs have been really good to me and give me the information and the treatment I need.
-  - name: "Jennifer Polichuk"
+      I am very happy with FYidoctors Fort Saskatchewan! The staff treated me so well and were very kind to me. They checked my eyes carefully — everything was checked, everything was at the highest level. My benefits covered everything, no extra cost at all. I am very satisfied and I highly recommend this clinic!
+  - name: "Country Mile Security Services"
     rating: 5
-    date: "2026-08-21"
     comment: |
-      FYi has taken excellent care of our family over the years! Dr. Constantine is our amazing go-to optometrist but anytime we have needed to get in immediately, we have and every doctor there has been wonderful. Staff has been compassionate, helpful and everyone has works to make our family comfortable when we come.
-  - name: "Ravia Heer"
+      I’m terrible with names, and this was my first visit. That said, my experience was very positive. I wish I’d met the eye doctor, Sean,  years ago; I could have saved myself decades of inaccuracies and poor service. He’s informative, explains things well, and removes the fear and anxiety out of eye exam worries. He provides a ‘safe space’ which is important to me.
+      The woman who did the initial pre exam was great. She’s kind and comforting, and I wish I could remember her name. White hair, and ‘grandmotherly’ ☺️
+  - name: "J. Tompkins"
     rating: 5
-    date: "2026-06-27"
     comment: |
-      FYI doctors is my go to eye clinic. They are kind and professional. I had my visit with Dr. Rheanne. She was very kind, informative and professional. She performed thorough examination and provided great suggestions. She acted promptly to ensure I got the care I needed. Thanks :)
-  - name: "Ken Klimchuk"
+      FYI Fort Saskatchewan is amazing!! My family has been going to this location for many years now. The staff is lovely, Doctors are knowledgeable, wonderful environment. The front desk staff is friendly and welcoming. We will continue to visit this location for years on end! :)
+  - name: "Shaundra l"
     rating: 5
-    date: "2026-04-18"
     comment: |
-      Our first time at FYidoctors was a great experience. The staff were all so friendly and made us feel comfortable. Dr. Sara and Dr. Rheanne not only checked our prescriptions, they gave us insight into maintaining our eye health. There are so many frames to choose from but with Miranda’s help, we ended up with ones we are really happy with. FYi will be our go to optometrist now.
-  - name: "Derelict Harvest"
-    rating: 5
-    date: "2026-08-12"
+      We had such a wonderful experience! Everyone was incredibly kind, patient, and amazing with both of my kids. They made the appointment feel easy and fun, and my children felt comfortable the entire time. I would highly recommend them to any family looking for a great eye doctor!
+  - name: "McGiver30"
+    rating: 3
     comment: |
-      Large, clean waiting room, wide selection of frames to choose from. Great package deals but also offers brand names. Direct billing for military members and their dependants. Eye exams a breeze. A pleasant experience. Will be coming here for future needs.
+      The staff and the personal experience was good, but I transferred from 1 FYi to another and they run differently, my benefits worked at one but not the other, told they are privately owned and policies vary, as a customer my thought is dealing with a franchise that I should be able to goto any FYi and be treated the same especially with benefits/insurance policies. Staff was great but not accepting my cooperators benefits card really disappointing.
 ---

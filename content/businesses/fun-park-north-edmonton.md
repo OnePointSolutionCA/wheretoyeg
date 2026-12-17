@@ -6,7 +6,7 @@ subcategory: "indoor-playground"
 neighborhood: "Edmonton"
 address: "6810 125 Ave NW, Edmonton, AB T5C 1R3"
 rating: 4
-review_count: 314
+review_count: 456
 tier: "featured"
 phone: "(587) 402-6624"
 website: "https://funparkcanada.ca/"
@@ -15,40 +15,35 @@ google_maps: "https://maps.google.com/?cid=13410879663225832000&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/fun-park-north-edmonton.jpg"
 reviews:
-  - name: "Rajinder"
-    rating: 1
-    comment: |
-      Very disappointing experience. The pricing is extremely high, and on top of that, parents are required to pay extra. I’ve visited many indoor playgrounds and family entertainment centers, and this is the first place where parents are expected to pay just to accompany their children.
-      
-      Be sure to carefully read the waiver before visiting, especially if you are not actively supervising your kids. The setup is not very parent-friendly. There is no proper eating area, and the seating for parents faces away from the play area, making it difficult to keep an eye on children.
-      
-      When we visited, the only kids playing seemed to be attending a birthday party. The rest of the facility was nearly empty. Meanwhile, other similar venues in the area are usually packed, which speaks for itself. Attached pics are from Sunday afternoon not any weekdays.
-      
-      The pictures accurately reflect what we saw. Don’t rely solely on the glowing reviews—many seem overly enthusiastic compared to the actual experience. There are better-value options available elsewhere.
-  - name: "Melissa Harper"
+  - name: "mandy"
     rating: 5
     comment: |
-      We accidentally bought tickets for the wrong location, but the manager at the North Side location was incredibly helpful and got everything sorted out for us. She made the check in process very quick and smooth. We had so much fun at the neon lights! Great service, and we’ll definitely be back.
-  - name: "Candice Reagan"
+      Love it!!! Great place to have birthday! We came on Sunday was not to busy :)  great table space! Spacious place to play! Would definitely come again
+  - name: "bhavik patel"
     rating: 5
     comment: |
-      Loved this place! Recently hosted my niece's 11th Birthday at the New Fun Park North Edmonton and it was awesome. The place is absolutely HUGE with not just trampolines but also a play zone for the smaller kids and foam pits with obstacles AND a rock wall!! There is also laser tag underneath the giant observatory upstairs for the adults to sit and relax.
-      Manpreet was absolutely amazing to deal with regarding the booking for the party 🥳
-      We will definitely go back and try out the laser tag soon!
-  - name: "Candice Scott"
+      We had a wonderful experience at Fun Park Entertainment! The staff were friendly, helpful, and welcoming, and the whole place was clean, fun, and well organized. The kids had an amazing time and really enjoyed all the activities.
+      
+      Everything went smoothly from start to finish, and it was a great place to celebrate and make special memories. We’ll definitely be coming back again!
+      
+      Highly recommended for families and kids’ birthday parties! ⭐⭐⭐⭐⭐
+  - name: "Jaimie Ambrose"
     rating: 5
     comment: |
-      I recently booked a birthday party package at One Park on very short notice, and I was extremely impressed with the experience. The staff were incredibly accommodating, friendly, and welcoming from start to finish, making the entire process stress-free.
-      
-      The children had an amazing time and thoroughly enjoyed all the activities. The facility is spacious, with a huge play area and an impressive trampoline section. The neon lighting added a fun and exciting atmosphere that the kids absolutely loved.
-      
-      It’s wonderful to have such a fantastic indoor recreation facility on the north side of Edmonton, providing families with a great option without having to travel across the city. Overall, we were very pleased with our experience and are already looking forward to returning.
-      
-      I would highly recommend this facility to anyone looking for a fun, family-friendly venue for parties or a day of active play.
-  - name: "Elsa Ndem"
+      We had a great time. We came in for my daughter’s birthday celebration and she had a blast. The staff were really friendly and the area is very clean and well kept.
+      We will be returning.
+  - name: "JCR G"
     rating: 5
     comment: |
-      Had a wonderful time there with the kids. And they have a new coffee machine that makes a whole bunch of hot and cold drinks that just adds to the atmosphere. Great staff energy and overall clean and wonderful for the kids.
+      Large trampoline area with a giant playground area. There is lots for your child to do here! Very clean and staff are incredibly friendly (especially the young gentleman on the floor). We came during the fall break right when they opened and my 4 kiddos (age 10, 8 and twins that are 4) were the only ones there! We live northwest Edmonton and it took about 7 minutes to get here!
+      
+      We had a fabulous time. It was so good that we invited our cousins to join us. Another positive was that (as the only parent) I didn’t have to pay to supervise my kids within the play area. The bathrooms were clean and easily accessible for children. They have birthday packages and we would consider having the kids’ birthday parties here. Unsure if there are party rooms.
+      
+      The only downsides are that it was expensive for the 4 of them to play for only 2 hours. On a Friday, it was almost a $100 which is more expensive than some of the other trampoline parks we’ve been too. There isn’t a hot food concession and there isn’t a food eatery within the complex of buildings near by. Maybe that will come with time. Lastly, just safety wise for little ones… it’s quite easy for children to exit the front door doors on their own. Extra safety or security similar to Chuck E Cheese or Amazone Playzone might be a good consideration for the owners. Overall, great experience and we will definitely be back again!! Thank you Fun Park!
+  - name: "Jagmeet Brar"
+    rating: 5
+    comment: |
+      We had a great time and a lot of fun. Very neat facility and a huge playground area. Especially, the staff was really kind and helpful. Rajdeep helps us and she makes us feel like home. Also, it is appropriate for all ages. Super fun.
 hours:
   monday: "11:00 AM–9:00 PM"
   tuesday: "11:00 AM–9:00 PM"

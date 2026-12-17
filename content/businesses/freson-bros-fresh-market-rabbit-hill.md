@@ -24,31 +24,41 @@ photos:
   - "/photos/freson-bros-fresh-market-rabbit-hill-g1.jpg"
   - "/photos/freson-bros-fresh-market-rabbit-hill-g2.jpg"
 rating: 4.3
-review_count: 1860
+review_count: 1913
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "bulk-health"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Chris"
-    rating: 4
-    date: "2026-01-08"
+  - name: "Alexandra Foghis"
+    rating: 5
     comment: |
-      Freson Bros is a really nice grocery store with a great overall atmosphere. I especially enjoy shopping here when their meat goes on sale, the quality is excellent and the deals can be worth it. The store is clean, well organized, and feels a bit more upscale than many other grocery stores. That said, it’s definitely on the pricier side, so it’s not an everyday grocery stop if you’re watching how much you spend. It’s a great place for quality items and occasional splurges.
-  - name: "Ольга Даниленко"
-    rating: 4
-    date: "2026-02-03"
+      Freson Bros is easily one of the best grocery stores around! I had heard great things about their quality and local selection, but shopping here in person blew my expectations away. Their butcher department is top notch and they always have incredible promotions running. This week they had a 5 for $25 selection on meat, which was such a steal of a deal. Always super impressed with the quality and savings here!
+  - name: "jass verma"
+    rating: 5
     comment: |
-      A large market with a variety of goods. The prices are a little too high, but you can look for something exclusive for a good price. I really liked the islands that were stylized for different seasons. There is also a place where you can just sit and eat, as well as buy ready-made takeaway food.
-      Of a small minus, we bought a sweet Milk waffle and it tasted like old fat, I think it had been on the shelf for a very long time (my fault I didn’t check the expiration date)
-  - name: "White Widow"
-    rating: 4
-    date: "2026-03-14"
+      Freson Bros offers a great variety of products, with excellent quality and plenty of options to choose from. The store is clean, well-organized, and has a premium shopping experience. The only downside is the price, as most items are definitely on the expensive side. However, considering the variety and quality they offer, I have no complaints. A great place to shop if you value quality and selection!
+  - name: "Marilyn M"
+    rating: 5
     comment: |
-      I shopped here for the first time this evening; it was their huge Alberta flag that caught my attention. I was very impressed with the quality and selection of produce, meats and home goods. It is a lovely market. I like how they are open until 11pm every night. I was unimpressed with the fact that they do not pack your groceries. I don’t expect much from anyone, however, with the calibre of market this is I would expect such service. I shop at L’OCA Quality Market quite a bit and they pack your groceries. That was a huge disappointment for me. I definitely would have given five stars if they packed my groceries.
+      Absolutely delicious cinnamon buns the best I’ve ever tried!!! Absolutely so good. They remind me of the CNE. And I went to the location on rabbit Hill and it’s phenomenal there! It’s so clean it’s well kept! The cinnamon buns are absolutely fresh delicious, and the icing isn’t that sweet!!!
+      I also purchased the pumpkin spice muffins, which are delicious. They’re not too sugary, and they are the right blend of pumpkin.! God, I love fall and I love October 🧡🎃🧡
+      I also purchased the German Rye sourdough bread, which smells delicious so fresh!
+      And I also bought the pumpkin spice, honey!!!!
+      Great location and a great variety!!!!!
+  - name: "Lina Huine"
+    rating: 5
+    comment: |
+      Freson Bros is seriously on another level when it comes to grocery stores. We originally stopped in just for lunch, but it turned into a full experience.
       
-      Give the buying customer the whole experience that fits your market. When people are spending more money on items they can get cheaper else where, you need to set yourself aside from those cheaper stores by making the paying customer feel good about spending their money at your establishment. A way to do that would be to pack their items at check out.
+      We tried the prime rib with two sides, the fish and chips, and the chicken with two sides—and everything was so good. The prime rib was tender and full of flavor, the fish and chips were perfectly crispy, and the chicken was cooked just right. You can tell they really care about quality and freshness.
       
-      Best regards from a house wife and a stay at home mom.
+      The store itself is just as impressive—beautifully laid out, super clean, and packed with unique, high-quality products you don’t usually see at a typical grocery store. It feels more like a specialty market than your average place to shop.
+      
+      Honestly, it’s the kind of place you go in for one thing and end up staying way longer than you planned. Great food, great atmosphere, and definitely worth the stop.
+  - name: "Sasha Zaporozan"
+    rating: 5
+    comment: |
+      My new go-to grocery store for Alberta beef. Highly recommend checking out their weekly flyer for can’t miss deals on beef. Fresh and frozen meat selection at incredible prices. It’s enjoyable just walking through the store and seeing what they have to offer. You’ll definitely want to check out the home and bakery section as well as a great candy section with taffy bar!
 ---

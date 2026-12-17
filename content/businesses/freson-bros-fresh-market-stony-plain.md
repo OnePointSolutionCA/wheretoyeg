@@ -24,7 +24,7 @@ photos:
   - "/photos/freson-bros-fresh-market-stony-plain-g1.jpg"
   - "/photos/freson-bros-fresh-market-stony-plain-g2.jpg"
 rating: 4.4
-review_count: 1665
+review_count: 1685
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "bulk-health"]
@@ -33,7 +33,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Clement Gauthier"
     rating: 5
-    date: "2026-07-10"
     comment: |
       Whenever I need something to cook a nice meal, Freson’s Bros is where I go to get fresh produce, meats, and all the spices I would use. It’s open from 6:00 am and closes at 11:00 pm. So it’s open for 17 hours. This morning I’m making ham and bean soup for the day, plus I grabbed some extra stuff as I browsed through the store. When I arrived at the checkout, Blessie was helping me out. She asked if I wanted a bag, and I said I will take a paper one. Then I proceeded to pack my groceries into the bag. She said “ I’ll get that very politely, so I said, thanks for your help. Then i decided to buy a reusable strong bag since the groceries were too heavy for a paper bag. Blessie was a big help and her friendliness was genuine.
       
@@ -49,28 +48,29 @@ reviews:
       Great Flavour & Clean Ingredients: The lemon pepper seasoning is spot-on—vibrant and tasty without being overwhelming. Plus, it has no artificial flavours or colours, which is a huge win.
       Healthy Choice: It’s a fantastic source of Omega-3 polyunsaturates, making it a healthy, guilt-free addition to the plate.
       Air Fryer Perfection: The packaging notes it’s great for the air fryer, and they aren't kidding. It cooks up beautifully tender crisp on the outside while staying tender on the inside, all in a fraction of the time.
-  - name: "juanita loewen"
+  - name: "Andrey K"
     rating: 5
-    date: "2026-05-04"
     comment: |
-      This was my second time in this grocery shop and I must say I was amazed !!! As soon as you walked in you can tell this is a different  experience then other grocery  stores .
-      The the store the entrance is wide airy and clean. After you get though the doors  you enter to the produce department that is clean and well maintained.  The vegetables are beautiful displayed ! The have seafood  area and butcher  area. They make alot of fresh sourdough  breads and other fresh items. They have a hit and cold deli  !
-      The have a fresh salad bar and  restraunt area where they have events like Ukraine buffets.
-      This store has alot of small vendor products alberta made. The people are friendly and helpful.
+      We've been coming to this location for years. And its been consistently great experience. Especially the restaurent, it has an amazing food, fair prices, and kind, attentive customer service.
       
-      This is one grocery store that will keep me coming back  !!  Don't  walk run and check this place out !!
+      Dont want to sound dramatic, but this place has a soul.
       
-      I will definitely be returning ☺️
-  - name: "steph h"
-    rating: 5
-    date: "2026-05-21"
+      Thank you to all the hardworking Freson staff at Stony!
+      
+      Edit: it was rather upseting that the self-serve coffe pots were moved to the cashier area. Now, they pour you  coffee once you pay. Before, I would get a coffee mug, and fill it myself when I wanted. Also, for re-fills now you have to ask a cashier. Why would you change that?
+  - name: "Matthieu Caissie"
+    rating: 4
     comment: |
-      I love shopping at the Stony Plain Freson Bros.! They carry so many local products, with consistently fresh produce and plenty of organic options. Their garden selection in spring and summer is fantastic, too.
-      What really sets this store apart is the staff. Everyone is kind, friendly, and genuinely helpful—always a smiling face and eager to assist. I also appreciate that they hire students; they’re always awesome to deal with.
-      I highly recommend the Stony Plain Freson Bros. to anyone looking for a great place to shop!
-  - name: "Adam Kozak"
-    rating: 5
-    date: "2026-03-26"
+      The store is clean, has a focus on local producers. Amazing line up of in house smoked meats, homemade sandwiches and pizzas. The prices reflect a more premium assortment. Some items are competitive buts it's not value focused.
+  - name: "Eli P"
+    rating: 1
     comment: |
-      Excellent food quality every time! The bread here is outstanding—always fresh and very high quality. As a fan of local meat, I really appreciate their selection of Alberta beef; you can often find a great deal if you keep an eye out. Also, a huge shout-out for their beef patties—they are incredibly tasty and a must-try. Definitely my go-to spot for top-notch local products!
+      The chicken is raw. I have been a customer at freson brothers for many years, and today I had one of my worst experiences with fast food ever. I know every once in awhile an order gets mixed up or food may not be up to par with expectations, but this was unbelievable. I purchased two pieces of spicy chicken tonight, and was appalled by the fact that one of the pieces was raw. Obviously, this is not food safe and definitely isn't something that I have experienced normally when ordering here, and if it had been beef or another item, I would probably be fine with it; raw chicken is where I cross the line. I understand fast food workers have to deal with a high volume of customers, but if salmonella is a possibility of improper cooking techniques, it should definitely be a top priority to make sure food is safe for all customers. Knowing that sometimes things are honest mistakes, I took the piece of chicken back just to inform the kitchen staff that it was raw. They saw the piece of chicken and exchanged it for a new one. When I got home—being the nervous person I am—I decided to cut into the second piece of chicken to check it's internals. What do you know? The second piece is also raw. The top layer is cooked (unlike the first one), and it's definitely less raw, but it's still raw. Anyways I am disheartened and not going back for food anytime soon. I am writing this review so that hopefully freson brothers sees it and improves their food safety policies.
+  - name: "Trevor Wingenbach"
+    rating: 3
+    comment: |
+      Beautiful store! All departments look fresh and clean. Everything appears to be top quality and although they are easily the highest priced grocery store I’ve ever visited they did have some excellent sale prices on a few items. I couldn’t resist adding a few extra items for that reason.
+      Unfortunately several of my good deals turned out to be huge disappointments. They had some fresh made sausages on sale that looked beautiful but turned out that the main ingredient was bread crumbs. I cooked them on the barbecue and although they looked perfect the inside was dry and gummy. Inedible. The pizza also failed miserably and again the buns looked beautiful but dry like the Sahara.
+      Know your prices and inspect everything made in house before you hand over your hard earned cash.
+      I didn’t eat in the restaurant but it sure looks good…
 ---

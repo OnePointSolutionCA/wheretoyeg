@@ -13,63 +13,65 @@ google_maps_url: "https://maps.google.com/?cid=8574317634674876062&g_mp=Cidnb29n
 latitude: 53.534568
 longitude: -113.328392
 hours:
-  monday: "6:00 AM–7:00 AM"
-  tuesday: "6:00 AM–7:00 AM"
-  wednesday: "6:00 AM–7:00 AM"
-  thursday: "6:00 AM–7:00 AM"
-  friday: "6:00 AM–7:00 AM"
+  monday: "6:00 AM–7:00 AM, 12:00 PM–1:00 PM, 4:15 PM–8:00 PM"
+  tuesday: "6:00 AM–7:00 AM, 12:00 PM–1:00 PM, 4:15 PM–8:00 PM"
+  wednesday: "6:00 AM–7:00 AM, 12:00 PM–1:00 PM, 4:15 PM–8:00 PM"
+  thursday: "6:00 AM–7:00 AM, 12:00 PM–1:00 PM, 4:15 PM–8:00 PM"
+  friday: "6:00 AM–7:00 AM, 12:00 PM–1:00 PM, 6:15 PM–8:00 PM"
   saturday: "11:00 AM–12:00 PM"
   sunday: "Closed"
 photos:
   - "/photos/frontline-academy-canada-g1.jpg"
   - "/photos/frontline-academy-canada-g2.jpg"
 rating: 5.0
-review_count: 117
+review_count: 119
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "martial-arts"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Blake Krause"
+  - name: "Luke Miller"
     rating: 5
-    date: "2026-09-08"
     comment: |
-      Frontline has been a tremendous experience for me. It's like a second family. My son and I both love attending class. As a teacher and coach I have been more than impressed with the quality of instruction at all the classes.  This is a perfect community for you regardless of if you're new or experienced, hobbyist or competitive. The nest part of my week is waking up for 6am class.
-  - name: "James Wright"
+      We enrolled our daughters, seven and ten, at Frontline Academy and were absolutely blown away by the high quality of instruction and friendly environment. Three months later, I joined the adult classes, and the learning has never stopped.
+      
+      As a school teacher, I can safely say that the level of instruction is extremely professional and of high calibre.
+      
+      The level of athletic competition is elite, yet they are able to maintain a friendly and inviting atmosphere. The sportsmanship and camaraderie amongst the members is bar none.
+      
+      For beginning students all the way through to seasoned veterans who want to compete, I can't say enough good things about this place. It's changed our lives for the better.
+      - Luke.
+  - name: "MFranco 3144"
     rating: 5
-    date: "2026-09-07"
     comment: |
-      My son has been a member of Frontline for six years. Coach Huthayfah runs a top-notch program.  He is great with kids - no matter their age or gender.  It is a warm, inclusive school that teaches respect, sportsmanship ship along with jiu jitsu.  They instill discipline and fun into every class.
-      I cannot recommend Frontline enough.  It is a wonderful place for children to challenge themselves and grow.
-      - James W.
-  - name: "Michael Kent"
+      A gym where champions are made.
+      
+      Frontline is one of the top Brazilian Jiu Jitsu schools in Alberta and western Canada. It is the home gym to multiple world class athletes who have won gold medals at some of the highest level of competition in the world. (Jiu Jitsu and mma)
+      
+      Frontline usually has large class sizes however there are always multiple black belts at every class, which gives new students more one-on-one training.
+      
+      You can always judge the success of a BJJ gym by the size of its kids program. Frontline has an excellent kids program that is filled with motivated kids who love to train. The kids program is always full of students and is taught by very high level black belts. A mixture of fun, games and traditional jiu jitsu drills keeps the kids engaged and excited to attend each class.
+      
+      With a massive amount of mat space, Frontline offers more open space for dynamic training without worrying about bumping into other students. There’s tons of room to train for everyone.
+      
+      Multiple classes every day (morning noon and evening classes) which helps those who work shift work or non-traditional work schedules.
+      
+      Frontline offers individual/single-use change rooms as well as single-use showers (which are cleaned and sanitized daily)
+      
+      Excellent parking in a safe community.
+      
+      Starting at any Jiu Jitsu gym can be intimidating, however Frontline is a very welcoming environment, with instructors and students that come from very diverse backgrounds.
+  - name: "Darren Whiteside"
     rating: 5
-    date: "2026-09-06"
     comment: |
-      Whether you are brand new to BJJ or a long time martial artist - frontline BJJ is the best place to train in in Alberta (Sherwood Park) and is renowned across the country for their kids and adult programs.
-      
-      With 3 times to train daily, Frontline has the most flexible schedule of any gym, and professional instruction from life long BJJ practitioners and black belt world class competitors.
-      
-      Amazing family environment and incredible place to train.  Me, my wife, and my 3 kids have trained at frontline for years and are lucky to have found this gym and to get to train under Pedro Lott and team of great instructors.
-  - name: "Nav Thind"
+      My son (11 years old) has been training at frontline for 2 years now. The instructors are amazing, patient and courteous with the kids. He has grown so much in BJJ and as a young man. The space is huge and very clean. Everyone is friendly as soon as you walk in the door. The flexibility in scheduling is so good, show up as much as you would like. The price point is definitely affordable in this economy which makes it an easy decision to keep coming back. I highly recommend trying out this gym.
+  - name: "Luke Amico"
     rating: 5
-    date: "2026-07-09"
     comment: |
-      My daughter and I have been training at Frontline Academy Jiu-Jitsu for the past four months, and it has been one of the best decisions we've made.
-      
-      The coaches are incredible. They are disciplined and hold the kids to a high standard, but they are also genuinely caring, supportive, and invested in each student's success. They do an amazing job of balancing structure with encouragement, creating an environment where children can thrive.
-      
-      The difference I've seen in my daughter has been remarkable. Her confidence has grown tremendously, and her jiu-jitsu skills continue to improve every week. She's becoming more resilient, focused, and self-assured both on and off the mats. I've experienced similar growth myself, gaining confidence and developing skills that I never thought I would in such a short time.
-      
-      One thing that really stands out is the quality of training. I've had the opportunity to roll with several higher-level belts, and every round feels like a private lesson. They aren't just trying to win exchanges—they take the time to provide guidance, share details, and help you understand what you're doing well and where you can improve. That level of mentorship and willingness to help newer students is something special and speaks volumes about the culture of the academy.
-      
-      Frontline Academy has built a welcoming, family-oriented environment where everyone is encouraged to learn and grow. Whether you're looking for a place for your child, yourself, or both, I can't recommend this gym highly enough.
-      
-      Thank you to all the coaches, staff, and teammates for making us feel so welcome and for helping us improve every day. We're proud to be part of the Frontline Academy family.
-  - name: "Reece Costain"
+      I've had nothing but great experiences training here. From day one, everyone has been welcoming, and it's become a place I look forward to going to. The instructors are amazing and really put in the effort to help you improve. I've learned a ton, met some great people, and always leave training feeling like I've gotten better. Whether you're looking to try jiu-jitsu for the first time or you're a seasoned competitor, Frontline is the place for you!
+  - name: "Aj McDonald"
     rating: 5
-    date: "2026-09-07"
     comment: |
-      Family orientated gym that welcomes all. Highly respected and very skilled in the Gi and No-Gi. This is a gym where you can develop yourself past what you thought was possible. It’s not just the coaches that are outstanding, it’s also the people that you see day in and day out on the same path. Best place to train period.
+      Really solid gym. Good for both hobbyists and people who compete. Kids program is great, coaches are awesome, and the community is incredible. Happy my family found Frontline.
 ---

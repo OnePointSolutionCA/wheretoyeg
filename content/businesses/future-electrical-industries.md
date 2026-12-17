@@ -24,35 +24,30 @@ photos:
   - "/photos/future-electrical-industries-g1.jpg"
   - "/photos/future-electrical-industries-g2.jpg"
 rating: 5.0
-review_count: 53
+review_count: 54
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "lisa caputo"
+    rating: 5
+    comment: |
+      Lee was excellent.  He responded promptly, came out the next day and fixed my 2 small issues within 15 minutes.  He was professional, courteous and reliable.  I would highly recommend him.
+  - name: "Marita"
+    rating: 5
+    comment: |
+      I had my main level lighting/ceiling fan replaced and highly recommend Lee (owner) and Future Electrical. He’s super efficient, very knowledgeable, professional, reasonably priced and goes above and beyond. He’s an electrician you can truly trust and was really easy to connect with. Worth mentioning I have 14ft vaulted ceilings which he was easily able to accommodate. Everything went super smooth and I couldn’t be happier.
   - name: "Kris Cotter"
     rating: 5
-    date: "2024-08-28"
     comment: |
       Had an upper hallway chandelier removed and a new one installed. Lee was amazing to work with. Was quickest to respond when I had requested quotes from a few contractors. Arrived on time, super efficient and tidy. He had to erect a multi position scaffold as the light was over a tall set of stairs about 20 feet up. Highly, highly recommend they’re personable, fast and well priced.
+  - name: "Susha Hickey"
+    rating: 5
+    comment: |
+      Thanks again for all of your help!! Lee was quick to help get our hot tub wired in. He also helped with getting the electrical permit and booking the inspection. This was one less thing to do, which we so appreciated. Thanks again!!
   - name: "Holly Lockhart"
     rating: 5
-    date: "2026-05-27"
     comment: |
       Got in contact with Lee as a referral from Park Landscaping for a long standing electrical issue with our water feature. Lee was outstanding, very efficient, and extremely fair priced! 10/10 and would recommend to friends!
-  - name: "Katia Carmine Simmen"
-    rating: 5
-    date: "2025-03-25"
-    comment: |
-      Lee did an outstanding job at my house. He expertly installed a ceiling fan in my daughter's bedroom and clearly explained how to operate it for both summer and winter settings. His workmanship was excellent—he left no mess behind, and everything functions perfectly. I would definitely hire Lee again for any electrical work. His rates are very reasonable and far more affordable than the electrician I previously hired. I completely trust him and highly recommend his services.
-  - name: "Dorothy Lowrie"
-    rating: 5
-    date: "2025-07-06"
-    comment: |
-      Lee from Future Electrical was very professional.  He came right on time and installed our ceiling fan.  He was neat tidy courteous.  We will definitely call Lee for all our future electrical requirements; we highly recommend his services.
-  - name: "David and Fran Turner"
-    rating: 5
-    date: "2025-07-24"
-    comment: |
-      Future Electric did a great job for us installing a bathroom light fixture. Lee arrived promptly, got the work done in a timely fashion and was reasonably priced. We would highly recommend this company and will hire again if we require any electrical work.
 ---

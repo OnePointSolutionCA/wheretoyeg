@@ -6,7 +6,7 @@ subcategory: "indoor-playground"
 neighborhood: "Edmonton"
 address: "6018 75 Street NW, Edmonton, AB T6E 2W6"
 rating: 3.9
-review_count: 538
+review_count: 599
 tier: "featured"
 phone: "(780) 499-5280"
 website: "https://edmonton.funparkcanada.ca/"
@@ -14,34 +14,54 @@ google_maps: "https://maps.google.com/?cid=703376436102626937&g_mp=Cidnb29nbGUub
 photos:
   - "/images/businesses/fun-park-south-edmonton.jpg"
 reviews:
-  - name: "Hera Vizcarra"
+  - name: "AP"
     rating: 5
     comment: |
-      We had my daughter's birthday party here today and  all the kids had a blast! The staff were very nice especially Javni/Janvi. Thank you for accommodating my request regarding table reservation. I bought socks for all the kids in advance so the parents don't need to worry on the day of the party. The place was clean and the tables upstairs were spacious. There were floor staff watching the kids. We had a successful birthday party! Thank you Funpark, we had lots of FUN!
-  - name: "Derek G"
+      We visited Fun Park South Side today for a birthday party, and we had a wonderful experience!
+      
+      A special thanks to Janvi,
+      who helped us. She showed us our birthday table, provided a bottle of water, and kindly guided all the kids to the trampoline area. She was extremely helpful, friendly, and well-mannered throughout our visit.
+      
+      All the kids and guests had a fantastic time and enjoyed the party. The venue was well organized, and there was ample parking available.
+      
+      We truly appreciate Janvi’s excellent service and would highly recommend Fun Park South Side for birthday parties and family fun. Thank you for making our celebration so enjoyable! ☺️🎂🎉🎂🎉🎂☺️🤩
+  - name: "Chris Seewalt"
     rating: 4
     comment: |
-      Cleanliness was great when we were there.  Price is a little steep compared to similar places ie launchpad.  Need grip socks bring your own if you can to save money.  Kids enjoyed the rock wall!
-  - name: "Ronak chauhan"
-    rating: 2
+      Arrived early and had the whole place to ourselves for quite a while (as per the photos). While it was just us, the music choice was questionable, language and lyrics. However, once more families/people started showing up, it changed to a more family friendly environment.
+      The staff was very friendly and accommodating. Only small snacks available, good thing we brought our own. Large area for birthday party groups upstairs. You'd get a table per party, very similar to other places. No private rooms that I could see. Great viewing area for parents on the couches upstairs. In general, I'd say the the place is suited for a kid to pre-teen ages. Not a lot for toddlers to do.
+      
+      Areas for improvement:
+      - Some of the foam pits are in rough shape. Many of the foam squares are in need of replacement. They get foam bits all over clothes.
+      - Couches in viewing area could've been vacuumed... Lots of foam bits and crumbs.
+  - name: "Arshdeep Kaur"
+    rating: 1
     comment: |
-      We recently visited this indoor fun park. The place itself is very big and clean, which was nice to see.
+      Very Disappointing Experience – Not Worth the Money!
       
-      However, we felt it was too expensive, especially with the per-hour pass when there are not that many activities kids can actually do. Because of that, the price didn’t really feel justified compared to what’s available.
+      Been too multiple such play areas with my child. But the overall experience here was poor and definitely not worth the price we paid. The foam pit was extremely dirty, and anyone jumping into it ended up with dirt all over their clothes. My daughter even started coughing, which was concerning.
       
-      Before going, I read a lot of reviews and decided to try it because of the positive ones. After visiting though, I’d have to say I agree more with the negative reviews.
+      The washrooms were clogged and poorly maintained. The playground area was below average.
       
-      Overall it wasn’t a terrible experience, but we most likely won’t be coming back.
-  - name: "Ash Bagga"
+      We paid $98.37 for two adults and one toddler, which is far too expensive for such poor facilities and cleanliness.
+      
+      For the price charged, I expected a clean, safe, and well-maintained environment for children. Unfortunately, this place fell well below expectations. Management seriously needs to improve the cleanliness of the foam pit, washroom hygiene, and the overall condition of the play areas. Definitely not worth the money!
+      
+      The only good thing about the place is helpful staff. Everything else was below expectations.
+      Don’t recommend anyone
+  - name: "Brandi Upstone"
     rating: 5
     comment: |
-      Had a great time at Funpark Edmonton South! Special shoutout to Navjot, she gave amazing service and was super accommodating the whole time. Always greeted us with a big smile and made sure everything went smoothly.
-      
-      It’s the kind of staff attitude that makes you want to come back. Highly recommend if you’re in the south Edmonton area and want both fun and good service.
-  - name: "Thilanka Herath"
+      My son and his friends had a blast at his party!
+      We got the platinum party for him and it wasnt too busy on Tuesday evening so they practically had full rein of the place!
+      The party table wouldve been better if they spaced out the parties that were there instead of putting us side by side but with only a few parties it wasnt too crowded.
+      There's no way upstairs if you cant take stairs FYI. Just a heads up.
+      All in all it was the best party we had in edmonton so far!
+      Thanks everyone 🌟
+  - name: "LAPG Family"
     rating: 5
     comment: |
-      Took my  1.4 and 10 year-olds to this Fun Park - Edmonton today, and they had an absolute blast on the climbing frames, slides, ninja course trampolines. The place was spotless, staff were friendly and attentive, and it wasn’t overcrowded so the little ones could play freely without bumps or waits.
+      Brought some young teens here and was surprised to see the place empty on a Saturday night. Pricing at Launchpad is similar (2 hours $25.50 no laser tag) but here there’s a bouldering rock climbing wall, a playground with slides and tunnels, and a couple choices for foam pits. We did the $34.99 Ultimate Pass for 3 hrs with Laser Tag included. I thought they’d be done sooner, but even with shinny earlier in the day, they kept going until late in the evening. There is a lot of space for parents to sit on couches or at tables for parties. Maybe they get crazy in the winter months, but for how long they’ve been open it’s still clean and there was a worker who manages jumpers and keeps an eye out for all. I loved that a group of adults came to play for a bit too!
 hours:
   monday: "11:00 AM–9:00 PM"
   tuesday: "11:00 AM–9:00 PM"
