@@ -284,7 +284,7 @@
         "e": "20:00"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "a-very-merry-pops",
@@ -326,7 +326,7 @@
         "s": "19:30"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "ukrainian-nutcracker-shumka",
@@ -429,7 +429,7 @@
         "s": "19:30"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "new-years-eve-downtown-edmonton",
@@ -541,7 +541,7 @@
         "s": "14:30"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "undertale-determination-symphony",
@@ -630,7 +630,7 @@
         "s": "19:30"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "rivercity-bluegrass-festival",
@@ -724,7 +724,7 @@
         "s": "14:30"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "seong-jin-cho-piano",
@@ -744,7 +744,7 @@
         "s": "19:30"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "the-waltz-shadow-theatre",
@@ -879,7 +879,7 @@
         "s": "11:00"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "candy-cane-lane",
@@ -898,7 +898,7 @@
     "from": "2026-12-11",
     "to": "2027-01-02",
     "hours": "Dusk to 11 PM nightly",
-    "checked": "2026-12-15"
+    "checked": "2026-12-17"
   },
   {
     "slug": "glow-christmas-festival",
@@ -1094,5 +1094,117 @@
     "daysVary": true,
     "hours": "Show days vary, check the theatre's page",
     "checked": "2026-12-15"
+  },
+  {
+    "slug": "silver-skate-festival",
+    "name": "Silver Skate Festival",
+    "types": [
+      "festival",
+      "family"
+    ],
+    "venue": "William Hawrelak Park",
+    "address": "9330 Groat Road NW, Edmonton",
+    "area": "River Valley",
+    "url": "https://silverskate.ca/",
+    "summary": "Edmonton's longest running winter festival returns to Hawrelak Park with skating, snow sculptures and trails for the whole family. Admission is free.",
+    "price": "Free",
+    "free": true,
+    "from": "2027-02-05",
+    "to": "2027-02-15",
+    "checked": "2026-12-17",
+    "hours": "Daily through the festival, see the schedule for times"
+  },
+  {
+    "slug": "new-york-nights-eso",
+    "name": "New York Nights, ESO Robbins Pops",
+    "types": [
+      "music"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/eso/2027/uptown-nights/",
+    "summary": "The Edmonton Symphony Orchestra plays the sound of New York, conducted by Byron Stripling.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-01-29",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-01-30",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "slug": "german-greats-eso",
+    "name": "German Greats: Brahms, Mendelssohn and Bach",
+    "types": [
+      "music"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/eso/2027/german-greats-brahms-mendelssohn-and-bach/",
+    "summary": "An Edmonton Symphony Orchestra classics concert of Brahms, Mendelssohn and Bach, conducted by Jean-Marie Zeitouni.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-01-23",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-01-24",
+        "s": "14:00"
+      }
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "slug": "the-mixtape-chronicles",
+    "name": "The Mixtape Chronicles",
+    "types": [
+      "music",
+      "family"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/other/2027/the-mixtape-chronicles/",
+    "summary": "A family friendly live music celebration of Black creativity and culture, presented by 5 Artists 1 Love at the Winspear Centre.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-02-06",
+        "s": "19:00"
+      }
+    ],
+    "checked": "2026-12-17"
+  },
+  {
+    "slug": "romance-in-prague-eso",
+    "name": "Romance in Prague, ESO Classics",
+    "types": [
+      "music"
+    ],
+    "venue": "Winspear Centre",
+    "address": "4 Sir Winston Churchill Square NW, Edmonton",
+    "area": "Downtown",
+    "url": "https://www.winspearcentre.com/tickets/events/eso/2027/romance-in-prague/",
+    "summary": "An Edmonton Symphony Orchestra classics concert conducted by Jean-Marie Zeitouni.",
+    "price": "Ticketed",
+    "sessions": [
+      {
+        "d": "2027-02-11",
+        "s": "19:30"
+      },
+      {
+        "d": "2027-02-12",
+        "s": "19:30"
+      }
+    ],
+    "checked": "2026-12-17"
   }
 ]
