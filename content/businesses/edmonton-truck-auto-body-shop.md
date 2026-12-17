@@ -8,7 +8,7 @@ description: ""
 address: "8525 18 St, Edmonton, AB T6P 1K4"
 neighborhood: "Edmonton"
 phone: "(780) 265-2500"
-website: "http://edmontonautobodyshop.com/"
+website: "https://etabs.ca/"
 google_maps_url: "https://maps.google.com/?cid=15699756692060495053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.519965
 longitude: -113.370894
