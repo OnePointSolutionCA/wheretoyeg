@@ -85,7 +85,7 @@ You do not need to spend money every weekend. Some of our favourite family days 
 
 - **Library programs.** [Edmonton Public Library](https://www.epl.ca/) branches run free programs for kids, from story times for babies to clubs for older kids. Check the events list for your nearest branch.
 - **A walk at Elk Island.** [Elk Island National Park](/activities-fun/elk-island-national-park) is less than an hour east of the city. On a sunny fall day it is a great place to look for bison from the car or on a short trail.
-- **Neighbourhood parks and sledding hills.** Once the snow comes, every community has a hill. Bundle up, bring a thermos of hot chocolate, and you have a whole afternoon.
+- **Neighbourhood parks and [sledding hills](/blog/tobogganing-edmonton).** Once the snow comes, every community has a hill. Bundle up, bring a thermos of hot chocolate, and you have a whole afternoon.
 
 ## Where to eat after
 

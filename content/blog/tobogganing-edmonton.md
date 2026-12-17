@@ -4,15 +4,14 @@ seoTitle: "Tobogganing in Edmonton: Best Toboggan Hills (2026-27)"
 slug: "tobogganing-edmonton"
 description: "Where to go tobogganing in Edmonton: the City's toboggan hills with addresses, washrooms and parking, how to check if a hill is open, and safety tips."
 publishedDate: "2026-12-17"
-draft: true
 tags: ["tobogganing", "sledding", "winter", "outdoor", "activities", "families", "guides"]
 ---
 
 The City of Edmonton lists six maintained toboggan hills in five river valley parks: Emily Murphy Park, Queen Elizabeth Park, Gallagher Park, Whitemud Park North and two hills at Rundle Park. All of the parks are open from 5 AM to 11 PM. Before you go, check the City's [toboggan hill status page](https://coewebapps.edmonton.ca/facilitynotifications/default.aspx?args=7,90), because hills close when there is not enough snow.
 
-That matters this winter. When we checked on December 15, 2026, the City showed all of its hills as closed, most of them because of too little snow, and asked people to stay off until they reopen.
+That matters this winter. When we checked on December 17, 2026, the City showed all of its hills as closed, most of them because of too little snow, and asked people to stay off until they reopen.
 
-The details below come from the City of Edmonton, Strathcona County, the City of St. Albert and the City of Fort Saskatchewan, checked on December 15, 2026.
+The details below come from the City of Edmonton, Strathcona County, the City of St. Albert and the City of Fort Saskatchewan, checked on December 17, 2026.
 
 ## Where are the City of Edmonton toboggan hills?
 
