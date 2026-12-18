@@ -2,9 +2,8 @@
 name: "Ardaas Sweets"
 slug: "ardaas-sweets"
 category: "bakeries"
-subcategory: "middle-eastern"
 tier: "featured"
-description: ""
+description: "Ardaas Sweets is an Indian sweet shop and 100% vegetarian kitchen in North Edmonton. Come in for fresh Indian sweets, snacks and vegetarian meals, with pickup, delivery and catering available."
 address: "16777 71 St NW, Edmonton, AB T5Z 0G9"
 neighborhood: "North Edmonton"
 phone: "(780) 303-0999"
@@ -27,7 +26,9 @@ rating: 4.6
 review_count: 256
 amenities:
   - "Dine-In"
-tags: ["edmonton", "middle-eastern"]
+  - "Vegetarian"
+  - "Catering"
+tags: ["edmonton", "indian sweets", "vegetarian"]
 active: true
 date_listed: "2026-10-02"
 reviews:
