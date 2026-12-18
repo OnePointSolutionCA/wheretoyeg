@@ -24,35 +24,30 @@ photos:
   - "/photos/garage-door-service-20-four-7-g1.jpg"
   - "/photos/garage-door-service-20-four-7-g2.jpg"
 rating: 5.0
-review_count: 159
+review_count: 170
 amenities: []
 tags: ["edmonton", "garage-door"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Alexis Pollock"
+  - name: "Irfan Devji"
     rating: 5
-    date: "2026-07-21"
     comment: |
-      Needed a cable repaired and they responded the quickest out of multiple companies I contacted, they were able to give me a price within a few minutes and a couple of pictures. They had availability for the following morning and were able to schedule me in right away. As I’m currently not working and facing some financial struggles I was concerned about the pricing but considering the fast and efficient service I found the pricing reasonable. I would 100% call them again.
-  - name: "phil Andrew"
+      Amazing service! Our garage door was just falling and they answered the phone right away and were here the next day. Found a missing screw that was causing it and fixed it at no cost. While they were at our house they inspected the garage and we decided to change the spring. Set up an appointment on the spot and they promptly showed up at the scheduled time. Garage door is working better than ever! Amazing service and they will not charge you for random stuff just to make a buck. Truly care about making the customer feel good about the experience. Would definitely recommend!
+  - name: "Vicki L"
     rating: 5
-    date: "2026-06-18"
     comment: |
-      Called Super Ben at 7pm on a wednesday. He said he will be here at my garage within 30mins. I was suprised he came since its already 7pm. I was gonna call a day off at my work the next day cuz both of my cars are trapped inside.Super Ben is reliable and knowledgeable on his job. Not only he fixed my garage door track. He also did preventive maintenance of my garage door make sure everything is tight and lube up tnx Super Ben!!!
-  - name: "Rahul Vashishtha"
+      I have tried many other garage door services and Ben by far has been the best to work with. His quality and workmanship are far superior, he is up front and honest about everything. His replies were very quick and professional. We just replaced our garage door and operating system with him and I wish we had done it sooner!
+  - name: "Alison Hunt"
     rating: 5
-    date: "2026-07-06"
     comment: |
-      Ben did an absolutely incredible job fixing our garage, and I cannot recommend him highly enough. If you are looking for someone who is professional, honest, and incredibly skilled, Ben is your guy.
-  - name: "Kevin Paterson"
+      When our garage door wouldn't open, the guys were able to come the same day to diagnose the problem. When we had them back to replace the motor, they showed up promptly, finished quickly, cost a reasonable amount, and communicated really well throughout. I highly recommend them.
+  - name: "g aherne"
     rating: 5
-    date: "2026-05-17"
     comment: |
-      Garage door spring broke on the weekend. I contacted GDS 24/7 and within minutes, Ben was scheduled to come out the next afternoon. He showed up on time, fixed it quickly, gave me some helpful maintenance tips, and left me a happy customer. Great experience, no fuss. Highly recommend.
-  - name: "Scott"
+      When our garage door came crashing down, Ben quickly arranged to have it repaired. He has helped us in the past as well, and his service and workmanship are always outstanding. He is knowledgeable, professional, and incredibly kind. We truly appreciate his help and wouldn’t hesitate to recommend him!
+  - name: "Karen Everett"
     rating: 5
-    date: "2026-07-06"
     comment: |
-      Very impressed!   Ben came the same day I  contacted him.  Very personable.  He was so quick to diagnose my problem and fix it.  Will definitely be calling him back for my next garage door issue or regular maintenance.
+      Ben was so kind and professional. He helped me get what I needed for my garage door. Service was fast and efficient. He helped me reprogram all the remotes and the combination key pad. I really appreciated the work he performed. We will definitely use this company again!! Thanks Ben!
 ---

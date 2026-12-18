@@ -24,40 +24,31 @@ photos:
   - "/photos/gateway-village-dental-g1.jpg"
   - "/photos/gateway-village-dental-g2.jpg"
 rating: 4.9
-review_count: 501
+review_count: 533
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Faith Beard"
+  - name: "Andre Marc Benard"
     rating: 5
-    date: "2026-08-17"
     comment: |
-      My whole family went to Gateway village dental for the first time today and had a great experience.
-      
-      My two young children were with us and they were so patient and kind with them!
-      
-      We definitely will return for any further dental needs.
-  - name: "Amber Guerette"
+      My experience at this clinic was delightful.  Every one was so polite and friendly.  I told my wife about my experience, explaining how the procedure was well described to me, how I felt relaxed and my wife wants to visit the clinic also. Thank you so much everyone.
+  - name: "Krisor Arum"
     rating: 5
-    date: "2026-05-02"
     comment: |
-      I’ve been visiting this clinic for some time, and I’m always impressed by the level of care. The staff are welcoming, professional, and always happy to answer any questions or provide advice. They make every visit comfortable and stress-free. I wouldn’t hesitate to recommend them to anyone looking for a great dentist.
-  - name: "Katarzyna Stępień"
+      My son visited Gateway Village Dental earlier today 🙌. He was seen very quickly, made to feel comfortable and at ease, and his dental issue was resolved promptly. The staff and dentist were absolutely exceptional, and we are very grateful for the excellent service. Thank you for such a wonderful experience! 😊
+  - name: "Sherry MacIntyre"
     rating: 5
-    date: "2026-06-09"
     comment: |
-      I came today and was assisted by Dr. Kevin, he was an amazing and professional doctor who knows what he is doing. I was very satisfied with his professional opinion and service, I will be going to this clinic moving forward.
-  - name: "Mary Loewen"
+      Today was my first visit and what a fiasco. I was getting  ready to walk out the door thinking I was 1/2 hour early  when I got a call saying I was late. My appointment  was at 2 not 2:30. I was mortified.  Got there , apologized, filled out paperwork awesome slunk into a chair to wait. The staff were awesome,  explained  everything  before doing it. I told them I  was  terrified of dentists. The staff were very attentive.  I will go back, I won't be as scared. I will recommend  this team..
+  - name: "Fee Hermanutz"
     rating: 5
-    date: "2026-05-20"
     comment: |
-      Hi! Chipped my tooth last week and thought at first I’d bitten my tongue and that’s y it was soo sore! Discovered a chipped tooth and called today and they got me in within the hour! Dentist fixed it til he can do a crown next week! Life is much better since he did! Great staff and great dentist! Thank you to both! Love Mama Stanley 🥰
-  - name: "Ivy Parsons"
+      The dentist clinic got me in super quick after I took a very nasty fall. I had some good open sores in the mouth and they checked my jawline my cheeks my bite, everything that could've been affected. They took the time to check. They were absolutely fabulous. Super caring and genuinely listening and helping me. and I'm absolutely not putting a picture on here as my face is a mess and I'd rather not share that. Lol
+  - name: "Lucille Goudreau"
     rating: 5
-    date: "2026-03-26"
     comment: |
-      I had a really positive experience at this dental clinic during my recent check-up and cleaning. The staff were incredibly kind, welcoming, and professional from the moment I arrived. They took the time to listen to my concerns and made sure all my questions were answered.
+      It's my second visit to Gateway Village Dental. Both visit have been excellent service. They take the time to explain the procedure proposed. They are kind and very friendly.
 ---

@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/garneau-chiropractic-health-clinic-1.jpg", "/photos/garneau-chiropractic-health-clinic-2.jpg", "/photos/garneau-chiropractic-health-clinic-3.jpg"]
 rating: 4.9
-review_count: 203
+review_count: 212
 price_range: "$$"
 amenities:
 
@@ -28,28 +28,33 @@ tags: ["edmonton", "chiropractors"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Elsad Cukali"
+  - name: "Yate Zhang"
     rating: 5
     comment: |
-      I have had an excellent experience with this clinic. I feel much better after my treatments, and I have always been treated with great care and professionalism.
+      I’ve had a few visits already, and I can say that I’ve always had great experience at Garneau Chiropractic! Dr. Deltombe is very professional, friendly, and thorough — he explained everything in detail, which made my first chiropractor appointment very relaxing. My massage therapist, Grace, was very professional too. My shoulder and neck felt so much better after my massage last week. The front desk was also very friendly — I believe her name was Hailey — and I've never had any issues with booking an appointment or with insurance.
+      Highly recommend this clinic!
+  - name: "Nayanathara Widyalankara"
+    rating: 5
+    comment: |
+      I’ve always had a great experience with Dr. Robert’s chiropractic treatments. I’ve been seeing him for over two years now, and I’m consistently happy with the treatments he provides. As for the massages, Paige has been absolutely wonderful as well! Highly recommend the clinic for their excellent care and service.
+  - name: "Jenai Jackson"
+    rating: 5
+    comment: |
+      Honestly a wonderful clinic that cares for their clients. Great student pricing. Staff is great at making me felt heard and respected, and the serves are fantastic. My chiropractor is Dr. Scott Swartzentruber and he is great at getting a full history and making a holistic treatment plan.
+  - name: "Fahad Bin Gias"
+    rating: 5
+    comment: |
+      Dr. Deltombe is excellent at making patients feel comfortable. I originally went in just for orthotics and never imagined I'd try chiropractic treatment. He explained things so clearly that I ended up booking a chiropractic assessment, though even then I planned to stop at the assessment. Honestly, I was terrified after seeing all those videos of "popping" online.
       
-      I would especially like to thank Buthayna for doing such an amazing job. She is highly professional, attentive, and truly caring in her work.
+      What changed my mind was how he communicates. Before every single step, he explained what he was going to do and made sure I was comfortable. I never felt rushed or pressured.
       
-      I highly recommend this clinic, and especially Buthayna, to anyone looking for quality care and a positive experience.
-  - name: "mahdieh aminian"
+      The assessment revealed issues with my body I didn't even know I had, and after just a few treatments, they were gone. I also appreciate how honest he is: he tells you when you need frequent visits and, just as importantly, when you no longer need them.
+      
+      Being near the U of A, he clearly has experience with patients from many different backgrounds, cultures, and countries. I come from a country where chiropractic care isn't common, and he acknowledged that and took the time to walk me through everything. He's very knowledgeable, and on top of that, he offers student discounts!
+      
+      Highly recommend him, especially if you're nervous or new to chiropractic care.
+  - name: "Lisa Ray"
     rating: 5
     comment: |
-      I had a massage with Grace, and she was incredible. She knew exactly how to find my problem areas and release the muscle knots with great technique. The wellness center itself had a beautiful, calming atmosphere and gave off a very warm and welcoming vibe.
-  - name: "Sally Ferrari"
-    rating: 5
-    comment: |
-      Great and affordable place for UAlberta students to get chiro care! So grateful for Dr. Deltombe for getting me back in alignment for fall semester and resolving my neck pain!
-  - name: "Jovie Yunara"
-    rating: 5
-    comment: |
-      I really love this place. the staff is really helpful to arrange my appointment. the doctor is so nice and doing the treatment gently. And now I bring my wife to go there as well to get the chiropractic treatment.
-  - name: "YinLong Huang"
-    rating: 5
-    comment: |
-      Have been using my student health care for massage in here for about two years now, always with Dr. Scott and Paige and always enjoyed it.
+      I cant say enough good things about my experience with Dr. Scott.  He always takes the time to listen and explains things very clearly.  I would highly recommend him to anyone looking for a knowledge, caring and professional chiropractor!
 ---

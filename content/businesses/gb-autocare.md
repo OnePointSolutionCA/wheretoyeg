@@ -33,27 +33,24 @@ date_listed: "2026-10-02"
 reviews:
   - name: "K Bu"
     rating: 5
-    date: "2024-11-01"
     comment: |
       Brought my 70 Buick GS 455 for an out of province inspection. Jamie was good to work with and treated my car with respect. The shop is very clean and well organized and the service was great, thanks for helping an old mechanic to get my dream car on the road.
-  - name: "Bryce Althouse"
-    rating: 5
-    date: "2025-09-07"
-    comment: |
-      Awesome awesome shop. Super clean, super organized. Needed an Out of Province on a 2022 Jeep Cherokee Trailhawk from Saskatchewan and they got me in last minute and had it done in record time for a super reasonable price. Will recommend this shop to everyone I know, and I'll be back soon!!
   - name: "Joe Huedepohl"
     rating: 5
-    date: "2025-03-26"
     comment: |
       Greg, Jamie and all the guys at G&B are outstanding.  Their work is always "over and above" what would be expected.  I don't take my vehicles anywhere else.  They care about me as a customer and always try to work with my desires.  Great, great people - if you need machine services, you cannot find anyone better.
-  - name: "Lise Plamondon"
+  - name: "Bryce Althouse"
     rating: 5
-    date: "2024-10-14"
     comment: |
-      G&B Auto not only saved us $2,000 on a repair as compared to the quote provided by Spruce Grove Hyundai, they also fixed the annoying fan/vent rattle (a little piece of paper) and muffler rattle (loose bolt) without being told of the issue and at no cost to us. Attentive, good and honest work. THANK YOU!
-  - name: "Shawn Kincade"
+      Awesome awesome shop. Super clean, super organized. Needed an Out of Province on a 2022 Jeep Cherokee Trailhawk from Saskatchewan and they got me in last minute and had it done in record time for a super reasonable price. Will recommend this shop to everyone I know, and I'll be back soon!!
+  - name: "Roberta Jackson"
     rating: 5
-    date: "2023-03-30"
     comment: |
-      Booked my truck in with Greg for a new windshield and was very impressed with the service. Drop off and pick up was flawless. Great company and staff to deal with. Truck was cleaner inside then when I dropped it off. Great prices. Highly recommend. I think I have found my new go to place for auto service.
+      Greg and his staff saved my butt!! I had a rotating noise while driving, thought for sure I'd be spending money on wheel bearings. Turns out I had a couple loose lug nuts from a previous installation (not by G&B) that were causing my noise concerns. They solved my issues with a retorque and another road test to confirm.
+      Great owner, great staff, and a beautiful shop. 10/10 would recommend G&B for everyone.
+  - name: "Irena Petrovik"
+    rating: 5
+    comment: |
+      This place was recommended by a friend.  I thought ill give it a try. I am amazed by the service. I have never had an experience with a shop where they actually tell you: hey this doesn't need to get fixed because of many reasons, etc. Such a kind and honest man, and that's why he will be very successful.  And the shop is sooooo clean. Yes, I have found my place.
+      Thank you Greg and team! My car is happy and I'm even happier. You guy are amazing ! Impressive.
 ---

@@ -24,46 +24,37 @@ photos:
   - "/photos/gateway-pediatric-dentistry-g1.jpg"
   - "/photos/gateway-pediatric-dentistry-g2.jpg"
 rating: 4.9
-review_count: 1057
+review_count: 1081
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "C Magahud"
+  - name: "Emily"
     rating: 5
-    date: "2026-04-23"
     comment: |
-      The staff members are exceptionally friendly. The hygienists are wonderful with children, and they manage my boys very skillfully. Dr. Brian Lam is outstanding; he thoroughly explained my son's condition, which significantly alleviated my parental anxiety regarding the upcoming operation.
-  - name: "Alicia Bowles"
+      We had a great experience here with our little one and will definitely be back. The staff were all friendly and they had toys and books in the waiting room. Dr. Lam was friendly and answered our questions. Thanks for a great first experience!
+  - name: "Alexandra Marshall"
     rating: 5
-    date: "2026-08-25"
     comment: |
-      We’ve unfortunately had to visit Gateway Pediatric Dental Clinic twice in the last week, but both experiences have completely blown us away. Everyone has been so incredibly kind, patient, and amazing with our son during what were, understandably, two pretty stressful days for us.
+      We found Gateway Paediatric Dentistry through a Google search and we are SO happy we did! From the moment we walked in, the atmosphere was amazing. They have kids’ toys, shows playing for the little ones, and all the staff were so friendly and welcoming.
+      The dental assistant (Maria) was incredibly kind, patient, and helpful, and the dentist (Dr. Lam) was just as wonderful. When my son started getting a little antsy, they sang songs to him to help keep him comfortable, which I thought was incredibly sweet. At the end of the appointment, the dental assistant even let him pick out a toy, which made his experience even more special.
       
-      Last week, they even stayed open late just to make sure he could be seen that same day, which meant more to us than I can say. We saw Dr. Kwan both times, and he was absolutely wonderful not only with our son, but with both myself and my fiancé as well. He was calm, reassuring, compassionate, and made us feel like we were in very good hands from the moment we arrived.
+      They were also very thorough, which I really appreciate as a parent. You can tell that they genuinely care about making children feel safe, comfortable, and happy while receiving great dental care.
       
-      Having a dental issue with your child is never something you want to go through, but the entire team at Gateway made both experiences so much easier than they could have been. We feel incredibly lucky to have such a wonderful pediatric dental clinic so close to home, and we are so grateful for how accommodating and caring they have been with our family.
-      
-      I truly cannot recommend Dr. Kwan and the team at Gateway Pediatric Dental Clinic enough!
-  - name: "Poppy Carlson"
+      We are so happy to have our kids registered as patients here. It’s an amazing clinic with such a caring team and we would highly recommend Gateway Paediatric Dentistry to any parent looking for a wonderful dental experience for their children!
+  - name: "Natalie Ritosa"
     rating: 5
-    date: "2026-02-21"
     comment: |
-      We had the absolute BEST experience at our pediatric dentist office, and I just have to share.
-      They went above and beyond to take care of my daughter’s teeth. The team spent THREE hours carefully cleaning and extracting baby teeth, and not once did they lose patience. They were gentle, attentive, and constantly made sure she was comfortable. They walked us through every option, explained everything clearly, and truly made us feel involved in the process.
-      What could have been a stressful day turned into such a positive experience for her. The entire staff was incredibly kind, encouraging, and supportive from start to finish. They turned something scary into something empowering.
-      It says everything that my daughter asked if she could go back tomorrow — and was genuinely disappointed when she found out she has to wait six months for her next cleaning!
-      Thank you to the entire team for your compassion, professionalism, and for creating such a wonderful experience for our family. We are so grateful. 🦷💛
-  - name: "Rawiyah Alameddine"
+      Had a great experience here! My 3 year old son had his first visit - just a check up to get him comfortable with the dentist. Dr. Palmer, the dental assist and dental hygienist were all so friendly and patient, and they explained to him exactly what they were doing. He did so well, we opted to do a full cleaning! He loved all the goodies and was so happy to put his name on the cavity free board. When we got in the car he said he wanted to go back 🤣
+  - name: "Jess S."
     rating: 5
-    date: "2026-04-30"
     comment: |
-      I love this place, it was my first time visiting. I went for a second opinion, and honestly my heart was at ease leaving there. The front desk, the nurses, everyone is just amazing. We saw Dr. Lam and he was so gentle and understanding, he took the time to explain to me the procedure and I love that I understand my daughter's situation in deep detail. I will be taking all my kids here from now on.
-  - name: "Parastoo Razmara"
+      We were referred here by a friend and glad we were!
+      Staff are all friendly and helpful and the Doctor and dental assistants have all been so good with my child, keeping her calm and explaining the process in kid terms. And all the fun prizes to choose from at the end are the icing in the cake.
+  - name: "Brandi Adams"
     rating: 5
-    date: "2026-06-25"
     comment: |
-      We had a great experience visiting this dental clinic for our 2-year-old son. The entire staff was friendly, welcoming, and patient. The dentist was excellent with children and knew exactly how to make our son feel comfortable during his visit. We truly appreciate the care and kindness we received and highly recommend this clinic to families with young kids.
+      The building is clean and the staff are friendly. My son is comfortable at the dentist, especially with being able to watch his favorite show while getting his teeth cleaned. They have a cavity free wall for kids to add their names and give kids tokens to use for a reward after the appointment.
 ---

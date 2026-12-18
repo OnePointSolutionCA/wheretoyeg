@@ -19,8 +19,8 @@ hours:
   saturday: "11:00 AM–7:00 PM"
   sunday: "Closed"
 photos: ["/photos/gen-x-jamaican-patty-bakery-and-catering-1.jpg", "/photos/gen-x-jamaican-patty-bakery-and-catering-2.jpg", "/photos/gen-x-jamaican-patty-bakery-and-catering-3.jpg"]
-rating: 4.7
-review_count: 156
+rating: 4.6
+review_count: 166
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -30,14 +30,34 @@ tags: ["edmonton", "jamaican"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Roger Poon"
-    rating: 5
+  - name: "Ash B"
+    rating: 1
     comment: |
-      Tried the Oxtail special, Jerk Chicken special, Jerk Chicken and Cheese Patty, and Beef Patty. All of them were absolutely delicious.
+      Zero stars should be an option.
       
-      The flavor profile of the patties is so delicious, and the pastry was moist and flaky.
+      Phone call -
       
-      The portions were massive for the specials, each box is fully loaded. I was surprised with the generous amount of Oxtail that was given for the price.
+      Prior to going we called to confirm availability of veggie patties. The phone line was very low, I let the lady know I couldn't hear her and was met with attitude. Checked my volume and it was ok. Hung up and called right back, even more attitude and zero clarity. The question was do you have veggies patties, the answer was yes we do. So on we went to Genx.
+      
+      In person -
+      
+      On arrival, same attitude over the phone in person, I'm going to assume she's the owner. Very little pleasantries. It felt rushed although it was empty. She had patties in the warmer so since we called to confirm veggie patty availability, we assumed ready to go. Placed the order, oh to our surprise veggies patties and not baked and ready to go, you'd need to order ahead. Well that's useful and useless information as we're already here and drove 25-30 mins to get here. She confirmed she had chicken ready so we ordered 2. Proceeded to order 12 veggies to go. To our surprise, they're not even prebaked then frozen. Just raw!
+      
+      Anyways home it is to bake them for the vegetarians. Utter disappointment.
+      
+      Chicken patty but no chicken, I'm still searching for it and the flavour. The crust is so thick, not flaky or buttery. Filling tasted a little sour and jelly like.
+      
+      Veggie patties, rubbish! Probably a tablespoon full of filling and the crust is as heavy as hardough bread. No flavour.
+      
+      Cocoa bread -
+      
+      This was the best thing we bought although that needed help. She sells you them thinking they're fresh only to find out they were baked and frozen. She told us they were baked the day before and only put on the fridge. When we got in the car and checked, a few were frozen.
+      
+      As a Jamaican I can assure you, this isn't patty and false advertising. Hoping the feedback is taken seriously and necessary changes are made. Call them loafs instead of patty and that's a suggestion because loafs are SOFT and these are not.
+      
+      2 chicken patties, 12 veggie patties and 6 cocoa bread $75, robbery and a waste of our money and food. Truthfully wished we had not purchased.
+      
+      Photos of the veggie attached. Chicken we threw away before leaving the parking lot, forgot to take pics. Cocoa bread we were able to salvage and used to make meat loafs at home.
   - name: "Skye Travels"
     rating: 3
     comment: |
@@ -48,17 +68,20 @@ reviews:
       The crust tasted more like a pizza pocket than an authentic Jamaican patty, and the colour was inconsistent. For the price — I paid approximately $100 for 18 patties — I expected a more traditional texture and more meat. I was told they were “premium,” but the quality didn’t match the cost.
       
       Gen X  has potential, but improving the recipe, consistency, and value would make a big difference.
-  - name: "Lo Abno"
+  - name: "Dominion Drywall"
     rating: 5
     comment: |
-      I've been on the search for really good beef patties for years (years....). Ever since I went to TO while ago (2008).
-      I came in with my sister today because I saw a foodie review and was highly recommended. I bought 3 kinds of the fresh/hot and 6 of the frozen. For the fresh/hot I bought beef, curry chicken, and jerk chicken. My sister had the beef. I am telling you it's amazing. O.m.g                I'm coming back.
+      Just lovely food! Lovely owner! Nice hidden gem, I will be back here for sure! The flavours!!!  You can taste the butter in the home made dough 🥰deliciousness. They also sell frozen patties, I highly recommend grabbing a dozen to take home while you’re there. Beats a Pizza Pocket any day!! 😁😁
+  - name: "Roger Poon"
+    rating: 5
+    comment: |
+      Tried the Oxtail special, Jerk Chicken special, Jerk Chicken and Cheese Patty, and Beef Patty. All of them were absolutely delicious.
+      
+      The flavor profile of the patties is so delicious, and the pastry was moist and flaky.
+      
+      The portions were massive for the specials, each box is fully loaded. I was surprised with the generous amount of Oxtail that was given for the price.
   - name: "Vincent Parnell"
     rating: 5
     comment: |
       I was craving authentic Jamaican Patties, my daughter discovered this gem on 118st (west of Kingsway). They also sell fresh (unbaked) frozen, so I could stock my freezer with these tasty meat filled pastries for quick flavourful lunches that I throw in the air fryer and bake. Small location, perfect order and go, Service was A+++
-  - name: "Dalkeith McDonald"
-    rating: 5
-    comment: |
-      It was my first time visiting, and I was genuinely impressed. I ordered the cheesy beef patty and the curry goat patty with coco bread, and both were outstanding! Everything tasted fresh, perfectly baked, and full of flavor. I thoroughly enjoyed every bite. The customer service was excellent, friendly, welcoming, and attentive. Overall, it was a great experience.
 ---

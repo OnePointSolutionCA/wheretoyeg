@@ -6,7 +6,7 @@ subcategory: "mechanics"
 neighborhood: "Beverly"
 address: "18358 Lessard Rd, Edmonton, AB T6M 2W8"
 rating: 4.9
-review_count: 234
+review_count: 239
 tier: "featured"
 phone: "(778) 994-9295"
 google_maps: "https://maps.google.com/?cid=1555907663120757161&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
@@ -17,40 +17,34 @@ reviews:
     rating: 5
     comment: |
       Very strong JDM knowledge and super comfortable working around these older/right hand drive vehicles. Dudes also a great guy. Showed up when he said he would, absolutely no bs or upselling. Just told me how it as and refused to leave until my car turned on. Super chill to deal with as well. Gave me some advice for how to maintain it and other tips and well. Definitely will be calling him again if/when my car goes on the rocker 🤘🏼
-  - name: "jack matheson"
+  - name: "Fatima Abdilahi"
     rating: 5
     comment: |
-      One of a kind, kind of guy. Tons of experience and knowledge like no other mechanic I’ve met. Very nice guy who took the time to explain some problems and whatnot, and not just take the keys and do the work. I highly recommend coming to see Nick. Good price with a good guy. Definitely coming back here
-  - name: "Ashley Newton"
-    rating: 5
-    comment: |
-      Nick was fantastic! I called him first thing in the morning, and he got back to me right away. He was able to come out and look at my car the very same day, which was incredible.
+      I reached out to Nick on a Sunday about an oil leak and a check engine light on my Mercedes. He made time to come out that evening, and I honestly couldn’t have asked for a better experience.
       
-      I know nothing about cars, but Nick explained everything in a way I could understand without ever making me feel stupid. He was super knowledgeable, honest, professional and had a great vibe about him. Best of all, I never got the feeling he was trying to take advantage of me or sell me something I didn’t need. He genuinely wanted to help and pointed me in the right direction.
+      He was incredibly thorough, took his time inspecting my car, and explained what he found without making me feel like I needed a mechanical engineering degree to keep up. What impressed me even more was that he followed up with detailed text messages breaking down his findings so I could understand exactly what was going on. No pressure, no unnecessary repairs, just honest, no BS advice. And his dry sense of humour? Almost worth the car trouble.
       
-      I’ll absolutely be calling him again in the future and recommending him to anyone looking for an honest, reliable mechanic. Thanks again, Nick!
+      Nick, thanks for going above and beyond. Paul Walker would’ve been proud! You’ve earned yourself a loyal customer. I won’t be taking my car anywhere else!
+      
+      Finding a good mechanic is one thing. Finding one who genuinely cares about the person behind the wheel is another. Your integrity is top tier.
   - name: "bawi hniang"
     rating: 5
     comment: |
       It is hard to find a good mechanic who knows what he is doing and not upsell you or Scam you. Nick is really awesome he did service on my truck fast and fair price. He even repaired scuffs on my bumper for no extra charge. I highly recommend his service.
-  - name: "Camille Bergeron"
+  - name: "Jack Matheson"
     rating: 5
     comment: |
-      Five star wow very impressive.
-      I called  this company. Nic  came  over, gave  me a diagnostic of my truck and  took the time to explain everything to me. The service was  Exceptional the price was reasonable
-      Must give this  Mecanic A five star For his knowledge of automobiles ,
-      Very open, transparent, honest man
-      Thank you Nic for The excellence service !
-      So to anybody who Is  looking for a Mobile Mecanic this is your guy.
-      Nick I would refer you to anybody without a doubt
-      Thanks again
-      Camy 👌👌
+      One of a kind, kind of guy. Tons of experience and knowledge like no other mechanic I’ve met. Very nice guy who took the time to explain some problems and whatnot, and not just take the keys and do the work. I highly recommend coming to see Nick. Good price with a good guy. Definitely coming back here
+  - name: "Heather Johnson"
+    rating: 5
+    comment: |
+      Nick was professional, honest, and incredibly helpful. He fit me into his schedule, even coming to my house because he was already in the area, which made the whole process so convenient. I had been quoted thousands of dollars elsewhere, and Nick took the time to thoroughly inspect my vehicle and gave me an honest assessment that ended up saving me a lot of money. I really appreciated his knowledge, integrity, and professionalism. I highly recommend him!
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
   sunday: "Open 24 hours"
 ---

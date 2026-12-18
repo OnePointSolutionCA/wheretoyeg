@@ -6,7 +6,7 @@ subcategory: "dentists"
 neighborhood: "Beaumont"
 address: "6410 50 St Unit 101, Beaumont, AB T4X 0B6"
 rating: 4.9
-review_count: 345
+review_count: 352
 tier: "featured"
 phone: "(780) 929-2844"
 website: "https://galeriedentalcare.com/"
@@ -14,6 +14,12 @@ google_maps: "https://maps.google.com/?cid=18174784294568712192&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/galerie-dental-care.jpg"
 reviews:
+  - name: "Taylor Jorgensen"
+    rating: 5
+    comment: |
+      I've had great experiences at Galerie Dental Care in Beaumont. The hygienists are so nice — very friendly, and they make you feel comfortable the whole time. The staff is also really communicative, scheduling and explaining what to expect during billing.
+      
+      It's easy to feel at ease here, and I always leave feeling well taken care of. Highly recommend.
   - name: "Hsiaoying Tsai"
     rating: 5
     comment: |
@@ -24,22 +30,29 @@ reviews:
     rating: 5
     comment: |
       I can't say enough great things about Galerie Dental. Dr. Khalia and staff are incredibly kind, caring, and professional. Every visit is a positive experience, chill and I always feel well taken care of. They go above and beyond to make you feel comfortable and truly take the time to listen and explain everything. Thank you for making trips to the dentist something I actually look forward to!
-  - name: "Laura Chamberlain"
+  - name: "makayla barabash"
     rating: 5
     comment: |
-      I have never felt so comfortable atvthe dentist. Every single staff member had gone above and beyond to be helpful. They genuinely want to help you on your dental health journey. They helped me make a plan and get started on my journey with no preaching or lectures. Kust a friendly smile and helpful advise.
-      Thank you foe helping me get my smile back
-  - name: "JJ Dalmer"
+      Sarah was a wonderful dental assistant! She explained each step of the process and gave extra attention to making sure I was comfortable. Dr Kalia and Dr Nijjer are always fantastic. Thank you Galerie Dental Team!
+  - name: "Thilina Wijekoon"
     rating: 5
     comment: |
-      My kids and I have been going to Galerie for over 12 years. The staff are all extremely knowledgeable, patient, considerate and all around amazing. The kids are always asking when their next visit is and have never had any anxiety about going. From checkups and cleanings to more major dental work, they are all so comforting - it’s honestly like going for coffee with a friend. They always ensure you have a say and are fully informed when it comes to your health and your options. Huge shout out to Dr. Kalia and Kari for my most recent dental work, my long time hygienist Raelene, and the office manager Erin for making sure the payment/insurance part is as stress free as possible. I highly recommend if you are looking for a new dentist or have high anxiety about dentists and dental work.
-  - name: "Frank Hoffmann"
-    rating: 5
-    comment: |
-      Great dental clinic. I can only recommend to anyone. It’s very clean, super friendly and knowledgeable staff. They are using the latest technologies and make your dental visit as enjoyable as a dental visit can be.
+      I would like to sincerely thank the entire team for their exceptional care, professionalism, and dedication.
+      
+      A special thank you to Dr. Kalia, who is kind, knowledgeable, and highly professional. He always takes the time to explain treatments clearly and makes patients feel comfortable and confident.
+      
+      Ms. Sara, Dr. Kalia’s assistant, is punctual, efficient, and provides excellent support with great attention to detail.
+      
+      Ms. Nancy, the hygienist, is highly experienced and professional. Her expertise and gentle approach make every visit a pleasant experience.
+      
+      I would especially like to recognize Ms. Savana, the Receptionist and Administrative Coordinator. She is always welcoming, caring, and ready to help with a warm smile. Her outstanding customer service and positive attitude make patients feel valued and cared for. She is truly an asset to the clinic.
+      
+      The clinic is exceptionally clean, well-organized, and has a warm and friendly atmosphere. The entire team consistently delivers outstanding service and genuine care.
+      
+      I highly recommend this clinic to anyone looking for excellent dental care. Thank you for providing such a wonderful experience!
 hours:
   monday: "9:00 AM–4:30 PM"
-  tuesday: "9:00 AM–4:30 PM"
+  tuesday: "7:30 AM–4:30 PM"
   wednesday: "7:30 AM–5:00 PM"
   thursday: "7:30 AM–5:00 PM"
   friday: "9:00 AM–3:00 PM"

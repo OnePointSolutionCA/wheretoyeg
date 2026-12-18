@@ -18,7 +18,7 @@ hours:
   sunday: "11:00 AM–6:00 PM"
 photos: ["/photos/galaxyland-1.jpg", "/photos/galaxyland-2.jpg", "/photos/galaxyland-3.jpg"]
 rating: 4.3
-review_count: 7211
+review_count: 7374
 price_range: "$$$"
 amenities:
   - "Family Friendly"
@@ -29,15 +29,7 @@ tags: ["amusement-park", "family-friendly", "wem", "roller-coasters", "indoor"]
 active: true
 date_listed: "2026-08-18"
 reviews:
-  - name: "Ifedapo Agbeja"
-    rating: 5
-    comment: |
-      We visited Galaxyland at West Edmonton Mall with our kids, and it was an absolutely amazing experience. There’s so much to do that you honestly wish you had two full days just to explore everything and enjoy all the rides.
-      
-      The atmosphere was vibrant, the attractions were well‑maintained, and there were options for every age group — from gentle rides for little ones to thrilling adventures for older kids and adults. My children had an incredible time, and it was one of those outings where you can see pure joy on their faces from start to finish.
-      
-      The staff were friendly and helpful, and the entire park felt clean, safe, and well‑organized. It’s definitely a place we’ll keep coming back to whenever we’re in Edmonton. Highly recommended for families looking for a fun, memorable day.
-  - name: "Hema k. Patel"
+  - name: "Hema Patel"
     rating: 5
     comment: |
       Galaxyland is an amazing indoor amusement park for all ages! There are rides for everyone, from beginners to advanced and extreme thrill seekers. If you love adventure, definitely try one of the extreme rides to test your courage!
@@ -48,6 +40,18 @@ reviews:
     comment: |
       Cool indoor amusement park. Lots of rides for all ages. Single rides are expensive ($22+ per ride) so a day pass is the way to go. ($65)
       On busy days probably buying tickets in advance is the best but tickets can be purchased on site.
+  - name: "Tolaisky A"
+    rating: 4
+    comment: |
+      We recently took the family to Galaxyland at West Edmonton Mall and overall had a fantastic time! Being indoors means weather is never an issue, and there's a really impressive mix of rides for all ages, from gentle kid rides to huge thrill coasters. The kids had an absolute blast, and the staff running the rides were friendly, helpful, and attentive to safety.
+      
+      ​My only note for management would be that a few of the older sections and arcade areas are starting to show their age and could definitely use some modern updates and maintenance touch-ups. That said, the overall experience was filled with smiles and high energy. We’ll definitely be back for another family day out!
+  - name: "The World Reviewer"
+    rating: 5
+    comment: |
+      GALAXYLAND West Edmonton Mall. Lots of rides the whole fam Jam will find fun! Great for a day away from the regular grind. Plan to spend $45 per person to get in as the value compared to buying single tickets is significant! We attended during the weekday and we're glad we did as lineups were almost non-existent and running up to a ride and jumping on and having fun was almost instant! However I did notice signs that were turned around that said much like disneyland, from this sign there is a 1 hour wait plan accordingly! So it is clear that this place can get very very busy! We have been here dozens of times and are back again, great when family from out of town comes to visit. Guaranteed to put a smile on their face, add a dent in their wallet, LOL
+      
+      This place has been here for many years and is starting to show its age. 90% of the rides were open and operational and people were taking shifts on and off according to popularity. 5***** .
   - name: "G D (Savor the Journey)"
     rating: 5
     comment: |
@@ -58,10 +62,4 @@ reviews:
       That said, I definitely underestimated how much there is to do here. Next time, I’m carving out way more time to properly explore and enjoy everything without rushing. This visit felt like just a teaser, and I’m already looking forward to coming back for the full experience.
       
       All in all, such a fun and unique spot—perfect for families, friends, or even just reliving your inner child for a few hours. Highly recommend if you’re in Edmonton!
-  - name: "Tolaisky A"
-    rating: 4
-    comment: |
-      We recently took the family to Galaxyland at West Edmonton Mall and overall had a fantastic time! Being indoors means weather is never an issue, and there's a really impressive mix of rides for all ages, from gentle kid rides to huge thrill coasters. The kids had an absolute blast, and the staff running the rides were friendly, helpful, and attentive to safety.
-      
-      ​My only note for management would be that a few of the older sections and arcade areas are starting to show their age and could definitely use some modern updates and maintenance touch-ups. That said, the overall experience was filled with smiles and high energy. We’ll definitely be back for another family day out!
 ---

@@ -24,45 +24,31 @@ photos:
   - "/photos/garage-door-fix-g1.jpg"
   - "/photos/garage-door-fix-g2.jpg"
 rating: 5.0
-review_count: 523
+review_count: 564
 amenities: []
 tags: ["edmonton", "garage-door"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "pia ordonio"
+  - name: "Michael Raman"
     rating: 5
-    date: "2026-07-26"
     comment: |
-      Excellent service from start to finish! I really appreciate the lady who answered my call. Although the earliest appointment was the next morning, she went above and beyond to fit me in the same day, That meant a lot.
-      
-      Matt was fantastic—friendly, professional, and efficient. He quickly fixed the issue, explained everything clearly, and made sure the garage door was working perfectly before he left.
-      
-      Thank you both for the outstanding customer service. I highly recommend this company!
-  - name: "Wes"
+      Huge thanks to Mack for saving the day! Our garage door stopped working unexpectedly, and having it stuck was a major headache. Mack got us on his schedule for the very next day, showed up right on time, and diagnosed and fixed the issue remarkably fast. He was courteous, professional, and left everything clean and working better than before. I wouldn't hesitate to call him again!
+  - name: "Rob Haynes"
     rating: 5
-    date: "2026-07-26"
     comment: |
-      I had an excellent experience with Garage Door Fix. The technician arrived right on time and provided fast, professional service from start to finish. The quality of the repair was outstanding, and they took the time to thoroughly explain what needed to be fixed and why. They also offered helpful recommendations for future upgrades and maintenance without any pressure, which I really appreciated. The technician was courteous, knowledgeable, and efficient throughout the visit. I highly recommend Garage Door Fix to anyone looking for reliable, high-quality garage door repair service.
-  - name: "James F"
+      Exceptional service in all respects.  Called Sunday morning to have my garage door fixed.  A technician was schedule a couple hours later.  The Technician, Mac, provided an excellent response in a very courteous and expert manner, giving a clear explanation of everything that needed to be done.  And the charge was very reasonable.  Difficult to find this type of response and service in todays world.  Definitely recommend this company to anyone needing work done on their garage door.  Simply superb?
+  - name: "Rajhard Marijana"
     rating: 5
-    date: "2026-07-07"
     comment: |
-      Excellent, friendly service.  They were able to come within a couple of hours of my initial call, and had the parts available to fix my door immediately.  Zero upsell pressure and the prices exactly matched what's on their website.  I really appreciated knowing how much it was going to cost ahead of time.  Will definitely call again if anything else goes wrong!
-  - name: "Tj River"
+      Garage Door Fix responded the same day to troubleshoot why I can open the garage door with remote opener but cannot close it. The inspection showed that the age caught up with my garage door opener and it's receiver become too week to work properly. Matt, the service technician, provided me with several solutions, I chose a new upgraded garage door opener. I phoned the office of my decision, I was offered the same day installation. Matt came back with the new garage door opener and railing. The work was done professionally and with care. Matt answered all my questions with patience and lots of knowledge. Great company to deal with, providing a good product, no surprises in pricing, all disclosed on their website, and excellent service. I would highly recommend  Garage Door Fix for any garage door repairs.
+  - name: "Leah Youb"
     rating: 5
-    date: "2026-07-22"
     comment: |
-      My garage door spring broke unexpectedly, and Eugene was able to come out quickly to assess the problem. He was professional, honest, and took the time to explain everything clearly. There was no pressure or upselling just straightforward advice and excellent service.
-      
-      The repair was completed efficiently, and the pricing was exactly as quoted. It's not often you find a company that combines fast response times, quality workmanship, and genuine customer care.
-      
-      I highly recommend Garage Door Fix and especially Eugene to anyone needing garage door repairs or service. Thank you for making a stressful situation easy to deal with.
-      
-      As a homeowner, I really appreciate finding tradespeople I can trust, and Eugene definitely earned that trust.
-  - name: "Allison Gray"
+      Our experience was excellent from start to finish. Our technician Matt was so friendly, knowledgeable and efficient. He came to do the initial inspection a few hours after the first call and was back to install our new motor very quickly again after we recieved it. 100% recommend
+      - Leah and Justin
+  - name: "Delane Stockman"
     rating: 5
-    date: "2026-08-11"
     comment: |
-      Had a really great experience with garage door fix. First called the office and spoke to Bethany who tried to help me troubleshoot a common issue. It ended up needing someone to come out and take a look. I called on a Friday and they had me booked in for that Sunday. Mac came out and was able to diagnose and fix our issue in under 30 mins for a very reasonable price. Super friendly and our door seems to be working much better now! Will definitely use again if needed and would recommend.
+      From start to finish an awesome experience. The receptionist that took my call was lovely to deal with. Our service man, Matt, arrived on schedule and diagnosed the problem quickly and walked us through the reasoning of everything. Very fair pricing and our garage door was given some TLC preventative maintenance to finish off the service call. Top notch company
 ---

@@ -22,7 +22,7 @@ hours:
 photos:
   - "/photos/g-nails-g1.jpg"
 rating: 4.3
-review_count: 56
+review_count: 57
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "gel"]

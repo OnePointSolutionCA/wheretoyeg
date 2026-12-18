@@ -24,40 +24,56 @@ photos:
   - "/photos/gate-ave-service-g1.jpg"
   - "/photos/gate-ave-service-g2.jpg"
 rating: 4.5
-review_count: 259
+review_count: 261
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "mechanics"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Cathy Macgregor"
+    rating: 5
+    comment: |
+      I recently had my vehicle inspection completed at Gate Ave Service in St. Albert and was extremely impressed with the level of customer service I received.
+      
+      From the moment I arrived, Chase at the front desk was friendly, professional, and helpful. After my inspection, I found a handwritten thank-you card thanking me for choosing their business. A few days later, I even received a follow-up phone call and voicemail checking in to make sure everything was going well and reminding me that I could reach out if I needed anything.
+      
+      These may seem like small gestures, but they made a lasting impression. It’s rare to find a business that takes the time to make customers feel appreciated after the work is done.
+      
+      Thank you to Chase and the team at Gate Ave Service for the excellent customer service and professionalism. I wouldn’t hesitate to recommend them to family and friends.
   - name: "Brandon Phillips"
     rating: 5
-    date: "2026-08-08"
     comment: |
       I can’t say enough good things about Gate Ave ! They take care of all of my business vehicles and truly understand the importance of getting us back on the road quickly. Recently I had to bring my wife’s Suv in right before our road trip. With less then a days notice, Chase assured me they could get our vehicle back in order. He and his crew delivered. I can’t thank you enough !! Will always use Gate Ave ! Much love from the Fix It Boys family ❤️❤️❤️
+  - name: "My Ques"
+    rating: 2
+    comment: |
+      Pushing questionable repairs.
+      
+      I took two vehicles here for out of province inspections. They failed both for streaky wiper blades. Also, they claimed one vehicle had a coolant leak which a subsequent dealership found was false.
+      
+      I am left feeling that this garage was pushing unnecessary repairs to increase my bill. So I caution anyone else going here to be aware of that. I certainly won’t be returning.
   - name: "Edel Kavanagh"
     rating: 5
-    date: "2026-06-10"
     comment: |
       I had a very good experience; they were able to take the vehicle as soon as i called them.  They came back to me and walked me through what was wrong with the vehicle, how much it would cost and how long it would take.  The cost was very good also. Highly recommend Chase and the team.  Their opening hours are excellent also.
-  - name: "Peter Li"
-    rating: 5
-    date: "2024-05-07"
+  - name: "Ross Paschal"
+    rating: 1
     comment: |
-      If you're in Edmonton or St. Albert Alberta and you're looking for a reputable, clean, and professional mechanic shop to take your vehicle for a tune-up, tire change, oil change, or anything other issues...
+      DO NOT TAKE YOUR VEHICLE HERE!
       
-      ...then be sure to check Gate Ave Service.
+      Took vehicle in to fix a couple minor leaks.
+      The next day there is a MASSIVE puddle on our driveway. they clearly didn't fix one leak. Chase said " its under warranty" we can fix... Warranty has nothing to do with it!!! you didn't properly check that you did the job correctly!!!
       
-      I've been taking my car there for over a decade and I fully trust the mechanics to make sure my car is operating at tip top shape so I can get to where I'm heading safely.
+      when we brought back the vehicle, they then tell us that "while it was on the hoist" it went into limp mode and isn't running well.
       
-      One thing I love about these guys is they'll tell me things that might need replacing in the future but it's not necessary at this moment.
+      took them two whole days and they still couldn't figure out the issue - says they didn't do anything.
+      I challenged Chase saying that they took apart half the engine to fix a leak, you clearly didn't put something back properly or broke something.
       
-      A lot of shops wouldn't do that. They'll tell you that you NEED to replace the part NOW... or they'll just replace it for you and have you foot the surprise bill when you pick up the car.
+      We took the vehicle to another shop. They quickly found the damaged piece and fixed the mistakes Gate Ave made.
       
-      Not these guys...
+      A "professional"  mechanic shop shouldn't take 2 days to not figure out a simple error that they made.
       
-      They're fully transparent and will communicate with you every step of the way.
-      
-      I highly recommend taking your car, SUV, or truck to Gate Ave Service!
+      Now I am trying to get Gate Ave to cover the cost of the repairs...
+      STILL NO ANSWER.
 ---

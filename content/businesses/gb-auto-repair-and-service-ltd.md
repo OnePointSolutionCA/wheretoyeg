@@ -6,7 +6,7 @@ subcategory: "mechanics"
 neighborhood: "Mill Woods"
 address: "8108 Davies Rd NW, Edmonton, AB T6E 4N2"
 rating: 4.8
-review_count: 70
+review_count: 88
 tier: "featured"
 phone: "(780) 860-7288"
 website: "http://www.gbautorepair.ca/"
@@ -14,37 +14,33 @@ google_maps: "https://maps.google.com/?cid=5215039894743923107&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/gb-auto-repair-and-service-ltd.jpg"
 reviews:
-  - name: "LEJIN TV"
+  - name: "Jesse Niemiec"
     rating: 5
     comment: |
-      My car’s suspension broke down after a long drive from Calgary, and unfortunately it was Saturday, so most auto shops were closed. I found GB Auto Repair & Services Ltd. on Google, and luckily they were open until 7:30 PM that day. I had the tow truck bring my car to their shop.
+      Got us in quickly to put tires on rims and put them on car. They did the spare free of charge and fixed a broken lug nut free of charge.
+      My mother thought the car was shaky after so we called them. They had us come in right away and serviced us right away ( turns out she just wasn’t used to new tires). She tried to hand them 20$ for this and they refused. EXCELLENT customer service. Completely satisfied and the prices are actually reasonably affordable.
+  - name: "thenuggetman"
+    rating: 5
+    comment: |
+      Goitom is an amazing man. He's there to help. Totally fair if not the best prices in the city. Great mechanic.  He is super people friendly. If you have an inspection to get this is definitely the best in Edmonton for pricing and fairness he won't tell you that you need work done unless it actually needs to be done. Highly recommend. I do alot of my own work but some things better to have a real mechanic do it. He's a master technician. Give him your business I promise you won't regret it!
+  - name: "O"
+    rating: 5
+    comment: |
+      I found GB Auto Repair & Service LTD through ChatGPT while looking for a shop with a published labour rate. I was impressed by how welcoming and straightforward the experience was, even though I showed up without an appointment.
       
-      I had to return to Calgary the next day because I had work on Monday, but they took care of everything and had my car ready by Friday.
+      I needed the PCV valve removed and replaced on my 2012 Toyota Camry, and the whole process was seamless. The service was smooth, and the pricing was very reasonable.
       
-      I highly recommend this shop and would definitely give them 5 stars. Their pricing is very reasonable, they are honest, and all the staff are very friendly. Thank you, GB Auto Repair & Services Ltd.
-  - name: "Salwa"
-    rating: 5
-    comment: |
-      Had a really good experience here. The staff were friendly and easy to talk to, and they explained everything in a way that actually made sense. No pressure, no upselling just honest advice. The work was done on time, the price was fair, and my car is running great since. Definitely a spot I’d come back to and recommend to others.
-  - name: "Savanna Hague"
-    rating: 5
-    comment: |
-      Amazing place. Had to get my CV axles replaced and they were able to get me in quickly. They gave me a quote over the phone and i paid what they quoted. They didnt try to upsell me or charge me more or tell me this that and my dog needed work like other shops which was really nice. I was able to go in with a price i thought i was going to pay and leave with that price.
-      They also got me in to switch my tires same day with amazing prices. They are affordable and really nice. Even tho i had my brother with me. The mechanic spoke directly to me about my vehicle instead of my brother which was refreshing from other shops ive been to who have disregarded me. The lady at the desk was super helpful and amazing. When i called she made sure she detailed the cost. Not just give me some price. But let me know how much the parts were. Made sure she got the best price she could get.
-      I will for sure be coming here first if i need any work done with my vehicle.
-  - name: "discovery sonu ali"
-    rating: 5
-    comment: |
-      The owner is a genuinely honest and friendly person who speaks very respectfully and takes the time to explain everything clearly. His pricing is incredibly affordable — I visited several shops across Edmonton, but no one could match the kind of service and value JB Motors offers.
+      I would definitely recommend this shop to anyone looking for honest, affordable auto service. I'll certainly be using them again!
       
-      Not only is the service super cheap, but there’s no compromise on quality. The parts they use are top-notch, and to top it all off — they provide excellent warranty and after-service support.
-      
-      If you’re looking for trustworthy, quick, and budget-friendly auto repair with a human touch, I highly recommend JB Motors. A rare gem in this market. They don’t just fix cars, they build trust.
-  - name: "Jonathan Abram"
+      Five stars well deserved!
+  - name: "Mukhtar Iqbali"
     rating: 5
     comment: |
-      Our experience was surprisingly relaxing. We had answers for everything and were treated with fair pricing and left with complete understanding of what to expect. Such an awesome place....you really need to try it.
-      Thanks GB Auto and staff...great work.
+      I did insurance  claim and  everything  went smoothly.  Affordable price and fast. I would  highly recommend GB auto and I will be back if I ever  need repairs.
+  - name: "Din Muhammad Àmiri"
+    rating: 5
+    comment: |
+      Did some repairs at GB Auto. Had an amazing experience. Dafnatly coming back. Great price and good deal on winter tires
 hours:
   monday: "9:00 AM–8:00 PM"
   tuesday: "9:00 AM–8:00 PM"

@@ -6,7 +6,7 @@ subcategory: "japanese"
 neighborhood: "Windermere"
 address: "1109 Windermere Way SW, Edmonton, AB T6W 2P3"
 rating: 4.2
-review_count: 618
+review_count: 620
 tier: "featured"
 phone: "(780) 250-4407"
 website: "http://www.gangnamncoco.com/"
@@ -14,36 +14,36 @@ google_maps: "https://maps.google.com/?cid=14591059861946118192&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/gangnam-and-coco-windermere.jpg"
 reviews:
-  - name: "Yana Davydenko"
-    rating: 5
-    comment: |
-      We tried the chicken with rice – it was incredibly delicious! And the corn dogs were super tasty too! The food is definitely 10/10. The girl at the counter was a bit hard to understand, but I think that’s more on me than the place itself. Overall, great experience!
-  - name: "Clarisse Carreon"
-    rating: 3
-    comment: |
-      The food was great. I don’t have any complaints about that. However, the service could have been better. We ate in tonight and had some leftovers to take home, so my husband went up to the counter to ask for 2 take-out boxes. We were told that it would 25 cents per box, which was fine as I understand some restaurants charge for that. However, we didn’t have the exact cash needed. My son had a quarter in his pocket, and I only had 2 dimes in my purse.
-      
-      So my husband asked if it’s ok that we were short 5cents. The lady at the counter refused. She gave us one proper box, and only a half box without a lid (see picture), but still took our 45cents. We had no choice but to take it. And since it was a really snowy night, we ended up running out to our car with  snow falling on our uncovered box of food.
-      
-      It just really left a sour taste in my mouth. I don’t think being short 5cents would have hurt their business, just to be able to offer their customer a proper takeout box to safely take home our food.
-  - name: "Sheniah Ronn Baoidan"
-    rating: 2
-    comment: |
-      Seriously. I just woke up from a nap, wanted ramen the soup, but look there’s barely any in here. Why would I dump the soup and take a picture? I’m not that crazy. I also PAID additional for some kimchi but there’s no kimchi :) .
-      
-      Gurl just wanted the soup and kimchi but you didn’t provide
-      
-      Ordered from uber, 9:00pm Feb.11
-  - name: "snowboarderdude"
+  - name: "Diana rose Verdadero"
     rating: 1
     comment: |
-      Been eating here a long time.  The chicken is nice but be ready to argue for dipping sauces here (not talking about soya sauces either).  I will continue to order from here but I agree with Jeff Careon, the lady with glasses is not nice.  More customer service training required.
+      Had dinner here for the first time, and unfortunately, it was a very disappointing experience.
+      The food itself was good, but the portions were quite small. What really made the experience unpleasant, however, was the customer service. The girl with the glasses at the cashier was rude and not welcoming at all. I also asked for some sauce and was told  that there would be an additional charge for it.
       
-      Been back recently, the chicken is nice.  Didn’t bother fighting for the regular sauce that went with the with the appetizer.  I decided to put my over all rating lower because this.
-  - name: "Dale Shuya"
-    rating: 4
+      We arrived around 8:30 PM and were informed that the kitchen would be closing at 9:30 PM, which was completely understandable. However, after our food was served, we were told that we needed to finish eating by 9:30 PM and that we would have to rush our meal, even though the restaurant’s closing time was 10 PM.
+      
+      Since we couldn’t finish our food in that short amount of time, we asked for to-go containers. Unfortunately, the staff seemed hesitant to provide them and warned us that we would be charged if we needed additional containers.
+      
+      Overall, the food was decent, but the customer service and the way we were treated completely overshadowed it. Dining out should be a pleasant and welcoming experience, and unfortunately, that was not the case here.
+      
+      Very disappointed with my first visit. Based on this experience, I would not return or recommend this place to others.
+  - name: "Gabrielle L"
+    rating: 5
     comment: |
-      I stopped in as I had work in the area and tried the Yang Yum chicken bites. It was mention that it was sweet and spicy. It was sweet but not too spicy. This was my first visit and I would like to try a few other items in the menu, next time.
+      The lady who took our order was really sweet and attentive, the service was smooth and superb! We ordered takeout as we wanted to keep the containers as well as the paper bag. She was kind enough to give our order to our table even though we didn’t mind going to the front and retrieve it!
+  - name: "Ava Luong"
+    rating: 2
+    comment: |
+      When I walk in there the store kind of smells but not the smell of food, the store smells like a gym change room. I then ordered bulgogi kimbap. When she hand me the kimbap I asked for sauce and I was expecting that she’ll give options Gochujang or spicy mayo(which other Gangnam usually offer). All she handed me was the pouch of tiny soy sauce and I confirmed to her that if this is all she has and she just said yea. Overall the kimbap was good but the stinginess just threw me off and I spent $12 eating this kimbap dry.
+  - name: "Jam"
+    rating: 1
+    comment: |
+      I was here Monday at 8:30 PM and the lady with eyeglasses was the worst server ive ever encountered in my life. She gave us a heads up that then kitchen closes at 9:30pm but store closes at 10pm which was fine because it was enough time for us to eat. But when she served our food at 9pm, she said we have to finish eating at 9:30pm. She couldve initially told us that they only accept orders for takeouts and no dine ins. We weren’t able to finish our food because she rushed us so we had to ask for takeout containers. She hesitated and gave us some but she said she will charge us if we ask more. Dont get me started with the spicy mayo we asked for to pair with our kimbap order. She said no sauce comes with the kimbap. So was I hallucinating when I was offered sauce with my kimbap in Calgary Trail location? lol. food was good but wont go back again because of the server
+  - name: "jean rahme"
+    rating: 1
+    comment: |
+      Are you trying to kill people ?
+      Just ordered thru DoorDash, my 9 years old made a bite and this piece of sharp plastic was inside her corn dog , I am reporting this to food safety department! My daughter has a cut  , good that she noticed and spit the piece ! Awfull !
 hours:
   monday: "11:30 AM–10:00 PM"
   tuesday: "11:30 AM–10:00 PM"

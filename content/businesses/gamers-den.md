@@ -24,32 +24,36 @@ photos:
   - "/photos/gamers-den-g1.jpg"
   - "/photos/gamers-den-g2.jpg"
 rating: 4.7
-review_count: 230
+review_count: 233
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "board-games"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Jamie Mulligan"
+  - name: "Rosa Janiszewska"
     rating: 5
-    date: "2026-03-02"
     comment: |
-      Has great staff.Good owners  always helpful. Stocks A lot of stuff. ALWAYS  has updated website. lots of space to play games. Good
-      Stock on alternate art dungeons and dragons books And miniatures. They host friday night magic events , and will literally stay open until people leave. I have been told they have done an all nighter before!
-  - name: "Lylia Searle"
+      Gamer's Den is a great place to pick up gaming items like Dungeons & Dragons or Warhammer 40K miniatures or Magic the Gathering cards. It's also available for playing games there such as the ones mentioned above, and they've been very accomodating to my D&D group that frequently uses their space to play. The prices are very good.
+  - name: "Justin Campbell"
     rating: 5
-    date: "2026-04-24"
     comment: |
-      Selection is very diverse! Owner (presumably) was at the counter and helped guide me on selecting MTG products as I'm quite new still!! Nice corner gem thats hidden around kingsway!
-  - name: "Megan Braye"
+      Always happy to give this den my business. I will point out that parking is rough, gotta back out onto 119st. I always forget to ask if there’s more parking in the back. Keep up the good work everyone!
+      
+      To respond to the 1 star review from Hunter, I like that you probably used your secondary google account to leave a bad review. Go ahead and hide behind that. Most people that read your review will understand the truth. You have no control over your emotions. You make yourself mad, nothing this company did warranted your response. Something tells me they weren’t even very rude. My experience at this store has always been great. Never have I been treated rudely or disrespected. Prices are in line for the most part some is a bit higher.
+  - name: "Hunter Letkeman"
+    rating: 1
+    comment: |
+      I’d leave a lower review if possible, selection is pretty poor prices are outrageous straight up through the roof comparatively to other local stores. Additionally the attitude of the employees was downright untolerable, one employee literally swore right infront of me when I had informed him the online hours were incorrect. He stated “I update them literally all the time blah blah blah” this is not the right energy when I had just tried to be informative for any potential future customers. The old lady working there seemed to be somewhat apologetic but also seemed rather apathetic in regards to the entire scenario and was just siding with her coworker. I get it’s an inconvenience for you but I did nothing wrong and they carried the worst energy possible. I would highly advise anyone consider purchasing from this store to look elsewhere you’ll be happier in the long run and your pockets won’t be hurting nearly as much. Taps is great for singles and some other deals they occasionally have I’ve also seen warp having some good selection I’m unsure if that’s only the warp 2 location or all of them there’s also some other great great choices for cards locally and a great recommendation for Sherwood park is George’s II they have great stock and prices hours could be a bit better though
+      
+      *this comment was edited on jan 14 2026*
+      To clarify after their response: I did enter the store and was asked to leave. The overall attitude from the employees was completely unprofessional and upsetting—rude, dismissive, and hostile in a way I’ve never experienced in any customer-facing role. This wasn’t about the store being closed or prices—it was the way staff treated a customer. I wouldn’t consider hiring anyone who behaves like this, and I’d strongly advise others to shop elsewhere.
+  - name: "Jacob trang"
     rating: 5
-    date: "2026-07-05"
     comment: |
-      Nice, clean store. Great customer service! Found some DnD books I didn't have and have not seen at other stores!
-  - name: "Devlin"
-    rating: 5
-    date: "2026-04-05"
+      This place is truly exceptional I’ve had a great time coming down to play Friday night magic almost every Friday for the last 2 years. I quite enjoy the amount of game space they have for events.
+  - name: "Jeff Hoisten"
+    rating: 1
     comment: |
-      I go often to the Gamers Den for TTRPG games, the staff here is friendly! Food and drink prices are phenomenal, my only issue is the dice costs can be a bit overblown comparatively with other local game shops, which makes me sad.
+      They are charging $90 for decks that cost $40 - maybe $60 at most other stores in the city. Absolutely criminal
 ---
