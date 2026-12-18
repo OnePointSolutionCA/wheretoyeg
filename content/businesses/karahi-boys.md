@@ -26,6 +26,7 @@ photos:
 rating: 4.8
 review_count: 1478
 amenities:
+  - "Halal"
   - "Dine-In"
   - "Takeout"
   - "Delivery"

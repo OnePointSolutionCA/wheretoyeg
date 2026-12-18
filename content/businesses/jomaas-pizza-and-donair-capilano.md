@@ -55,4 +55,6 @@ hours:
   friday: "11:00 AM–12:15 AM"
   saturday: "11:00 AM–12:00 AM"
   sunday: "11:00 AM–11:30 PM"
+amenities:
+  - "Halal"
 ---

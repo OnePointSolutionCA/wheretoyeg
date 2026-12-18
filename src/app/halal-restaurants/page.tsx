@@ -24,6 +24,9 @@ import { displayDayHours } from "@/lib/openNow";
 export const revalidate = 86400;
 
 const PATH = "/halal-restaurants";
+/** Last time the halal list itself was checked and extended. Change both when the list is reviewed again. */
+const UPDATED = "December 2026";
+const UPDATED_ISO = "2026-12";
 
 function halalRestaurants() {
   return getBusinessesByCategory("restaurants")
@@ -115,6 +118,19 @@ export default function HalalRestaurantsPage() {
         }]
       : []),
     {
+      q: "Is KFC halal in Edmonton?",
+      a: "KFC Canada does not say on its website that its Edmonton restaurants serve halal chicken, so we do not list KFC as halal. Halal status at a chain can change from one location to the next, so ask the restaurant directly before you order. For fried chicken that is marked halal, see our halal chicken list.",
+      links: [{ label: "Halal chicken in Edmonton", href: "/restaurants/halal-chicken" }],
+    },
+    {
+      q: "Is Chick-fil-A halal in Edmonton?",
+      a: "No. Chick-fil-A says on its own website that it does not have menu items that meet halal standards, and we have not seen a different statement for its Edmonton restaurants. For a halal chicken sandwich or burger, try the halal chicken and burger spots on this page.",
+      links: [
+        { label: "Halal chicken in Edmonton", href: "/restaurants/halal-chicken" },
+        { label: "Halal burgers", href: "/restaurants/burgers?amenity=Halal" },
+      ],
+    },
+    {
       q: "Is every restaurant on this page halal certified?",
       a: "Every restaurant here is marked halal on WhereToYEG. Halal status and suppliers can change, so if certification matters to you, confirm it with the restaurant directly before you go.",
     },
@@ -174,6 +190,9 @@ export default function HalalRestaurantsPage() {
             {avg > 0 && <span className="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">★ {avg.toFixed(1)} avg rating</span>}
             {reviews > 0 && <span className="rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">{nf(reviews)} Google reviews</span>}
           </div>
+          <p className="mt-4 text-sm font-semibold text-white/80">
+            <time dateTime={UPDATED_ISO}>Updated {UPDATED}</time>
+          </p>
         </div>
       </section>
 

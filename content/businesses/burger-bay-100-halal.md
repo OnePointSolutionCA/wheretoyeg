@@ -3,7 +3,7 @@ name: "Burger Bay (100% Halal)"
 slug: "burger-bay-100-halal"
 category: "restaurants"
 subcategory: "burgers"
-neighborhood: "Mill Woods"
+neighborhood: "Sherwood Park"
 address: "101 Granada Blvd #311, Sherwood Park, AB T8A 4W2"
 rating: 4.9
 review_count: 623
@@ -63,4 +63,6 @@ hours:
   friday: "9:00 AM–8:30 PM"
   saturday: "9:00 AM–8:30 PM"
   sunday: "9:00 AM–8:00 PM"
+amenities:
+  - "Halal"
 ---
