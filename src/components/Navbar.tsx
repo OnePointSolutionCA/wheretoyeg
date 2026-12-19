@@ -36,7 +36,7 @@ export function Navbar({ categories = [] }: { categories?: NavCategory[] }) {
         <Link href="/" className="flex items-center justify-self-start" aria-label="WhereToYEG home">
           <NavLogo height={40} light />
         </Link>
-        <nav className="hidden justify-self-center lg:flex lg:items-center lg:gap-5 xl:gap-7">
+        <nav className="hidden justify-self-center lg:flex lg:items-center lg:gap-5 xl:gap-6">
           {/* Categories dropdown */}
           {categories.length > 0 && (
             <div className="relative" data-nav-menu>

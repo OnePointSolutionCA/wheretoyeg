@@ -9,7 +9,7 @@ export function NavLogo({ height = 42, light = false }: { height?: number; light
       width={364}
       height={150}
       style={{ height: `${height}px`, width: "auto" }}
-      className="block"
+      className="block max-w-none"
     />
   );
 }
