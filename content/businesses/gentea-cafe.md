@@ -23,7 +23,7 @@ photos:
   - "/photos/gentea-cafe-g1.jpg"
   - "/photos/gentea-cafe-g2.jpg"
 rating: 4.8
-review_count: 316
+review_count: 324
 amenities:
   - "Dine-In"
   - "Takeout"
@@ -33,31 +33,33 @@ tags: ["edmonton", "tea"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Len Restor"
+    rating: 5
+    comment: |
+      So refreshing and delicious! The coffee is smooth and creamy, with a nice caramel sweetness that makes it feel like a little treat. I love that it’s cold, refreshing, and still has that rich coffee flavor without being too heavy.
+      
+      Definitely a drink I’d happily order again! 😍🤎
   - name: "Kim Ho"
     rating: 5
-    date: "2026-04-04"
     comment: |
       We have been going to Gentea since they’ve been open. We love all their drinks!  Great food too!  We especially love the new egg sandwiches. Thanks to the amazing staff for their great service & awesome customer service. 5 stars! ⭐️⭐️⭐️⭐️⭐️
-  - name: "James R Libradilla"
+  - name: "Melissa Caswell"
     rating: 5
-    date: "2026-04-11"
     comment: |
-      I had an amazing experience at Gen Tea Bubble Tea Cafe! ⭐⭐⭐⭐⭐
-      
-      The drinks are always fresh, flavorful, and perfectly made every time. You can really taste the quality of the ingredients, and they have a great variety of options to choose from. The staff are super friendly, welcoming, and efficient, which makes the whole experience even better.
-      
-      The atmosphere is clean, cozy, and a perfect spot to relax or hang out with friends. Whether you’re a regular or it’s your first visit, they make you feel right at home.
-      
-      Highly recommend this place if you’re looking for top-quality bubble tea in Leduc! I’ll definitely be coming back again and again.
-  - name: "JD Hornbacher"
+      I love this place.  Excellent drinks, staff are always friendly, cute vibe if you stay inside.  Definitely one of our favorites!
+  - name: "Adele Scheer"
     rating: 5
-    date: "2026-01-27"
     comment: |
-      Amazing friendly service. Good atmosphere. People who care about their customers!
-      Drinks were awesome (Mango peach snow, Black sugar boba). Probably the most flavorful bubble teas I’ve had in the area!
-  - name: "Reg Siemens"
-    rating: 5
-    date: "2026-06-17"
+      Since they opened the bestie an I make this place a routine stop. Love the drinks, coffee or boba. Love the food, try the egg sandwiches on the weekends. Love the deserts gotta have cheesecake! Love that i can sit in a peaceful cozy enviorment. Love the caring an intentful service of the staff. I love you Gentea 😍.
+  - name: "Shontel Jenner"
+    rating: 3
     comment: |
-      My wife and I stopped on a cool rainy evening in June. I’ve wanted to try bubble tea again. I haven’t had it for a few years. I love the coconut milk with the flavoured tapioca.  Her Americano had a very good flavor.  We were pleased with how cosy it was inside.
+      Regardless of the service issues, the staff member was very kind, apologetic, and never dismissed my concerns.
+      
+      When I arrived, I asked whether smoothies could be made lactose-free. I was told they could be made lactose-free and was given the option of oat milk or almond milk, which gave me the impression this was a routine request and something they were equipped to prepare that would represent their brand. I chose oat milk.
+      Both smoothies came out extremely watery more like slush than a smoothie with that watered down taste. When I mentioned this, the staff member kindly offered to remake them. By that point, I had already waited over 20 minutes on what appeared to be a slow afternoon, so I agreed to have just one remade and discarded the originals.
+      The replacement was made in about a minute, had proper smoothie texture, and was made with almond milk. At that time, I was told they were out of oat milk, which explained why the first two had contained significantly more ice than liquid. The remake tasted much better and aligned with what I would expect.
+      Overall, the wait time and initial drink quality didn’t meet expectations for a first visit. That said, the staff member’s politeness and professionalism are the reason for the higher rating than I would otherwise give.
+      
+      Photos of the original drink and the remake are attached for context.
 ---

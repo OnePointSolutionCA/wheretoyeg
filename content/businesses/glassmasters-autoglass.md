@@ -22,32 +22,58 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 4.6
-review_count: 1022
+review_count: 1044
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "windshield"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Сергій К"
+    rating: 1
+    comment: |
+      Very disappointing experience with GlassMasters. I would not recommend this place.
+      
+      We brought our 2023 Toyota RAV4 Limited in for a windshield replacement through our Coverall warranty.
+      
+      An aftermarket windshield was installed without anyone informing us beforehand or asking whether we agreed to a non-OEM replacement. We were never given the opportunity to choose original Toyota glass.
+      
+      This is particularly concerning because our vehicle has Toyota Safety Sense and other factory safety features. We have not received sufficient confirmation that the replacement glass is fully compatible with all original systems or that proper camera calibration was completed.
+      
+      The quality of the installation was also disappointing. We found broken glass fragments left on the roof of our vehicle, noticed marks that may be scratches on the paint, and found what appears to be excess adhesive or poorly finished material inside near the windshield.
+      
+      We are also concerned about the potential impact of a non-OEM windshield on the vehicle's resale value.
+      
+      For a professional auto glass company, we expected much better communication, cleanliness, attention to detail, and workmanship.
+      
+      We are requesting an original Toyota OEM windshield, proof of proper calibration, and a professional inspection and correction of any damage caused during the installation.
+      
+      Very disappointed with this experience. I hope GlassMasters takes responsibility and resolves these issues properly.
   - name: "Isaac Day"
     rating: 5
-    date: "2026-04-30"
     comment: |
       Amazing service, Andrew sorted us out great. First fill is $45 then $20 after, also $100 for 5 fills. Also my dad, Logan, got an entire windshield and he said it was the best price and service he could find.
-  - name: "ETHAN Halliday"
+  - name: "Peter Lee"
     rating: 5
-    date: "2026-05-12"
     comment: |
-      Took the import sticker off of my old windshield and glued it to the new windshield without being asked (thank you guys!) , had zero issues doing the windshield on my jdm car. Let me drop my keys off an hour after closing so I didnt have to come back 30+ min the next day to do so. Overall great experience and would recommend to everyone.
-  - name: "Ethan Spenrath"
+      First off WEM Toyota recommend this glass master location? For my rock Chip repair!
+      Reception greeted me well! James  takes a look at the Rock chip area in the black border of the windshield I was worried! He has Confidence should not have any problem repairing it. He did it. job well done! This will be my go-to shop for the next rock trip, and all my vehicle from now on. Thank you so much,  to your team!
+  - name: "Marsha Mok"
     rating: 5
-    date: "2026-03-30"
     comment: |
-      Andrew, Lorne and the whole team at GlassMasters West continue to know it out of the park with their professional service and extremely fair and honest dealings.
+      Quick and great service received by Brandy and the whole team at this location!! They were super busy and they still provided great customer service! I went in for a rock chip repair and I was out in 25 mins. They take walk ins for rock chip repairs, so no need to make an appointment. I would definitely recommend getting your windshield serviced here!!!
+  - name: "Fkadu weldegerges"
+    rating: 5
+    comment: |
+      Excellent Service Every Time
       
-      As an associate of a Luxury store, we use them for all of our glass needs and can always trust them to take care of our quality products with the highest attention to detail and efficiency.
+      This is my second time using this shop, and once again they exceeded my expectations.
       
-      Personally, I have had a few smashed side windows, and they extend this wonderful treatment to me and always give me so much peace of mind finding the best quality glass, and as mentioned, treat my like family to their fantastic team. These guys are nothing but fair, honest, and professional.
+      I recently had the rear window of my Toyota Sienna broken while moving some items late at night. Since it's our family vehicle, I needed the repair done as quickly as possible. I booked an appointment around midnight through their online system, which was simple and convenient.
       
-      Would recommend them to any individual seeking glass solutions, and would recommend them to any corporate clients seeking streamlined and pro service!
+      They estimated the repair would take up to 3 hours, but they finished the job in only 30 minutes. The staff were friendly, professional, and efficient.
+      
+      The price was also excellent. Another shop quoted me $695 with a one-week wait, but this shop repaired it immediately for only $405.
+      
+      This is the second time I've trusted them with my vehicle, and both experiences have been outstanding. Fast service, fair pricing, and excellent workmanship. I highly recommend this shop to anyone needing auto glass or windshield repair.
 ---

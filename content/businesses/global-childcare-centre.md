@@ -30,12 +30,14 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Olena Andura"
     rating: 5
-    date: "2026-02-26"
     comment: |
       I want to express my deepest gratitude to the wonderful staff at Global Childcare Centre, especially to teacher Paola. She's an excellent professional and has a wonderful way with all the children. My son absolutely loves Paola's teacher. She has a wonderful approach to all the children. If it weren't for our move to Edmonton, we would never have left this daycare.
+  - name: "Tamara Hill"
+    rating: 5
+    comment: |
+      I would give 10 stars, the owner/director has always valued any concerns I have had (which, are very few). The staff is adored by my youngest and they have provided above par early education such as teaching letters, numbers, months of the year, counting, colors etc. My daughter enjoys all the crafts and creative time, she loves bringing home the things she made while at the centre. They are all very kind and attentive to the kids and have spare items at the centre in case they are needed; such as days that I forgot her bag and she needs a change of clothes. I find the meals that are provided to be adequate and the areas tidy and clean. I have seen both of my daughters grow immensely while attending Global. I have used Global Childcare for 10+ years from the baby room to the out of school care and have always been very pleased with the staff, management and quality of care.
   - name: "Jamaica Lee"
     rating: 5
-    date: "2024-03-25"
     comment: |
       Global and their staff have become family to my kiddos, and their home away from home. My two older kiddos have since outgrown daycare, but my youngest was there from about 9mths old to 3 1/2.  My kiddos were well taken care of, well fed, and staff loved/cared for them like they were their own. One staff in particular is called "Grandma" ☺️.
       
@@ -46,14 +48,8 @@ reviews:
       Ive recently transitioned my toddler to a day home, not for dislike of Global, but because we wanted somewhere closer to our home with an environment that was less stimulating, as daycares have many kids and staff all within the same area.
       
       Overall, I am grateful for my the staff and the love and care they showed my children over the years.
-  - name: "Tamara Hill"
-    rating: 5
-    date: "2018-11-26"
-    comment: |
-      I would give 10 stars, the owner/director has always valued any concerns I have had (which, are very few). The staff is adored by my youngest and they have provided above par early education such as teaching letters, numbers, months of the year, counting, colors etc. My daughter enjoys all the crafts and creative time, she loves bringing home the things she made while at the centre. They are all very kind and attentive to the kids and have spare items at the centre in case they are needed; such as days that I forgot her bag and she needs a change of clothes. I find the meals that are provided to be adequate and the areas tidy and clean. I have seen both of my daughters grow immensely while attending Global. I have used Global Childcare for 10+ years from the baby room to the out of school care and have always been very pleased with the staff, management and quality of care.
   - name: "Donna mahoney"
     rating: 5
-    date: "2023-12-07"
     comment: |
       Global Daycare is like family to our home !
       They have gone over and above for us
@@ -64,7 +60,6 @@ reviews:
       Jazz and Daisy are amazing Ladies !!
   - name: "Cassy Nelson"
     rating: 5
-    date: "2022-01-28"
     comment: |
       Where to start! As a parent, your most treasured and important belongings- are your kids. It's hard to find the trust in others to care for them. Returning to work from my maternity leave had me feeling all sorts of emotions. Excitement to return to the work I love...but nervous about how my kids will do without me. Sound familiar?
       After touring facilities in the Leduc area, and interviewing some day homes- my husband and I both agreed that Global Childcare stood out from the rest. In our gut- this was the obvious choice for our family.

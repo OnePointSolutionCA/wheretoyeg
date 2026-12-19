@@ -24,7 +24,7 @@ photos:
   - "/photos/global-pet-foods-leduc-g1.jpg"
   - "/photos/global-pet-foods-leduc-g2.jpg"
 rating: 4.7
-review_count: 251
+review_count: 257
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -32,31 +32,24 @@ tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Tammy Boucher"
+    rating: 5
+    comment: |
+      Since 2 locations in Edmonton closed down, I went to the Leduc Location for our cat's food. Staff was very friendly and helpful. Even helped me find treats for my daughter's dog.  Great service and well worth the drive.
   - name: "Shawn Acorn (Travel with the Acorns)"
     rating: 5
-    date: "2024-02-23"
     comment: |
       An amazing store with a great selection of pet items. Amazing prices and excellent staff! Lots of everything essential to your pets needs or wants. Definitely worth a visit to check the store out.
-  - name: "Linda Pirart"
+  - name: "Life On The Road"
     rating: 5
-    date: "2026-07-11"
     comment: |
-      Our go to store for buddy and Jenny's treats, and buddy's sojo food. Love the staff
-  - name: "Zoe Cutuk"
+      Best pet food store in leduc. Tons of selection and always friendly helpful staff!
+  - name: "Donna Kuntz"
     rating: 5
-    date: "2025-01-14"
     comment: |
-      Took our two dogs here a few days ago to get their nails cut. The employee who did the service (I never caught her name!) Was super sweet and gentle on our dogs, and extremely efficient when it came to cutting the nails quickly. We were in and out in probably around five minutes, but that's because there wasn't really a line. Prices for the nails were also super reasonable! We'll definitely be back!
-  - name: "Kaylee Marance"
-    rating: 5
-    date: "2022-06-29"
+      Very knowledgeable and was able to help me find what I was looking for!
+  - name: "Air Tindi"
+    rating: 2
     comment: |
-      Easily the friendliest store I've ever been in! The girls working are so kind and helpful. I liked that they had a good selection for rabbit supplies and little tips about rabbit care too. I will definitely be returning.
-  - name: "Ashley F"
-    rating: 5
-    date: "2020-07-16"
-    comment: |
-      Every time I go into this pet store I have great success finding the items I need, they have such a large variety. For both large breed and your tiny pooches! (I always have trouble finding small dog toys that fit in my pugs mouth)
-      
-      I never caught the lady's name who helps me out when I'm there, but she had long blonde hair, super friendly and helpful! Excellent pet store. Excellent customer service. And always clean 👍🏼
+      Website does not match in-store inventory. Staff not very helpful trying to source what we came to get
 ---

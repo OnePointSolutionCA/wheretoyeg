@@ -23,47 +23,34 @@ hours:
 photos:
   - "/photos/geoffs-auto-repair-g1.jpg"
   - "/photos/geoffs-auto-repair-g2.jpg"
-rating: 4.7
-review_count: 216
+rating: 4.8
+review_count: 225
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "mechanics"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Robert White"
+    rating: 5
+    comment: |
+      I had a headlight and wiring issue repair done here and Riley was great to deal with. I had taken my car to three different mechanics and they gave me the best quote by far. They also got the repair done way faster than expected, which I really appreciated!!!
+      
+      Mike and Riley are both very knowledgeable and straightforward. I’m happy with the work and will definitely be bringing my car back here in the future. They’ve earned my repeat business and I will be recommending friends and family in the future
+  - name: "Raz A"
+    rating: 5
+    comment: |
+      I took my car in for a full checkup. Getting an appointment was easy and Riley was a pleasure to deal with. I believe their rates are good as well. The job was done in a few hours. Overall, I am very pleased with the service I got. To keep customers entertained (well, cistomers like me i suppose), they have a small aquarium. I love Geoff the beautiful Beta fish. Message for Michael: Please get that poor water frog a froggy companion. He is very lonely surrounded by fish and prawns only. Lol!!!
+  - name: "Cristian Pinzaru"
+    rating: 5
+    comment: |
+      Great experience at Geoff's Auto Repair! Honest and fair pricing. I really appreciated that Mike and his co - worker worked over hours to finish the repair of my vehicle. Highly recommend this Sherwood Park shop!
   - name: "Brian Chang"
     rating: 5
-    date: "2026-07-08"
     comment: |
       Mike and his team were excellent! It's refreshing to find someone who genuinely cares about helping their customers rather than just making a sale. They were able to squeeze me in the same day after I called multiple other places that stated I would have to wait weeks to even get my car looked at. I highly recommend them to anyone looking for a knowledgeable, trustworthy and reliable mechanic!
-  - name: "Brad Morris"
+  - name: "Sean Hoyle"
     rating: 5
-    date: "2026-06-18"
     comment: |
-      Visiting Sherwood Park from out of town to purchase a vehicle. Not knowing the area we had a hard time finding a mechanic to do an inspection. Riley and the guys couldn’t have been more helpful, super glad we chose Geoff’s. They fit us in at the last minute and made sure we had everything we needed to get  the vehicle back home. Would definitely use Mike’s team again.
-  - name: "Bill Lintott"
-    rating: 5
-    date: "2026-05-13"
-    comment: |
-      I brought my 1966 Ford Fairlane GTA convertible to Geoff’s Auto Repair, and I’m really glad I did.
-      
-      Mike, the owner, clearly cares about the work he does. He helped sort out the front disc brake conversion, tuning, choke, cooling, starting issues, and a starter heat-soak problem. With a nearly 60-year-old classic, there are always little gremlins, and he took the time to work through them properly.
-      
-      What I appreciated most was that Mike took the time to explain what he was finding and why it mattered. He didn’t just throw parts at the car or brush off the quirks — he treated it like something worth getting right.
-      
-      Reilly was great to deal with too — very enthusiastic and clearly cares about the customers.
-      
-      Geoff’s Auto has that old-school hot rod shop feel. They understand older vehicles, and they treat your car with respect.
-      
-      My Fairlane came back running better and feeling trustworthy. Geoff’s Auto Repair earned my trust, and I’d recommend them to anyone with an older vehicle, hot rod, classic, or something they really care about.
-  - name: "Trey Drake"
-    rating: 5
-    date: "2025-08-27"
-    comment: |
-      Absolutely amazing work and such a friend team of people. Bought a 91 Corvette and needed a OPI done on it. Mike brought the car in and looked it over, he found some issues that needed to be addressed nothing out of the ordinary, Ball joint, window switch and a lock switch. He helped me source parts for it which turned into ordering 3 ball joints since they were 8 thousands off for a press fit. Very few people would recognize that and even less would say that's not good enough and get the right part which he did both. Once we sourced the correct ball joint he put everything together, mounted new tires and got a alignment. In the process of mounting the tires one of the techs accidentally gouged my lip on my wheel, he immediately showed it to me and offered to fix it or buy a new wheel, I opted to fix it since the damage was small. I have put on 13 thousand km since the alignment they did and the tire wear is perfect. Amazing shop and amazing people I love dealing with them
-  - name: "Kelli Kinch"
-    rating: 5
-    date: "2026-06-04"
-    comment: |
-      I’ve taken both my current and previous vehicle to Geoff’s Autobody and have always had a great experience. They’re honest, trustworthy, and never recommend unnecessary repairs. Their pricing is fair, their service is reliable, and I always feel confident I’m getting straightforward advice. Highly recommend!
+      I used Geoff’s for a pre-purchase inspection, and the guys there were wonderful. They fit my car into their busy schedule and had it done the same day, even though they had warned me it might not be ready until the next day. They gave me a thorough, honest report that completely corroborated the dealer’s inspection and really put my mind at ease. Great service at a fair price
 ---

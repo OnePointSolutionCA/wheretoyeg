@@ -24,7 +24,7 @@ photos:
   - "/photos/gentlemens-house-barbershop-g1.jpg"
   - "/photos/gentlemens-house-barbershop-g2.jpg"
 rating: 4.9
-review_count: 252
+review_count: 271
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -33,35 +33,32 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "ROSENTHAL BARBERSHOP"
+    rating: 5
+    comment: |
+      I had an amazing experience! I came in wanting to cut my long hair shorter, but I wasn’t exactly sure how short I should go. I’ve always had a very classic hairstyle, so I decided to trust Leo’s experience and advice.
+      
+      Leo suggested a style and length that he thought would suit me best rather than going too short, and I’m really glad I listened! I couldn’t be happier with the result. The haircut turned out great, and I was especially impressed with how friendly, professional, and attentive both Leo and Allen were throughout the experience.
+      
+      What really stood out to me is how much Leo and Allen respect their craft and genuinely love what they do. You can tell they put their heart into their work and truly care about making sure every customer leaves happy and satisfied. Their experience and knowledge also allow them to offer valuable advice and recommendations that make the whole experience even better.
+      
+      Highly recommend Leo and Allen! I’ll definitely be coming back.
+      
+      Thank you, guys!
+  - name: "Jonathan Sandi"
+    rating: 5
+    comment: |
+      I had a great experience at Gentleman’s House Barbershop in Edmonton. Alan was incredibly nice, welcoming, and really took his time with my haircut. He pays a lot of attention to detail, and I was honestly very happy with how it turned out. The shop is very clean, smells great, and has a really comfortable atmosphere. The price was also very reasonable for the quality of the service. I honestly have nothing to complain about. If you’re looking for a barber in Edmonton who actually cares about the details and makes you feel comfortable, I definitely recommend Alan. I’ll absolutely be coming back next time I’m in town!
+  - name: "Ethan Kleinschroth"
+    rating: 5
+    comment: |
+      My experience was unbelievable. I was only going in for a haircut which was done perfectly to my explanation. They also gave me a free waxing service as well as a free facial care service that was exceptional. I left feeling happier than ever with my experience here a total 10/10 experience. Thank you to the 2 lady’s that I had as well as the man himself Leo.
+  - name: "Michael Diamantopoulos"
+    rating: 5
+    comment: |
+      After moving here from BC, I tried six or seven barbershops in Sherwood Park before finding this place. These guys are hands down the best in the Park. I go once a week, and the haircut and hot towel shave are perfect every time. The owners are great and always make you feel welcome. Book with Alan or Leo. You can’t go wrong with either.
   - name: "Kurtis Wyrostok"
     rating: 5
-    date: "2026-08-26"
     comment: |
       Absolutely phenomenal experience at this Barbershop, specifically with Leo. Easily the best haircut I’ve had in the Edmonton area. The hot towel shave was incredible, the prices are very reasonable, and even the waxing was surprisingly painless. I was very impressed from start to finish and couldn’t recommend Leo and the shop more!
-  - name: "Elias Hourani"
-    rating: 5
-    date: "2026-07-26"
-    comment: |
-      Insanely good barbershop, came with a couple buddies and have never been this amazed from a haircut before. Alan was great help and cut my friends hair gave him a nice modern mullet. I got a cut from andre gave me one of the nicest cuts I’ve ever got
-  - name: "James Wright"
-    rating: 5
-    date: "2026-05-09"
-    comment: |
-      An absolutely fantastic shop, Leo was amazing!
-      
-      The Shop Aesthetic is was great, modern, and clean!
-      
-      The staff were the without a doubt the best! Leo was my Barber today and I've never had nor met a better professional! An artist and skillful barber.
-      
-      Everyone was friendly, they had complimentary drinks, snacks, and clearly had great customer relations. Several people came in and were greeted by name from staff.
-  - name: "Tino Correia"
-    rating: 5
-    date: "2026-07-20"
-    comment: |
-      What an incredible experience at this barbershop. As someone from out of the country, I was worried where I could trust someone I found capable enough to cut my hair the day prior to my wedding, but I can say with certainty I was not disappointed whatsoever. Oday, the gentleman who cut my hair as well as my father’s, was as talented and outgoing as you could ask for in a barber. If you’re looking for a haircut or beard grooming in a welcoming yet professional atmosphere, this is your place!
-  - name: "Ryan Oulton"
-    rating: 5
-    date: "2026-06-05"
-    comment: |
-      Best place i have found in north Edmonton and sherwood Park. I looked for a long time before i found a place that feels like an old time barber shop. Hot towels on the face, clean straight razor cuts, great with the beard and the hair. Their attention to detail is impeccable and i have now been to all three of the barbers that work there. Ear, nose and eyebrow waxing makes me feel like a whole new man every time i leave. I swear if you need to know you are going to walk out feeling great and not have to worry about an average experience this is the place you want to go.
 ---

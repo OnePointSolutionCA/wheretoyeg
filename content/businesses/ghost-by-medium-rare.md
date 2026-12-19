@@ -22,8 +22,8 @@ hours:
 photos:
   - "/photos/ghost-by-medium-rare-g1.jpg"
   - "/photos/ghost-by-medium-rare-g2.jpg"
-rating: 4.2
-review_count: 232
+rating: 4.1
+review_count: 240
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -37,28 +37,27 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Tamara Knight"
     rating: 5
-    date: "2025-10-08"
     comment: |
       I’m not usually a fan of of mall foodcourts so so happy I tried these guys!! I absolutely the food, I got the Gouda Boy, Fries, gravy and a drink! Very impressed. Great sized portion (enough that I’m taking the rest home) the fries were beautifully crisp but not overdone, the burger… omg the burger was so damn good!! I will be back!
       Staff was very pleasant and helpful. I hope they stick around. Highly recommend if you’re in the mall swinging by and getting a bite to eat here!! You won’t regret it.
-  - name: "Logan Max"
+  - name: "AndyB"
     rating: 5
-    date: "2026-07-24"
     comment: |
-      Medium Rare serves up the best smash burgers in town. The patties have that perfect crispy edge, the buns are soft and buttery, and the sauce is incredible. My go-to is the Le Smash Original. Quick service, friendly staff, and great vibe. Highly recommend.
-  - name: "jacob spooner"
+      Stopped in for my annual visit to the mall (not a fan), but gotta say, if your in the vicinity of Southgate mall and like a burger, you have to try this place out.  The food impressed (had one of the burgers and fries), but what really got me was the portion.  I don't know.  Once in awhile I cave and hit a typical fast food place and can't believe what I get for what I pay (looking at you raunchy Ron's), but then you find a place like Ghost and sure, you may pay a couple of bucks more but you get so much more value in both taste and portion.  Anyways, just wanted to give them a shout out. If you're gonna pull the pin and go fast food, at the very least you are allowed to up the ante a touch and have a BETTER fast food experience.  Love yourself man!  But balance it all out with some greens from time to time will ya'.  Cheers!
+  - name: "Lisa Lola"
+    rating: 1
+    comment: |
+      How utterly dissapointing today to eat at ghost in the mall anticipating their fries aa I donr eat junk food often and their burgers are good I paid more than for new York fries 🍟 and than got these shitty coated fries . I specifically like to eat whole food although im aware they are cooked in grease . I asked the till girl she lied god I really hate a liar be better at customer service if you changed the fries change the picture post announcement.  I absolutely hate them now my stomach is upset and im out 10 dollars,expected them to last 2 meals . You won't get my money again.
+  - name: "L J"
     rating: 5
-    date: "2026-07-12"
     comment: |
-      Was sick of the other restaurants in the food court. Tried ghost as other coworkers recommended them. And it was great. The Chipotle chicken wrap was amazing and perfectly pair with the spicy fries. Perfect! Will keep returning here for food
-  - name: "Susuan Jen"
-    rating: 5
-    date: "2026-05-01"
+      I took a chance at trying something new, and I couldn't be happier.  One of the cooks was running the till and was very polite.  I ordered the AB wagyu burger and it was one of the best burgers I've had.  Burger alone was roughly $15 but im looking forward to the next one already.
+  - name: "JayAnthony"
+    rating: 4
     comment: |
-      This place is 🤍! Me and my husband tried their burgers for the first time and it didn’t disappoint. If you’re looking for a good quality burger, this is the spot at Southgate food court! The service was also amazing l, the girl (Esa, I think? sorry if I got it wrong got   from the order number) was super friendly and even helped us choose our burger 💫. And the person who made our burger, thank you so much. We’ll definitely be back!!!
-  - name: "Ken Sellar"
-    rating: 5
-    date: "2026-03-18"
-    comment: |
-      This place is freaking amazing! Best burgers and fries I've ever had. And that includes restaurants as well as food courts! I love the smash burger- so juicy and flattened out which gives a nice crispiness to the edges of the beef. And the truffle fries are out of this world! Crispy on the outside and tender potato on the inside. I want to try the parmesan fries which no doubt will blow me away, but I keep coming back to the truffle fries. If you haven't been here, beat a path to Southgate right away and have a lunch or dinner. It's all made fresh, too, not like A&W where the fries sometimes taste and feel like they've been sitting in a backroom somewhere, aging like some French wine. I just wish this place had a standalone restaurant somewhere where we could sit and eat with others experiencing the same thing.
+      The Gouda Boy Burger was recommended as a top seller. So I wanted to try it, the burger didn’t really have that much Gouda taste to it and the patty was on the dry side.
+      
+      I also order the fries which were really good and saved the review
+      
+      I probably should have order one of the basic burgers, harder to mess up.
 ---

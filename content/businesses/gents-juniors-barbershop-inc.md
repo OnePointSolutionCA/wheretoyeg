@@ -18,13 +18,13 @@ hours:
   wednesday: "8:00 AM–9:00 PM"
   thursday: "8:00 AM–9:00 PM"
   friday: "8:00 AM–9:00 PM"
-  saturday: "7:00 AM–6:00 PM"
+  saturday: "8:00 AM–6:00 PM"
   sunday: "9:00 AM–6:00 PM"
 photos:
   - "/photos/gents-juniors-barbershop-inc-g1.jpg"
   - "/photos/gents-juniors-barbershop-inc-g2.jpg"
 rating: 4.8
-review_count: 521
+review_count: 543
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -33,34 +33,39 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Matt MacDonald"
+  - name: "Dave K"
     rating: 5
-    date: "2026-07-11"
     comment: |
-      Heard about this hope through an Instagram add this morning. Went in for a haircut and I would HIGHLY recommend this place
+      I’ve been bringing my son and getting my own haircuts at Gents and Juniors for the past five years.
       
-      Very welcoming atmosphere, friendly staff, an awesome doggo wandering around I got pmtp play with while waiting and having a coffee.
+      Let’s start with my son. Before finding Julie, he would scream at the top of his lungs every time we took him to a different barber. Julie made him feel welcomed, comfortable and happy from the very beginning. That alone speaks volumes about the kind of person she is. We’ve continued coming back once a month for the last five years, and I wouldn’t think of going anywhere else.
       
-      I saw Carlie, and she was great. I wasn't sure what exactly I wanted. She helped me narrow in on what I wanted, and then pulled it off perfectly. I got a haircut, mustache trim, and nose wax. All were done excellently.
+      Julie is not only a great barber but also a genuinely good person. She’s friendly, treats her staff well and is always looking out for the people around her. Despite having such a high volume of customers, she’s somehow able to remember faces, names and the people who walk through her door. That personal touch goes a long way.
       
-      She also suggested some product for me, which I love.
+      The quality of her work speaks for itself. In a community like Fort Saskatchewan, where there’s seemingly a barber shop on every corner, consistently bringing customers back time and time again is no small accomplishment, especially as a small business owner.
       
-      Highly recommend! Amazing barber shop!
+      It’s unfortunate to see one-star reviews posted without much context or an opportunity for a business owner to learn from an experience, address an issue or make things right.
+      
+      We’ll continue supporting Julie and Gents and Juniors for as long as she’s cutting hair!
+  - name: "Melissa Trockstad"
+    rating: 5
+    comment: |
+      I have bringing my son here for years and he won’t go anywhere else. His hair always looks amazing and he leaves with such confidence. Everyone is very welcoming and very friendly. Julie has watched my son grow up and he loves chatting her up. Can’t forget to mention Dolly! She is the best dog ever! We are truly lucky to have this gem of a barbershop in Fort Saskatchewan.
   - name: "Jessie Rich (Chuckles)"
     rating: 5
-    date: "2026-07-11"
     comment: |
       Beautiful shop, cozy comfortable atmosphere and the staff make you feel like you're a part of the family. You leave feeling and looking your best. Shout out to Julie and her crew for breaking the mold. Special shout out to Dolly the shop dog. She's the sweetest.
-  - name: "howie vickers"
-    rating: 5
-    date: "2026-04-29"
+  - name: "Carolina Carrero"
+    rating: 1
     comment: |
-      had a great experience at this barbershop. From the moment I walked in, the owner greeted me warmly, spoke kindly, and made me feel welcome right away. I was offered a drink multiple times by both her and another staff member, which really showed how much they care about their customers.
-      The wait was only about five minutes, and the service was top-notch. The haircut turned out exactly how I wanted — clean, professional, and well done.
-      Amazing service, amazing atmosphere, and an amazing owner. I’ll definitely be coming back again and again.
-  - name: "Heath"
-    rating: 5
-    date: "2026-08-06"
+      I will never come back to this place, my son left this place in tears after what they did with his hair. The lady that made this horrendous mistake didn’t even apologize.
+      The pictures speak by themselves my son had a beautiful undercut and look what they did. 😡😡
+  - name: "Dohk"
+    rating: 2
     comment: |
-      New to town and needed to find a spot to take my kid. We booked in with Carlie through online booking which was slick and painless. The shop itself is well setup and a cool place to take the kid. The bonus in terms of vibes was a chill dog hanging out in the shop. The haircut is awesome and likely one of better ones my kid has had.  Which is saying something given they took the time to put a sweet doo on a 3 year old. I don’t have hair but if I did, I’d be getting my haircut here.
+      My barber in Edmonton is out of town and needed a cut before Monday so decided to give them a try based on the high ratings. Came in for a  high skin fade and asked not to take much off of the top. Showed a picture 3 times so I figured it’d be fine.
+      
+      The girl who cut my hair was clearly new to cutting hair so I don’t blame her but I think she needs more training before throwing her in alone. She needed to ask for help multiple times. And washing hair at a barber shop isn’t generally normal so I think that messed with the lengths while cutting.  The skin fade was perfect but the hair on top was very close to being a buzz cut. I’m still contemplating shaving my head to reset everything. This was 10 months of growing it to a specific length.
+      
+      I didn’t wanna say anything because she seemed nervous enough as is. But please watch the new barbers when doing specific styles.
 ---

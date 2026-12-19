@@ -24,43 +24,41 @@ photos:
   - "/photos/glass-doctor-of-edmonton-g1.jpg"
   - "/photos/glass-doctor-of-edmonton-g2.jpg"
 rating: 4.7
-review_count: 601
+review_count: 635
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "windshield"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Marjorie Thomson"
+  - name: "Howard Ng"
     rating: 5
-    date: "2026-08-06"
     comment: |
-      My husband and I are very pleased that we chose Glass Doctor to replace our 3 broken window panes. Yarik and Anatolii the installers were so friendly and professional. The work they did was excelled and better priced than other companies we had do estimates. They cleaned all the new windows panes both inside and out and even put the blinds back up which was such a kind thing to do for us as we are seniors. I would highly recommend Glass Doctor for any windows or window repairs you need done in your home.
-  - name: "Sherlene Brown"
+      I highly recommend Glass Doctor.  Exceptional service from the start to completion.  Teresa who took my initial call gave me clear information of what was required,  and booked me in immediately.  Sal who did the estimate was friendly and professional.  Alex and Anatoli who installed were excellent.   They took extra effort to explain the process,  clean up the site, and explained the work done.
+  - name: "Doug York"
     rating: 5
-    date: "2026-06-10"
     comment: |
-      I had an excellent experience with Glass Doctor. Tanya and Teresa provided outstanding customer service from start to finish. They were friendly, professional, knowledgeable, and kept me informed throughout the entire process. The repair was completed quickly and efficiently, exceeding my expectations.
+      I selected Glass Doctors to replace a number of my sealed window glass units that had failed. They sent Sal to measure and quote immediately and provided written confirmation requesting authorization to proceed.  The glass windows needed to be manufactured to meet exact replacement specs.
+      A month later the order was ready and work was scheduled.  The two gentleman sent to complete the replacement arrived exactly on time and did an excellent job.  They were pleasant and cleaned up well on completion.
+      I recommend this firm for renovation window work. Prices were good value.
+  - name: "Sarah"
+    rating: 5
+    comment: |
+      I had an excellent experience with Glass Doctor of Edmonton. The service was very good, everything was handled on time, and I have absolutely no complaints.
       
-      Their attention to detail and commitment to customer satisfaction made the experience stress-free and enjoyable. Thank you, Tanya and Teresa, for your exceptional support and for making the repair process so smooth. I highly recommend Glass Doctor to anyone looking for fast, reliable service and excellent customer care.
-  - name: "Karen Kennedy"
-    rating: 5
-    date: "2026-07-19"
-    comment: |
-      I needed to replace one section of my  large window due to a cracked inside window.pane and I wanted a piece of glass for the top of a drywall desk area as it always needed repainting as impossible to keep free of nicks. They came to measure, provided detailed quote with options for my budget, product was manufactured to the size I needed and Tanya was very accommodating to my schedule for the install. Taylor was very efficient on the install. I am very happy to have it done.  I would definitely use Glass Doctor again.
-  - name: "N L"
-    rating: 5
-    date: "2026-06-19"
-    comment: |
-      One word: AWESOME!!
+      What I appreciated most, however, was the staff. Everyone was very considerate, helpful, and understanding. I would especially like to mention the lady who assisted me. She was very kind and accommodating, and she took my circumstances into consideration when arranging things for me.
       
-      Best price and service. Broken glass cleaned out of everything. I appreciate the fast and friendly service.
-  - name: "Sinead Farrelly"
-    rating: 5
-    date: "2026-06-26"
+      I really appreciated the time and attention she gave me. It was a pleasure dealing with someone so thoughtful.
+  - name: "Mangalika . T. P"
+    rating: 4
     comment: |
-      I couldn't be happier with the service I received for my windshield replacement. The team was friendly, welcoming, and professional.
-      The replacement itself was completed much faster than I expected, without compromising on quality. The workmanship was excellent, and my new windshield looks perfect. It's clear they take pride in what they do and genuinely care about providing great customer service.
-      If you're looking for a company that's fast, friendly, professional, and delivers top-quality work, I highly recommend them.
-      I wouldn't hesitate to use them again or recommend them to family and friends.
+      I have used Glass Doctor twice, and both experiences have been excellent\. The administrative team is prompt, reliable, and very efficient with communication\. Since I am unable to answer phone calls while at work, I really appreciated their willingness to communicate everything through email, making the entire process much faster, easier, and more convenient.
+      
+      Taylor, the technician who came to repair my window, was friendly, professional, and efficient\. He completed the job quickly and did an excellent job.
+      
+      I truly appreciate the outstanding customer service, professionalism, and quality of workmanship\. I would highly recommend Glass Doctor to anyone looking for reliable and hassle\-free glass repair services.
+  - name: "Jared Janotta"
+    rating: 5
+    comment: |
+      Had a couple of our basement windows crack on us. We called a few places and found Glass Doctor to be the most fair pricing for these windows to be fixed ~$180 each. They also were able to turn these around in ONE day for us luckily as that cannot always be done but they did so Full 5 Star Review Here! Thanks!
 ---

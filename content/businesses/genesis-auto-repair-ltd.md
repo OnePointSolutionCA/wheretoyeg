@@ -6,7 +6,7 @@ subcategory: "mechanics"
 neighborhood: "Mill Woods"
 address: "9827 33 Ave NW, Edmonton, AB T6N 1B6"
 rating: 4.9
-review_count: 173
+review_count: 174
 tier: "featured"
 phone: "(780) 244-8989"
 website: "http://www.genesisautorepair.net/"

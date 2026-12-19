@@ -20,7 +20,7 @@ hours:
   sunday: "11:00 AM–5:00 PM"
 photos: ["/photos/gentlemens-barbershop-1.jpg", "/photos/gentlemens-barbershop-2.jpg", "/photos/gentlemens-barbershop-3.jpg"]
 rating: 5
-review_count: 9
+review_count: 24
 price_range: "$$"
 amenities:
 
@@ -32,22 +32,22 @@ reviews:
     rating: 5
     comment: |
       Took our boys to get their hair cut. JR did an amazing job. Very patient with the kids.  Clearly experienced. Very friendly, great atmosphere and professional! We’re from out of town but I will be stopping here anytime I need a cut if I’m in the area!
-  - name: "Jay Aboughoushe"
+  - name: "Shaun Comrie"
     rating: 5
     comment: |
-      Went in day before a big event and Ryan lined me up perfect. All the staff were professional, welcoming, and very friendly. This will definitely be the only shop I’m cutting at from now on !
-  - name: "Tim Leshuk"
+      Can't say enough good things about this shop, tried alot of different places around the city and finally found gentlemen's barber shop.
+      The first time I visited it was just the co-owner RJ there and I was very impressed. Really nice guy and a great barber.
+      The second time just as impressed, AJ cut my hair and the way he was flairing his scissors and comb it was apparent he was an amazing barber and really cared about the final product. Also a really nice guy, a gentleman you could say.
+      Being a business owner myself in this city I like to give praise when it's due. If you're looking for a new barber definitely check these guys out they won't disappoint.
+      I will also note the place is cleaner than clean and you don't see that alot.
+  - name: "phill palm"
     rating: 5
     comment: |
-      Great haircut and beard touch up from JR! Found my new barber shop, thanks
-  - name: "Ak"
+      Great service great haircut and shave. Highly recommend
+  - name: "ARMAAN JOSHI"
     rating: 5
     comment: |
-      Had a great experience at Gentleman’s Barbershop! The shop is still pretty new, but you can already tell they’re putting a lot of effort into creating a great atmosphere and giving customers a quality experience.
-      
-      J.R. did an amazing job on my haircut. He took his time, paid attention to the details, and actually listened to what I wanted. You can tell he's very passionate takes pride in his work and genuinely cares about making sure you leave looking your best.
-      
-      Definitely recommend checking out Gentleman’s Barbershop. J.R. is a great barber and I’ll definitely be coming back!
+      Today I got a haircut at Gentlemen’s barber shop and they are so good not only with haircut, but also with customer service and overall service, I highly recommend this place if you are looking to get you haircut done
   - name: "Joel B."
     rating: 5
     comment: |

@@ -24,7 +24,7 @@ photos:
   - "/photos/glasgow-window-cleaning-services-inc-g1.jpg"
   - "/photos/glasgow-window-cleaning-services-inc-g2.jpg"
 rating: 5.0
-review_count: 137
+review_count: 145
 amenities: []
 tags: ["edmonton", "windows"]
 active: true
@@ -32,29 +32,25 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Tara Gainer"
     rating: 5
-    date: "2026-06-03"
     comment: |
       Absolutely outstanding experience! From booking to completion, everything was seamless. The crew was punctual, respectful of my home, and went above and beyond to ensure my gutters were completely cleaned and functioning properly. They even cleaned up all debris afterward, which I really appreciated. It’s rare to find a company that takes such pride in their work—highly recommend!
   - name: "Sarah Raymond"
     rating: 5
-    date: "2026-07-17"
     comment: |
       Such a kind friendly team that was extremely accommodating, professional and FAST!
       They were very reasonable with their prices and I’ve never seen the gutters look this good!
       Saving their number for any future projects they can assist with 🙌🏻
   - name: "Kylee Russell"
     rating: 5
-    date: "2026-06-26"
     comment: |
       Hired this company to come clean my gutters and they were excellent! Showed up early, very friendly, reasonable pricing. Would highly recommend.
-  - name: "Carol"
+  - name: "Melissa Canu Starosta"
     rating: 5
-    date: "2026-07-14"
     comment: |
-      Kimano and Leanne went beyond my expectations when it came to doing the exterior and interior of my windows.  They were pleasant and accommodating.  They showed respect and definitely knew the job. Highly recommend them and will definitely call them again .   Thank you!🙏🏻
-  - name: "Brianne Baxandall"
+      Kmano is detailed-oriented and professional. He was easy to get a hold of and was quick to respond to follow up discussions. We are very pleased with our new window and he ensured that everything was cleaned up well after the install. We would highly recommend him.
+  - name: "Jack D"
     rating: 5
-    date: "2026-04-17"
     comment: |
-      Hired them for gutter and window cleaning. Great job. Professional service. Good communication. Prompt booking. Really appreciate their attention to detail and accurate estimate.
+      I called GWCS yesterday for gutter cleaning service and Kmano came today. He took pictures before and after cleaning and I saw how nasty my gutters are. Kmano did an awesome job! He is very easy to deal with, respectful and they have an affordable price.
+      I will definitely hire him again in the future and 100% recommended. Thank you so much Kmano for your great service.
 ---

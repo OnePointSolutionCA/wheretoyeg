@@ -24,37 +24,32 @@ photos:
   - "/photos/glasses-to-go-ltd-g1.jpg"
   - "/photos/glasses-to-go-ltd-g2.jpg"
 rating: 4.8
-review_count: 27
+review_count: 30
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "eye-care"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Phyllis Hennig"
+  - name: "Sherry Schaefer"
     rating: 5
-    date: "2026-06-06"
     comment: |
-      Love love love the frames Christine offers. She knows my style and 100% delivers! The quality of her lenses are reasonable and amazing for someone like me with low vision.
-  - name: "Kelly M"
+      Christine at Glasses to Go was an angel for me. I have such trouble finding professional looking glasses that fit my smaller frame. Often I have been encouraged to buy kids glasses which is so frustrating. When I talked to her she simply said “ I got you girl!” And right away I felt confident I would  get the  exact right pair. And that she did! They fit great, the progressives are perfect, and I look great with them. Christine is professional and caring with a desire to make sure the customer is happy. Just an excellent experience all the way around!
+  - name: "Stacey Vanthuyne"
     rating: 5
-    date: "2026-01-12"
     comment: |
-      I've been using Glasses To Go for over 20+ years, and they never fail to impress! The selection of frames is outstanding—always fresh, high-quality options from classic to trendy styles that aren't easy to find elsewhere. What really sets them apart is the expert advice from the owner and Optician. Christine takes the time to understand your face shape, lifestyle, and preferences, then guide you to frames that truly flatter and feel comfortable. No rush, no pressure—just thoughtful, spot-on recommendations every time. I've (also my husband who uses their services) gotten SO MANY compliments on my glasses over the years, all thanks to her help. Exceptional service, care, and results. 5 stars aren't enough—highly recommend!
+      Love my new view!
+      Thank you Christine for your help in choosing my new frames and getting the best lenses for my prescription! Never have I had such light and thin lenses. Christine is amazing. Knowledgeable, accommodating and once ordered, quick to get me my new glasses. Love them, thank you!
+  - name: "Wendy Smith"
+    rating: 5
+    comment: |
+      I am thrilled with my glasses. I have a very strong prescription, small face and need progressives. Normally that limits my choices. Glasses To Go had a huge selection to fit my needs. My glasses have gone from something I “have” to wear, to something I “love” to wear! And zero adjustment time!
   - name: "Kim Clayton"
     rating: 5
-    date: "2025-12-17"
     comment: |
       I've been buying my glasses from Christine for well over 10 years. She always has the newest styles and a great variety. I usually find myself with multiple frames I love. She has a talent for selecting frames that suit you the best. And that sometimes pushes you out of your comfort zone in a great way. I've loved all of my glasses and look forward to buying new ones!
-  - name: "Christine Kelm"
+  - name: "Phyllis Hennig"
     rating: 5
-    date: "2026-01-01"
     comment: |
-      Christine came recommended to me by a friend.  I had been struggling to adjust to using progressives at work and despite trying 2 different glasses,  it was still not working for me.   Christine took a long time talking to me, asking about my work environment and then made her recommendations.  I just received my glasses and they work great.  You can tell she loves what she does.
-  - name: "linda shields"
-    rating: 5
-    date: "2026-03-08"
-    comment: |
-      Christine is an amazing lady and a master at her craft. Her talent and knowledge for helping you find the perfect frame, is unmatched.
-      She also provides great customer service, because she cares.
+      Love love love the frames Christine offers. She knows my style and 100% delivers! The quality of her lenses are reasonable and amazing for someone like me with low vision.
 ---
