@@ -7,7 +7,9 @@ export const dynamic = "force-dynamic";
 
 // Senders Moe asked to block (2026-12-01): Coast2Coast First Aid/CPR keeps
 // resubmitting. Their requests get a normal "ok" but no email is sent.
-const BLOCKED_EMAIL_PARTS = ["globalcitationshub.com", "c2cfirstaid"];
+// 2026-12-18: thereisnomoat.fyi sent 20 bulk citation submissions in one
+// afternoon (none in Edmonton), each from a made-up mailbox on that domain.
+const BLOCKED_EMAIL_PARTS = ["globalcitationshub.com", "c2cfirstaid", "@thereisnomoat.fyi", ".thereisnomoat.fyi"];
 
 function isBlocked(businessName: string, email: string, website: string): boolean {
   const e = email.toLowerCase();
