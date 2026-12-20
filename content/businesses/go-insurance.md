@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/go-insurance-1.jpg", "/photos/go-insurance-2.jpg", "/photos/go-insurance-3.jpg"]
 rating: 4.8
-review_count: 1754
+review_count: 1786
 price_range: "$$"
 amenities:
 
@@ -28,24 +28,28 @@ tags: ["edmonton", "insurance"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Paula Power"
+  - name: "Naveen Chopra"
     rating: 5
     comment: |
-      My experience with my insurance agent, Joel, has provided outstanding service.  To start with he is always reachable through email which he answers almost immediately.  As well through phone calls.   His knowledge and courtesy is second to none.  I truly appreciate all he has helped me with and would recommend him to anyone looking for coverage
-  - name: "John Granger"
+      It has been a wonderful experience dealing with Go Insurance. There I dealt with Sarthak Batra for Home & Auto Insurance. He has incredible knowledge & experience. The way he explained the details of every single thing, I was never been told like that from last 13 years. He helped me to secure a much better coverage suitable for my needs at very competitive price. Another great thing is that they always respond in a timely manner.
+  - name: "Omid Shayesteh nia"
     rating: 5
     comment: |
-      I can honestly say That Lisa Maggrah is very professional and I would recommend everyone to see her, The experience I had it goes without saying was exceptional. The knowledge that she provided made it very clear and easy for me. Lisa is well spoken and deserves to be noticed if anyone deserves anything it would be this individual thanks again Lisa awesome job. I see a promotion coming your way.
-  - name: "Dove Feather"
+      I had a great experience working with Nancy at Go Auto Insurance. She was very helpful, patient, and professional throughout the entire process. I had several questions and some additional documentation to sort out, and Nancy took the time to explain everything clearly and help me get the policy finalized.
+      
+      She was responsive, knowledgeable, and genuinely helpful from start to finish. I really appreciate her effort and excellent customer service.
+      
+      Thank you, Nancy, for making the process much easier! Highly recommended.
+  - name: "Sharp Finish Construction George"
     rating: 5
     comment: |
-      We have been dealing with Go Insurance for ever that I can't even remember how long it's been. They have been great and Having Lisa Maggrah as a broker has been great. She has saved us a lot of money and kept our best interests as a priority. You're in good hands with Go Insurance and Lisa. Thanks :)
-  - name: "Mark Olsson"
+      Sarthak Batra did an amazing job setting up all of my insurance policies. What sets him apart is his responsiveness every single time I call, he picks up the phone right away. Reliable, fast, and easy to work with. 5 stars without hesitation!
+  - name: "Erin L"
     rating: 5
     comment: |
-      I wanted to drop a line about how great Rachel Schamber is.  She is extremely knowledgeable.  She holds herself to a high standard of integrity and is fantastic to deal with.  I highly recommend her.
-  - name: "Chris Kim"
+      The care and service I received from Joel was wonderful. He helped me navigate and was also a great advocate for me as I tried to manage my Uncle’s account after his passing. I’m so grateful Joel made this as manageable as possible with an outcome I’m happy with. Thanks again Joel!
+  - name: "Jason Findlay"
     rating: 5
     comment: |
-      Navjot is amazing! She was so patient with all my questions and got me everything I needed fast! In fact, I was the one being slow! She even got back to me on a Saturday and I didn't even see it as I just didn't consider she would get back to me on a weekend. I'm super happy with her service! Thank you Navjot!
+      I had a great experience working with Go Insurance, specifically with Rachel S. I've been dealing with her for a few years. She is always friendly and very much helpful throughout the entire process. She always takes time to explain my coverage, answer all of my questions, and make sure I understood my options. I really appreciated her patience and excellent customer service. I would definitely recommend her to anyone looking for help with their car insurance!
 ---

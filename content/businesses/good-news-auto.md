@@ -24,7 +24,7 @@ photos:
   - "/photos/good-news-auto-3.jpg"
   - "/photos/good-news-auto-g0.jpg"
 rating: 4.5
-review_count: 608
+review_count: 615
 price_range: "$$"
 amenities:
   - "General Repair"
@@ -38,20 +38,30 @@ reviews:
     rating: 5
     comment: |
       Amazing experience. This not-for-profit is exactly what the community needs. Good company run by good people doing good things. I am beyond satisfied and will use their services for all of my future mechanical needs. I will also be recommending it to anyone that asks.
-  - name: "Francesca Roznicki"
+  - name: "Markus"
+    rating: 4
+    comment: |
+      Hey Chris, I want to let you know how much I enjoy supporting good news auto with my vehicle repairs. I have been coming for a couple years now and always great service. Today was no exception, but I feel I should let you know that there was some very unprofessional talk between the front staff, and it sounded like it was directed at management. I felt like saying something, but decided not to as it's not my place. But I wanted to let you know that there were several people waiting this morning and I am certain I was not the only one who heard it.
+      
+      Concerned Customer wishing to remain anonymous
+  - name: "Vanessa Nelson"
     rating: 5
     comment: |
-      I had a great experience with Good News Auto! I took a vehicle in for a pre purchase inspection and they were very thorough in their analysis. Unfortunately I didn’t buy the vehicle as they found a lot of issues, but I also called the next day and they gave me a lot of free advice which I appreciated. I found them to be a bit more expensive than the other shops on the area, but all around, great crew working here!
-  - name: "Lucas Zhang"
+      Myself and my family have been coming here for years. I recommend everyone I know. Their prices are reasonable and the technicians are honest about immediate work required. Earlier this year they had saved my car, had they not notified me of the recalls applicable on my car that were covered under manufacturer warrenty I would have had to get a new vehicle. They even provide you a loaner vehicle for free if needed. Overall great service and staff, knowledgeable, good ethics and they even raise money for charity. Stop shopping around and go here.
+  - name: "Ryan Laird"
     rating: 5
     comment: |
-      I went to Good News Auto for the first time for an oil change service. The place was easy to find and parking in front of the shop was easy, too. Chris and Shelene were very nice and professional. I felt welcome and that they took pride in the work they do. They told me the price and estimated time needed to get it done up front and I was able to sit in a couch and stay cool on the hot day while waiting. The service was completed on time and they did not try to sell me anything I did not need. My keys were returned to me after the payment and my vehicle was right there in the parking lot. I started the vehicle without any problems. I did notice a smell of oil/gas in the air which went away as soon as I opened the windows. I also noticed that they put a new sticker on the windshield to remind me of when the next service is due. I believe I will come back when I need to have my vehicle serviced again.
-  - name: "stuart ross"
-    rating: 5
+      Always been fast, polite, communicative, and overall good to me. Last time I managed to throw my keys into my trunk and close it for some reason. They got it out real quick and didn't even make me feel more stupid than I already did lol
+      
+      Worth saying too, they caught that some of my wiring was backwards. The dial for my lights goes: off - headlights and interior lights - interior lights only, when it should be: off - interior lights only - headlights and interior lights. It works fine, just weird. They gave me the option of fixing it if I wanted, rather than going ahead with it and trying to charge. I've had the opposite issue in the past - mechanics doing extra and charging, like an undercoat even though I already had one recently. I appreciate the recognition that the car was working fine, and giving options.
+  - name: "Elizabeth"
+    rating: 1
     comment: |
-      This place is so great to deal with,  from the moment I called to book an appointment all the way through to payment. I've been looking for a new shop to maintain my suv and I'm positive this is the last place I will go. I was met at reception with pleasant smiles for all the front end staff,  Chris the owner popped out to say hello, my appointment time was just that and not a drop off time. My vehicle was serviced as I requested,  at the time I was booked in for and requested services were completed in a timely fashion.  Don't second guess going to Good News Auto, call and book in today.
-  - name: "danny CrackChipRepair dot com"
-    rating: 5
-    comment: |
-      This is a little gem tucked away on Argyle Road. They are very accommodating, polite, clean, efficient. This is my new go to place and I highly recommend.
+      The level of unprofessionalism that this shop displays is unbelievable.
+      I expected to trust them to do a simple winter tire changeover. I was wrong.
+      One of the tires FELL OFF not even 100km later. If it had happened less than 5 minutes previous, I would have been on the highway.
+      When I told good news to correct their mistake, they not only tried to blame ME for the tire coming off, but tried to get even more money from me because the tire that came off had caused other damage. After fighting with them on it, the owner had the AUDACITY to refuse to waive the charge based on what had happened, but agreed because I have a family member that has gone there for a few years. WHAT???? You could have killed me and someone else!
+      
+      If you are looking for a trustworthy shop, this one is no longer it. The quality of work and any care towards customers has fallen off of a cliff since the ownership changed (I personally know the previous owner and it would have never escalated to this).
+      You literally can't trust this shop to change a tire. Find somewhere else, for your own safety.
 ---

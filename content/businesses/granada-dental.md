@@ -5,8 +5,8 @@ category: "medical"
 subcategory: "dentists"
 neighborhood: "Sherwood Park"
 address: "101 Granada Blvd #201, Sherwood Park, AB T8A 4W2"
-rating: 4.9
-review_count: 309
+rating: 5
+review_count: 328
 tier: "featured"
 phone: "(780) 464-6266"
 website: "http://www.granadadental.ca/"
@@ -14,32 +14,35 @@ google_maps: "https://maps.google.com/?cid=8670664804111117342&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/granada-dental.jpg"
 reviews:
+  - name: "Kim Smadis"
+    rating: 5
+    comment: |
+      Absolutely amazing experience! Even though my case is extensive and very difficult, I saw Dr. Chet Kumar, who took the time to explain everything and did extensive testing to determine a go forward plan which was not just me spending money on options that may not work in the long run! He was very transparent on options, and recommendations.
+      
+      From booking the appointment online, to the front desk, assistant and everyone working there, it was amazing service that was professional, and thoughtful with the best outcome for the patient!
+      
+      Highly recommend!
+  - name: "Tarandeep K Shergill"
+    rating: 5
+    comment: |
+      I’ve had a wonderful experience at Granada Dental. Dr. Milan and the entire team have always been kind, professional, and welcoming. Dr. Milan takes the time to explain everything clearly and makes sure I’m comfortable throughout my appointments. I really appreciate how thorough and attentive he is, and I’ve always felt that my concerns were listened to and taken seriously.
+      
+      The staff are also incredibly friendly and helpful, which makes every visit a positive experience. I would definitely recommend Dr. Milan and the Granada Dental team to anyone looking for a dentist they can trust!
   - name: "Hannah Smith"
     rating: 5
     comment: |
       Great place! The staff is excellent, the front desk staff are some of the kindest people I've had the pleasure of dealing with. Very thoughtful, I feel like I am being treated like a human being rather than just a number. They are incredible with our kids. Very transparent, there's no pressure to do things that are unnecessary.  Straight forward and honest. Such a breath of fresh air. So glad we found them!
-  - name: "Dylan R"
+  - name: "Ashley Douglas"
     rating: 5
     comment: |
-      Incredible experience. Very professional and quick service. Fast availability and easy to work with. Sorted out insurance for me. Camiesha is highly skilled and very gentle. She boosted my daughter's confidence in dentistry again after a poor experience she had with a prior clinic.
-      
-      I cannot say enough good things. I'm so glad I found Grenada Dental. Will continue to visit long term with the whole family.
-      
-      -Dylan
-  - name: "Aaron Cadieux"
+      I broke my tooth a couple weeks ago and the pain got so bad I couldn't handle it anymore I finally got the courage to go to the dentist as iam extremely scared of the dentist and get very bad anxiety. When I informed the office about my fear they where very kind and caring. They got me booked in fast for an extraction. They where patient, when I was having bad gag reflex for the x rays and didnt make me feel bad when I just couldn't do it. The staff are very friendly and knowledgeable. Office is clean too! Happy to have found a dentist that doesn't judge you because you have bad teeth or a fear. I will definitely be going back!
+      Thank you so much to all the staff. And the Christmas decorations look so good too
+  - name: "Tegan Pasitney"
     rating: 5
     comment: |
-      "That was fun.  Oh yah, 5 stars ⭐⭐⭐⭐⭐...certified fresh  ~Ted Lasso "
-      
-      The staff is kind , accommodating, and easy to work with. Dental advice is honest and clear and no unnecessary work done. Dr. Khangura is pleasant, gentle, and explains everything clearly while he works.  Happy we have moved our entire family here.
-  - name: "Dk Singh"
-    rating: 5
-    comment: |
-      I had great customer service . Ravneet helped in explaining my benefits and approvals taken in timely manner. Dr Milan and his team is excellent.
-  - name: "Marisa Scarbeau"
-    rating: 5
-    comment: |
-      This place has given me the BEST dental experiences I have ever had. The entire team is always so friendly & helpful. Dr. Jessica is the first dentist I have had who actually talks me through procedures and explains my options to help me decide what is best. They always check with insurance when wanting to do something "big" and make sure that their patients get the best financial outcome they can provide. Monica does such a gentle cleaning and doesn't rush when I am feeling anxious. I highly recommend Granada Dental.
+      I have been attending Granada Dental for 10+ years and have always been treated with kindness and respect by all staff employed.
+      Dr. Milan is an exceptional dentist, who has consistently made me feel comfortable in his chair, and their hygienists and assistants are always so lovely to chat with.
+      Thank you Granada Dental!
 hours:
   monday: "8:30 AM–4:00 PM"
   tuesday: "8:30 AM–7:00 PM"

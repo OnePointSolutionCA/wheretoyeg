@@ -29,9 +29,13 @@ tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Diana T"
+    rating: 5
+    comment: |
+      Nicole T. Is amazing. I haven't had lashes in a few years and didn't know exactly what I wanted. I explained chaoticly and she fully understood the assignment! These are probably the best looking lashes I have had. She's professional with the right amount of bestie energy.
+      Thank you Nicole! Can't wait to see you for my fill! Ugh I can't get over how much I love these. Oh, hybrids, is what I have.
   - name: "Brittany Robinson"
     rating: 5
-    date: "2026-04-24"
     comment: |
       I had such an amazing experience today! From the moment I walked in, Jessica made me feel completely comfortable and taken care of. Her knowledge and professionalism really stood out, and she explained everything in a way that made me feel confident in the treatment.
       
@@ -39,24 +43,16 @@ reviews:
       The massage alone was so relaxing, I didn’t want it to end. You can tell she truly cares about what she does and takes pride in her work.
       
       I’ve already booked my next appointment and can’t wait to go back. Highly recommend!
-  - name: "Lacey Bielak"
+  - name: "Angie Williams"
     rating: 5
-    date: "2026-02-13"
     comment: |
-      Glowexx is my go-to for everything beauty in Spruce Grove! I regularly get my lashes done here, but I have also been for facials and body sculpting. My experience has always been elite! The vibe is relaxing and welcoming and there’s always fun conversation between everyone. Pricing for all the services I’ve had have been very affordable as well. Absolutely love it here!
+      I’ve been a customer for years.  Best lashes by Mel and absolute best facial treatments by Jess Darby.  These two women are professional, supportive, and just wonderful.  Would recommend 10 out of 10 times.
   - name: "Sarah"
     rating: 5
-    date: "2026-06-05"
     comment: |
       Updating my review from 1 star to 5! My first experience here with Kayla was absolutely horrible. The owner/manager reached out and I ended up going for a facial to give them a second chance and now I am hooked! I've rebooked twice now! Jess is a facial goddess and gave me great advice that was easy to follow and actually worked for my skin. Can't wait to enjoy that relaxing experience again!
-  - name: "Sandra Bayrock"
-    rating: 5
-    date: "2026-03-20"
+  - name: "Melanie Robinson"
+    rating: 3
     comment: |
-      This salon is fantastic! I’ve been coming in regularly for facials as well as eyebrow and lip waxing, and they always do an amazing job. The atmosphere is relaxing, the staff are wonderful, and they truly care about their clients. I always leave feeling refreshed and looking my best. Highly recommend!
-  - name: "Christyna Blish"
-    rating: 5
-    date: "2026-07-25"
-    comment: |
-      I seen Kayla for an eyebrow wax and tint and she was amazing! She did such a great job. Highly recommend. And a great price!
+      I went back and forth on whether or not to make a review however, it bothered me enough to do so. I went to get a lash fill and where normally, I can relax and have a quick nap - which doesn’t happen very often as a mom, did not happen at this appointment. It was my first time here as I have a different lash lady that travels down to the area every month. I laid down on what looked to be some sort of towel under my head which ultimately became very uncomfortable and hurt my head during the appointment, I had to keep moving my head to try to relieve some of the pain. Then when I did fall asleep, it was short lived as I  was woken up by a loud vacuum, one of the other girls decided to vacuum during my appointment, right beside me, even hit the table slightly I was laying on and when they (I’m assuming from sounds) emptied the vacuum into the garbage, the garbage lid made a loud sound that startled me as well. When I let out a frustrated sigh, I couldn’t see the faces of the girls working but the one with the vacuum said sorry and it sounded like the one who was doing my lashes chuckled a little. Very disappointing experience.
 ---

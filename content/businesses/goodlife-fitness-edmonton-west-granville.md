@@ -31,28 +31,51 @@ tags: ["edmonton", "24-7-gyms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Lorna Smith"
+  - name: "Lukas Waldner"
     rating: 5
-    date: "2026-04-17"
     comment: |
-      I’ve had a great experience at GoodLife West Granville. The staff are amazing—always friendly, welcoming, and helpful. They really make the gym feel comfortable and motivating to come to.
+      Great place to workout.
       
-      The only thing I’d love to see improved is some updated equipment and a bit of an overall uplift/refresh to the facility. With newer machines and some upgrades, this location would be even better.
+      Staff is overall friendly and helpful, Limo was exceptional. Loved the free personal training session I had with Devon, he’s very knowledgeable and would definitely go for another highly recommend.
       
-      Overall, the staff are what make this gym stand out, and I appreciate all their hard work every day.
-  - name: "Charis Angeline"
-    rating: 4
-    date: "2026-06-11"
+      Facilities are overall well kept. Machines/benches/weights in good shape, solid stretching and turf area, change rooms are clean with good size lockers and the sauna always works!
+      
+      One of the best GoodLifes I’ve been to
+  - name: "Gabrielly Ribeiro"
+    rating: 5
     comment: |
-      I appreciate the excellent customer service and friendly environment at GoodLife Granville. However, as many mentioned there are quite a few drawbacks every time I choose to workout at this location.
+      The staff is great! Special thanks to Stephanie and Mia, who are amazing personal trainers, professional, supportive, and very motivating. I'm already noticing a difference in my energy and overall well-being.
       
-      There are a very limited selection of machines for the amount of members who come in - almost every hour is peak hour.
+      Also, a special mention to the lovely woman at the front desk (I'm sorry I can't remember her name!). She's always so helpful and welcoming.
       
-      In addition to limited machines, many are out of order and have not been repaired in almost a month.
+      Such a great team!
+  - name: "Micheal Leblanc"
+    rating: 2
+    comment: |
+      The gym is generally ok as far as the equipment goes. Hasn't been too busy to get a workout in. Most equipment is adequately maintained. Staff are generally friendly and will offer a greeting and farewell. It falls short when it comes to the facilities - the washroom never has all taps functioning. A soap dispenser was completely missing on the side that did have working taps. The water fountain outside the washroom dispenses hot water. The sharps disposal was overflowing. It's unclear if the workout area floors have ever seen more than a gentle sweep. The recycles bin was spilling out onto the floor. Not convinced it is overall worth the cost as your gym when other options are considered.
+  - name: "Mike Farrell"
+    rating: 5
+    comment: |
+      I’ve been a member at GoodLife Fitness Winterburn for close to a year now, and I’ve had such a great experience.
       
-      The dry sauna had been out of service for some time and now that it is repaired, it is rarely turned on. This can be inconvenient as it takes too long to wait for it to heat up.
+      The morning staff are always approachable, friendly, and welcoming
       
-      For a gym that claims to have excellent standards, this location is quickly falling below.
+      They give off such a positive vibe that it makes coming to the gym in the morning something to look forward to.
       
-      The only reason I come here is the convenience of location but the downsides are making it less and less appealing to come. I hope that changes come soon!
+      The atmosphere is great, the staff are always willing to help, and you can tell they genuinely care about creating a welcoming environment for members.
+      
+      It’s the kind of gym where you feel comfortable and motivated every time you walk through the doors.
+      
+      A big thank you to the entire morning crew for making GoodLife Winterburn such a great place to work out.
+      
+      Keep up the great work\✌️
+  - name: "Amar Sehgal"
+    rating: 5
+    comment: |
+      I've been traing with Wayne since June 2026 and I honestly couldn't be happier with my results.  In just a few months I've lost inches and pounds, gained strength and feel better and more confident than ever!
+      What sets Wayne apart is that he goes over and beyond our 2 sessions a week.  He checks in on my nutrition and protein intake.  He makes sure I am properly fueled for our workout  I have back issues and he incorporates my physiotherapy exercises in our training!
+      
+      His dedication and genioune care for my progress is what makes him so special.  He believes in me even on the days I dont believe in myself.  I wouldn't be where I am today without his motivation and support!
+      
+      If you are looking for a trainer who truly cares and goes the extra mile - i cant recommend Wayne enough!
 ---

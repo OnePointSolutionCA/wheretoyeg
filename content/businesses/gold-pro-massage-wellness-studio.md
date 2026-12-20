@@ -24,42 +24,45 @@ photos:
   - "/photos/gold-pro-massage-wellness-studio-g1.jpg"
   - "/photos/gold-pro-massage-wellness-studio-g2.jpg"
 rating: 4.9
-review_count: 323
+review_count: 351
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "day-spas"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Michael Dahl"
+  - name: "Azadeh Alijani"
     rating: 5
-    date: "2026-06-12"
     comment: |
-      I’ve been coming to Gold Pro Massage consistently for the past few years now, and I can't recommend them enough. Every single visit has been excellent. The staff is professional, the atmosphere is clean and relaxing, and they really take the time to focus on what your body needs. It’s hard to find a place that maintains this level of quality and consistency over the years, but they nail it every time. If you're looking for a great, reliable massage, this is the spot.
+      I had a wonderful experience! The massage therapist Maple, was extremely professional, knowledgeable, and caring. Gold pro staff made me feel comfortable, relaxed, and well taken care of throughout the entire session. Their attention to detail, gentle approach, and genuine care made a big difference. I am very happy and satisfied with the service I received. I truly appreciate their kindness and professionalism. I highly recommend them to anyone looking for an excellent massage experience. I will definitely be coming back!
+  - name: "Paige Gueutal"
+    rating: 5
+    comment: |
+      I cannot recommend Maple at Gold Pro Massage enough!! I have been to multiple massage clinics over the years, and I can honestly say I have NEVER walked out feeling as refreshed, relaxed, and relieved as I did after my appointment with Maple!
+      
+      For the first time ever, I left a massage genuinely feeling like a weight had been lifted off my shoulders. I could actually move comfortably, the tension in my back was significantly relieved, and I felt an incredible difference in my body. It wasn’t just a relaxing massage — it was a massage that actually made a difference!
+      
+      Maple is absolutely amazing at what she does. You can genuinely tell she knows what she’s doing and cares about helping her clients feel better. After trying so many different places and never getting the relief I was looking for, I am beyond grateful to have finally found someone who delivers such incredible results.
+      
+      I can confidently say this was the BEST massage I have ever received! I will 100% be recommending Maple to everyone I know, and I will absolutely be booking with her again!
+      
+      If you’re looking for someone who can truly relieve your tension, help with back discomfort, and leave you feeling like a completely new person, BOOK WITH MAPLE! You will not regret it!
+      
+      Thank you so much, Maple, for such an amazing experience! ❤️
+  - name: "matt evoy"
+    rating: 5
+    comment: |
+      I went in because my massage was canceled at the place I normally attend.  The front office staff was personable, polite and friend.  I felt like a customer, rare occurrence these days.  The therapist who administered my massage was awesome. She asked me what area I needed to focus on. I told her my neck and shoulders and that I had hurt them playing pickle ball.  She focussed on those areas and still managed to fit in the rest of the massage as well.  Overall, she was really attentive to my needs and did an excellent job.  I will definitely go back!
   - name: "Heather Harke"
     rating: 5
-    date: "2025-12-16"
     comment: |
       RISUN IS AMAZING!!!
       If you want deep tissue- he goes deep!
       Wow, what an awesome massage. No more tightness and my range of motion is significantly increased. My back pain from my desk job is also gone!
       Highly recommend him. I have had a few massages at Gold Pro now from different RMTs and they are all so good.
       I also love that they add in hot towels and hot stones as part of the treatment for added comfort.
-  - name: "Kathy Angus"
+  - name: "Cameron"
     rating: 5
-    date: "2026-09-07"
     comment: |
-      Wow. Wow.  I just had THE BEST massage with Bea.   She used hot stones.   And as a nurse I received an extra 10 minutes (for all first responders)!   Lots of other perks too.   Line discounts for your birthday month.   They are all so nice. It was a great spa-like experience.    Booked another one next week!
-  - name: "Saiisha Wilson"
-    rating: 5
-    date: "2026-08-26"
-    comment: |
-      First time at Gold Pro and definitely not the last! I came in with neck strain, upper body stiffness and booked a last minute appointment with Yui. What a wonderful experience and honestly the best massage I’ve had to date! Already looking forward to my next appointment.
-      
-      Side note- if you’re a first responder, they also have an added perk!
-  - name: "Amelia Chin"
-    rating: 5
-    date: "2026-06-18"
-    comment: |
-      I've been coming to Gold Pro Massage since last year and had an excellent experienced.  Last Tuesday, I'd tried the Thai massage with Yui and she did a great job, it's what exactly my body needs as I play Badminton and Disc golf in Edmonton and area. Highly recommend Gold Pro.  Can't wait for my next massage.
+      Pat is wonderful, I received my first Thai massage from her at a previous clinic, and I appreciate her thoroughness and professionalism.   She delivers a very good Thai massage and has great technique!  My muscles benefit for sure, my mind feels at ease around her and undergoes an escape from reality of sorts, and I look forward to my appointments well in advance.  :)
 ---

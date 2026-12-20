@@ -24,38 +24,38 @@ photos:
   - "/photos/goodlife-fitness-fort-saskatchewan-southpointe-centre-g1.jpg"
   - "/photos/goodlife-fitness-fort-saskatchewan-southpointe-centre-g2.jpg"
 rating: 4.3
-review_count: 236
+review_count: 238
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "gyms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Kassidy Music"
+  - name: "Vannessa Levesque"
     rating: 5
-    date: "2026-07-22"
     comment: |
-      Love coming to this gym! Staff are all so friendly and welcoming. Great machines and atmosphere. The sauna is a HUGE plus. Will recommended to all my friends and family!
-  - name: "RenA"
+      I’ve had a great experience at GoodLife Fitness! The staff are always kind and welcoming, and the gym is consistently clean and well maintained. The classes I’ve attended have been amazing, with friendly, motivating instructors who make the experience even better. There’s also always plenty of machines and dumbbells available, so I never have to wait around to use anything. Overall, it’s a great gym with a positive atmosphere, and I highly recommend it!
+  - name: "Sheryl Eccleston"
     rating: 5
-    date: "2026-02-07"
     comment: |
-      Only good gym in town.VERY CLEAN CLUB  Great equipment and the staff is always friendly. I always get a great lift in while at this location. Thanks goodlife Fort saskatchewen for being the best gym
-  - name: "Little diddle"
+      We just started a few weeks ago and we are loving every minute of it! It’s been a while since I’ve worked out consistently and thanks to Sidney Y., we got a tour of the facility, she helped us pick a program and some classes that would be good for us! We are on week three and feeling incredible!
+      Everyone there is very helpful, it’s very clean and everyone seems really nice.
+  - name: "Andrew Fasullo"
     rating: 5
-    date: "2025-11-25"
     comment: |
-      Fort saskatchewan goodlife fitness has been my go to for my physical, mental health and overall wellbeing. The staff are always warm and inviting, the facilities are always the latest and greatest as well as very clean. The staff are well informed, friendly, approachable, and genuinely great people. Its not just a gym its a home away from home in a way for me. Keep up the great work!
+      I have had nothing but positive experiences with this GoodLife location. The staff are friendly and welcoming and are very approachable. They have no problem taking time to answer questions or to show how equipment works. Overall I this is cleanest and most well maintained gym I have been a member of. I would recommend GoodLife to anyone looking for a new gym.
+  - name: "Henry Xie"
+    rating: 1
+    comment: |
+      Extremely disappointing customer service. I called last month to request the cancellation of my mother's family membership, which is linked to my credit card. Despite clearly requesting cancellation over the phone, the company continues to charge me.
       
-      Regards!
-  - name: "Ing Blessed (Highly favored)"
-    rating: 5
-    date: "2022-07-12"
+      It's frustrating that customers have to repeatedly chase a company just to stop being charged for a membership they already requested to cancel.
+      
+      This is unacceptable business practice and shows a complete lack of respect for customers' time and money. I expect the membership to be cancelled immediately and the unauthorized charges to be refunded.
+      
+      I would strongly caution others before signing up for a family membership here. Make sure you keep records of every cancellation request, because apparently a phone call isn't enough.
+  - name: "Shaun Dennis"
+    rating: 1
     comment: |
-      Amazing experience and service every time I go to my gym, which is almost everyday. There are almost every equipment you need and more at this location. It is very clean, I always go to the sauna after a great workout to detoxify my body. Just wish there was a pool😏
-  - name: "Natalie Earle"
-    rating: 5
-    date: "2025-08-13"
-    comment: |
-      This gym is absolutely fantastic! The staff are so welcoming, friendly, and genuinely seem happy to be at work, which makes every visit a pleasure. The facility is spotlessly clean, well-organized, and the equipment is in top-notch condition. I also love that they offer a free teen program during the summer months to introduce young people to weight training—what a great way to promote fitness! Hands down, this is the best gym I’ve ever worked out in. Highly recommend!
+      Really dissapointed that the staffing hours aren't longer as the Sauna is never open when Im able to go to the gym. I feel like this is an amenity that I pay for and cant utilize yet other of not every other location I have seen is truly staffed 24/7 and all amenities are open.
 ---

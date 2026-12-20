@@ -13,27 +13,32 @@ google_maps_url: "https://maps.google.com/?cid=1614344104811241341&g_mp=Cidnb29n
 latitude: 53.575442
 longitude: -113.442822
 hours:
-  monday: "8:30 AM–6:00 PM"
-  tuesday: "8:30 AM–6:00 PM"
-  wednesday: "8:30 AM–6:00 PM"
-  thursday: "8:30 AM–6:00 PM"
-  friday: "8:30 AM–6:00 PM"
+  monday: "8:30 AM–5:00 PM"
+  tuesday: "8:30 AM–5:00 PM"
+  wednesday: "8:30 AM–5:00 PM"
+  thursday: "8:30 AM–5:00 PM"
+  friday: "8:30 AM–5:00 PM"
   saturday: "10:00 AM–3:00 PM"
   sunday: "Closed"
 photos:
   - "/photos/grand-prix-auto-collision-repair-painting-g1.jpg"
   - "/photos/grand-prix-auto-collision-repair-painting-g2.jpg"
 rating: 4.9
-review_count: 120
+review_count: 128
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "collision"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Chels"
+    rating: 5
+    comment: |
+      Hady & his team made my car shiny and new again! After getting a few quotes at other shops, I found that they were the most transparent and honest, they had the most fair pricing, and they weren’t pushy with me. I really appreciated their service!
+      
+      Will definitely come back if I ever need body work!
   - name: "Mark Wade"
     rating: 5
-    date: "2026-07-24"
     comment: |
       For anyone whom this could benefit…
       
@@ -54,38 +59,16 @@ reviews:
       Job well done!!
       
       Pictures attached.
-  - name: "J H"
+  - name: "Mona Sleiman"
     rating: 5
-    date: "2026-04-24"
     comment: |
-      I needed work done on my Lancer and got a few quotes from other shops that felt way too high. I was recommended to check out Grand Prix, and I’m so glad I did.
-      
-      From the initial estimate to the pickup, the entire experience was seamless. The waiting area was clean and comfortable, communication was clear throughout, and Hady and Jess were both incredibly helpful and professional.
-      
-      The pricing was very reasonable, they went above and beyond, and even returned my car freshly washed.
-      
-      This is easily my go-to auto body shop moving forward. I’ll be recommending them to everyone I know.
+      I had a great experience with this shop! From the moment I walked in, the receptionist was welcoming, and Hady was amazing to deal with. He was honest, professional, and took the time to explain everything in detail. Their pricing was very reasonable compared to other shops, and I really appreciated the straightforward quote with no unexpected add-ons or inflated costs. The paint job turned out great, and the entire process was smooth from start to finish. I highly recommend them for their quality work, honesty, and excellent customer service!
+  - name: "Karleen"
+    rating: 5
+    comment: |
+      Highly recommend Hady and his team at Grand Prix Auto! His receptionist Jessie, is very friendly and greets you with a smile. Hady is knowledgeable and offers a fair price for the work being done. They were quick to get my vehicle in and back looking like new. Thank you!
   - name: "DJM"
     rating: 5
-    date: "2026-07-21"
     comment: |
       Best body shop in the city. They are professional but also able to explain everything in layman's terms while being extremely personable. They are quick, went in for an estimate, put in a down payment for parts, and once I dropped off my vehicle, the work was done in a day. Can't comment on their pricing, because I asked for original parts, but it was still within my range. They ordered the parts, painted them to perfection and installed all within 48 hours. Remarkable staff and quality of work. 10 outta 10. Would recommend to anyone who needs some body work done.
-  - name: "Cinnamon Nelson"
-    rating: 5
-    date: "2026-05-29"
-    comment: |
-      Hady was amazing to deal with from start to finish. During the initial damage estimate, he took the time to explain everything clearly and was incredibly kind and patient. He never made me feel stupid for asking questions and made sure I fully understood the process every step of the way.
-      
-      He was very hands-on and thorough in making sure the paint match was absolutely perfect. If anything changed during the repair process, he immediately notified both me and my insurance company before moving forward with any additional work. The entire experience was very transparent, which I really appreciated.
-      
-      He also handled everything directly with my insurance company, which made the process completely stress-free and pain free. That’s not something you can usually say when insurance is involved. I highly recommend this shop and would absolutely return in the future!
-  - name: "Alba Zamora"
-    rating: 5
-    date: "2026-02-28"
-    comment: |
-      Customer service is extremely important to me. When I walk into a business and don’t receive great service, I simply choose not to give them my business. That being said, this place is absolutely amazing.
-      
-      They truly go above and beyond for their clients. The team is incredibly friendly, proactive, and knowledgeable — they really know their business inside and out. My car was repaired correctly, at a fair price, and completed right on time.
-      
-      If you’re looking for a trustworthy place to get your car fixed, I highly recommend bringing it here. You won’t be disappointed!
 ---

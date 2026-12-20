@@ -22,7 +22,7 @@ hours:
 photos:
   - "/photos/gold-star-turkish-barber-shop-g1.jpg"
 rating: 5.0
-review_count: 54
+review_count: 91
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -30,36 +30,34 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Milad ES"
+    rating: 5
+    comment: |
+      Finally a good barber shop in St.Albert. I have not experienced service and skill like this in Alberta.
+      
+      They take their time to give you the best haircut service.
+      
+      I’m so happy to find this place and definitely everyone need to experience it.
   - name: "Ceylan Yildiz"
     rating: 5
-    date: "2026-08-29"
     comment: |
       ⭐⭐⭐⭐⭐
       
       My son absolutely loved his new haircut and star hair design ⭐️🔥 The details look amazing and the design turned out so sharp and clean. He was so happy with the result! Great service and a great experience at Gold Star Turkish Barber Shop. Highly recommend.✂️⭐️
-  - name: "Mohammed Abbas"
+  - name: "Bilal Doğan"
     rating: 5
-    date: "2026-08-08"
     comment: |
-      Absolutely amazing experience and the best place for hair cut in Edmonton! They always take the time to make sure everything is done perfectly. Great attention to detail, professional, friendly, and consistent every single time.
+      Amazing service and great attention to detail! I am very happy with the result and totally recommend this place. I'm sure once you try it, you'll definitely come back
+  - name: "Ace"
+    rating: 5
+    comment: |
+      I’ve been going to Mehmet for years now, and I wouldn’t trust anyone else with a pair of clippers near my head. When I heard he opened his own shop, I was thrilled — and it did not disappoint.
       
-      The haircut is always exactly what I ask for, and I leave feeling fresh and confident. Definitely one of the best barbers around.
+      The new space has a sleek, modern feel — clean lines, great atmosphere — while still keeping that personal, neighborhood-barber warmth that’s hard to find these days. Mehmet and Erkhan know exactly what they’re doing — every cut has been precise, consistent, and exactly what I asked for (even when I couldn’t quite explain it myself). They pay attention to detail, they’re great conversation, and they clearly take pride in their craft.
       
-      Highly 100% recommend- best service! 💯✂️
-  - name: "Renaz Kisa"
+      Loyalty isn’t something I give out easily when it comes to haircuts, but these two have earned it many times over. If you’re looking for a barber who actually listens and delivers every single time, this is the place. Highly recommend.
+  - name: "Tuncer Sezen"
     rating: 5
-    date: "2026-08-26"
     comment: |
-      Great barber shop, really clean place, friendly atmosphere and the haircut was exactly what I wanted.
-      You can tell they actually care about their work and take their time to get everything right. Definitely recommend checking them out
-  - name: "Brent Larison"
-    rating: 5
-    date: "2026-07-26"
-    comment: |
-      Thank you Matt for my beard trim and cleaning me up so I could go out on the town! I really appreciated the attention to detail and all of the Gold Star Turkish Barber treatment. I love what you have done to the place! I highly recommend anyone to check it out. I will be back. I Love my neighbourhood barber!
-  - name: "Senai Ozyasar"
-    rating: 5
-    date: "2026-08-24"
-    comment: |
-      Excellent experience at Gold Star Turkish Barber Shop! I got a haircut and beard trim, and I’m very happy with the result. Professional, friendly service and great attention to detail. Highly recommended!
+      I finally got the chance to get a haircut here for the first time today, and I highly recommend this place! The shop is very clean, and the barbers are truly skilled. Everyone is very friendly, the prices are reasonable, and the haircuts are excellent. You should definitely give this place a try!
 ---

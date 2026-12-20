@@ -23,26 +23,31 @@ hours:
 photos:
   - "/photos/granada-veterinary-clinic-ltd-g2.jpg"
 rating: 4.9
-review_count: 421
+review_count: 430
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Annika Lychak"
+  - name: "Christy Peat"
     rating: 5
-    date: "2026-07-15"
     comment: |
-      Everyone there is an absolute pleasure to be around. Very quick service and the sweetest lady’s at the front desk. We transferred from a different vet and they handled everything with ease. Our vet was so informative and a pleasure to talk with. If you are looking for a great overall experience and a wonderful vet go to Granada!
+      The receptionist are all very nice. The large waiting area is great for keeping animals apart if needed, and everything is always nice and clean. The vets have always been thoughtful and always answered my questions honestly. When we had to put our first dog down, Dr. Lawrence and the staff were extremely thoughtful and considerate. I take it as a compliment to the clinic that our current pooch (and previous!) has no issues when we arrive at the clinic. No cowering and shaking! Lots of sniffing and checking the place out, and saying hello to everyone! Great job to everyone at the Granada Vet Clinic!
+  - name: "Danielle Pollard"
+    rating: 5
+    comment: |
+      We had been going to another vet but had some unresolved health issues with our dog so we decided to get a second opinion and so happy we did. It was recommended we get bloodwork and quickly found out our dog has a thyroid condition. The reception and the vet was thorough, compassionate and caring. Thank you for a great experience and for taking the time and care for our dog.
+  - name: "Christine"
+    rating: 5
+    comment: |
+      I’m very impressed with this clinic, and Dr. Jared provides exceptional care. The reception area is spacious, and the bench seating—available both in the waiting area and the examination rooms—is a thoughtful touch. My dog sits beside me during visits, and it appears to help her feel more comfortable.  Their pricing is also very reasonable, making the quality of care even more noteworthy.
   - name: "Leslie Gwozdz"
     rating: 5
-    date: "2026-07-14"
     comment: |
       We moved to Granada Veterinary Clinic almost 9 years ago and have been very satisfied with the care and service we have received.  Dr Lawrence  and all vets we have seen have been thorough, responsive and professional. Fees are affordable and fair and it is clear all staff at the site genuinely care about our animals.  The reception staff are friendly and booking in is easy.  Absolutely recommend Granada Vet Clinic.
   - name: "Daryl Lyseng"
     rating: 5
-    date: "2026-08-04"
     comment: |
       I was in today with my Semi-Feral cat Ginger for a Nail Trim.
       I'm a nervous wreck on these days because Ginger seems to know when his appointment is and does everything he can to avoid the appointment. And, if I miss my opportunity to secure him in his car carrier - I have to cancel the appointment.
@@ -50,14 +55,4 @@ reviews:
       This morning I was so rattled - I brought Ginger in early (had an opportunity to catch him and took it) only to find out I brought him in on the wrong day! Told you I get rattled!
       
       The Front Staff took pity on me and Ginger got his nails trimmed by a caring Vet Tech. I am really grateful for the patience and understanding in the staff at Granada have for me and my little Feral friend, Ginger.
-  - name: "Kayla Berg"
-    rating: 5
-    date: "2026-06-03"
-    comment: |
-      My big doggie Bowie is always so loved and well taken care of anytime we visit Granada Veterinary Clinic. He loves every visit and usually ends up behind the front desk with the friendly team!!
-  - name: "Teresa Anderson"
-    rating: 5
-    date: "2026-06-30"
-    comment: |
-      We are new cat parents to kitties. Being new parents I did my research on finding the best Veterinary Clinic. From the first call about inquiries I hit it off with Jenn. She is extremely friendly down to earth bubbly and loves animals. She is amazing in her role. We then met Dr. Spring. She was very kind and patient with our kitties. As you can imagine the kitties were pretty scared. But with her kind soft approach the kitties did fine with their check up and vaccines. We were in and out in record time. I understand their hours are shorter than some clinics. But I would prefer to leave work early to make sure our kitties are in the best of hands for their health. Hunter and Ms. Pearl are thankful for your patience and kindness with them. Thank you.
 ---

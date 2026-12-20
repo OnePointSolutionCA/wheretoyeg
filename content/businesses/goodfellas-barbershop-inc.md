@@ -23,26 +23,36 @@ photos:
   - "/photos/goodfellas-barbershop-inc-g1.jpg"
   - "/photos/goodfellas-barbershop-inc-g2.jpg"
 rating: 4.8
-review_count: 122
+review_count: 125
 amenities:
   - "Family Friendly"
 tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Darren Rogers"
+    rating: 4
+    comment: |
+      Came in here to try out a new barbershop due to rising costs, and I’m happy to say that I wasn’t disappointed! Tom provided a great cut at a very reasonable price.
+      
+      Very welcoming spot and brought out some nostalgia in a sense. Being cash only may seem like a detractor to some, but I find it endearing. Too many places these days only accept debit/credit anyway.
+  - name: "Colin Parsons"
+    rating: 5
+    comment: |
+      Reading these 1 star reviews really shows how stupid 1% of people are. Statistics.
+      This is the only place I go for a reason. Guy is friendly and always takes his time to do a good job.
+  - name: "David"
+    rating: 1
+    comment: |
+      Not the place I'd describe as the friendly. Review says otherwise, but not what was experienced recently. Attitude came across impatient and unwelcoming.
+      
+      Maybe an off day? But unfortunately, first impression matters. And wasn't a good one.
   - name: "Laval Lajeunesse"
     rating: 5
-    date: "2026-08-08"
     comment: |
       Experienced Barber, but…he use an electric trimmer for shaving the face like the moustache instead of using a disposable straight blade witch lead to razor burn. He should learn to use a straight razor with a single blade.
   - name: "Tommy Linic"
     rating: 5
-    date: "2026-02-01"
     comment: |
       Tom is the best barber in Leduc/Edmonton area. He has been cutting my hair for over 15 years with top quality and style. The conversation is great and his shop is very comfortable and clean.  You won’t be disappointed.
-  - name: "p mc"
-    rating: 5
-    date: "2024-06-21"
-    comment: |
-      Tom is the best.  I even kept going there for a couple years after moving to Edmonton.  Unfortunately it's too far of a trek now and I've been searching for a new barber in the city for the last 6 months or so.  So far no luck.  No other barber comes close.  Tom's just on another level.  Clean top quality cuts, always.
 ---
