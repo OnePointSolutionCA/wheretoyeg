@@ -6,7 +6,7 @@ subcategory: "pizza"
 neighborhood: "Edmonton"
 address: "13723 66 St NW, Edmonton, AB T5C 3E1"
 rating: 4.3
-review_count: 244
+review_count: 253
 tier: "featured"
 phone: "(780) 457-2444"
 website: "https://66stnwedm.greatcanadianpizza.net/"
@@ -14,6 +14,16 @@ google_maps: "https://maps.google.com/?cid=6814551321254589795&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/great-canadian-pizza-and-rooster-chicken.jpg"
 reviews:
+  - name: "Trevor Stuffco"
+    rating: 5
+    comment: |
+      I really like it when they put the toppings underneath the cheese. The hotlings are properly hot, (properly hot, not too much).
+      Staff was chill in swift while relaxed, I don't know how they do that, but they did.
+      Nice clean store all around!
+  - name: "Ahmed Mohamud"
+    rating: 5
+    comment: |
+      Their pizza is amazing. Staff was very friendly. Guru was such a nice person. I would recommend this place.
   - name: "George A"
     rating: 1
     comment: |
@@ -30,22 +40,14 @@ reviews:
       (Update 6:32 we got it now and they didn’t give us our dipping sauces I’m not driving back. lol we opened up our pizza and the toppings didn’t start for about 4” in from the edge look at the pic)
       
       Just be honest with people when it will me ready.
-  - name: "Steve Hemminger"
+  - name: "Phil Bozeman"
     rating: 1
     comment: |
-      Wanted chicken and fries and gravy, (the gravy was like water)and a Donair. Thought I'd try a new place. Donair was good but too soggy, I would recommend getting the sauce on the side . Ordered spicy chicken, got regular instead. Very bland. The chicken was nice and crispy on the outside, the large pieces were totally raw in the middle. Was grossed out. Horrible. My dog liked the raw chicken tho.
-  - name: "Dona Olliffe"
+      Pizza was good but the mozzarella sticks were extremely over cooked! One bit and the whole thing shattered! Second time the side was trash! Only stick to their pizza, the rest is trash
+  - name: "Penny"
     rating: 1
     comment: |
-      Ordered 4 jumbo donairs with cheese....got 4 regular donairs no cheese almost no veggies even when asking for extra. Paid extra for cheese and jumbo. Literally the smallest donairs I have ever seen and not worth the extra almost 10 dollar charge. Very unsatisfied and of course they are closed now so we get no help with the problems. Whoever closed sycks at their job. 57 dollars for 4 tiny donairs. Notimpressed at all
-  - name: "T W"
-    rating: 5
-    comment: |
-      I've order this establishment for a few times. I haven't had such a good experience, even with other pizza places, the care that goes with your order is above and beyond. Keep up the excellent work.
-  - name: "Thomas Allie"
-    rating: 5
-    comment: |
-      Excellent food and superb service. Best pizza ever.
+      We called told him order pick up special m size pizza should be 15.99 but they charged 21 bucks . Careful u pay when u order
 hours:
   monday: "11:00 AM–11:30 PM"
   tuesday: "11:00 AM–11:30 PM"

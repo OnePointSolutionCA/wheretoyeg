@@ -23,7 +23,7 @@ photos:
   - "/photos/grill-wrap-g1.jpg"
   - "/photos/grill-wrap-g2.jpg"
 rating: 4.9
-review_count: 139
+review_count: 172
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -34,35 +34,33 @@ tags: ["edmonton", "shawarma"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "damt7"
+    rating: 5
+    comment: |
+      Great experience. 160+ 5 star reviews normally would seem a bit  suspicious/fake, but I can see why people like this place so much!
+      Their chicken rice bowl deal was delicious and good value for the price. Nuts on top were a nice touch I haven't seen.
+      Asked about vegan options for my gf, and the owner talked up their in house made Lebanese style falafel, and offered a free sample. Which I thought was going to be one piece of falafel, but he decided to just make her a wrap, which was fresh and delicious! (pickles, parsley, tahini all tasted very good and fresh). A
+      I could really tell they take pride in their work/food, and appreciated their generosity. Will definitely be returning!
+  - name: "TheTasteBoss"
+    rating: 5
+    comment: |
+      I've eaten here on 3 occasions.
+      
+      All 3 have satisfied my cravings.
+      
+      These guys are doing a great job, mashallah- and I enjoy their fajita and shawarma
+      
+      Definitely a must try
   - name: "Kirk Dewhurst"
     rating: 5
-    date: "2026-03-22"
     comment: |
       Wraps were excellent.  The fries great and the desserts were delicious. My wife and I enjoyed our meal. We ate in and the restaurant was clean and well lit. The washroom was clean also.  There was plenty of parking and we were able to seat ourselves right away.  The wraps were huge and served warm.  We definitely recommend coming here for great service and food.
   - name: "Sean M"
     rating: 5
-    date: "2026-06-11"
     comment: |
       Absolutely fantastic food! The donairs are some of the best I’ve had, made with perfectly thin-sliced donair meat and topped with a sweet sauce that is spot on. The poutine was equally impressive, featuring outstanding gravy and real cheese curds that gave it that authentic taste and texture. Everything was fresh, flavorful, and generously portioned. I’ll definitely be back! 🌯🍟
-  - name: "Mark Arnold"
+  - name: "Catchmeifucan"
     rating: 5
-    date: "2026-04-15"
     comment: |
-      WOW!! The food here is absolutely amazing,  the chef is top notch. I've had numerous dishs here and everytime i try something new it sends my taste buds into uforia. I had the chicken shwarma rice bowl and the flavour and potions was off the chain. Top notch food!!! 👌
-  - name: "Krystal McCoy"
-    rating: 5
-    date: "2026-02-21"
-    comment: |
-      This place is honestly THE BOMB! The portions are incredible and everything was delicious. The two gentlemen working were absolutely amazing. We live out of town but will definitely make sure to return when we are in the area.
-      
-      The mid sized Donair was way bigger than expected and we would probably order the entry level size next time 😅 That says a lot when my husband usually will eat a super!
-      
-      These kids chicken strips were fabulous and the one portion for a 3 & 5 year old to share was more than enough. The portion was enough for an adult.
-      
-      Incredible value, incredibly kind people and we definitely will support this small business.
-  - name: "ElitePlays Boy"
-    rating: 5
-    date: "2026-05-29"
-    comment: |
-      The food here never disappoints me. I definitely would recommend this spot to anyone thats trying to find a Mediterranean spot to eat at. The staff were very welcoming and friendly and the atmosphere was very clean. I tried the beef shawarma platter and I’m not even exaggerating its a 10/10.😋
+      Donairs at this place are probably the best the wife and I have ever had. This includes Swiss. Sauce is perfect meat cooked and seasoned to perfection. There super is bigger than most places jumbos.  Fries are outstanding and some of the best chicken wings around.. highly recommend trying this place out. Thanks guys we will see you again.
 ---

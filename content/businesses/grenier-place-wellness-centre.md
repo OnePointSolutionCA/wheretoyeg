@@ -31,27 +31,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Melissa Land"
     rating: 5
-    date: "2026-05-04"
     comment: |
       Kerri is my massage therapist and has been for a while now. She is so nice and her massages are so deep and therapeutic, just perfect! I highly recommend Kerri!!
-  - name: "Mary P"
-    rating: 5
-    date: "2026-03-17"
-    comment: |
-      Dr. Heather is amazing! Long time patient, I wont see anybody else! She is kind and caring and very knowledgeable.
   - name: "Alicia S"
     rating: 5
-    date: "2025-12-11"
     comment: |
       Heather is literally a lifesaver she's such a sweet amazing woman. She adjusted my first born when he was six weeks old night and day difference and my second born she adjusted at five months and I'm already noticing a difference as well as me and my husband can't recommend her enough
+  - name: "Mary P"
+    rating: 5
+    comment: |
+      Dr. Heather is amazing! Long time patient, I wont see anybody else! She is kind and caring and very knowledgeable.
   - name: "CHARLENE REID"
     rating: 5
-    date: "2024-02-25"
     comment: |
       I had a 90 minute gift certificate for a message with Lina. I have had a lot of massages in my day and this one by far was one of the best. Lina is very knowledgeable, friendly and professional. I felt very comfortable and relaxed the whole time.  I have been dealing with some bad  back issues for the past 8 months and she was able to give me some relief by relaxing some of my extremely tight over compensating muscles.  I would highly recommend Lina and the Grenier place
   - name: "Jordan carstensen"
     rating: 5
-    date: "2024-02-22"
     comment: |
       I don’t normally leave reviews but my experience here was so amazing from start to finish that I needed to share!
       

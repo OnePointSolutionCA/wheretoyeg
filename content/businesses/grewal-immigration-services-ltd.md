@@ -22,43 +22,32 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 4.7
-review_count: 793
+review_count: 827
 amenities: []
 tags: ["edmonton", "immigration"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Allan Magpayo"
+  - name: "Alicia Bernier"
     rating: 5
-    date: "2026-06-19"
     comment: |
-      I had an excellent experience working with Grewal  Immigration Services  on my work permit application. Their expertise, attention to detail and clear communication made a complex process feel manageable. They were responsive, professional, and genuinely invested in my success. Every step was explained thoroughly, and deadlines were handled efficiently. I felt confident knowing my case was in capable hands. I highly recommend their services to anyone seeking reliable ar knowledgeable immigratic support. Thank you!!
-  - name: "Deep Rai"
+      My husband and I highly recommend Grewal Immigration! They are an excellent company, and I am truly grateful for their services. They handled immigration applications for myself, my son, my brother, and his wife, and every single one of our applications was successful!
+      Having such positive outcomes for our family means so much to us. I am extremely happy with their services and would confidently recommend Grewal Immigration to anyone seeking immigration assistance.
+      Thank you, Grewal Immigration, for helping our family achieve these important milestones!
+  - name: "Rozy Cheema"
     rating: 5
-    date: "2026-09-03"
     comment: |
-      I had a great experience with Grewal Immigration. They helped me with my LMIA-related work permit and the entire process was handled professionally and efficiently. A special thanks to Mr Grewal and his employee Mrs Rajneet she is very hard worker who personally guided and supported me throughout the process. She was always patient, knowledgeable, and ready to answer my questions. Thank you soo much to all!!!
-  - name: "deepanshu batra"
+      I would like to express my heartfelt gratitude to the entire team at Grewal immigration  for their support throughout our immigration process. I have now received approval for my closed work permit , my husband’s open work permit and my son’s visitor record .Although this  journey involved a lot of waiting, stress, and uncertainty, but your guidance, support, and encouragement helped us get through it. I would like to give special thanks to Ms Nivedita ,Nancy , Pawanbir and Shaveta for their dedication, patience, kindness and continuous support throughout our process. They were always helpful and guided us whenever we had questions or concerns. Their professionalism and commitment truly made a difference in our journey. We are sincerely grateful for all your hard work and for helping us reach this important milestone in our lives. Thank you for being part of our success and for making this stressful process a little easier for us. We highly appreciate your service and will always remember your support. ❤️ Thank you so much, Grewal immigration ❤️
+  - name: "Aran Sidhu"
     rating: 5
-    date: "2026-05-28"
     comment: |
-      I had a great experience with Grewal Immigration Services throughout my LMIA job process and PR pathway journey. Their team was very professional, knowledgeable, and supportive at every step. They guided me properly, answered all my questions patiently, and made the whole process much less stressful.
-      
-      Thanks to their hard work and honest guidance, I was able to find the right LMIA opportunity and move forward confidently with my PR process. I truly appreciate their dedication and transparency. I highly recommend Grewal Immigration Services to anyone looking for reliable immigration help in Canada.
-  - name: "Hobby Dhaliwal"
+      Had a great experience with Grewal Immigration! Gagneet Sir guided me very well throughout my work permit application and made the whole process smooth and stress-free. I have successfully received my work permit. Truly thankful for his support and guidance. Highly recommended! ⭐⭐⭐⭐⭐
+  - name: "Ravneetkaur Dhaliwal"
     rating: 5
-    date: "2026-08-21"
     comment: |
-      I am truly grateful to the entire team for their incredible help and support throughout my immigration journey. I was stuck in the process and unsure about the next steps when they took over my file, and from that point onward, everything was handled with great care and professionalism.
-      
-      A very special thank you to Shweta, Neha, Maninder, and Ravinder for all your help, patience, and support. I truly appreciate everything you did for me and my case. Your professionalism and commitment made a stressful process so much easier and gave me confidence throughout.
-      
-      I highly recommend their services to anyone looking for a trustworthy, knowledgeable, and dedicated immigration team. Thank you once again for helping me achieve such an important milestone in my life!
-      
-      Wishing the entire team continued success!
-  - name: "harmanpreet KAUR"
+      I had a really good experience with Grewal Immigration. They explained everything so nicely and made sure I understood the whole process. The consultation was very helpful and they answered all my questions patiently. The team is friendly, supportive, and very professional. I really appreciate their guidance and the way they made everything easy to understand. Highly recommend Grewal Immigration to anyone looking for immigration help. Thank you for the great service!
+  - name: "Manpreet Kaur"
     rating: 5
-    date: "2026-07-29"
     comment: |
-      I had a great experience with Grewal Immigration. They helped me with my LMIA-related work permit extension, and the entire process was handled professionally and efficiently. A special thanks to Mr Grewal who personally guided and supported me throughout the process. He was always patient, knowledgeable, and ready to answer my questions.
+      We had a great experience with my Grewal Immigration. They were very professional, knowledgeable, and always responsive to my questions. The whole process was handled smoothly and efficiently, which made everything much less stressful for us. I got my work permit within 6 months after applying.We truly appreciate their support and would highly recommend their services to anyone looking for reliable immigration guidance.😊
 ---

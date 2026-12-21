@@ -5,7 +5,7 @@ category: "bakeries"
 neighborhood: "Spruce Grove"
 address: "20 McLeod Ave #1, Spruce Grove, AB T7X 3Y1"
 rating: 4.8
-review_count: 290
+review_count: 299
 tier: "featured"
 phone: "(780) 571-0112"
 website: "http://www.greatnorthcookieco.com/"
@@ -13,6 +13,10 @@ google_maps: "https://maps.google.com/?cid=10034015868669503868&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/great-north-cookie-co.jpg"
 reviews:
+  - name: "Ty Guy"
+    rating: 5
+    comment: |
+      Was brought a cookie at work as part of a Christmas gift. I have never tried any of these cookies besides today. This cookie was absolutely delicious. It was the perfect amount of peanut butter and was so moist and soft. Will be going to buy from here in the future to try other kinds! 10/10 cookie
   - name: "Eugenia M"
     rating: 5
     comment: |
@@ -25,10 +29,12 @@ reviews:
       The shop has a cute seating area if you want to stay and enjoy your treats, and I especially appreciated the little play area for kids. It’s such a thoughtful touch that makes the space feel welcoming for families.
       
       We’ll definitely be back to try more flavors. Highly recommend if you’re in the area! 🍪☕
-  - name: "Organized camper gal"
+  - name: "Gina Romo"
     rating: 5
     comment: |
-      This was a great place to stop for a quick visit with some friends. The young gals at the counter were very nice. Atmosphere was very beige and pink, but was cozy. Cookies are to die for. Amazing flavors. To say these are better than cookies by George is an understatement, thick cookies, baked to perfection. Gooey amazing flavors. Coffee were great as well.
+      I had the most amazing almond-croissant-cookie and paired it with a delicious latte. I normally struggle with cookies that are too sweet, and due to that, I stick to making my own, but this one cookie was really well balanced! My mind was blown! I hope I can get it again! My husband and I were able to relax, read, and chat, while my toddler had a lot of fun playing in their little area for kids with another child. It felt very cozy and homey and the space is very relaxing and clean. Thank you for all the love you poured into this wonderful space and for the amazing cookies ❤️
+      
+      EDIT: I came back. The oreo cookie is great! The lattes are still fantastic!!
   - name: "Riley Feenan"
     rating: 5
     comment: |
@@ -46,14 +52,10 @@ reviews:
       6) Carrot Cookie
       
       Just our rankings for what we had! All of them were great but the crust on the Lemon Meringue was so good, not too tart or sweet with the lemon, was such a good cookie and was so surprised!
-  - name: "Mari D"
+  - name: "Jaiedy Jafre"
     rating: 5
     comment: |
-      I went here on Tuesday after a really long walk / scooter ride with my daughter. We had London fog lattes and stuffed chocolate brownie cookies. Amazing. Very filling cookie, delicious drinks, we enjoyed sitting outside in the sun, but inside is beautiful as well. I love that there is a cute little children's play area here too.
-  - name: "T-Bird"
-    rating: 5
-    comment: |
-      A great spot for a coffee break.  We stopped on a weekday.  It wasn't  too busy.  There is plenty of comfy seating, plus a small play area so moms can visit with young kids. The drinks and cookies were excellent.  The service was fast, friendly and professional.  We highly recommend this place!
+      My favourite go to spot for coffee, every time I’m working in spruce grove, it’s quiet underrated, however once you taste their coffee and cookies you’ll surely become one of the regulars. Staffs are super friendly, calm and nice.
 hours:
   monday: "8:00 AM–7:00 PM"
   tuesday: "8:00 AM–7:00 PM"
@@ -61,5 +63,5 @@ hours:
   thursday: "8:00 AM–7:00 PM"
   friday: "8:00 AM–7:00 PM"
   saturday: "8:00 AM–7:00 PM"
-  sunday: "10:00 AM–5:00 PM"
+  sunday: "8:00 AM–5:00 PM"
 ---

@@ -5,8 +5,8 @@ category: "hair-salons"
 subcategory: "cuts-styling"
 neighborhood: "Beaumont"
 address: "6410 50 St Ste 106, Beaumont, AB T4X 0B6"
-rating: 4
-review_count: 154
+rating: 4.1
+review_count: 156
 tier: "featured"
 phone: "(780) 929-2171"
 website: "https://salons.greatclips.com/ca/ab/beaumont/6410-50th-st?utm_source=google&utm_medium=organic&utm_campaign=gmb"
@@ -14,6 +14,13 @@ google_maps: "https://maps.google.com/?cid=8716955569804788619&g_mp=Cidnb29nbGUu
 photos:
   - "/photos/great-clips-g0.jpg"
 reviews:
+  - name: "S Flynn"
+    rating: 1
+    comment: |
+      My experience was terrible. The woman cutting my hair kept pulling my head and yanking my hair and hurting me. I spoke up multiple times and nothing would change.
+      Not only did I leave with a haircut drastically different than what I asked for, I left feeling humiliation from the staff. Standing at the counter with tears in my eyes, and I’m trying to pay and leave. The woman who cut my hair was laughing at my humiliation and tried convincing/gaslighting me that it was exactly what I asked for. The other woman at the counter, I’m not sure if she was the manager or not, she tried making things right by saying I didn’t have to pay for the haircut. However I was already upset, humiliated and crying so I just wanted to pay and get out.
+      
+      I asked for “flowey layers with curtain bangs” and provided reference photos. I walked out with basically a long bob 6-8 inches shorter than I had asked for.
   - name: "Gord Kuhn"
     rating: 5
     comment: |
@@ -25,21 +32,14 @@ reviews:
     comment: |
       “What an incredible experience at the salon!
       Amanda did a great job styling my hair! She really listened to what I wanted and made sure everything looked perfect. I truly appreciate her skill and care—highly recommend!”
+  - name: "Mataya McDonald"
+    rating: 5
+    comment: |
+      I love my stylist Kim! She did my hair. She then recommended the right products for me. I feel so confident and it looks great 😁
   - name: "Shane Ball"
     rating: 5
     comment: |
       Dione was absolutely amazing she gave me some great recommendations and my cut was quick and turned out absolutely amazing 5/5 definitely coming back
-  - name: "Susan Shebansky"
-    rating: 1
-    comment: |
-      I normally do not leave any negative reviews
-      I went in for a regular cut, no layers just a straight forward take some length off
-      I had hair about mid waist and wanted a good amount of length taken off, however it ended up being very choppy and the only way I could possibly fix this is to cut it short short
-      This was supposed to be below the shoulders cut and half of the hair length is below the shoulder with the other half being near my chin or a bit below
-  - name: "Shemar Bing"
-    rating: 5
-    comment: |
-      I just found my new hair stylist today✨, her name is Kim. She did exactly what I wanted for my haircut, gave her an idea what I like and then told her I'll leave it up to her how she would cut it -what's best for my face shape, and I'm so glad I did❣️. And the other lady who was working there, I wasn't able to get her name was so nice as well overall atmosphere here is friendly and professional, they got me in so quick, no wait time!!, I would definitely recommend going to this specific Location👍👍
 hours:
   monday: "9:00 AM–8:00 PM"
   tuesday: "9:00 AM–8:00 PM"

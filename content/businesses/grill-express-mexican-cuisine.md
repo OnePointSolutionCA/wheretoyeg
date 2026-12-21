@@ -23,7 +23,7 @@ photos:
   - "/photos/grill-express-mexican-cuisine-g1.jpg"
   - "/photos/grill-express-mexican-cuisine-g2.jpg"
 rating: 4.5
-review_count: 130
+review_count: 140
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -35,17 +35,23 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Marisol Candido"
     rating: 5
-    date: "2025-11-10"
     comment: |
       Getting out of work late on a Sunday night and tired of fast food, well you must try this little gem because the tacos were delicious.  The tortilla soup was also quite good.  I unfortunately did not take pictures of all the food I bought because I forgot and I was hungry. While I was eating I had a chance to travel in time I have ate food in Mexico and also in California. I was right there for a moment and that makes me happy.
-  - name: "Paula Bosse"
+  - name: "Aaron Owchar"
     rating: 5
-    date: "2026-07-01"
     comment: |
-      The food was amazing, best shrimp tacos ever! What blew me away was how careful they are around food sensitivities.  I felt so heard and respected. 100% will be back!
+      Always a pleasure to come eat here, the owner is a fantastic human and the food is great!
+  - name: "Ingrid"
+    rating: 1
+    comment: |
+      What was supposed to be a birthday meal turned out to be an absolutely terrible experience. We ordered hot wings, salt and pepper wings, beef tacos, two beef burritos,  pizza, fries, and Mexican rice. Unfortunately, almost everything about the experience was disappointing. There was only ONE staff member handling orders and food prep. The food took far too long, and when it was finally served, the food had little to no flavour, the beef was chewy, and the wings were practically raw. I had taken just ONE bite when I noticed blood oozing out of the chicken. I immediately raised the issue with the staff member. Instead of offering an apology or showing any concern, he simply took the plate away and threw the wings back into the hot oil. They were then served back to us, and unbelievably, they were STILL RAW! and the way the complaint was handled made an already awful experience even worse. We eventually had to leave without receiving our pizza because the staff member was clearly overwhelmed and unable to keep up with the orders. And as for the food itself, I genuinely question why the word "Mexican" is part of this establishment's name as there was absolutely nothing Mexican about the flavours!! It all looked appealing on the menu, but the actual food failed miserably when it came to taste and quality.
+      $105 down the drain!!
+  - name: "Nat Lee"
+    rating: 1
+    comment: |
+      Just ordered before it closed on Uber Eats my first time trying here doesn’t take like Mexican at all taste like pot roast in a tortilla but very dry even somehow the sauce tastes dry the “birria” please get some real cooks in the kitchen or at least taste test the product to see if it’s sellable before serving it to customers very dry somehow “also I don’t drink so my taste buds are perfect”
   - name: "DeeDee"
     rating: 5
-    date: "2026-07-12"
     comment: |
       I accidentally barged into this restaurant to take shelter from the rain, and I'm so glad I did.
       I decided to try the tacos and they were legit the best tasting tacos ever! I had some churros too and you can bet they were delicious
@@ -53,22 +59,4 @@ reviews:
       Also, the lady and the man that I met were really warm and welcoming. I was completely drenched when I rushed in but they were genuinely kind and made me feel comfortable
       
       Safe to say this one's been added to my favourites
-  - name: "Chuck & Charlie"
-    rating: 5
-    date: "2026-05-19"
-    comment: |
-      I was thrown off by the aroma of East Indian cuisine when I entered the small restaurant. I was also offered butter chicken burrito. An interesting idea but not one I was in the mood for. This made me very spectical of the food served. The young girl was super friendly and assured me that the Mexican food was authentic. I tried a few items on the menu and they were pretty good. The churros were great but I strongly recommend they are eaten as as soon after they come out of the fryer as possible. The whip cream they provide flat lines. Will be back to this place for their tacos.
-      
-      Update: returned for the second time and I love how everything is made fresh on the spot. The burritos and tacos were great. Also tried the Mexican poutine. Really good. Increased my rating to 5.
-  - name: "Christina Ho"
-    rating: 5
-    date: "2025-04-20"
-    comment: |
-      The moment I went through the Tim Hortons drive thru and saw this place I knew it would be a gem! I was not wrong 😁.
-      
-      My mom and I came here Easter Sunday so we knew it wouldn't be busy.  It is an intended "to go" version of the restaurant Maria downtown so there is very limited seating.  The space was very clean and we felt it was very hygienic in food preparation when we observed the cooking and back space.
-      
-      We ordered the pastor tacos and the quesabirria tacos 🌮 and they were nothing short of exceptional.  There was overflowing ingredients that tasted fresh and delicious- cooked to perfection.  The cook working was pleasant and very welcoming.
-      
-      We will definitely be back as it is just a 2 minute drive from our place ☺️.
 ---

@@ -23,8 +23,8 @@ hours:
 photos:
   - "/photos/grindstone-productions-g1.jpg"
   - "/photos/grindstone-productions-g2.jpg"
-rating: 5.0
-review_count: 242
+rating: 4.9
+review_count: 256
 amenities: []
 tags: ["edmonton", "events"]
 active: true
@@ -32,7 +32,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Alyssa Barbara"
     rating: 5
-    date: "2026-08-05"
     comment: |
       We hired Grindstone Productions for my dad's 70th birthday celebration, and they were absolutely amazing from start to finish.
       
@@ -41,26 +40,47 @@ reviews:
       The interactive photography was one of the biggest highlights of the night. Amber was incredible. She was so warm, engaging, and made the whole experience effortless. Our guests loved the interactive photo experience, and everyone was impressed by how easy it was to access their photos afterward.
       
       Thank you, Chris, Neill, and Amber, for helping make such a special milestone so memorable for our family. I would highly recommend Grindstone Productions to anyone looking for a DJ and photography team that truly goes above and beyond.
-  - name: "Alexis Nieves Rose Morrison"
+  - name: "breanne roszko"
     rating: 5
-    date: "2026-07-07"
     comment: |
-      Chris and Tendai were the absolute best to work with. There was clear and easy communication and Chris was able to answer all of my questions quickly and efficiently. Tendai was the best DJ we could've asked for. All of our guests were saying this was one of the most fun weddings they've ever been to because they had so much fun on the dance floor. Multiple people's legs and feet were sore the next day from jumping and dancing so hard. Tendai did a really good job of reading the room to what the guests were liking as well as incorporating live requests and songs from our must play list. When we were booking they said they knew we would pick them because they are the best of the best and honestly, they really were the best. I'd definitely recommend them to my friends getting married soon or for any other events. Thank you so much!
-  - name: "Ashley Clarke"
-    rating: 5
-    date: "2026-06-11"
-    comment: |
-      Grindstone Productions was the cherry on top of an already wonderful event! The photos Amber captured at our Gutsy Walk are incredible and perfectly reflect the energy, community, and joy of the day. Participants absolutely loved her enthusiasm and engaging presence, and having Grindstone Productions there added so much to the overall experience.
+      In the last year, I've used Grindstone Productions twice- for my personal wedding and for a corporate holiday party!
       
-      We have received countless compliments on both the photos and the interactive photo experience. Thank you for helping make our event so memorable. I can't wait to work with Grindstone Productions again!
-  - name: "Nathan Malica"
+      Communications with Chris were clear, he was very responsive and easily provided information needed. The DJ team catered to the crowd and created a great atmospheres and party that was specific for each situation. Any concerns I had were professionally discussed and remediated.
+      
+      Overall, had an excellent time using Grindstone productions, both in planning and communications beforehand and while attending the event. I wouldn't hesitate to book with their company again!
+  - name: "Sarah Findlay"
     rating: 5
-    date: "2026-07-20"
     comment: |
-      Hands down amazing work all around! From having the perfect weather to amazing people to share our wedding with yesterday! Amber/Julien (Photographers) / Tendai (DJ) amazing work... Looking forward for our photos to share with our family and friends! Highly recommended to anyone. Thank you Chris, for everything you had made mine and Bevs special day feel like no other! ❤️
-  - name: "katie patenaude"
+      We used Grindstone DJ for our wedding and were so incredibly happy with their service! The dance floor was full all night, and the music was exactly the vibe and vision we had in mind. They did such a great job reading the crowd and keeping everyone dancing throughout the evening!
+      
+      We also chose the interactive photography package, which was such a fun addition to our wedding! It provided an additional photographer for our reception, and all of our guests absolutely loved it. The photos turned out amazing, and getting them back the very next day was such a fun surprise. It was so special to be able to look back at all of the moments and fun our guests captured while we were still riding the high of the wedding!
+      
+      Beyond the amazing service on the wedding day itself, Chris was incredibly professional and organized throughout the entire planning process. Emails were always responded to promptly, communication was clear, and any questions or requests we had were happily accommodated.
+      
+      I would highly recommend the Grindstone team to anyone hosting an event and would absolutely use them again in the future! They were such a pleasure to work with and helped make our wedding day so much more fun and memorable!
+  - name: "Victoria Bowser"
     rating: 5
-    date: "2026-07-07"
     comment: |
-      Great company! Chris was great to work/ plan with. Chris made mashup songs for me which was very helpful for my dad and I’s dance. Curtis was our DJ and he was great! Played all song requests, played great songs, helped with announcements, etc. Everyone at our wedding told me how much they liked the music. We listen to all genres and Curtis did a great job with transitioning for each song.
+      We are beyond thrilled with how well our wedding day was handled. There were a few on the fly changes but everyone adjusted and made it perfect. Amber our photographer was sweet, funny and extremely helpful all night, going above and beyond what I would have expected. Luke our DJ was an absolute joy to have all night and helped us a lot with suggestions!
+      The night was made so much more special knowing we had this team of people there with us to make the night memorable. I simply cannot thank you enough!
+  - name: "Shawn Kirkpatrick"
+    rating: 5
+    comment: |
+      We hired Grindstone productions as our photographer for our Christmas party.
+      
+      This was one of the greatest decisions we’ve made.
+      
+      Joaquin was our photographer and overall a perfect score. The friendly service of Joaquin helped to make our guests feel comfortable and produce some extremely professional and festive photos for the whole organization to review and share.
+      
+      I would highly recommend grindstone productions, Inc. to anybody who’s hosting any event where they want the photos to turn out perfect professional, and with the experience of a wonderful photographer.
+      
+      Our theme was the 80s.   Hahah.
+      
+      ===================
+      
+      Hi everyone,
+      
+      Sadly, Google will only let me do one review but again this year we had Chris and his team support our 2026 Christmas festivities and it was incredible.  Thank to Carissa, Tendai as well!  Magic!
+      
+      Great music, great photos.  A real smash!
 ---

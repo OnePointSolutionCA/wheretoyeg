@@ -16,45 +16,46 @@ hours:
   monday: "8:00 AM–7:00 PM"
   tuesday: "8:00 AM–7:00 PM"
   wednesday: "8:00 AM–7:00 PM"
-  thursday: "8:00 AM–7:00 PM"
-  friday: "8:00 AM–7:00 PM"
+  thursday: "8:00 AM–2:00 PM"
+  friday: "Closed"
   saturday: "8:00 AM–6:00 PM"
   sunday: "10:00 AM–5:00 PM"
 photos:
   - "/photos/great-canadian-oil-change-north-edmonton-g1.jpg"
 rating: 4.7
-review_count: 154
+review_count: 186
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "oil-change"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Sarah Haight"
+  - name: "mari mari"
     rating: 5
-    date: "2026-05-29"
     comment: |
-      Always get the best service at this location. Went to get a tire and an oil change and the crew was great! Molly was my service advisor and she was just fantastic. While training 3 other workers she was still present and genuinely kind to me, letting me know all the things I need to know without being too pushy about add ons. Will definitely be back! 10/10 would recommend! Thank you for helping take care of my car
-  - name: "Ryan Heffley"
+      Great service every time! The team is always friendly, professional, and very quick. Our family has two vehicles, and we are regular customers. We really appreciate the extra care they provide, including complimentary tire inflation and windshield washer fluid top-ups. It's great to know we can always count on them. Highly recommend Great Canadian Oil Change!
+  - name: "josh"
     rating: 5
-    date: "2026-05-02"
     comment: |
-      Outstanding service from Sam and Molly. Sam gave me very useful information / advice. Didn't try to upsell me on anything. Simply advised what would be good to replace. (I.E Cabin filter, engine filter, etc.) Molly was very kind and fast with the check over and fluid changes. Will definitely be returning for my next oil change.
-  - name: "Mark Broyles"
-    rating: 5
-    date: "2026-07-05"
+      This was my first time at this location and it will be my only service spot from now on.  I had an oil change done and it was quick, professional and the customer service was top notch. Amanda and Molly are absolutely fabulous and very knowledgeable.
+  - name: "Anthony Odorizzi"
+    rating: 1
     comment: |
-      The team at Great Canadian Oil change off Manning drive are fantastic. I’ve been going to them for a few years now. They offer free top ups in between oil changes if your car happens to burn off a little extra oil. They helped me change my brake light at no extra charge even though I brought my own light in. Amanda and the team do an amazing job !
-  - name: "Sterling Wong"
-    rating: 5
-    date: "2026-08-22"
-    comment: |
-      Amazing experience at Great Canadian Oil Change. Amanda and her team were incredibly helpful, knowledgeable, and kind throughout the entire visit. They took the time to explain everything clearly, answered all my questions, and made sure I felt comfortable with the services being done.
+      Absolute nightmare of a lube shop. Brought my car that most lube shops turn away there but they said they could do a coolant flush on it. During the flush the person putting in the coolant ended up exploding coolant all over the engine bay, bumper, fenders, and windshield. The car was overheating during the coolant flush for about an hour and they where unable to get the temperature down and told me to just bring it back when the manager is around.
       
-      Excellent service from start to finish. Huge thank you to Amanda and the entire team.
-  - name: "Terri McRoberts"
+      I took the car back when the manager was there and she attempted to fix the airlock issue with the car and had it running for almost 3hours and it was max temperature near the whole time. After that she gave up after talking to mechanic buddies on the phone and told me to go home and test it once it's fully cooled down, I tried it the next day and it was over heating still. I told her over the phone / text the car was still overheating and she started saying how my water pump must have been broken before it came in. First off the car had no cooling issues before it arrived. She was saying how it has to be, because she said she got the airlock out. She said she will be sending it to claims with corporate to get it fixed at a shop.
+      
+      I took the car to a shop and had a diagnostic on it they said it was massively airlocked and they had to add almost 2 gallons of coolant on top. Aswell they did a compression test to see if the overheating has warped anything.
+      
+      The shop is only willing to pay the diagnostic of the cooling issue but not for the checking if the multiple hours of overheating harmed the engine in any way. They emailed me saying how I added it for no reason. And then she called me and I asked her if they were to damage if destroy an engine if they would pay for it and she said yes. How does one know if it got harmed in any way if a shop was not to check.
+      
+      Avoid this place if you care about your vehicle at all.
+  - name: "Nitin Styles"
     rating: 5
-    date: "2026-06-13"
     comment: |
-      I enjoy bringing our vehicles here because the staff really go the extra mile to explain what they see and are  doing with the check, and are concerned with safety first. The service is good, talking with Amanda, she makes you feel at ease and treats others she supervises respectfully too. Molly will actually come and show you the filter that needs changing so you too can see that it needs replacing. Samuel is always ready to answer your questions and ensure you're looked after. A team that gets busy on your vehicle the moment it enters the bay. Recommend this to people who like high quality yet speedy service that's very reasonably priced.
+      Just stopped in here yesterday for a oil change,  they did an excellent job and gave me different prices without being too pushy. also manager was very helpful and knowledgeable about various products. 🛻
+  - name: "Anita"
+    rating: 5
+    comment: |
+      The staff are very professional, explain thoroughly and double check everything before you leave. The prices are reasonable too. And they topped up my transmission oil, which I expected would be a charge, but they said it was included with the oil change so I was very happy about that. It's amazing what all they include in their oil change price. They would have rotated my tires too but since one had a slow leak, I needed to get it repaired. I will definitely be going there for my oil changes!
 ---

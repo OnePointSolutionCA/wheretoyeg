@@ -24,7 +24,7 @@ photos:
   - "/photos/grandin-bakery-g1.jpg"
   - "/photos/grandin-bakery-g2.jpg"
 rating: 4.4
-review_count: 264
+review_count: 268
 price_range: "$$"
 amenities:
   - "Takeout"
@@ -33,30 +33,26 @@ tags: ["edmonton", "pastries"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Jacqueline LaRochelle"
+  - name: "Meiah Rae"
     rating: 5
-    date: "2026-02-27"
     comment: |
-      A St. Albert hidden Gem! I’ve been going to Grandin Bakery since I was a little girl and loved getting the tastiest treats. Now I take my own son and he just loves the cookie choices and I’m always a huge fan of their donuts! Whenever we have a party or event we always feature their donuts. They are always so friendly and polite and pricing is very reasonable for the delicious treats you get.
-  - name: "Nicole Barsi"
+      Love this bakery! Their doughnuts are sooo goood. The ONLY complaint I have is that they are popular- so sometimes they are already sold out of the cheese buns and doughnuts before 11:00! I think that speaks to the quality here, so go early if you want the best selection.
+  - name: "Mozghan"
     rating: 5
-    date: "2026-02-11"
     comment: |
-      A++++++ such a hidden gem. Just like the old days. Fresh donuts are to die for and the prices aren't too bad. The ladies behind the till are nice and I will be back next time I am in St Albert. Love this Place.
-  - name: "Cynthia Wolak"
+      My favourite bakery in st albert, it feels like just like a part of the Netherlands is here. Their stuff is all fresh and feels good, not processed. Helen and her team are also fantastic. They always make me feel so welcomed ❤️ thankyou
+  - name: "Carla Nicols"
     rating: 5
-    date: "2026-01-11"
     comment: |
-      Have only had the donuts so far, but will for sure be back to try more. The donuts are so fresh and delicious and such a fair price for the quality. Staff was welcoming and kind. Will be back for sure!
+      The BEST bakery in town!!! Super friendly staff, lots of variety and really low prices. They even have rotational items which definitely makes me want to come frequently. Awesome awesome awesome.
+  - name: "josXmac"
+    rating: 5
+    comment: |
+      I can't believe I went this long without trying Grandin... Now it's all I can think about. Their doughnuts are out of this world, the best doughnuts I've ever had. The cinnamon twist is my favorite so far. Also tried the sausage rolls and I'll be getting them again. They have an amazing selection of bread and really anything you would want from a bakery.
+      The staff is absolutely amazing and we even got a free loaf of bread since it was our first visit. How lovely. Will be back soon. Worth the drive from the city.
   - name: "Gigi B"
     rating: 5
-    date: "2026-02-07"
     comment: |
       Ordered a custom cake for my nieces birthday ! It came out wayyy better than I expected, the detail on the cake was amazing. The chocolate and Oreo cake is the best to order !
       They also have the best donuts ever !!
-  - name: "Kurt Topilko"
-    rating: 5
-    date: "2026-03-19"
-    comment: |
-      Best donuts in town!! Super friendly staff. They sell out fast so pre-order or come in early especially for big orders. There buns and bread are always fresh and the donuts are always a big hit when I bring to meetings.
 ---

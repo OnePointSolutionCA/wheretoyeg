@@ -16,35 +16,30 @@ photos:
   - "/photos/grand-prix-electrical-g1.jpg"
   - "/photos/grand-prix-electrical-g2.jpg"
 rating: 5.0
-review_count: 44
+review_count: 45
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Chris S"
+  - name: "Roy Csuhany"
     rating: 5
-    date: "2026-02-13"
     comment: |
-      Sean was fantastic to work with. He was always on time, stayed on budget, and kept everything clean and professional. He’s courteous, honest, and there were absolutely no hidden costs. It’s hard to find someone this reliable these days. Highly recommend!
+      Shawn is very polite and professional. Takes great pride in his work. Understands your concerns. I would highly recommend Grand Prix electric to anyone. Shawn thank you so much and we will see you next summer for the next upgrade.
   - name: "Sharon Nash"
     rating: 5
-    date: "2023-04-10"
     comment: |
       Sean hooked up the electrical for our hot tub and he went above and beyond to get the job done. Better than we could have expected. The job was done safe, quick, neat and tidy. I highly recommend Grand Prix Electrical
+  - name: "Chris S"
+    rating: 5
+    comment: |
+      Sean was fantastic to work with. He was always on time, stayed on budget, and kept everything clean and professional. He’s courteous, honest, and there were absolutely no hidden costs. It’s hard to find someone this reliable these days. Highly recommend!
   - name: "rachel henderson"
     rating: 5
-    date: "2024-09-13"
     comment: |
       Highly recommend!!  Sean from Grand Prix is amazing came in (right on time) and found all the issues we were having with our lights. He reassured me that everything was working good and even made suggestions on how I can save money. He is very personable and so knowledgeable he was so awesome I will definitely call him back!  Thanks Sean for not making me feel dumb about the non-issue issue.
-  - name: "Jeremy Cummings"
-    rating: 5
-    date: "2025-12-16"
-    comment: |
-      Sean was great!  Helped out with some troubleshooting over the phone, then came over same day to fix the gremlin the electrical.  He is definitely my go to.
   - name: "eva tirman"
     rating: 5
-    date: "2025-05-27"
     comment: |
       Sean fit us in to his busy schedule, when no other electrical company could offer anything for up to 2 months. Worked at night for us and put up all our new fixtures on the main floor. Was fast, efficient and answered all my questions. His rate was more than reasonable and he took obvious pride in his work. Offered to help, even by phone, if I have any future questions. I would highly recommend Sean for any residential work.
 ---

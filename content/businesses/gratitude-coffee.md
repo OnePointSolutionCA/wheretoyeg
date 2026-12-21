@@ -6,7 +6,7 @@ subcategory: "specialty"
 neighborhood: "Sherwood Park"
 address: "897 Pembina Rd #151, Sherwood Park, AB T8H 3A5"
 rating: 4.9
-review_count: 358
+review_count: 379
 tier: "featured"
 phone: "(780) 952-0881"
 website: "http://www.gratitudecoffee.ca/"
@@ -14,102 +14,33 @@ google_maps: "https://maps.google.com/?cid=14402212383464711849&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/gratitude-coffee.jpg"
 reviews:
-  - name: "Kelsey Chow"
+  - name: "Charles C"
     rating: 5
     comment: |
-      A bright and beautiful space to meet for a coffee and/or a bite to eat. The honey oat latte was delicious and the hojicha latte was also smooth and tasty. We just quickly stopped in with our Coffee Pass but would definitely come back to sit, sip, and savor.
-  - name: "Filipe Drumond"
+      Great, spacious coffee place. Staff seem very knowledgeable about their coffee. Although there is lots of seating, this place does get quote crowded. If I weren't already swimming in coffee beans at home, I would have purchased some of theirs to try; there seems to be good variety from different roasters.
+  - name: "Amandeep Dhariwal"
     rating: 5
     comment: |
-      Gratitude Coffee — Sherwood Park
-      
-      A Place You Don’t Rush Through
-      
-      There are places you visit… and there are places that gently invite you to stay.
-      
-      I walked into Gratitude Coffee expecting a good cup of coffee. What I found instead was something quieter—almost like stepping into a different pace of life. Not slower in a lazy sense, but slower in a meaningful one.
-      
-      The kind of place that reminds you you don’t always have to rush.
-      
-      The Welcome
-      
-      Before the coffee, there were the people.
-      
-      Not polished. Not scripted. Just genuinely warm.
-      
-      You can tell when kindness is part of the culture, not just part of the training—and that’s exactly what you feel here. A welcome that doesn’t push, doesn’t perform… just receives you as you are.
-      
-      The Cup
-      
-      I ordered a latte.
-      
-      I won’t pretend I can name every note or origin—but I know when something is right. This was one of those cups. Smooth, balanced, with a tone that felt unique enough to notice… and memorable enough to slow you down mid-sip.
-      
-      It didn’t just wake me up—it made me pause.
-      
-      The Space
-      
-      And then, the space itself.
-      
-      Wide. Open. Thoughtfully laid out.
-      
-      This is easily one of the most spacious coffee shops I’ve stepped into. There’s room for conversations, room for quiet work, room for reflection. You can bring a friend—or come alone and not feel alone.
-      
-      It’s the kind of place where time stretches just enough for you to catch your breath.
-      
-      A Quiet Reflection
-      
-      There’s a line from C. S. Lewis that came to mind while sitting here:
-      
-      “We are what we believe we are.”
-      
-      Places like this gently shape that belief.
-      
-      Not loudly. Not forcefully. But by creating environments where gratitude, presence, and connection are possible again.
-      
-      A Word of Encouragement
-      
-      To the team at Gratitude Coffee—
-      
-      It’s clear this place was built with intention.
-      
-      What started as something simple has become something that now holds people—hosts conversations, creates rest, and reminds a community to slow down and notice life again.
-      
-      You’ve chosen authenticity over efficiency. Presence over pressure. Depth over noise.
-      
-      That matters more than you know.
-      
-      Keep building this kind of space. Keep welcoming people the way you do. Keep holding that quiet standard of excellence and sincerity.
-      
-      You’re not just serving coffee.
-      
-      You’re shaping moments people carry with them long after they leave.
-  - name: "Kassandra Camponi"
+      ​My wife and I always make a point to support local cafes over big chains like Starbucks, and finding Gratitude Cafe in Sherwood Park yesterday reminded us exactly why we do it. The vibe inside is so cozy and welcoming...the kind of place where you instantly want to sit back and relax.
+      ​The service was phenomenal. The owner took the time to chat with us, welcomed us like old friends, and personally recommended their house specialty coffee (which turned out to be absolute perfection). The quality and care put into every cup completely blows the big brands out of the water. We are officially hooked and will definitely be coming back often!
+  - name: "Colby"
     rating: 5
     comment: |
-      My home away from home 💛.
+      Gratitude Coffee is hands-down the best coffee shop in Sherwood Park!
       
-      Firstly, 5!3 vegan treats are so delicious and I’m now addicted to the Pina Colada scone. If you haven’t tried their blueberry muffin, you are missing out!
+      The snacks and coffee are both excellent, and there is always something unique to try (food and coffee wise). The rotating pour over selection is great, and the prices are very reasonable for pour overs.
       
-      Pumpkin Spice fans where are you at? Their Pumpkin Spice latte is insanely delicious! Also if you drink decaf, they always have a delicious one available!
+      The inside is very comfortable with lots of nice seating and natural light. The staff are friendly and knowledgeable as well. There is a good selection of beans for purchase (and merch) as well.
       
-      They have such an amazing selection of coffee beans from roasters all over the world and are so knowledgeable.
-      
-      And have you met the Baristas?! They are the kindest, fun and talented group.
-      
-      Grab a friend or two, or more and go enjoy it for yourself!
-  - name: "Cat Hare"
+      Always worth a visit!
+  - name: "Audrey Blake"
     rating: 5
     comment: |
-      Perfect cafe atmosphere! If I wasnt on a schedule I would have sat down and really taken in the vibes.
-      I'm sitting in my car sipping on a masterfully made latte. The balance of sweet and bitter (and is that a little salt i taste?) Is perfect.
-      I didnt expect the pastries to be vegan but I probably wouldn't have known without being told, they're absolutely delicious.
-      
-      If you're a cafe lover this is a must stop! ❤️
-  - name: "Gabriela Nef Ojeda"
+      What a delightful little place! I absolutely love the TBR(if you don’t know what a TBR is then just ignore this) wall! They ask a question and change it every Monday! Leaving it up for a week for people to write their responses! AND! They have a book shelf you can borrow books from!!!
+  - name: "Julien Bergeron"
     rating: 5
     comment: |
-      Awesome coffee shop! Their new location is more spacious and super colorful. Very nice place to sit and visit with friends and family. Staff are so friendly and welcoming. Shout out to Austin for being awesome and making me the best matcha latte this morning. The options for snacks/treats too is great. Will definitely be back!
+      Our home away from home when visiting family in the city. Very pleasant atmosphere. The mocha is to die for. Apple spice cookie a must. Staff very friendly and accommodating.
 hours:
   monday: "7:00 AM–4:00 PM"
   tuesday: "7:00 AM–4:00 PM"

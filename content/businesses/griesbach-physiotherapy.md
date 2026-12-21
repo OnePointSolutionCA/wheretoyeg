@@ -24,21 +24,28 @@ photos:
   - "/photos/griesbach-physiotherapy-g1.jpg"
   - "/photos/griesbach-physiotherapy-g2.jpg"
 rating: 4.9
-review_count: 204
+review_count: 208
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Catrina Duarte"
+  - name: "John McCombie"
     rating: 5
-    date: "2026-02-24"
     comment: |
-      I was in an accident back in October 2025. And have been seeing Rafat since and its been such a pleasure. He takes the time to listen to your concerns. He always checks in every couple of minutes to make sure the pressure is still comfortable. I always have such a good experience when I go see him the other staff members are amazing too!
+      I have been coming to Griesbach Physiotherapy for about 3 months because of a car accident. Rafat is my Physiotherapist and he's awesome! He's very friendly, patient and explains everything really well. His treatment plan for me has helped so much with my recovery. The clinic staff are all so nice and make each visit very relaxing. I'm very grateful for my treatments at Griesbach Physiotherapy and look forward to continuing to get better. Thanks!
+  - name: "Ky Nguyen"
+    rating: 5
+    comment: |
+      I had previously sought physical therapy at two other places, but I didn’t get any better. After just three sessions here, I’ve felt significant improvement. I no longer suffer from dizziness or back pain, and the pain in my neck and shoulders has also eased considerably. A big thank you to the manager Tony for referring me to Rafat Abusaada!
+  - name: "h h"
+    rating: 1
+    comment: |
+      Disturbing experience with Rafat Abusaada
+      I am a woman that asked for a female physiotherapist specifically I was pushed over and surprised to be with Rafat, a male physiotherapist. I decided to give him a chance and chose to do my hip treatments with a female therapist on the weekend. He tried the first time to lift my shirt to work on the hip and I told him no I want to focus on my back just like I told him at the start of the session. I couldn’t show up to few appointments - I had already informed him i have health matters- and he used that to discharge me with my insurance. I have never heard of a clinic that cancels an insurance patient, even other clinics said the same. This therapist is extremely unethical and he couldn’t accept NO so he went out of his way and released my file using missed appointment as an excuse because I didn’t allow him to work on my hips. Ew disgusting
   - name: "Rachelle Drouin"
     rating: 5
-    date: "2026-05-22"
     comment: |
       The team at Griesbach Physiotherapy are among the most caring and compassionate providers I've ever had the pleasure to work with!
       
@@ -51,28 +58,12 @@ reviews:
       I'm hopeful my MVA-related injuries will resolve with time and his targeted treatment.
       
       Thank you, GP team!
-  - name: "Eddie Duarte"
-    rating: 5
-    date: "2026-01-24"
-    comment: |
-      An amazing experience and service every time I go.
-      Rafat has been amazing in helping me relieve the muscle pain im having and have had he takes the time and care.
-      
-      The staff overall is friendly and respectful.
-      I highly recommend going here.
   - name: "Ayaan Ahmed"
     rating: 5
-    date: "2026-05-15"
     comment: |
       In all my years in Canada, I have never had such a thorough examination as the one I received from Rafat at Griesbach Physiotherapy.
       
       Rafat asked detailed questions that helped pinpoint the exact problems I was experiencing. He took the time to carefully assess and treat the areas causing pain, and he also provided exercises to do at home along with video links so I could follow them correctly.
       
       I truly appreciated the level of care, professionalism, and attention to detail. Highly recommended for anyone looking for quality physiotherapy treatment.
-  - name: "Ibrahim Elserafy"
-    rating: 5
-    date: "2026-05-01"
-    comment: |
-      Rafaat is one of the best physiotherapists I’ve ever been to as an athlete—and I’ve seen many over the years. By far, he stands out for his knowledge, professionalism, and results.
-      I highly recommend Griesbach Physiotherapy to anyone looking for top-quality care.
 ---

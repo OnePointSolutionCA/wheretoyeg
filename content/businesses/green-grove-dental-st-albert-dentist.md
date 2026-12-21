@@ -23,45 +23,35 @@ hours:
 photos:
   - "/photos/green-grove-dental-st-albert-dentist-g1.jpg"
 rating: 4.9
-review_count: 712
+review_count: 777
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Destiny Davidson"
+    rating: 5
+    comment: |
+      Had a wonderful first visit to Greengrove today! The staff were incredibly friendly, knowledge and they went above an beyond with ensuring all my concerns were heard and my comfort was prioritized. I struggle with phone calls, so the option to text with reception makes communication and booking appointments far less daunting. I even received a brand new electric toothbrush at the end of my appointment which I absolutely was not expecting! I am excited to have them as my new regular dentist! :)
   - name: "John Strembitsky"
     rating: 5
-    date: "2026-07-10"
     comment: |
       I am SOOOOOOOOOOOO impressed with this place! From the moment that I walked in, everything went well. I was greeted by three wonderful young ladies. Kasia offered a choice of drinks while I sat in a very “children friendly area.” The entire facility was incredibly clean.
       Hygienist “Adelle” took me for x-rays and sat me down to explain everything. She was absolutely awesome at her job. My treatment took a bit longer than normal and she didn’t mind finishing. At the end, I helped myself to their offerings of toothpaste, brushes, floss, and a bag to hold everything. I wasn’t disappointed with my previous dentist, but GREEN GROVE has earned my business indefinitely! 11 / 10!
+  - name: "Stephen Jarvis"
+    rating: 5
+    comment: |
+      Thanks, Green Grove dental team for another incredible experience. Your attention to detail, patient, comfort, and your level of expertise, ensures your office is beyond compare! Thank you for providing thoughtful items such as blankets, noise cancelling headphones and other amenities.  I’m also thrilled I was in and out in 45 minutes for 3 filling replacements with no discomfort!!!  Amazing thank you! Deb J
   - name: "Agatha Osadolor"
     rating: 5
-    date: "2026-06-26"
     comment: |
       I had a really nice experience here. The entire team was super amazing. The dental hygienist, Alicia was thorough and kind. Dr. Andrews seemed very knowledgeable, very patient centred and his bedside manners were excellent. They totally deserve all 5 stars😊
-  - name: "Justynne Valencia"
+  - name: "Albert D"
     rating: 5
-    date: "2026-09-01"
     comment: |
-      I recently visited this clinic as a new patient and had an excellent experience. The team was friendly, professional, and made me feel at ease right away. The complimentary welcome gifts for new patiients were a thoughful bonus. The hygienist was thorough and gentle, and the dentist took the time to answer all my questions. I liked that I was able to see the before & after of my teeth cleaning. I highly recommend this clinic to anyone looking for exceptional dental care.
-  - name: "kal shina"
-    rating: 5
-    date: "2026-04-30"
-    comment: |
-      I had such an amazing experience at this dental office from start to finish. The entire team is incredibly welcoming, professional, and made me feel comfortable the moment I walked in. The office itself is clean, modern, and runs so efficiently.
-      
-      A special thank you to Dr. Manny, who is truly exceptional. Dr. Manny is not only highly knowledgeable and skilled, but also so kind, patient, and attentive. He took the time to explain everything clearly, answered all of my questions, and made sure I felt at ease throughout my appointment. You can tell he genuinely cares about his patients and takes pride in providing top-quality care.
-      
-      I highly recommend this office to anyone looking for outstanding dental care — you will be in the best hands with Dr. Manny!
-  - name: "Rocky Pruden"
-    rating: 5
-    date: "2026-04-28"
-    comment: |
-      I had an excellent experience at Green Grove Dental in St. Albert. From the moment I walked in, the staff were welcoming, professional, and genuinely caring. The clinic itself is clean, modern, and very comfortable, which helped put me at ease right away.
-      
-      The dental team took the time to explain everything clearly and made sure I felt informed and relaxed throughout my visit. They were gentle, thorough, and clearly take pride in providing high-quality care. I really appreciated how attentive they were to my comfort and how efficiently everything was handled.
-      
-      It’s not always easy to find a dental office you feel completely confident in, but Green Grove Dental exceeded my expectations. I highly recommend them to anyone looking for top-notch dental care in St. Albert. Definitely a five-star experience!
+      This is the gold standard for a dental clinic.
+      ​From the moment I contacted them, they booked my appointment, handled all the insurance paperwork, and provided a clear cost estimate. The office is clean, family-friendly, and features a children's play area.
+      ​During the visit, the staff offered thoughtful comforts like refreshments and a blanket. The dental hygienist was extremely gentle, making the cleaning completely painless. Afterward, the dentist took the time to review my scans and X-rays and outline the next steps. I was also able to watch TV while receiving treatment.
+      ​The receptionist is exceptionally knowledgeable—all my information and future appointment details were ready the moment I finished. They also thoroughly reviewed my health history before any procedures, demonstrating a true commitment to safety and quality care. Highly recommended! As a busy person this is all we need to make life a little bit better.
 ---
