@@ -5,6 +5,14 @@ slug: "winter-things-to-do-edmonton-2026"
 description: "The best winter activities in Edmonton. Skating trails, museums, indoor playgrounds, bouldering, and warm places to go when it's -20 outside."
 publishedDate: "2026-10-06"
 tags: ["winter", "activities", "families", "guides"]
+faq:
+  - q: "What is there to do in Edmonton on the Family Day weekend, February 2027?"
+    a: "Family Day is Monday, February 15, 2027, so the long weekend runs from Saturday, February 13. The Silver Skate Festival is the easy pick: it is free, made for families, and runs February 5 to 15 at Hawrelak Park, so Family Day is its last day. If it is too cold outside, an indoor playground or trampoline park works well. The Royal Alberta Museum offers free admission to all visitors every year on Family Day. It is normally closed on Mondays, so check its Family Day hours before you go."
+    links:
+      - { label: "Edmonton events", href: "/events" }
+      - { label: "Royal Alberta Museum", href: "/activities-fun/royal-alberta-museum" }
+      - { label: "Indoor playgrounds", href: "/activities-fun/indoor-playground" }
+      - { label: "Trampoline parks", href: "/activities-fun/trampoline" }
 ---
 
 Edmonton winter is long. Pretending otherwise is how people end up losing their minds in January. The city has more to do in the cold than most people realize, from skating under lights to indoor climbing walls to museums you've probably never been to. Here's where to actually go.
