@@ -8,7 +8,6 @@ description: ""
 address: "9110 Yellowhead Trail, Edmonton, AB T5B 1G2"
 neighborhood: "North Edmonton"
 phone: "(780) 628-1713"
-website: "https://www.maaco.ca/locations/ab/edmonton-11460/?utm_source=google&utm_medium=organic&utm_campaign=gbp_website"
 google_maps_url: "https://maps.google.com/?cid=1566919023696031409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.581686
 longitude: -113.481654

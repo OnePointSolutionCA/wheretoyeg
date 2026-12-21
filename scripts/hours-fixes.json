@@ -355,5 +355,37 @@
       "why": "Owner (Petro Fedorenko, cleaning@gentlemenservice.com) wrote 2026-12-03: open 24/7, Monday to Sunday, with 24/7 customer support; Google shows only Sunday",
       "checked": "2026-12-03"
     }
+  },
+  "bliss-medispa-integrated-wellness": {
+    "monday": {
+      "google": "10:00 AM–8:30 PM",
+      "use": "10:00 AM–8:00 PM",
+      "why": "Owner (Traci Bateman) sent these spa hours on Dec 19 2026 and the contact page on blissmedispa.ca shows the same",
+      "checked": "2026-12-21"
+    },
+    "tuesday": {
+      "google": "9:00 AM–7:30 PM",
+      "use": "9:00 AM–8:00 PM",
+      "why": "Owner (Traci Bateman) sent these spa hours on Dec 19 2026 and the contact page on blissmedispa.ca shows the same",
+      "checked": "2026-12-21"
+    },
+    "wednesday": {
+      "google": "10:00 AM–8:30 PM",
+      "use": "10:00 AM–9:00 PM",
+      "why": "Owner (Traci Bateman) sent these spa hours on Dec 19 2026 and the contact page on blissmedispa.ca shows the same",
+      "checked": "2026-12-21"
+    },
+    "thursday": {
+      "google": "9:00 AM–8:30 PM",
+      "use": "9:00 AM–9:00 PM",
+      "why": "Owner (Traci Bateman) sent these spa hours on Dec 19 2026 and the contact page on blissmedispa.ca shows the same",
+      "checked": "2026-12-21"
+    },
+    "friday": {
+      "google": "9:00 AM–8:30 PM",
+      "use": "9:00 AM–9:00 PM",
+      "why": "Owner (Traci Bateman) sent these spa hours on Dec 19 2026 and the contact page on blissmedispa.ca shows the same",
+      "checked": "2026-12-21"
+    }
   }
 }

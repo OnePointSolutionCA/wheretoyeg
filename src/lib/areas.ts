@@ -25,6 +25,7 @@ export const TRAFFIC_HUBS = new Set([
   "/cafes-coffee-shops/beaumont",
   "/auto-repair/tires/spruce-grove",
   "/medical/massage-therapy/north-edmonton",
+  "/bakeries/pastries/south-edmonton",
 ]);
 
 export function hubIndexed(count: number, sub?: string, href?: string): boolean {

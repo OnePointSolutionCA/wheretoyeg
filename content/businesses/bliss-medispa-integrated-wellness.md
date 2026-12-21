@@ -4,7 +4,7 @@ slug: "bliss-medispa-integrated-wellness"
 category: "spas-esthetics"
 subcategory: "facials"
 tier: "featured"
-description: ""
+description: "Bliss MediSpa & Integrated Wellness is a locally owned day spa and medical spa in southwest Edmonton, open since 2012. The 8,000 square foot space has twelve treatment rooms, plus relaxation lounges.\n\nSpa services include facials, massage therapy, manicures and pedicures and body treatments. The medical side offers laser treatments, microneedling and cosmetic injectables. You can also book acupuncture, IV nutrient therapy, nurse practitioner care and classes in the yoga studio at the same address."
 address: "5954 Mullen Way NW, Edmonton, AB T6R 0S9"
 neighborhood: "Windermere"
 phone: "(780) 432-1535"
@@ -13,11 +13,11 @@ google_maps_url: "https://maps.google.com/?cid=2626914348570835996&g_mp=Cidnb29n
 latitude: 53.434846
 longitude: -113.572201
 hours:
-  monday: "10:00 AM–8:30 PM"
-  tuesday: "9:00 AM–7:30 PM"
-  wednesday: "10:00 AM–8:30 PM"
-  thursday: "9:00 AM–8:30 PM"
-  friday: "9:00 AM–8:30 PM"
+  monday: "10:00 AM–8:00 PM"
+  tuesday: "9:00 AM–8:00 PM"
+  wednesday: "10:00 AM–9:00 PM"
+  thursday: "9:00 AM–9:00 PM"
+  friday: "9:00 AM–9:00 PM"
   saturday: "9:00 AM–7:00 PM"
   sunday: "9:00 AM–7:00 PM"
 photos:
@@ -27,7 +27,15 @@ rating: 4.7
 review_count: 485
 amenities:
   - "Wheelchair Accessible"
-tags: ["edmonton", "facials"]
+  - "Day Spa"
+  - "Medical Spa"
+  - "Massage Therapy"
+  - "Manicures and Pedicures"
+  - "Laser Treatments"
+  - "Acupuncture"
+  - "IV Nutrient Therapy"
+  - "Yoga Studio"
+tags: ["edmonton", "facials", "day spa", "medical spa", "massage therapy", "wellness", "yoga"]
 active: true
 date_listed: "2026-10-02"
 reviews:
