@@ -20,7 +20,7 @@ hours:
   sunday: "12:00 PM–10:00 PM"
 photos: ["/photos/gtfo-escape-entertainment-1.jpg", "/photos/gtfo-escape-entertainment-2.jpg", "/photos/gtfo-escape-entertainment-3.jpg"]
 rating: 4.8
-review_count: 1358
+review_count: 1374
 price_range: "$$"
 amenities:
 
@@ -28,36 +28,25 @@ tags: ["edmonton", "escape-rooms"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Melody Yu"
+  - name: "Sarah Rampold"
     rating: 5
     comment: |
-      I went on Saturday and had the best time! We played Nightfall and it was honestly the best room I have done so far. It was so fun, immersive, and really well put together. The puzzles were challenging in a good way and kept us engaged the entire time.
-      
-      The hosts were amazing. They were super friendly, fun, and welcoming, and they really added to the whole experience. They definitely contributed to us having our best run yet and made everything feel even more exciting and memorable.
-      
-      I would highly recommend this room if you are looking for something fun to do. You will not be disappointed!
-  - name: "Tracy Thai"
+      This place is bomb! We’ve done escape rooms before but this was next level. The gentleman conducting the rooms were wonderful to work with, the room was a good level of challenging. The set up was awesome. Definitely will be coming back
+  - name: "Jessica Soman"
     rating: 5
     comment: |
-      My group of friends had a great time at GTFO! We are unfortunately not the brightest bunch, but David was really nice when giving us hints (which was very frequently 😂😭). We were also allowed to take more than one polaroid, which was lovely since one of the group members was visiting and wanted something to remember our time here by. Would definitely come again!
-  - name: "Jenry Perico"
+      I've been to GTFO three times over the past few years, and each experience was overall amazing. The staff are welcoming, and the rooms are engaging. It was certainly a challenge, but also a lot of fun - and it was also a blast for those who have never done escape rooms before. The polaroid photos at the end are a great souvenir, and the indoor decoration of everyone's successes makes this location so unique.
+  - name: "Kristy"
     rating: 5
     comment: |
-      Had an awesome time here! The staff were super nice and accommodating. We got there a little late because of the weather, but they still welcomed us and made sure we could enjoy the experience.
-      
-      The rooms were so much fun and definitely made us think. We didn’t expect all the cool tech they used, which made everything even more immersive. My wife and I came here to celebrate our anniversary, and we had a great time. The extra Polaroid photo was such a nice surprise and a really thoughtful touch. We’ll definitely be back!
-  - name: "Ami Batac"
+      This was an absolute blast! Such a fun and unique experience from start to finish. It was exciting, challenging, and full of laughs. Definitely a great way to spend an evening and do something a little different!
+      If you're looking for something entertaining to do with friends or family, I highly recommend checking this place out! We'll definitely be back to try another experience!
+  - name: "Shelly Bernard"
     rating: 5
     comment: |
-      Had the best time. We came with my daughter and her friend (both 11) and did nightfall. This room has been one of my favorites by far! The puzzles were challenging but not too much so that they were frustrating and they were able to solve a few of them on their own which made the experience so great.
-      
-      The room was creative and immersion and the hosts were so friendly.
-      
-      We will definitely be back
-      
-      Thank you!
-  - name: "emma Shadbolt-pickett"
+      My friends and I brought our (teen) kids. We all had a great time.  Because there was no one scheduled immediate after us they let us finish the challenge even though we ran out of time! I appreciated that they did that! The teens wanted to immediately do another.  We will for sure go back.
+  - name: "Justin Thompson"
     rating: 5
     comment: |
-      Such a fun place! I’ve been there a handful of times and every room as a unique experience that’s worth every minute! The instructions were easy to understand, and the staff were super helpful when we needed help! I’d recommend this place if you want a fun time with groups of two or more!
+      Staff was very nice with our 14 person group! It was my third escape room and was so much fun. The picture of the groups at the end was also a very nice touch (especially since it was free)! I would recommend GTFO if you have the time!
 ---

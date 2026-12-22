@@ -22,43 +22,30 @@ hours:
   sunday: "10:00 AM–5:00 PM"
 photos: []
 rating: 5.0
-review_count: 58
+review_count: 59
 amenities: []
 tags: ["edmonton", "accounting"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Manvir Maan"
+    rating: 5
+    comment: |
+      I had a great experience with GURSAT accounting and tax filing service! He guided me step by step throughout the entire process and explained everything very clearly. My tax situation was a little complicated, but he was extremely patient and helped me until everything was successfully completed. Whenever I called him, he always responded and answered all my questions. The service was quick, professional, and very reliable. I really appreciate his time and effort. Highly recommended to anyone looking for excellent tax filing services!
+  - name: "Gopika Vinod"
+    rating: 5
+    comment: |
+      I had quite a few issues and mistakes with my tax return initially, which resulted in me having to pay a much higher amount than expected. However, Gurbachan took the time to review everything, identify the mistakes, and get everything sorted out. I really appreciate his patience, support, and willingness to help resolve the situation. Thank you for your assistance and for making sure everything was corrected!
   - name: "Sonia"
     rating: 5
-    date: "2026-04-15"
     comment: |
       I had a great experience with Gursat accounting and tax services. I came to them with a complex tax situation, and they were able to identify several deductions my previous preparer missed, which saved me a significant amount on my return. They were incredibly knowledgeable and took the time to explain everything clearly. Highly recommend them for anyone needing thorough and professional tax help.
-  - name: "Benjie De Guzman"
-    rating: 5
-    date: "2026-03-19"
-    comment: |
-      My wife and I had a very great experience with Gursat. He handled both of our tax returns smoothly and efficiently. He is very accommodating, friendly, and easy to deal with, which made the whole process stress-free for us.
-      
-      He took the time to explain everything clearly and made sure all our questions were answered. We really appreciate his professionalism and attention to detail. We felt confident that our taxes were done correctly.
-      
-      Highly recommended! We will definitely come back to Gursat for our future tax needs.
   - name: "jaspreet kaur"
     rating: 5
-    date: "2026-04-26"
     comment: |
       We had great experience with Gurbachan Singh. He is veryprofessional, knowledgeable, and easy to work with. They handled my taxes efficiently, explained everything clearly, and were always responsive to my questions. The whole process was smooth and stress-free. Highly recommend their services!
-  - name: "maheshinder rishi"
+  - name: "Ankit Chhabra"
     rating: 5
-    date: "2026-03-25"
     comment: |
-      I had an excellent experience with Gursat Accounting. The accountant is highly professional, knowledgeable, and detail-oriented, ensuring that all accounting matters are handled accurately and efficiently.
-      
-      I would like to specifically mention Gurbachan Singh, who handled my file with great care and attention. He was responsive, well-organized, and always available to answer any questions, making the entire process smooth and stress-free.
-      
-      His professionalism, clear communication, and timely completion of work truly stand out. I would confidently recommend Gursat Accounting to anyone looking for reliable and professional accounting services.
-  - name: "manpreet kaur"
-    rating: 5
-    date: "2026-04-15"
-    comment: |
-      I had a very positive experience filing my taxes with Gursat accounting and tax services. They were knowledgeable, efficient, and explained everything clearly. The process was smooth, and I felt confident that my taxes were handled accurately. Highly recommended for anyone looking for reliable tax assistance.
+      Highly recommend Gursat Accounting and Tax services for tax preparation! They made the whole experience stress-free and handled everything perfectly. They even helped me fix my taxes from last year and walked me through all the changes so I fully understood my situation. Professional, efficient, and very helpful!"
 ---

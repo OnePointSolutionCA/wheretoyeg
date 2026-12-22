@@ -24,36 +24,31 @@ photos:
   - "/photos/grounded-wellness-massage-therapy-g1.jpg"
   - "/photos/grounded-wellness-massage-therapy-g2.jpg"
 rating: 4.9
-review_count: 35
+review_count: 36
 amenities: []
 tags: ["edmonton", "day-spas"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "KAy Hub"
+    rating: 5
+    comment: |
+      Nicole is my massage therapist as well as my skincare guru.  The lashlift and eyebrow tint were awesome. Ive been many times with great results everytime. Highly recommend.
+  - name: "Karen Michele West"
+    rating: 5
+    comment: |
+      Nicole is a super talented and professional therapist who understands energy and healing. She is so committed and dedicated to her clients and you can feel her warmth exuding any time you are around her.
   - name: "Aidan Huberts"
     rating: 5
-    date: "2026-01-25"
     comment: |
       Nikki does an incredible job! I booked with her today for my first-ever 60-minute massage, and all I can say is wow - she is amazing at what she does. She is very thorough with her questions and really takes the time to pinpoint exactly what you need. Thank you, Nikki!
   - name: "Danelle Charbonneau"
     rating: 5
-    date: "2024-11-29"
     comment: |
       I had my first therapeutic massage with Nicole today. Working in health care I have dealt with years of soreness and stiffness in my back and neck. The massage was amazing, relaxing, and I can already feel a massive difference. I booked again in 2 weeks! Already looking forward to it!
   - name: "Megan Munn"
     rating: 5
-    date: "2024-03-01"
     comment: |
       I have been getting frequent massages from
       Nicole for just over two years. She always is able to accommodate what best fits my schedule, even if it’s last minute because I didn’t plan ahead and I desperately need to get in, I can always count on her to make me feel like a million bucks after my massage! And I love that I get to do a little shopping while I am there as well. Highly recommended!
-  - name: "Kelsey Lafond"
-    rating: 5
-    date: "2024-10-22"
-    comment: |
-      Very inviting atmosphere. Nicole has magical hands. The best deep tissue massage I have ever had! Highly recommend Grounded Wellness for your next self care session.
-  - name: "lenore schrader"
-    rating: 5
-    date: "2025-12-30"
-    comment: |
-      Best massage I have ever had; Nicole is an extremely talented masseuse, I highly recommend her!
 ---

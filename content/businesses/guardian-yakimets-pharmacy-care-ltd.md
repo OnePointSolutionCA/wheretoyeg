@@ -22,8 +22,8 @@ hours:
   sunday: "Closed"
 photos:
   - "/photos/guardian-yakimets-pharmacy-care-ltd-g1.jpg"
-rating: 4.9
-review_count: 21
+rating: 4.8
+review_count: 23
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -31,29 +31,25 @@ tags: ["edmonton", "pharmacies"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "jeremy melchior"
+  - name: "Josh Strutt"
     rating: 5
-    date: "2026-05-11"
     comment: |
-      Perfect. 10/10. No notes.
+      Most attractive pharmacist I've ever met gave me stuff to cure a congestion headache the worked almost immediately.
+      Thank you mrs pharmacists.
   - name: "Carrie"
     rating: 5
-    date: "2022-11-07"
     comment: |
       I have the utmost respect for Emily and all the staff that work here. They are professional, compassionate, friendly people who are there to answer any questions and look after our family's needs. We truly appreciate them.
   - name: "Ashley Gubersky"
     rating: 5
-    date: "2016-09-19"
     comment: |
       Best customer service I've ever had! Pharmacist took the time to clear up some confusion with Blue Cross. Had it not been for her, I would have been paying for my prescription when it was free with benefits. All encounters have been great and the staff is incredibly friendly!
   - name: "Darcy Oberlin"
     rating: 5
-    date: "2020-01-31"
     comment: |
       A great knowledgeable staff. They actually phoned my mother with a concern after I had picked up her prescription a couple hours earlier. Since then I have used them exclusively. Very professional and absolutely the best service you can get. Thank you very much.
   - name: "Elizabeth Ann"
     rating: 5
-    date: "2022-03-18"
     comment: |
       This pharmacy is a diamond in the rough. I started with just filling a few prescriptions, and have since transfered them all. Very friendly staff. The store has a remarkable array of giftware too! And, it's very handy that they are located just downstairs from my GP.
 ---

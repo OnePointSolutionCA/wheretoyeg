@@ -24,26 +24,31 @@ photos:
   - "/photos/groovebox-studio-collective-dance-centre-g1.jpg"
   - "/photos/groovebox-studio-collective-dance-centre-g2.jpg"
 rating: 4.8
-review_count: 38
+review_count: 42
 amenities:
   - "Family Friendly"
 tags: ["edmonton", "dance"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Linda Nghiem"
+  - name: "Krystal Moss"
     rating: 5
-    date: "2026-06-21"
     comment: |
-      One of the most supportive and welcoming places that I have been to. You are welcomed every class with a genuine smile and hug. Luke and Stacey foster a safe space to challenge your norms, treasure your unique dancing style and to enjoy the dancing. They have a passion for the foundations of movement and the history of hip hop. It is easy to see that they love what they do and are proud of each and every student. Cheers to what they have built and I cannot wait to see how they continue to grow the dance community here!
+      Luke’s classes strike the perfect balance between art, hard work, and heart. I always come away from this studio feeling more joyful and alive than when I entered. And bonus: I’ve learned alongside some really fun people! Luke, Stacy and the Groovebox team deserve all these killer reviews, and more!
   - name: "Sasha Hennig"
     rating: 5
-    date: "2026-03-15"
     comment: |
       I immediately loved the energy and pride of this dance studio.  The owners Luke and Stace are so down to earth and welcoming.  I'm excited to see how my son grows in his love of dance with this organization!
+  - name: "Andréa Schmidt"
+    rating: 5
+    comment: |
+      We did a ton of research before landing on Groovebox - the words community kept coming up in reviews and referrals so we gave them a chance and were not disappointed. Luke and Stace have created something special in this space that is full of community, love and support, and their instruction and knowledge in hip hop are bar none. It is worth our 30 minute commute from the south side every time.
+  - name: "Linda Nghiem"
+    rating: 5
+    comment: |
+      One of the most supportive and welcoming places that I have been to. You are welcomed every class with a genuine smile and hug. Luke and Stacey foster a safe space to challenge your norms, treasure your unique dancing style and to enjoy the dancing. They have a passion for the foundations of movement and the history of hip hop. It is easy to see that they love what they do and are proud of each and every student. Cheers to what they have built and I cannot wait to see how they continue to grow the dance community here!
   - name: "Natalia Ahmed"
     rating: 5
-    date: "2026-01-11"
     comment: |
       I would like to share my warmest impressions of this studio 💛
       From the very first moment, you can feel a welcoming and positive atmosphere — it’s clear that everything here is done with heart and passion. The owner is incredibly kind, open, and genuinely caring, someone who truly loves what they do and makes every guest feel comfortable.
@@ -52,21 +57,4 @@ reviews:
       
       Thank you for the warm welcome, great vibes, and wonderful hospitality ❤️
       Highly recommended to anyone who values quality, kindness, and a genuine creative atmosphere.
-  - name: "Jen Doyle"
-    rating: 4
-    date: "2026-02-27"
-    comment: |
-      My daughter loves her dance classes here, but getting there during rush hour is a nightmare and if you don't come early, you might not finding a parking spot.
-  - name: "Chelsea Mani"
-    rating: 5
-    date: "2025-06-23"
-    comment: |
-      ✨ Five stars and a whole lotta love for Groovebox Edmonton!
-      This studio is an absolute gem — rooted in confidence, acceptance, and kindness. From the moment you walk in, you feel like part of the family. The instructors are not only incredibly talented, but also truly care about creating a space where everyone can shine.
-      
-      Whether you're brand new or a seasoned dancer, their energy is magnetic and the vibe is always uplifting.
-      
-      Can’t recommend Groovebox enough — a beautiful community with a whole lot of soul.
-      
-      #GrooveboxEdmonton #YEGDance #FeelTheGroove #DanceFamily
 ---

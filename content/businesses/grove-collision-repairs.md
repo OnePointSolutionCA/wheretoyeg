@@ -6,7 +6,7 @@ subcategory: "collision"
 neighborhood: "Spruce Grove"
 address: "120 South Ave, Spruce Grove, AB T7X 3B1"
 rating: 4.7
-review_count: 582
+review_count: 596
 tier: "featured"
 phone: "(780) 962-3755"
 website: "http://www.grovecollision.ca/?utm_campaign=gmb"
@@ -15,6 +15,26 @@ photos:
   - "/photos/grove-collision-repairs-g2.jpg"
   - "/photos/grove-collision-repairs-g1.jpg"
 reviews:
+  - name: "Jordan"
+    rating: 5
+    comment: |
+      Absolutely exceptional service and experience! Very professional, helpful and understanding. Truly went above and beyond after I got into my accident - Grove made everything so easy!! Everyone in the office was great and Bob and his team are awesome! My car came back to me brand new looking and clean. So grateful for Bob and Grove and I will forever recommend them to all my family and friends if they ever need vehicle fixes! Five stars all the way!
+  - name: "Joseph Vasilisky"
+    rating: 5
+    comment: |
+      I'm honestly lost for words! Grove Collision is hands down the #1 place for vehicle repairs and insurance claims. Their customer service is absolutely outstanding, and everyone was incredibly friendly and professional!
+      
+      I needed my vehicle repaired quickly for a road trip, and they went above and beyond, rearranging their schedule to make it happen. They truly made me feel like a king!
+      
+      It's absolutely worth the drive from Edmonton to Spruce Grove! You won't find better customer service or professionalism anywhere else. Grove Collision is simply the best in the business. Highly recommend!
+  - name: "Megan Prangle"
+    rating: 5
+    comment: |
+      Absolutely amazing customer service! I called to ask if they could possibly help pop my damaged bumper back into place, and they told me to come on by and they’d take a look. They made the time for me and were able to put the bumper back on. I was so impressed by their kindness, generosity, and willingness to help. Everyone was incredibly friendly and welcoming. It’s not every day you come across a business that goes out of its way for customers like this. I’m so grateful for their help and would highly recommend them to anyone! Thank you so much!
+  - name: "Gwendoda Rose"
+    rating: 5
+    comment: |
+      I recently had the hood of my car repaired at Grove Collision and the office staff were friendly and they handled all my questions and concerns! I am VERY pleased with the body work ...and the car was returned to me all shiny and clean!! I would definitely recommend Grove Collision for any car repairs you may have! 🙂
   - name: "Prashil Maharaj"
     rating: 5
     comment: |
@@ -25,30 +45,6 @@ reviews:
       When I picked up my Tesla Model Y, I was genuinely impressed. The repair quality was outstanding, the paint matched perfectly, and the vehicle looked like nothing had ever happened. The attention to detail and workmanship exceeded my expectations.
       
       I highly recommend Grove Collision Repairs to anyone looking for honest, professional, and high quality collision repair. Thank you again to Kerri and the entire team for the excellent service. I wouldn’t hesitate to come back or recommend you to family and friends.
-  - name: "Janine Hill"
-    rating: 5
-    comment: |
-      I had a great experience after someone backed into my Volvo in my Parkade at work. From start to finish, the process with seamless and really easy to navigate - they took care of everything and kept things moving efficiently.
-      
-      The turnaround was quick and the quality of work was excellent (thanks, Doug!). My suv looks fantastic - like it never even happened! And it came back clean and shiny. :-)
-  - name: "Michael Carby"
-    rating: 5
-    comment: |
-      I was thrilled with Grove. Extremely professional. Large clean shop. They did an amazing job on my body work and went the extra mile to acquire some used parts that they made look like new. I highly recommend!
-  - name: "Your Bestie"
-    rating: 4
-    comment: |
-      They had my truck for a month and missed the expected completion date. They called said it was ready just before they closed 4:43pm. I get there and it wouldn’t start. The mechanic had to boost it, which was surprising since I’d never had battery issues before. It was extremely cold (-25°C or colder), yet the truck appeared to have been sitting outside for a long time despite being told at 3:55pm it was just in the wash bay and getting its final inspection just an hour prior to me picking it up..
-      
-      The next day the truck wouldn’t start again, even with being plugged in, the battery was completely dead. I had to buy a new one out of pocket. On top of that, a dent on the driver’s side was not repaired but still passed their inspection..
-      
-      I emailed them to document and address my concerns and never received a response. No follow-up and no accountability. Would not recommend this company, extremely poor customer service.
-      
-      Update : Keith did reach out to me and addressed my concerns and booked it in for repair. It looks great now and I really appreciate that he made the situation right!
-  - name: "Dean Jeffrey"
-    rating: 5
-    comment: |
-      Always prompt and professional. All people there are excellent representatives of their brand.  The car was show room clean when we picked it up.  Thanks
 hours:
   monday: "8:00 AM–5:00 PM"
   tuesday: "8:00 AM–5:00 PM"

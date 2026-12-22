@@ -6,7 +6,7 @@ subcategory: "dentists"
 neighborhood: "Spruce Grove"
 address: "636 King St Ste 213, Spruce Grove, AB T7X 4K5"
 rating: 4.9
-review_count: 68
+review_count: 67
 tier: "featured"
 phone: "(780) 962-4226"
 website: "https://www.grovedental.ca/?utm_source=google&utm_medium=google_business_profile&utm_campaign=website_click"
@@ -18,13 +18,6 @@ reviews:
     rating: 5
     comment: |
       I has been going to the same clinic for 40 years and just recently changed to Grove. I wish I would have switched years ago . Staff is amazing and I have learned more about my teeth in two visits then I was ever told in 40 years prior. They explain everything as they go , spotless clinic , amazing staff , and feel like i have been a client for years.
-  - name: "Monica Fillmore"
-    rating: 5
-    comment: |
-      Grove Dental is the very best place!
-      All staff make you feel like family!
-      Been in this clinic for years, would never go anywhere else. So caring, understanding and everyone goes above & beyond to make it a comfortable experience!
-      You all Rock. Thank you for everything you do!
   - name: "Jag Pandher"
     rating: 5
     comment: |
@@ -33,6 +26,13 @@ reviews:
       I will definitely be back in the future!
       
       Great location and tons of parking.
+  - name: "Monica Fillmore"
+    rating: 5
+    comment: |
+      Grove Dental is the very best place!
+      All staff make you feel like family!
+      Been in this clinic for years, would never go anywhere else. So caring, understanding and everyone goes above & beyond to make it a comfortable experience!
+      You all Rock. Thank you for everything you do!
   - name: "Becky Williams"
     rating: 5
     comment: |

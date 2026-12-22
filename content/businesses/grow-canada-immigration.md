@@ -22,9 +22,22 @@ tags: ["edmonton", "immigration"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Alžběta Horová"
+    rating: 5
+    comment: |
+      I highly recommend Jana and her immigration services. She is extremely professional, knowledgeable in her field, and always prompt with her responses. She takes the time to answer every question I have thoroughly and clearly, which makes the entire immigration process feel much less overwhelming.
+      
+      What I especially appreciate about Jana is that she does not only look at your current visa situation or plan for the next year. She is able to look at the bigger picture and help you build a complete immigration strategy with the long-term goal of obtaining Permanent Residency in Canada.
+      
+      Jana, your work truly helps people build their future and fulfill their dreams in Canada. I am incredibly grateful for all your support, guidance, and valuable advice throughout this process. I truly appreciate our cooperation and would highly recommend your services to anyone navigating the Canadian immigration process.
+  - name: "Igor Benedikty"
+    rating: 5
+    comment: |
+      Jana helped us with our PR application, and I can't praise her enough, she was exceptional.
+      She always answered any and all of our questions promptly, and in detail, and dealing with her was a joy. Thanks to her expertise, our application process went smoothly and got approved without any issues. Couldn't have done it without her.
+      Thank you!
   - name: "Alexandra Gurecká"
     rating: 5
-    date: "2026-06-11"
     comment: |
       I highly recommend Jana at Grow Canada Immigration. Before starting my permanent residency application, I researched several immigration agencies, and I am very happy that I chose to work with her.
       
@@ -33,34 +46,12 @@ reviews:
       Thanks to Jana’s guidance and expertise, my permanent residency application was successful. I am very grateful for all of her help and would happily recommend her to anyone looking for immigration assistance.
       
       Thank you so much, Jana! ☺️
-  - name: "Karolina Macenkova"
+  - name: "Anet Bahíková"
     rating: 5
-    date: "2026-03-20"
     comment: |
-      Jana is a highly experienced and professional consultant with a personable approach. She handled our PR process efficiently and communicated all information clearly and promptly.
-      Her reliability and expertise ensured that all requirements were met within the necessary timelines, making the entire process smooth and stress-free. I particularly appreciate her professionalism, empathy, and in-depth knowledge.
-      I highly recommend Jana for assistance with visas and permanent residency in Canada.
-  - name: "Milan Dubinsky"
+      Jana was incredibly helpful throughout my visa and PR process. She was always professional, supportive, and happy to answer any questions. I highly recommend her! ❤️
+  - name: "Tomáš Hájek"
     rating: 5
-    date: "2026-01-30"
     comment: |
-      I recently completed my immigration process and I couldn't be happier with the entire experience. From the very beginning, Janka was professional, knowledgeable, and incredibly supportive. Every step of the way, they provided clear instructions, answered my questions promptly, and made a complicated process feel manageable.
-      
-      The guidance I received was thorough and detailed, which helped me prepare all the necessary documents and meet important deadlines. I truly appreciated their transparency and honesty, which gave me confidence that my case was in good hands.
-      
-      What stood out most was their dedication—they went above and beyond to ensure everything went smoothly, even following up regularly to keep me updated. Thanks to their expertise and commitment, my application was successful and quicker than I expected.
-      
-      I highly recommend their services to anyone considering immigration. Their professionalism and personal touch made a stressful process so much easier. Five stars!
-  - name: "Bryce Wicks"
-    rating: 5
-    date: "2026-01-22"
-    comment: |
-      Jana was amazing to work with and outlined the PR process very thoroughly. She always provided updates to our application as soon as they were sent by IRCC, and she was also very quick to reply to our questions. I would highly recommend her to anyone wanting a review of their documents or to use her full services, as we did, for processing their application.
-      
-      She is a wonderful person and truly cannot thank her enough for the help she provided.
-  - name: "Tomas Kretek"
-    rating: 5
-    date: "2026-02-09"
-    comment: |
-      I couldn’t be happier. I struggled with visas for years and nothing ever worked — until I met Jana. After all that time, I finally got my work permit. She’s incredibly knowledgeable, professional, and truly knows what she’s doing. I’ll definitely continue working with her and can honestly recommend her services to anyone dealing with immigration matters.
+      Jana was incredibly helpful with my application issues and answered all questions I had professionally. I would recommend her services to anyone who seeks help with their work permit issues or any applications related to this.
 ---

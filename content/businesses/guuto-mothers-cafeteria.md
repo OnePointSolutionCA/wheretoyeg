@@ -23,7 +23,7 @@ photos:
   - "/photos/guuto-mothers-cafeteria-g1.jpg"
   - "/photos/guuto-mothers-cafeteria-g2.jpg"
 rating: 4.9
-review_count: 88
+review_count: 93
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -34,26 +34,20 @@ tags: ["edmonton", "somali"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "雷蒙德"
+  - name: "YegMo"
     rating: 5
-    date: "2026-07-27"
     comment: |
-      Good food, will return for seconds! And i didn’t expect the banana!
+      Excellent customer service. Good taste. Good value for money. Good platter portion.
+  - name: "Colton Power"
+    rating: 5
+    comment: |
+      Over here waiting for a friends medical appt -; very nice hospitable people that made me an absolutely wonderful tea. Will have to pop back at some point to try some of their food, smelled delicious in there.
   - name: "Mohsin Khan"
     rating: 5
-    date: "2024-11-21"
     comment: |
       They have excellent food taste and excellent services. Especially fresh meals are provided at this place. I liked how they come and give you food in such rich traditional look. It really gives a Somalian cuisine vibes. Highly recommended and pretty high standardized restaurant.
-  - name: "Cagta Xaaji"
-    rating: 5
-    date: "2025-04-21"
-    comment: |
-      I had an amazing experience at Guuto Mother’s Cafeteria. The food is absolutely delicious and feels just like home-cooked meals. I highly recommend the Canjeelo with Oodkac — the soft, fluffy pancakes paired with the flavorful, spiced dried meat are an unforgettable combo.
-      
-      The service was friendly, and the environment is clean and welcoming. If you’re craving authentic Somali cuisine, this place is a gem. I’ll definitely be coming back!
   - name: "Richard York"
     rating: 5
-    date: "2022-12-11"
     comment: |
       This restaurant's food is amazing for lunch. And the staff/owner (?) was polite and nice.  I ordered goat & rice plate and samosa.
       
@@ -66,9 +60,10 @@ reviews:
       The meal also comes with small glass of juice.
       
       Overall I would come back again to order goat and rice plate with smoothie (I will try it during spring too cold to drink in the winter). Some of the dessert looks interesting.
-  - name: "Lazar Knezevic"
+  - name: "Cagta Xaaji"
     rating: 5
-    date: "2026-03-09"
     comment: |
-      The beef wrap is really good, lady at the front was very nice and welcoming, overall a great experience, also if you are a nait student you will get a discount.
+      I had an amazing experience at Guuto Mother’s Cafeteria. The food is absolutely delicious and feels just like home-cooked meals. I highly recommend the Canjeelo with Oodkac — the soft, fluffy pancakes paired with the flavorful, spiced dried meat are an unforgettable combo.
+      
+      The service was friendly, and the environment is clean and welcoming. If you’re craving authentic Somali cuisine, this place is a gem. I’ll definitely be coming back!
 ---

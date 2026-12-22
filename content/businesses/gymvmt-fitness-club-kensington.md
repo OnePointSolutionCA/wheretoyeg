@@ -23,42 +23,49 @@ hours:
 photos:
   - "/photos/gymvmt-fitness-club-kensington-g2.jpg"
 rating: 4.3
-review_count: 746
+review_count: 747
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "gyms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Mounira"
-    rating: 5
-    date: "2026-03-06"
+  - name: "Malek Hatamleh"
+    rating: 1
     comment: |
-      Great gym with welcoming environment. The front desk staff have always been wonderful super friendly and professional. Kind enough to hold onto my keys each time I come in..which I truly appreciate. It’s the small things and the great people that make this place stand out.
-  - name: "Антон Маклаков"
-    rating: 5
-    date: "2026-04-19"
-    comment: |
-      My wife and I had a great experience at this gym! We would like to give a big thank you to Zahro for taking the time to show us around, explain everything, and help us sign up for a membership. She was incredibly friendly, professional, and never pushy, which made the whole process comfortable and enjoyable.
+      Absolutely unacceptable customer service.
       
-      All of the staff were welcoming and respectful, creating a really positive atmosphere.
+      I had one of the most unprofessional customer service experiences I’ve ever encountered at this gym.
       
-      The gym itself is also very clean and well-maintained.
+      The receptionist, John, was incredibly rude, dismissive, and unnecessarily confrontational. When I asked to speak with a manager and requested their contact information, he gave me attitude instead of providing a straightforward answer. When I asked him to write down his name, he refused.
       
-      Highly recommend this place! 💪
-  - name: "Damian Elliott"
-    rating: 4
-    date: "2026-03-05"
+      I’m not sure how someone with such a poor attitude toward customers ends up in a front-facing customer service role. There is absolutely no excuse for treating people with such disrespect, regardless of the situation.
+      
+      What should have been a simple interaction turned into an unnecessarily unpleasant experience because of one employee’s inability to communicate professionally.
+      
+      Management needs to take a serious look at how their staff treat customers. Basic courtesy, respect, and professionalism should be the bare minimum.
+      
+      John’s conduct was embarrassing for the business, and this experience has left a terrible impression of the gym as a whole. I would not recommend this place based on the customer service alone.
+  - name: "Sh"
+    rating: 2
     comment: |
-      Great, so far. So just want to say my experience is limited I've only been signed up and going here for about 2 weeks, but for the personnel to the space it's been pretty awesome. When I first signed up for a free 7 day pass, I was definitely surprised that I got a whole sales pitch day one, but that being said having Mercedes there to talk me throught he plans and not make me feel forced into anything was nice. I've had some personal training sessions with Alan he's been awesome and really informative. The space is great in terms of variety of equipment and different amenities, especially the massage chairs. Obviously I can't speak to the cancelation process or any of that but so far in my experience, would recommend
-  - name: "Aaliyah Joven-Weers"
+      i’ve been trying to contact someone in their head office to report Tina, the manager at this location, with anonymity as i personally know the staff that work here and it seems to be impossible. i had a very poor interaction with her making racist remarks and telling me i do not belong at this gym, along with discriminating against me because im not super small in size. I keep calling asking for an email to reach out to for someone at head office but i’ve only been forced to give my information for an imaginary head office to “reach out” but they never do.
+  - name: "Jesse James"
     rating: 5
-    date: "2026-03-05"
     comment: |
-      This gym has been nothing short of amazing! Being greeted at the door and catching up with my favourite staff members makes every visit feel so special. GYMVMT Kensington has helped me stay consistent with my workouts, and the environment is so motivating. It really makes the gym feel like a comfortable place to be.
-  - name: "Basti Selerio"
+      Don goes above and beyond every single day! Always greets you with a welcoming smile in the morning and truly makes the gym feel like home. Best gym experience around!
+  - name: "Teodora Vrhovac"
     rating: 5
-    date: "2026-03-06"
     comment: |
-      I’ve been a member at GYMVMT for six 11 months now, and I couldn't be happier. The atmosphere is incredibly welcoming, and it’s one of the few gyms where I don’t feel intimidated. The staff always greets you with a smile, and the facility is kept spotless. Highly recommend it if you’re looking for a supportive place to work out!"
+      Andrew is an excellent coach! He’s very knowledgeable, encouraging, and genuinely cares about the people he works with. He makes you feel comfortable while still pushing you to challenge yourself and improve. I’ve already noticed a difference in my strength, confidence, and overall mindset since working with him!
+  - name: "Nadine Aboudib"
+    rating: 1
+    comment: |
+      My spouse and I have been going here for 10+ years. On and off for me, but consistently for my spouse. There has been alot of turnover the last few years and unfortunately this location is on the decline.
+      
+      For 1. They refuse to invest in fixing the AC
+      2. Awful customer service, they won't allow you in if you can't find your scan in card.
+      3. Alot of the same equipment is constantly out of service.
+      
+      "World Health" was the good ol days.
 ---

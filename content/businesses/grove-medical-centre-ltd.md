@@ -6,13 +6,25 @@ subcategory: "family-doctors"
 neighborhood: "Spruce Grove"
 address: "187 Hwy 16A Unit 115, Spruce Grove, AB T7X 4P9"
 rating: 4.2
-review_count: 49
+review_count: 53
 tier: "featured"
 phone: "(780) 962-4455"
 google_maps: "https://maps.google.com/?cid=1050534837426151240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 photos:
   - "/images/businesses/grove-medical-centre-ltd.jpg"
 reviews:
+  - name: "Daesha Ferguson"
+    rating: 2
+    comment: |
+      Dr K herself is great! But this place needs to hire new reception. Chery or Carrie , not sure her name exactly but she is extremely rude and condescending when you speak to her. Reception itself makes me want to find a new doctor’s office to attend as reception is miserable to speak to. No matter how good my experience with Dr. K was.
+  - name: "Tamara Freeman"
+    rating: 5
+    comment: |
+      Highly recommend this clinic! Friendly staff, caring doctors, and excellent service.  I have been a patient of Dr Gordillo’s for over 10 years. I appreciate the care & attention I have always received from him.
+  - name: "Alex Kos"
+    rating: 4
+    comment: |
+      Good clinic, Dr and nurses. Wrong hours. Called multiple times while it says on google their still open when thats the only time I can call. Closed over lunch which is described but says they close at 5pm called at 4:30 to try and book an appointment after my work hours and I was not too happy. Overall good place but these hours need to be more specific.
   - name: "Brooke Forrester"
     rating: 5
     comment: |
@@ -23,24 +35,12 @@ reviews:
       Highly professional knowledgeable and very caring. Dr Gordillo always knows exactly what to do and say for many years and refers me to Excellent Specialists when required. I highly recommend Dr Gordillo for all of your medical needs
       The entire staff & nurses are always friendly and supportive & quick to help you
       Thank you
-  - name: "Sharon Beckett"
-    rating: 5
-    comment: |
-      Dr binette is a rare bird. I’ve never had a Family physician that is more Caring and efficient. His staff are also very efficient and kind. Spruce Grove is lucky to have him.
-  - name: "Jesse Verkland"
-    rating: 3
-    comment: |
-      Dr. Morrison is a wonderful doctor, and the only reason I still come to this clinic. I can not say the same for the receptionists here. Short, rude and unwilling to help with small issues. It's a pain to deal with anyone but my doctor here.
-  - name: "Lil’ Pistol"
-    rating: 5
-    comment: |
-      My family doctor is amazing. Don’t believe they are accepting new patients. Clean, hospitality is great too. Busy at times
 hours:
-  monday: "7:00 AM–5:00 PM"
-  tuesday: "7:00 AM–5:00 PM"
-  wednesday: "7:00 AM–5:00 PM"
-  thursday: "7:00 AM–5:00 PM"
-  friday: "7:00 AM–5:00 PM"
-  saturday: "Closed"
+  monday: "9:00 AM–4:30 PM"
+  tuesday: "9:00 AM–4:30 PM"
+  wednesday: "9:00 AM–4:30 PM"
+  thursday: "9:00 AM–7:00 PM"
+  friday: "9:00 AM–4:00 PM"
+  saturday: "9:00 AM–2:00 PM"
   sunday: "Closed"
 ---

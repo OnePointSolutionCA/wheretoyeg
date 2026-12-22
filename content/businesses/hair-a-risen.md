@@ -22,8 +22,8 @@ hours:
   sunday: "Closed"
 photos:
   - "/photos/hair-a-risen-g1.jpg"
-rating: 5.0
-review_count: 44
+rating: 4.9
+review_count: 45
 amenities:
   - "Family Friendly"
   - "Wheelchair Accessible"
@@ -31,33 +31,24 @@ tags: ["edmonton", "cuts-styling"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "jessie lubyk"
+    rating: 5
+    comment: |
+      Jeffrey has been amazing at helping me achieve a colour that will help blend my greys as they grow out. I have very dark hair (just a couple of shades lighter than black). He also does a great hair wash/ scalp massage, a wonderful cut and style. I definitely recommend him and the whole shop.
+  - name: "Kathia Zanni"
+    rating: 1
+    comment: |
+      I went for my 4pm appointment today, nobody there, place was locked up. Texted Jeffry, he was late as always, so I left.
   - name: "Minal Patel"
     rating: 5
-    date: "2026-03-03"
     comment: |
       Amazing experience at Hair A Risen Salon! I initially wasn’t sure which haircut would suit me, but the stylist recommended a layered cut that perfectly matched my hair type and face shape. I’m absolutely in love with the result! Very professional service and a welcoming atmosphere. I walked out feeling confident and refreshed. Highly recommend!
-  - name: "Stephanie M"
-    rating: 5
-    date: "2026-08-13"
-    comment: |
-      I just came here today. Had the best haircut. Jeffrey and the other Filipino are amazing. I can’t remember the other guys name sorry.
   - name: "Jay Love"
     rating: 5
-    date: "2022-11-15"
     comment: |
       Sandra is my hair dresser, always does a great job, on time and cheery. I have curly hair and it‘s easy to screw up… never had a bad haircut !!
-  - name: "Heather Stump"
+  - name: "Stephanie M"
     rating: 5
-    date: "2026-01-26"
     comment: |
-      Jeffery cut and styled my hair over the weekend. I am very happy with the results and service I received. Easy to book with and great pricing. He took off several inches of hair and is exceptional with layering as I have quite a bit of hair. Highly Recommend
-  - name: "Irene Gillespie"
-    rating: 5
-    date: "2020-11-10"
-    comment: |
-      Lisa is fabulous. She has done my gel manicures and pedicures, as well as lash lifts and waxing. She has great attention to detail which I can appreciate as a long time beauty service provider myself. She does beautiful eyelash extensions that I so wish I could get if I wasn't allergic.
-      
-      I highly recommend her.
-      
-      Thanks again
+      I just came here today. Had the best haircut. Jeffrey and the other Filipino are amazing. I can’t remember the other guys name sorry.
 ---
