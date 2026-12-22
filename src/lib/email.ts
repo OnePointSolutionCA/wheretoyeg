@@ -75,19 +75,35 @@ export type GetListedPayload = {
   contactName: string;
   email: string;
   phone?: string;
+  businessPhone?: string;
   website?: string;
   category?: string;
+  subcategory?: string;
   tier?: string;
+  description?: string;
+  hours?: string;
   notes?: string;
+  address?: string;
+  city?: string;
+  postalCode?: string;
+  homeBased?: boolean;
 };
 
 export async function sendGetListedEmail(p: GetListedPayload) {
   const fields: Record<string, string> = {
     "Business": p.businessName,
     "Contact": `${p.contactName} <${p.email}>`,
-    ...(p.phone ? { "Phone": p.phone } : {}),
+    ...(p.phone ? { "Contact phone": p.phone } : {}),
+    ...(p.businessPhone ? { "Business phone": p.businessPhone } : {}),
+    ...(p.address ? { "Street address": p.address } : {}),
+    ...(p.city ? { "City or town": p.city } : {}),
+    ...(p.postalCode ? { "Postal code": p.postalCode } : {}),
+    "Show street address": p.homeBased ? "No. Works from home, do not show the street address" : "Yes",
     ...(p.website ? { "Website": p.website } : {}),
     ...(p.category ? { "Category": p.category } : {}),
+    ...(p.subcategory ? { "Type": p.subcategory } : {}),
+    ...(p.description ? { "About the business": p.description } : {}),
+    ...(p.hours ? { "Hours": p.hours } : {}),
     ...(p.tier ? { "Plan": p.tier } : {}),
     ...(p.notes ? { "Notes": p.notes } : {}),
   };

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { clientIp, isRateLimited } from "@/lib/rateLimit";
 import { sendGetListedEmail } from "@/lib/email";
+import { OUTSIDE_AREA_MESSAGE, POSTAL_FORMAT_MESSAGE, checkServiceArea, formatPostal } from "@/lib/serviceArea";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -26,37 +27,82 @@ function validEmail(s: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s);
 }
 
-export async function POST(req: Request) {
-  if (isRateLimited(`get-listed:${clientIp(req)}`)) {
-    return NextResponse.json({ error: "Too many messages. Please wait a few minutes and try again." }, { status: 429 });
+/** The form posts JSON when JavaScript runs, and a normal form post when it doesn't. */
+async function readBody(req: Request): Promise<{ data: Record<string, unknown>; isForm: boolean }> {
+  const type = req.headers.get("content-type") ?? "";
+  if (type.includes("application/x-www-form-urlencoded") || type.includes("multipart/form-data")) {
+    const fd = await req.formData().catch(() => null);
+    const data: Record<string, unknown> = {};
+    fd?.forEach((v, k) => { if (typeof v === "string") data[k] = v; });
+    return { data, isForm: true };
   }
+  const json = await req.json().catch(() => ({}));
+  return { data: json && typeof json === "object" && !Array.isArray(json) ? json : {}, isForm: false };
+}
+
+const s = (v: unknown, max: number) => String(v ?? "").trim().slice(0, max);
+
+export async function POST(req: Request) {
+  const limited = isRateLimited(`get-listed:${clientIp(req)}`);
+  let isForm = false;
+  // Without JavaScript the browser lands on a plain result page instead of reading JSON.
+  const answer = (status: number, body: { ok?: true; error?: string; outsideArea?: true }) => {
+    if (!isForm) return NextResponse.json(body, { status });
+    const result = body.ok ? "sent" : body.outsideArea ? "outside" : status === 429 ? "busy" : status >= 500 ? "failed" : "error";
+    return NextResponse.redirect(new URL(`/get-listed/result?status=${result}`, req.url), 303);
+  };
   try {
-    const data = await req.json().catch(() => ({}));
+    const parsed = await readBody(req);
+    const data = parsed.data;
+    isForm = parsed.isForm;
+    if (limited) return answer(429, { error: "Too many messages. Please wait a few minutes and try again." });
 
     if (typeof data.website_url === "string" && data.website_url.length > 0) {
-      return NextResponse.json({ ok: true });
+      return answer(200, { ok: true });
     }
 
-    const businessName = String(data.businessName ?? "").trim().slice(0, 200);
-    const contactName = String(data.contactName ?? "").trim().slice(0, 120);
-    const email = String(data.email ?? "").trim().slice(0, 254);
-    const phone = String(data.phone ?? "").trim().slice(0, 40);
-    const website = String(data.website ?? "").trim().slice(0, 300);
-    const category = String(data.category ?? "").trim().slice(0, 120);
-    const tier = String(data.tier ?? "").trim().slice(0, 60);
+    const businessName = s(data.businessName, 200);
+    const contactName = s(data.contactName, 120);
+    const email = s(data.email, 254);
+    const phone = s(data.phone, 40);
+    const businessPhone = s(data.businessPhone, 40);
+    const website = s(data.website, 300);
+    const category = s(data.category, 120);
+    const subcategory = s(data.subcategory, 120);
+    const tier = s(data.tier, 60);
+    const description = s(data.description, 2000);
+    const hours = s(data.hours, 500);
     const notes = String(data.notes ?? "").trim();
+    const address = s(data.address, 200);
+    const city = s(data.city, 80);
+    const postal = s(data.postalCode, 12);
+    const homeBased = data.homeBased === true || data.homeBased === "true" || data.homeBased === "on";
 
-    if (!businessName || businessName.length < 2) return NextResponse.json({ error: "Business name is required." }, { status: 400 });
-    if (!contactName || contactName.length < 2) return NextResponse.json({ error: "Contact name is required." }, { status: 400 });
-    if (!validEmail(email)) return NextResponse.json({ error: "Valid email is required." }, { status: 400 });
-    if (notes.length > 5000) return NextResponse.json({ error: "Notes are too long." }, { status: 400 });
+    if (!businessName || businessName.length < 2) return answer(400, { error: "Business name is required." });
+    if (!contactName || contactName.length < 2) return answer(400, { error: "Contact name is required." });
+    if (!validEmail(email)) return answer(400, { error: "Valid email is required." });
+    if (notes.length > 5000) return answer(400, { error: "Notes are too long." });
+    if (address.length < 4) return answer(400, { error: "Street address is required." });
+    if (!city) return answer(400, { error: "City or town is required." });
+    if (!postal) return answer(400, { error: "Postal code is required." });
 
-    if (isBlocked(businessName, email, website)) return NextResponse.json({ ok: true });
+    // Edmonton and surrounding area only (Moe 2026-12-21). Outside requests get a message and no email.
+    const area = checkServiceArea(city, postal);
+    if (!area.ok) {
+      return area.reason === "postal_format"
+        ? answer(400, { error: POSTAL_FORMAT_MESSAGE })
+        : answer(422, { error: OUTSIDE_AREA_MESSAGE, outsideArea: true });
+    }
 
-    await sendGetListedEmail({ businessName, contactName, email, phone, website, category, tier, notes });
-    return NextResponse.json({ ok: true });
+    if (isBlocked(businessName, email, website)) return answer(200, { ok: true });
+
+    await sendGetListedEmail({
+      businessName, contactName, email, phone, businessPhone, website, category, subcategory, tier,
+      description, hours, notes, address, city, postalCode: formatPostal(postal), homeBased,
+    });
+    return answer(200, { ok: true });
   } catch (err) {
     console.error("get-listed POST failed", err);
-    return NextResponse.json({ error: "Something went wrong. Please try again." }, { status: 500 });
+    return answer(500, { error: "Something went wrong. Please try again." });
   }
 }

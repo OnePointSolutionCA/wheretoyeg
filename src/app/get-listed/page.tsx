@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { GetListedForm } from "@/components/GetListedForm";
 import { pageMeta } from "@/lib/seo";
 import { SITE } from "@/lib/site";
+import { getCategories } from "@/lib/content";
 
 const TITLE = "Get Your Edmonton Business Listed Free | WhereToYEG";
 const DESCRIPTION =
@@ -24,6 +25,7 @@ const BENEFITS = [
 ];
 
 export default function GetListedPage() {
+  const categories = getCategories().map((c) => ({ name: c.name, subs: (c.subcategories ?? []).map((s) => s.name) }));
   return (
     <>
       <section className="border-b border-line bg-mist">
@@ -67,16 +69,21 @@ export default function GetListedPage() {
       </section>
 
       <section id="apply" className="container-page mt-16" data-reveal="left">
-        <div className="rounded-3xl border border-line bg-mist p-8 sm:p-12">
+        <div className="rounded-3xl border border-line bg-mist p-4 py-8 sm:p-12">
           <p className="eyebrow">Submit your business</p>
           <h2 className="mt-2 font-display text-3xl font-extrabold text-teal">
             Tell us about your business.
           </h2>
           <p className="mt-2 max-w-xl text-teal-500">
-            Fill out the form below. We&apos;ll get your listing live within a few days, no payment required.
+            A few short steps. Free, no payment required.
           </p>
-          <div className="mt-8 rounded-2xl bg-white p-6 shadow-card sm:p-8">
-            <GetListedForm />
+          <p className="mt-3 max-w-xl rounded-xl border border-line bg-white px-4 py-3 text-sm text-teal-500">
+            <strong className="text-teal">Who can apply:</strong> WhereToYEG only lists businesses located in Edmonton and the
+            surrounding area, like Sherwood Park, St. Albert, Spruce Grove, Stony Plain, Leduc, Beaumont, Fort Saskatchewan,
+            Devon and Morinville. Home based businesses in the area are welcome.
+          </p>
+          <div className="mt-8 rounded-2xl bg-white p-4 shadow-card sm:p-8">
+            <GetListedForm categories={categories} />
           </div>
         </div>
       </section>
