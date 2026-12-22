@@ -16,7 +16,8 @@ export type AdvertiserId =
   | "dentclinic"
   | "fsa"
   | "ironforce"
-  | "bora";
+  | "bora"
+  | "tripleh";
 
 export type Advertiser = {
   id: AdvertiserId;
@@ -203,6 +204,22 @@ const ADVERTISERS: Record<AdvertiserId, Advertiser> = {
     listings: ["bora-towing"],
     searchTerms: "towing tow truck trucks flatbed roadside boost lockout winch recovery scrap",
   },
+  tripleh: {
+    id: "tripleh",
+    name: "Triple H Southside Bottle Depot",
+    logoSrc: "/logos/triple-h-southside-bottle-depot-sm.webp",
+    logoSize: [440, 146],
+    logoAlt: "Triple H Southside Bottle Depot",
+    logoHeightPx: 36,
+    photo: { src: "/ads/tripleh.webp", alt: "Open loading bay and return counter at Triple H Southside Bottle Depot in South Edmonton" },
+    kicker: "Bottle depot in South Edmonton since 1989",
+    line: "Return bottles, cans, cartons and milk containers, or book a pickup.",
+    cta: { label: "Book a pickup", href: "https://edmontonbottledepot.com/book" },
+    color: "#00752A",
+    tint: "#EAF8EE",
+    listings: ["triple-h-southside-bottle-depot"],
+    searchTerms: "bottle depot bottles cans empties returns return recycling recycle deposit refund bottle drive pickup",
+  },
 };
 
 /** Listing slug → that sponsor's search words, for every listing that has an ad. */
@@ -226,6 +243,7 @@ export const HOMEPAGE_SPONSOR_LISTINGS: string[] = [
   "full-service-automotive",
   "iron-force-labour",
   "bora-towing",
+  "triple-h-southside-bottle-depot",
 ];
 
 /** Listing slug → sponsor id, for tracking clicks on sponsor listings (e.g. the homepage Featured row). */
@@ -258,6 +276,7 @@ export const ROTATION: AdvertiserId[] = [
   "fsa",
   "ironforce",
   "bora",
+  "tripleh",
 ];
 
 export function advertiser(id: AdvertiserId): Advertiser {
@@ -280,7 +299,7 @@ export function adHref(href: string, id: AdvertiserId, placement: string, medium
  *     collision and body shops → Fix Auto or Dent Clinic, mechanics, tires, oil changes and the like →
  *     Full Service Automotive or Fix Auto, other auto pages → one of the three auto sponsors,
  *     staffing and labour → Iron Force, chiro / physio / massage → Beaumaris,
- *     hearing → Medicine Place Hearing, florists → Flowers YEG, glamping and retreats → Secret Sanctuary.
+ *     bottle depots and bottle returns → Triple H, hearing → Medicine Place Hearing, florists → Flowers YEG, glamping and retreats → Secret Sanctuary.
  *   - Every other page gets an even spread of all sponsors, reshuffled each day
  *     (the site rebuilds daily), so each sponsor shows across the whole site.
  */
@@ -322,6 +341,7 @@ export function relevantAdvertiser(ctx: { category?: string; subcategory?: strin
     const autos: AdvertiserId[] = ["fixauto", "dentclinic", "fsa"];
     return autos[Math.abs(hash + edmontonDay()) % autos.length];
   }
+  if (/\b(bottle[- ]depots?|bottle[- ]returns?|bottle[- ]drives?|empties)\b/.test(text)) return "tripleh";
   if (/\b(staffing|labour|labor|labourers?|construction-staffing|temp-agency)\b/.test(text)) return "ironforce";
   if (/\b(hearing|hearing-care|hearing-aids?|audiolog\w*|tinnitus)\b/.test(text)) return "hearing";
   if (/\b(florists?|flowers?|bouquets?|wedding-flowers)\b/.test(text)) return "flowers";

@@ -4,13 +4,13 @@ slug: "triple-h-southside-bottle-depot"
 category: "professional-services"
 tier: "premium"
 seo_title: "Triple H Southside Bottle Depot | Edmonton Bottle Returns"
-description: "South Edmonton bottle depot on 98 Street with over 30 years in the community. Drop off your empties for a full deposit refund with no fees, or book a free pickup anywhere in Edmonton. They also run bottle drive pickups for teams, schools and charities, and collect containers from community and corporate events. No sorting needed."
-address: "4151 98 St NW, Edmonton, AB T6E 5N5"
+description: "Triple H Southside Bottle Depot, listed on Google as Edmonton Bottle Depot Triple H SouthSide, is a south Edmonton bottle depot on 98 Street that has served the area since 1989. Bring in your bottles, cans, cartons and milk containers for your deposit refund: 10 cents for containers of 1 litre or less and 25 cents for containers over 1 litre.\n\nThey also pick up bottles from homes, apartments and businesses, so book a day ahead on their website. Bottle drives and events can book a pickup too. Hours are 8:30 AM to 5:30 PM Monday to Saturday, and 10 AM to 5 PM on Sundays and holidays."
+address: "4151 98 St NW, Edmonton, AB"
 neighborhood: "South Edmonton"
 phone: "(780) 463-3232"
 email: "bdsouthside2@gmail.com"
 website: "https://edmontonbottledepot.com/"
-google_maps_url: "https://maps.google.com/?q=4151+98+St+NW+Edmonton+AB+T6E+5N5"
+google_maps_url: "https://maps.google.com/?cid=6932345461191224001"
 hours:
   monday: "8:30 AM–5:30 PM"
   tuesday: "8:30 AM–5:30 PM"
@@ -21,16 +21,24 @@ hours:
   sunday: "10:00 AM–5:00 PM"
 photos:
   - "/photos/triple-h-southside-bottle-depot-1.jpg"
-rating: 0
-review_count: 0
+  - "/photos/triple-h-southside-bottle-depot-2.jpg"
+  - "/photos/triple-h-southside-bottle-depot-3.jpg"
+photo_alts:
+  - "Open loading bay and return counter at Triple H Southside Bottle Depot on 98 Street"
+  - "Pickup trailer loaded with bags of bottles and cans"
+  - "Bags of empty bottles and cans in the back of a truck"
+logo: "/logos/triple-h-southside-bottle-depot.png"
+rating: 4.7
+review_count: 328
 amenities:
-  - "Free Pickup"
-  - "Bottle Drives"
+  - "Bottle Pickup"
+  - "Bottle Drive Pickup"
   - "Event Pickup"
+  - "Cartons and Milk Containers"
   - "Open 7 Days"
-tags: ["bottle depot", "recycling", "bottle drive", "south edmonton"]
-latitude: 53.4796
-longitude: -113.4738
+tags: ["bottle depot", "bottle return", "recycling", "bottle drive", "bottle pickup", "south edmonton"]
+latitude: 53.4777915
+longitude: -113.4809029
 featured: true
 active: true
 date_listed: "2026-10-19"
