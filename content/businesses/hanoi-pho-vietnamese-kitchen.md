@@ -19,7 +19,7 @@ hours:
   sunday: "11:00 AM–8:00 PM"
 photos: ["/photos/hanoi-pho-vietnamese-kitchen-1.jpg", "/photos/hanoi-pho-vietnamese-kitchen-2.jpg", "/photos/hanoi-pho-vietnamese-kitchen-3.jpg"]
 rating: 4.9
-review_count: 194
+review_count: 237
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -29,6 +29,25 @@ tags: ["edmonton", "vietnamese"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Thi Thanh Thuy Nguyen"
+    rating: 5
+    comment: |
+      Great Vietnamese food in Edmonton!
+      We tried the Hanoi bun cha, banh mi chao, and special vermicelli bowl.
+      
+      The bun cha was absolutely delicious. Especially the fish sauce, it was served hot, which made the dish taste even more authentic and true to Vietnamese flavors.
+      
+      The bánh mì chảo had rich, creamy pâté, while the special vermicelli bowl came with tender, tasty meat and firm, juicy shrimp. Everything was delicious and satisfying. Definitely worth coming back ❤️
+  - name: "Ryan Martini"
+    rating: 5
+    comment: |
+      Quality Pho, detailed with garlic and spicy sauce on the side provided. I can feel the passion of the chef! Order No.14 special beef pho (house special) the meat balls are tasty! Highly recommend!
+  - name: "E S"
+    rating: 5
+    comment: |
+      Ordered Special Pho with beef brisket, tendon, tripe ans absolutely loved it. Portion was perfect, broth was flavorful, and meats were delicious, specially the beef meat balls.
+      
+      Presented very well. Definitely in my top 5 for Pho in the city. Recommend you try this place out!
   - name: "Sam"
     rating: 5
     comment: |
@@ -39,26 +58,8 @@ reviews:
       I also tried their grilled pork salad rolls which is BEYOND my expectations, even better than my usual go to in BC. The flavour of the pork had a strong lemongrass flavour which complimented so well with the fresh lettuce, cucumber and vermicelli. For a salad roll, I really did not expect much but I was seriously surprised! It had bite that was filling and went so well with the peanut sauce too.
       
       Overall for a first time experience I'm so very glad I took a chance here. The staff were also super friendly and welcoming which is just great bonus points. I'll be coming back for as long as this place exists 🩷 thank you!
-  - name: "Nav Ish"
+  - name: "Brianna Calef"
     rating: 5
     comment: |
-      Restaurant under new ownership. We ordered the beef satay pho and Pho tai. Both soups were very flavorful . I prefer mildly spicy soup and the beef satay pho was just perfect. The portion size was perfect with plenty of meat and noodles. The star of the meal was the Vietnamese cold coffee. Will definitely visit again.
-  - name: "Aaron Fong"
-    rating: 5
-    comment: |
-      Had a great experience at Hanoi Pho. I ordered the Bún Bò Huế, and it was absolutely delicious. The broth was rich and flavorful, the ingredients were fresh, and the portion was generous.
-      
-      If you're looking for a great bowl of Bún Bò Huế, I definitely recommend giving this place a try. I'll be back!
-  - name: "Pao-Chun Huang"
-    rating: 5
-    comment: |
-      Pho is truly comfort food especially in cold winter in Edmonton.  When I saw Tai basil and lemon, I already know this family run restaurant is good.
-      
-      Ordered special pho.  Portion is big with fresh meats and tasty hand made beef balls.  No need to add hoisin sauce to well cooked broth.  Shrimp salad roll is fresh and good.
-      
-      All good reviews are true.  Stop by this lovely family run restaurant when you visit the area.
-  - name: "an le"
-    rating: 5
-    comment: |
-      The food here is made with a lot of care, and the veggies on the side are super fresh. The grilled pork is really tasty — you can tell the meat is fresh and juicy. Definitely try the beef meatballs, they’re homemade. Staff are friendly and professional. I’ll for sure come back!
+      What a wonderful Vietnamese spot! We got the special vermicelli bowl and it was amazing, I loved the veg, meat and noodle ratio! Service was great, we had a very kind server. I should've taken a photo of my bowl before I dove in because it was beautiful but oh well
 ---

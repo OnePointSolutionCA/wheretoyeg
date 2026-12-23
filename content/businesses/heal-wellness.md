@@ -11,16 +11,16 @@ phone: "(780) 435-0961"
 website: "https://www.healwellness.ca/"
 google_maps_url: "https://maps.google.com/?cid=2742061152325308619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "7:00 AM–9:00 PM"
-  tuesday: "7:00 AM–9:00 PM"
-  wednesday: "7:00 AM–9:00 PM"
-  thursday: "7:00 AM–9:00 PM"
-  friday: "7:00 AM–9:00 PM"
-  saturday: "7:00 AM–9:00 PM"
+  monday: "7:00 AM–8:00 PM"
+  tuesday: "7:00 AM–8:00 PM"
+  wednesday: "7:00 AM–8:00 PM"
+  thursday: "7:00 AM–8:00 PM"
+  friday: "7:00 AM–8:00 PM"
+  saturday: "7:00 AM–8:00 PM"
   sunday: "8:00 AM–8:00 PM"
 photos: ["/photos/heal-wellness-1.jpg", "/photos/heal-wellness-2.jpg", "/photos/heal-wellness-3.jpg"]
 rating: 4.5
-review_count: 161
+review_count: 167
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -30,6 +30,20 @@ tags: ["edmonton", "juice-bar"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Grayson Tee"
+    rating: 5
+    comment: |
+      Delicious. I drank this much before remembering to leave a review. I got the orange glow. All the smoothies are $12 which is fair, the bowls are $15, and the quality and taste certainly makes up for it. I will return!! Also the employees are lovely :)
+  - name: "- ccsrelay"
+    rating: 5
+    comment: |
+      The University of Alberta Relay for Life Student Association would like to give a huge thank you to Heal for providing sponsored smoothies at our Hoop for Life basketball tournament fundraiser, in honour of Breast Cancer Awareness Month! Heal graciously contributed a variety of delicious smoothie flavours for our participants and volunteers to enjoy, and personally delivered them to our venue. Their incredible support went a long way in helping to make our fundraiser a success! Thank you so much to Heal for your generous contribution!
+  - name: "Joy"
+    rating: 5
+    comment: |
+      obsessed with their mango bowl 😭 10/10, fresh, consistently amazing! i also have peanut and tree nut allergies so i appreciate their efforts in making my bowls safely!
+      
+      thank you Heal Wellness
   - name: "Connie"
     rating: 2
     comment: |
@@ -47,26 +61,4 @@ reviews:
       If you're into healthy eats, fresh smoothies, or just want something nutritious and tasty without a ton of junk, I'd say give HEAL a try. It's a solid option in the U of A area—I'll definitely be back when I'm craving something refreshing and good-for-you!
       
       Highly recommend for quick, feel-good fuel.
-  - name: "Munvir Virk"
-    rating: 5
-    comment: |
-      Had a really great experience at HEAL Wellness! The staff were very friendly, welcoming, and helpful. The place was clean, bright, and well maintained, and you can tell they put effort into keeping everything organized and hygienic. The customer service was excellent, and the overall atmosphere was very pleasant. Definitely a nice spot to grab something healthy and enjoy a positive experience. Highly recommend!
-  - name: "Henry Powder (HP)"
-    rating: 2
-    comment: |
-      For the price, I was hoping it wasn't fad.
-      Yet, when I went in, I kept the bad service comments in mind.
-      For a place that is asking Canadians to trust a new business on trend alone, is asking alot.
-      
-      Booster Juice with frozen fruit even on its worse day tasted better than what I got.
-      
-      Ever have a lazy friend make you something to eat?
-      
-      Thats what our food tasted like.
-      
-      How do you mess up fruit bowl and smoothie that cost $30+
-  - name: "Searra Smith"
-    rating: 5
-    comment: |
-      The woman who works the till everytime I go in with braids and pretty nails/hand tattoos needs a raise I’ve been to both locations and she makes it AMAZING genuinely the reason I keep coming back this girl understands extra coconut cream and it’s SO YUMMY
 ---

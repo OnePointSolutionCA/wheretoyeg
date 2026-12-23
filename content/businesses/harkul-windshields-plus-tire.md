@@ -24,7 +24,7 @@ photos:
   - "/photos/harkul-windshields-plus-tire-g1.jpg"
   - "/photos/harkul-windshields-plus-tire-g2.jpg"
 rating: 4.7
-review_count: 202
+review_count: 215
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "windshield"]
@@ -33,32 +33,25 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Ricky Choukeir"
     rating: 5
-    date: "2026-06-05"
     comment: |
       I can't say enough good things about Harkul Windshields & Tires. I was shopping around for quotes on my Audi Q5, and several places wanted around $500 just for the back glass alone. Harkul gave me an incredible deal and replaced both my front windshield and back glass for only $560.
       What impressed me even more was the speed and customer service. While other shops were booking me for the following week, Harkul told me to bring the vehicle in the very next day. In just 3 hours, they completed the front windshield, back glass, and tire service.
       The team was professional, efficient, and honest. It's rare to find a shop that offers great pricing, fast turnaround, and quality workmanship all in one place. If you're looking for windshield replacement, glass repair, or tire services, I highly recommend Harkul Windshields & Tires.
       Thank you for the outstanding service—I'll definitely be back and will be recommending you to family and friends! ⭐⭐⭐⭐⭐
+  - name: "WESSLEY ANTONCHUK"
+    rating: 4
+    comment: |
+      Very good fast service cheapest guys around. Could use a new paint job. And a good cleaning
+  - name: "Deborah Forsyth"
+    rating: 5
+    comment: |
+      Harkul’s was fantastic. I was greeted in a warm way as soon is I pulled up. They got me in immediately for a rock chip repair. Casey was a pro and had it finished and looking great in no time. I highly recommend Harkul’s for all your windshield and glass needs. I’ll definitely be back if the need arises. Thank you Harkul’s
   - name: "Paula"
     rating: 5
-    date: "2026-08-08"
     comment: |
       I had my windshield and two window regulators replaced by Harkul in the past month. I can't say enough good things about them! For each of these three jobs, they were quick to get me in and were even able to get the work done same-day (on a Saturday, no less). Their prices are excellent as well.
   - name: "Chris Feng"
     rating: 5
-    date: "2026-07-03"
     comment: |
       I heard great things about Harkul Windshields from a friend and decided to get my very cracked windshield replaced there this past Monday. Friendly staff, competitive pricing (cheaper than the other 2 places I called), and the work was completed on time. I'm extremely happy with the level of service and quality of work and would recommend them to anyone.
-  - name: "Edmontonian"
-    rating: 5
-    date: "2020-09-08"
-    comment: |
-      Best deal on windshields in the city. Have been here numerous times, with private and company vehicles.
-      They also do rock chips starting at 15 bucks! Great owner and staff! Good workmanship and value.
-      These folks have always been extremely helpful and accommodating. Can't say enough good things about them!
-  - name: "Sarna Production Films & Photography"
-    rating: 5
-    date: "2026-08-29"
-    comment: |
-      Had my windows done and brakes.Quick easy and very polite and they told me everything they were doing before they did it.The owner was honest and super experienced .
 ---

@@ -5,8 +5,8 @@ category: "auto-repair"
 subcategory: "body-shops"
 neighborhood: "Beverly"
 address: "12839 53 St NW, Edmonton, AB T5A 4J6"
-rating: 4.5
-review_count: 31
+rating: 4.6
+review_count: 32
 tier: "featured"
 phone: "(780) 473-1677"
 google_maps: "https://maps.google.com/?cid=13723103847625115300&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
@@ -27,6 +27,10 @@ reviews:
       
       Thank you Sean for your kindness, excellent work and honesty.
       I am very satisfied with the end result.
+  - name: "RetroCloset Vintage"
+    rating: 5
+    comment: |
+      Went in for an estimate and it was a very enjoyable experience. The owner seemed very knowledgeable and provided several options to fit various budgets.
   - name: "Sara Colunga"
     rating: 1
     comment: |
@@ -42,16 +46,12 @@ reviews:
     rating: 5
     comment: |
       Went to fix my belt tensioner in my car, Harry was very straightforward and honest with the pricing. I highly recommend coming here to fix your car.
-  - name: "Raven Narayan"
-    rating: 5
-    comment: |
-      Quality service with very knowledgeable employees I'm glad I took my vehicle there and will not go anywhere else from now on I highly recommend it
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
   sunday: "Open 24 hours"
 ---

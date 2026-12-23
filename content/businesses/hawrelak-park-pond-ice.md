@@ -19,7 +19,7 @@ hours:
   sunday: "5:00 AM–10:00 PM"
 photos: ["/photos/hawrelak-park-pond-ice-1.jpg", "/photos/hawrelak-park-pond-ice-2.jpg", "/photos/hawrelak-park-pond-ice-3.jpg"]
 rating: 4.6
-review_count: 1051
+review_count: 1057
 price_range: "$$"
 amenities:
 
@@ -35,6 +35,12 @@ reviews:
       The upgraded facilities are much appreciated and very nice indeed! Can hardly wait to get back to watching some wonderful performances there under the tent!
       We highly recommend this beautiful park.
       The restaurant is great too! A little pricey but what isn't these days? 🤷🏻‍♀️
+  - name: "Canadian Auto Napa Auto Care"
+    rating: 5
+    comment: |
+      ⭐⭐⭐⭐⭐
+      
+      Hawrelak Park Pond is a beautiful and peaceful spot to spend time outdoors. The scenery is lovely, and it’s a great place for a relaxing walk, enjoying nature, or spending time with family and friends. The pond and surrounding park make for a calm and refreshing atmosphere. Definitely worth visiting if you’re looking for a nice escape in the city!
   - name: "Matthew Aseltine"
     rating: 4
     comment: |
@@ -43,18 +49,8 @@ reviews:
     rating: 5
     comment: |
       It's a great place to relax. I'm especially happy about "lift me up on the lake." You can relax with the whole family, enjoy good food and fresh air.
-  - name: "Maria Troughton"
+  - name: "Kalapi Kapadiya"
     rating: 5
     comment: |
-      It’s a beautiful park ! Would love to spend more time here but very busy and so good to see it come back !
-  - name: "Noel Querijero"
-    rating: 5
-    comment: |
-      Very successful heritage festival!
-      
-      70 + countries different foods and tastes, so diverse. Country presentations-; dances and demonstrations (taekwondo?) were good
-      
-      We all share a common heritage
-      
-      Would prefer communities to cook on site. Concerned about the food illness outbreaks
+      Parking is difficult to find. Need to go around couple of times until you can find one. Overall Vibe is awesome!!!
 ---

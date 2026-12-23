@@ -22,8 +22,8 @@ hours:
 photos:
   - "/photos/headmasters-salon-and-spa-g1.jpg"
   - "/photos/headmasters-salon-and-spa-g2.jpg"
-rating: 4.2
-review_count: 256
+rating: 4.3
+review_count: 265
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -32,14 +32,26 @@ tags: ["edmonton", "cuts-styling"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Aman O"
+    rating: 5
+    comment: |
+      Absolutely loved my experience! Jatinder did my eyebrows so beautifully and took extra care and caution to make sure they were shaped perfectly I really appreciate her attention to detail and the amazing work she did,
+      
+      Prince also did an amazing job with my haircut! He understood exactly what I wanted and did a fantastic job Both of them were professional friendly, and truly talented🙌
+  - name: "Sujita Adhikari"
+    rating: 5
+    comment: |
+      I had a wonderful experience with Pammi! She is very professional, friendly, and welcoming. The service was excellent, and I truly enjoyed my experience. Highly recommend Pammi to everyone! Thank you so much for the amazing service! ❤️
   - name: "Sukhmani Sidhu"
     rating: 5
-    date: "2026-05-22"
     comment: |
       I absolutely love this place! The staff here are always so friendly and respectful. I get my haircut and blowdry from Gurpreet, and he never disappoints. He always does an amazing job and makes my hair look its absolute best. For eyebrows, I always go to Neetu. She is the best person to see if you want your eyebrows shaped exactly the way you like them. Highly recommended
-  - name: "Toni Denomme"
+  - name: "tanpeer gill"
     rating: 5
-    date: "2025-10-05"
     comment: |
-      Neetu is an incredible hairdresser she gave me the best haircut ever.  I was afraid to cut my hair short after I had long hair for such a  long time. Neetu gave me a layered haircut, shoulder length and it’s the best haircut I’ve ever had. Your salon is SO lucky to have such an amazing and talented hairstylist. I can’t Thank her enough please give her credit and a raise. Neetu, Thank you SO very much and she also does my waxing and threading amazing and multitalented hairdresser and an esthetician. I recommend all you females to get your haircuts from Neetu also all your aesthetic work. Neetu is Amazing!!! Thank you again.
+      I had a wonderful experience with Gagan! She was very professional, friendly, and made me feel comfortable throughout the service. I absolutely loved the results. Highly recommend Gagan for her amazing salon service! ⭐️⭐️⭐️⭐️⭐️
+  - name: "Ally N"
+    rating: 5
+    comment: |
+      I had so good experience in salon. I met pammi , she did great job . So happy with service.
 ---

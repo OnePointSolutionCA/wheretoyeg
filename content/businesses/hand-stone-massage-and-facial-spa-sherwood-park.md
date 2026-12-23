@@ -23,31 +23,37 @@ hours:
 photos:
   - "/photos/hand-stone-massage-and-facial-spa-sherwood-park-g1.jpg"
   - "/photos/hand-stone-massage-and-facial-spa-sherwood-park-g2.jpg"
-rating: 4.6
-review_count: 176
+rating: 4.7
+review_count: 224
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "day-spas"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Yes P."
+  - name: "Peter Gray"
     rating: 5
-    date: "2026-03-28"
     comment: |
-      Marie Lubin was great, it was my first time getting a full body massage and scalp massage and I’m definitely coming back, she really knows how to make you relax, ver respectful and always looking for my comfort. The place was peaceful and very clean, 100% recommended.
-  - name: "Kerri Leland"
+      My massage therapist was flexible to reschedule my appointment. She also didn’t fail to disappoint, massaging all my knots in my legs and back. Helping me relax and making sure I was comfortable. I highly recommend Tarundeep.
+      The atmosphere is relaxing and it’s clean.
+  - name: "Wendy Geraldes"
     rating: 5
-    date: "2026-05-08"
     comment: |
-      My experience at Hand & Stone was absolutely fabulous! The staff is warm and friendly, the space is clean and inviting, and more than anything, Marie did an amazing job with my massage.
+      I am a chronic migraine sufferer and have had regular massages for over 30 years. Marie L. Is exceptional! It is very easy to tell she truly cares about her clients and I always leave feeling like I received the best possible care. I would highly recommend her to anyone.
+  - name: "J D"
+    rating: 5
+    comment: |
+      Parneet is absolutely wonderful! She is warm, friendly and professional, and always makes me feel comfortable and genuinely cared for. Her facials are incredibly relaxing, and I always leave with my skin feeling refreshed and rejuvenated. You can tell she takes real pride in her work and genuinely cares about her clients. I always look forward to my appointments with her. I would highly recommend Parneet to anyone looking for a lovely, personalized facial experience!
+  - name: "B Mae S"
+    rating: 5
+    comment: |
+      Had a referral to go for a facial and recommended Parmeet S. My facial was wonderful! She explained what was being done, asked what were my concerns were. Also recommended what products that would benefit my skin type. My face was just glowing too. The business atmosphere is welcoming and so calm. It’s great that it’s close to home rather than travelling to Edmonton! Thanks again !
+  - name: "Aryssa Hornofluk"
+    rating: 5
+    comment: |
+      Amazing first facial experience!
       
-      Marie is very kind and skilled, and I left my appointment feeling relaxed and so much better.
-      
-      I will absolutely be back!
-  - name: "Marisa Scarbeau"
-    rating: 5
-    date: "2023-08-12"
-    comment: |
-      I had a wonderful experience with Maxine (massage therapist). The environment is welcoming and relaxing. All of the rooms have a great spa-like atmosphere, with low lighting and relaxing music. The hot stone massage with added aroma therapy is fabulous! They do have a monthly membership program, but you can also just schedule appointments as wish and not join the program.
+      I had my very first facial at Hand & Stone with Parneet Sekhon, and it was absolutely awesome! As someone dealing with acne, I often worry about my skin reacting badly, but the products she used felt incredible—no irritation or burning whatsoever.
+      Parneet was so attentive and communicative throughout the entire appointment, frequently checking in to make sure I was comfortable with the pressure during the massage and asking if I was okay during the extractions. Speaking of the massages, the facial, shoulder, and scalp massages were out of this world, and the mask left my skin feeling amazing.
+      On top of all that, she gave me some really helpful, practical advice for managing my acne that I had genuinely never heard before. I'm so excited to try her tips out! I will definitely be back. Thank you, Parneet!
 ---

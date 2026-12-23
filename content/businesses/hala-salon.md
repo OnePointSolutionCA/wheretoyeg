@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/hala-salon-1.jpg", "/photos/hala-salon-2.jpg", "/photos/hala-salon-3.jpg"]
 rating: 5
-review_count: 493
+review_count: 553
 price_range: "$$"
 amenities:
 
@@ -28,34 +28,24 @@ tags: ["edmonton", "cuts-styling"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Courtney Johns"
+  - name: "Aleah Reh"
     rating: 5
     comment: |
-      I had a wonderful experience at Hala Salon with Aralyn. She was incredibly thoughtful, thorough, and honest throughout the appointment. Before making any major changes, she took the time to do a strand test and carefully explained what she was seeing and what she thought would be best for my hair.
-      
-      I especially appreciated that she did not try to push a service that she did not think would give me the result I wanted. Instead, she focused on protecting the health of my hair, gave me a great haircut, and walked me through practical recommendations for how to care for it and move toward my hair goals in the future.
-      
-      It was clear that she really cared about getting it right rather than simply doing the most expensive service. I left feeling much more informed about my hair and very happy with the experience. I would absolutely recommend Aralyn and Hala Salon.
-  - name: "Liz Reed"
+      Aralyn did such an amazing job, and everyone at the salon was so welcoming! ❤️ I usually feel a little unwelcomed when walking into salons, but that was definitely not the case here. Everyone was so kind and made me feel comfortable from the moment I walked in. Aralyn did an incredible job on my hair, and I couldn’t be happier with my experience! I will definitely be back for my next hair appointment. Thank you so much! ❤️
+  - name: "Melissa King"
     rating: 5
     comment: |
-      Hala Salon is honestly one of the best places for hair: everyone there is so talented and welcoming. I’ve had my hair done mostly by Aralyn, and she is incredible. I completely trust her with my hair every time! I’ve also seen Mackenzie, who is not only the sweetest person but also does an amazing job. I truly trust both of them and always leave feeling so happy with the results. Highly, highly recommend Hala Salon!
-  - name: "Madison Carson"
+      Hands down, the best salon experience I’ve ever had! I have extremely long hair and had been colouring it black for six years, so going copper felt like a big change. Aralyn and Rachel spent five uninterrupted hours carefully working on my hair, with incredible attention to detail. The results are the best I’ve ever had—my hair looks and feels amazing. I’ve never received so many compliments. Thank you both so much for taking such wonderful care of me and my hair. ♡
+  - name: "Koman"
     rating: 5
     comment: |
-      The best experience! The salon is beautiful and everyone is so warm. Kaiya specifically is very talented! Came for extensions and they nailed the colour match. Very impressed!!
-  - name: "Stephanie Tomuschat"
+      I had such a lovely experience at this salon! Kaiya was my hairstylist, and she was honestly so sweet, kind, and attentive. I really appreciated how she took the time to check in with me throughout the haircut, making sure I was happy with the length before cutting any more. She never rushed or made decisions without asking, which made me feel really comfortable and confident that I was in good hands. I ended up getting exactly the haircut I wanted, and I absolutely love how it turned out! Such a great experience from start to finish. I'll definitely be coming back and would highly recommend Kaiya! ❤️
+  - name: "Katelynn Turner"
     rating: 5
     comment: |
-      Katie did an amazing job! She was knowledgeable, kind, and incredibly talented. She took the time to listen to exactly what I wanted and what I didn’t want, and she made me feel comfortable throughout the entire appointment. Hala Salon is bright, beautiful, and exceptionally clean, and all of the staff seemed super friendly and welcoming. I absolutely love my hair and will definitely be back!
-  - name: "Снежана Изотова"
+      1000/10 recommend hala salon! The atmosphere, the gorgeous simplicity the cleanliness everything about this place screams perfection and shows they care about their work!!!  Kaiya did my hair and walked me through the whole process, made sure I was okay offered to get me a drink of my choice and made sure I was happy through the whole process. Bonus points for the fact that they allow hijabis as well!!!! Again 1000/10 the owner Aralyn is also just the sweetest. She sure does care about the people who walk through her salon!! Again couldn’t recommend this place more. Kaiya is the sweetest, most kindest person ever and so so understanding!!! Absolutely will go back here!
+  - name: "gavharoy yusupova"
     rating: 5
     comment: |
-      I would like to thank everyone at this beauty salon!
-      
-      I am very happy with my hair color. My hairstylist did an amazing job and helped me choose the perfect color. She explained everything clearly and gave me professional advice. I really appreciated that she didn’t rush the process because she wanted to keep my hair healthy and avoid damaging it.
-      
-      The senior stylist was also very kind, respectful, and attentive. All of the staff were friendly, welcoming, and professional.
-      
-      I am so happy that I finally found this beauty salon and my hairstylist. I will definitely come back and highly recommend this salon to everyone. Thank you so much! 🤍
+      It was my first time at this salon and was immediately met with warmth when I got in :) I got a medium length haircut with Kaiya to revamp my bob and looooved it! She was super inquisitive about what I wanted, and consistently checked in with me throughout the service to make sure I was happy with the adjustments. I really valued and appreciated her input, opinion, and direction, and really felt that she was tailoring to what I wanted. She was also super helpful in finding a product I had been looking for! Kaiya and all staff were so kind and uplifting! I can’t wait for my next appointment :)
 ---

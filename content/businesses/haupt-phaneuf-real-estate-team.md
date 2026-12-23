@@ -30,37 +30,30 @@ tags: ["edmonton", "real-estate"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "L Chupka"
+  - name: "Nathalie Vejvoda"
     rating: 5
-    date: "2026-04-27"
     comment: |
-      Mat, Dane, and Shanel are an outstanding real estate team. From the moment we decided to move nearly a year ago, they were proactive, professional, and incredibly supportive every step of the way. They even arranged to have summer photos taken of our yard while it was in full bloom, well before our home officially went on the market. Their foresight and attention to detail were impressive.
+      We had a great experience working with Matt Haupt. From the beginning, he was professional, knowledgeable, patient, and genuinely committed to making sure everything went smoothly for us.
       
-      We had a very specific style of home and location in mind, and they worked tirelessly to help us find the perfect fit. They consistently kept an eye on the market, and when the exact home we wanted was listed, they notified us within minutes. Thanks to their quick action and guidance, we were able to purchase it within 24 hours.
+      What made our experience especially valuable was his support throughout the process of purchasing a brand-new home through a builder. Navigating a new build can be overwhelming, with so many decisions, details, and questions along the way, but he was there to guide us through it all. He took the time to explain things, advocate on our behalf, answer our questions, and make sure our interests were always being looked after when dealing with the builder.
       
-      When it came time to sell our own home, they were confident in the value we could achieve — and they were absolutely right. Their pricing strategy and marketing expertise resulted in a fantastic sale price over asking, with an offer on the first day and the home sold within 48 hours.
+      Having someone in our corner who understood the process and was willing to go the extra mile made such a difference. We always felt supported and confident knowing we had someone looking out for us.
       
-      What truly sets this team apart is their dedication to their clients. They followed up diligently to ensure our transition went smoothly, and they were always available whenever we had questions or needed reassurance.
-      
-      We highly recommend Mat, Dane, and Shanel to anyone looking to buy or sell a home. Their knowledge, responsiveness, and genuine care made our move a wonderful experience.
-  - name: "Narmeen Lakhani"
+      We couldn't be happier with our experience and would highly recommend him to anyone looking to buy or build a home. His dedication, communication, and genuine care for his clients truly set him apart. We are so grateful to have had him by our side throughout this journey!
+  - name: "Lindsey V"
     rating: 5
-    date: "2026-04-29"
     comment: |
-      We had a great experience working with Mathew. He was honest, responsive, and truly attentive throughout the entire process. Even though our budget was more modest compared to some of his higher-end clients, he made us feel like a priority and never rushed us. He took the time to understand what we needed and helped us find a place that’s a perfect fit. Highly recommend!
-  - name: "Jeff Smith"
+      We had a wonderful experience working with Jas! He was incredibly patient, knowledgeable, and supportive throughout the entire process. He took the time to answer all of our questions, explain things along the way, and made sure we felt comfortable and confident with every decision. We never felt rushed or pressured, and his guidance and expertise made the whole experience so much easier. We truly appreciate all his hard work and would highly recommend him to anyone looking for a realtor!
+  - name: "Paul Phaneuf"
     rating: 5
-    date: "2026-05-05"
     comment: |
-      House was 90 mins West of Edmonton. They came out right away, took some great photos and posted the property. Mathew always replied promptly when we had questions and was integral in getting the deal done. We will be using Haupt Realty to sell another house and buy another one. Great people.
-  - name: "Olamide Afolabi"
+      Dane Phaneuf was exceptional in assisting us with our home sale and purchase. From start to finish Dane was patient and listened to all of our requests and was extremely patient through the entire process. We will definitely be referring Dane and the entire Haupt Phaneuf real estate team for anyone needing top notch realtor services. Highly recommend and can’t thank them enough!
+  - name: "Bill Mcgoey"
     rating: 5
-    date: "2025-09-24"
     comment: |
-      We had an amazing experience working with Mathew. I was heavily pregnant, and we were on a very tight deadline to find and close on a home, and he went above and beyond to make the process as smooth and stress-free as possible. He was incredibly professional, detail-oriented, and always made himself available at our preferred times. What really stood out was his honesty and patience, he took the time to explain everything clearly, never rushed us, and always kept our best interests in mind. There was no pressure, no nonsense, he only showed us homes he knew we'd love. Thanks to Mathew’s dedication and expertise, we closed on a home we absolutely love.
-  - name: "Otilia Hugelschaffer"
+      My wife and I had a wonderful experience working with Mathew Haupt on the off-market sale of our home. He was never pushy, but was consistent, professional, and stayed in touch. Mathew connected us with a couple who were looking to buy in our area, and the entire transaction was simple, seamless, and free of surprises. We are very pleased with the outcome and would highly recommend Mathew for any real estate needs.
+  - name: "Avnika sirohi"
     rating: 5
-    date: "2026-07-20"
     comment: |
-      I worked with Haupt Real Estate team on the purchase of my first condo. Shanel went above and beyond...way beyond 🌹She ensured everything went absolutely flawless. Answered all my nervous questions with a reassurance that out my mind completely at ease. Explained the whole process step by step. Everything was ready before I even thought of asking about it. There is no one else I would have by my side in my new real-estate adventures
+      We purchased our home with Jaspreet Bhatia a few months ago and had a great experience from start to finish. He was always available, patient with our questions, and made the whole process feel easy and stress-free. Even after the purchase, he stayed in touch and was always happy to help. We would definitely recommend Jaspreet to anyone looking for a realtor!
 ---

@@ -23,36 +23,31 @@ hours:
 photos:
   - "/photos/hastings-lake-animal-hospital-g1.jpg"
   - "/photos/hastings-lake-animal-hospital-g2.jpg"
-rating: 4.7
-review_count: 102
+rating: 4.8
+review_count: 106
 amenities: []
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "harikili"
+  - name: "Sam Kiziak"
     rating: 5
-    date: "2026-06-16"
     comment: |
-      This is the only place you should be taking your pet.  Period.  Let me break down my experience for you.  Took my pet to another vet, it was a stray cat, they told me that the stray cat was about 3-5 years old.  Didn't feel so comfortable with the purple hair and the level of care there so I drove the 50km to Hastings, Dr. Karen quickly stated that my cat was a big cat, most likely part Bengal and is under a year old.  She fixed up my cat, gave him the proper injections, microchip, fixed whatever infection was making my cat's urine smell really bad, which also cleared up his voice.  She isn't just knowledgeable,  she is the absolute authority in my pet's lives, I only trust her, Amelia, and the staff at Hastings with the welfare of my pets.  Yes, Hastings is 50km further away, yes, understood, but honestly... how often do you go to the vet?  Couple of times a year?  Yes, Hastings is 50km away, but I can guarantee you that this level of care is worth much more than an hour of my time.  This is the life of my cat, and the happiness of my family, an hour out of my time is not a factor I should take into consideration when it comes to that.  Go there, these people are knowledgeable, and they care.
+      We came to Hastings Lake Animals Hospital when our dogs injury was beyond what our mobile vet could support. I have so much positive feedback from our experience! Clear communication with both the vets and the techs. Welcoming clinic. Quick availability without the need to book an emergency appt. We were given various options for his treatment plan, and there was no judgement towards us for the choices we made during the process. We felt very comfortable asking questions and received very clear responses. Dr Karen was our first vet and our 3rd appt was with Dr Marissa and I adore both of these vets so much. We are SO thankful to have this clinic close to home. Your passion and expertise is GREATLY appreciated!
   - name: "Queen of Hearts Pet Grooming"
     rating: 5
-    date: "2025-11-08"
     comment: |
       We have recently dealt with Hastings Lake on a few occasions and they were truly amazing. Dr Karen and her team were phenomenal to my dog Ryley. Ryley was a stray that we caught and she was a sad state when she was caught. Dr Karen and her team fixed her up and we have been going there every since. She was recently spayed and it was the cleanest stitch I have ever seen. And great customer service. I highly reccomend them.
-  - name: "Drea A."
+  - name: "harikili"
     rating: 5
-    date: "2026-03-14"
     comment: |
-      So glad to have Dr.Karen and staff (special mention of Miranda, Jake's buddy) looking after our boys. You never rush us and you always make sure Jake and Goober get what they need. Thank you for being there, especially during this difficult time with Jake's cancer. We appreciate all of you more than you'll ever know.
-  - name: "Erik Markov"
+      This is the only place you should be taking your pet.  Period.  Let me break down my experience for you.  Took my pet to another vet, it was a stray cat, they told me that the stray cat was about 3-5 years old.  Didn't feel so comfortable with the purple hair and the level of care there so I drove the 50km to Hastings, Dr. Karen quickly stated that my cat was a big cat, most likely part Bengal and is under a year old.  She fixed up my cat, gave him the proper injections, microchip, fixed whatever infection was making my cat's urine smell really bad, which also cleared up his voice.  She isn't just knowledgeable,  she is the absolute authority in my pet's lives, I only trust her, Amelia, and the staff at Hastings with the welfare of my pets.  Yes, Hastings is 50km further away, yes, understood, but honestly... how often do you go to the vet?  Couple of times a year?  Yes, Hastings is 50km away, but I can guarantee you that this level of care is worth much more than an hour of my time.  This is the life of my cat, and the happiness of my family, an hour out of my time is not a factor I should take into consideration when it comes to that.  Go there, these people are knowledgeable, and they care.
+  - name: "Jade O'Dell"
     rating: 5
-    date: "2026-05-08"
     comment: |
-      Friendly, attentive, respectful and understanding. Rooms are clean. The best service your pets can get. The only ones I trust with my service dog.
+      Thank you for taking such good care of my mom’s dogs!! Hastings Lake always gets us in fast and is so helpful.
   - name: "Dawn Attilon"
     rating: 5
-    date: "2025-05-14"
     comment: |
       I wouldn't want to take my pooches to anyone else. I appreciate the dental discount that is offered yearly. The animals react with excitement when we go visit karen and staff, so that is reassuring too!
 ---
