@@ -2,7 +2,7 @@
 title: "Best Coffee Shops in Edmonton (2026) | Where to Actually Get a Flat White"
 seoTitle: "Best Coffee Shops in Edmonton 2026 | Independent Cafes Near Me | WhereToYEG"
 slug: "best-coffee-shops-edmonton-2026"
-description: "The best independent coffee shops in Edmonton. Third-wave roasters, weekend brunch spots, and reliable wifi cafes to work from, mapped by neighborhood."
+description: "The best independent coffee shops in Edmonton. Third-wave roasters, weekend brunch spots, and reliable wifi cafes to work from, mapped by neighbourhood."
 publishedDate: "2024-12-31"
 tags: ["coffee", "cafes", "brunch", "wifi", "guides"]
 ---
@@ -12,7 +12,7 @@ Edmonton has quietly built a serious coffee scene. There's the Tim Hortons crowd
 ## What to look for
 
 - **Freshly roasted beans.** Roast date should be within the last 3 to 4 weeks. Ask.
-- **A properly dialed espresso machine.** The shot should pull in 25 to 32 seconds. Faster = under-extracted (sour). Slower = over-extracted (bitter).
+- **A properly dialled espresso machine.** The shot should pull in 25 to 32 seconds. Faster = under-extracted (sour). Slower = over-extracted (bitter).
 - **Real steamed milk.** Silky microfoam, not stiff bubbles. Latte art is a byproduct of good milk texture, which is why it matters.
 - **A menu that isn't 40 items long.** Focused shops make better coffee.
 
@@ -41,13 +41,13 @@ If you're looking for wifi + a table you can occupy for 2 to 3 hours without sid
 - **Buy something every hour.** It's the deal.
 - **Bring headphones.** Ambient noise is fine; being the guy on speakerphone is not.
 
-## Best coffee near you, by neighborhood
+## Best coffee near you, by neighbourhood
 
 - **Downtown (Jasper Ave, 104 St):** Credo has locations here; most walkable coffee stretch in the city.
 - **124 Street:** Independent-heavy, brunch-friendly, third-wave-forward.
-- **Whyte Ave (Old Strathcona):** Rogue Wave and neighborhood shops with real character.
+- **Whyte Ave (Old Strathcona):** Rogue Wave and neighbourhood shops with real character.
 - **South Edmonton:** Coffee is more scattered here but there are gems worth the drive.
-- **North Edmonton:** Neighborhood shops with strong regulars.
+- **North Edmonton:** Neighbourhood shops with strong regulars.
 
 ## What to order
 
@@ -61,4 +61,4 @@ If you're looking for wifi + a table you can occupy for 2 to 3 hours without sid
 
 - [Best bakeries in Edmonton](/blog/best-bakeries-edmonton-2026)
 - [Where to brunch in Edmonton](/blog/best-brunch-edmonton-2026)
-- Filter Edmonton [cafes by neighborhood](/cafes-coffee-shops)
+- Filter Edmonton [cafes by neighbourhood](/cafes-coffee-shops)

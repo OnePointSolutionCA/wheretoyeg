@@ -9,7 +9,7 @@ description: "Traditional Afghan clay-oven kebabs, Qabeli Pallaw rice, Mantu dum
 address: "381 Parsons Rd SW, Edmonton, AB T6X 3B9"
 neighborhood: "Heritage Valley"
 phone: "(780) 757-1777"
-website: "https://www.afghanchopankebab.ca"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=16970179273282945036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
   monday: "11:00 AM–1:00 AM"

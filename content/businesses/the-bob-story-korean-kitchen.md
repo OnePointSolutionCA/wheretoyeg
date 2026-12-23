@@ -8,7 +8,7 @@ description: "The Bob Story Korean Kitchen — a sushi spot in Edmonton, Edmonto
 address: "10332 81 Ave NW, Edmonton, AB T6E 1X2"
 neighborhood: "Edmonton"
 phone: "(306) 715-1184"
-website: "https://thebobstorykorean.com/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=17932538401343781846&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
   monday: "11:00 AM–12:00 AM"

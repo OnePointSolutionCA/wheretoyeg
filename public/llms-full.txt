@@ -37,9 +37,9 @@ Each business listing includes: name, address, hours of operation, phone number,
 - **Catering** — https://wheretoyeg.ca/catering — Catering and event food services
 - **Activities & Fun** — https://wheretoyeg.ca/activities-fun — Entertainment, recreation, and family activities
 
-## Neighborhoods
+## Neighbourhoods
 
-Each neighborhood has its own page with filtered business listings:
+Each neighbourhood has its own page with filtered business listings:
 
 - Downtown — https://wheretoyeg.ca/neighborhoods/downtown
 - Whyte Ave — https://wheretoyeg.ca/neighborhoods/whyte-ave
@@ -59,7 +59,7 @@ Each neighborhood has its own page with filtered business listings:
 
 ## Blog
 
-57 articles covering local Edmonton business guides, neighborhood spotlights, and service comparisons. Topics include best-of lists, seasonal guides, and how-to content for Edmonton residents.
+57 articles covering local Edmonton business guides, neighbourhood spotlights, and service comparisons. Topics include best-of lists, seasonal guides, and how-to content for Edmonton residents.
 
 Blog index: https://wheretoyeg.ca/blog
 

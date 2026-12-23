@@ -8,7 +8,7 @@ description: ""
 address: "5305 Magasin Ave Unit #107, Beaumont, AB T4X 1V8"
 neighborhood: "Beaumont"
 phone: "(780) 929-8218"
-website: "http://www.insighteye.ca/"
+website: "https://insighteye.ca/"
 google_maps_url: "https://maps.google.com/?cid=9497960249266450212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.338540
 longitude: -113.418794

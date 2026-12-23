@@ -12,7 +12,7 @@ Pakistani food in Edmonton has come into its own. What used to be a handful of I
 ## The dishes to know
 
 - **Karahi:** meat cooked in a wok (karahi) with tomato, ginger, garlic, and green chili. Chicken karahi and mutton karahi are the classics. Lahori-style is heavier on tomato; Shinwari-style is drier, meat-forward.
-- **Biryani:** layered rice with meat, saffron, and spices, steam-cooked (dum) so flavors marry. Chicken biryani is entry-level; mutton biryani is the real test.
+- **Biryani:** layered rice with meat, saffron, and spices, steam-cooked (dum) so flavours marry. Chicken biryani is entry-level; mutton biryani is the real test.
 - **Kebabs:** seekh (minced meat on skewers), chapli (flattened patties, Pashtun-style), boti (chunks marinated and grilled).
 - **Nihari:** slow-cooked beef stew, breakfast dish traditionally, spicy and rich.
 - **Haleem:** meat + lentil + wheat porridge, slow-cooked for hours. Fall-off-the-bone comfort food.
@@ -43,7 +43,7 @@ Skip: buffets. Karahi is meant to come out fresh and hot from the pan. A steam t
 
 Every restaurant on this list is halal. Ask at the counter if you want to see certification.
 
-## Best neighborhoods for Pakistani food in Edmonton
+## Best neighbourhoods for Pakistani food in Edmonton
 
 - **South Edmonton (Ellerslie, Millwoods):** Densest concentration, most competition, most consistent quality. Khan Kebabs moved here from 106 Street in 2026.
 - **North Edmonton (137 Ave / Castle Downs):** Growing scene, several strong shops.

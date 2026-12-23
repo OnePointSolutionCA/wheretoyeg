@@ -51,7 +51,7 @@ See every [brunch spot in Edmonton](/restaurants/brunch) ranked by rating, or br
 
 ## Halal brunch options
 
-Halal brunch is one of Edmonton's underrated scenes. Paramount is the flagship, but there are neighborhood spots serving fried halal chicken, halal beef bacon, and shakshuka every weekend. Filter [restaurants by Halal](/halal-restaurants) for the full list.
+Halal brunch is one of Edmonton's underrated scenes. Paramount is the flagship, but there are neighbourhood spots serving fried halal chicken, halal beef bacon, and shakshuka every weekend. Filter [restaurants by Halal](/halal-restaurants) for the full list.
 
 ## Reservations, book them
 
@@ -64,7 +64,7 @@ Most Edmonton brunch spots take reservations for parties of 4+. For parties of 2
 - **Karak chai or Turkish coffee:** standard at Edmonton's halal brunch spots, and worth the switch.
 - **Fresh mint lemonade:** the summer patio order.
 
-## Best brunch neighborhoods
+## Best brunch neighbourhoods
 
 - **Whyte Ave / Old Strathcona:** patio brunch capital, walkable, cluster of options.
 - **124 Street:** brunch-heavy, third-wave coffee, higher-end vibe.

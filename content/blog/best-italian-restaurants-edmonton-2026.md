@@ -24,7 +24,7 @@ Edmonton's Italian food scene ranges from old-school red-sauce joints to modern 
 
 [Cafe Amore Bistro](/cafes-coffee-shops/cafe-amore-bistro) is cozy and romantic, the name says it all. A good pick for date night when you want Italian food in an intimate setting without the fine-dining price tag.
 
-[Cafe Celeste Bistro](/cafes-coffee-shops/cafe-celeste-bistro) delivers a similar vibe with its own personality. Fresh pasta, good sauces, and a neighborhood feel that keeps locals coming back.
+[Cafe Celeste Bistro](/cafes-coffee-shops/cafe-celeste-bistro) delivers a similar vibe with its own personality. Fresh pasta, good sauces, and a neighbourhood feel that keeps locals coming back.
 
 ## Modern Italian
 

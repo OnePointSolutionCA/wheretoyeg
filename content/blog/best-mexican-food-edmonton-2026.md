@@ -12,7 +12,7 @@ Edmonton's Mexican food scene has quietly become one of the best on the prairies
 
 ## What makes good Mexican food good
 
-- **The tortilla matters.** Corn for street tacos, warm and slightly charred. If a place presses its own, the rest of the menu is usually dialed in too.
+- **The tortilla matters.** Corn for street tacos, warm and slightly charred. If a place presses its own, the rest of the menu is usually dialled in too.
 - **The salsa.** A serious Mexican spot has more than one: a red, a green, and something with heat.
 - **Protein done right.** Carne asada should be grilled hard and chopped fine. Birria should have depth, not just chili powder. Pollo asado should be juicy, not dry.
 - **Portions match the price.** Street tacos should run $3 to $5 each. At $8 a taco, the spot better be doing something special.

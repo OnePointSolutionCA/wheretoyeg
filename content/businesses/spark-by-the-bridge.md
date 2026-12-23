@@ -8,7 +8,7 @@ description: ""
 address: "1979 111 St NW 2nd Floor, Edmonton, AB T6J 7C6"
 neighborhood: "South Edmonton"
 phone: "(780) 988-9668"
-website: "http://www.sparkgym.com/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=10389778341956813203&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.450940
 longitude: -113.513715

@@ -15,7 +15,7 @@ Pizza is one of those things Edmonton has quietly gotten good at. The city has p
 - **The sauce.** Real tomato sauce should taste like tomatoes with a little salt and maybe some basil. Anything sweeter than that is dessert.
 - **The cheese.** Fresh mozzarella > pre-shredded. If you can see cheese pooling in little puddles instead of a uniform blanket, that's a good sign.
 - **The oven.** Wood-fired at 700 to 900°F cooks a pizza in 90 seconds. Deck ovens at 500°F take longer but still work. Home ovens = don't do this.
-- **The floor time.** Great pizzerias ferment their dough 24 to 72 hours. That's what gives it flavor and texture.
+- **The floor time.** Great pizzerias ferment their dough 24 to 72 hours. That's what gives it flavour and texture.
 
 ## Top pizza in Edmonton
 

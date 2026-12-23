@@ -37,7 +37,12 @@ test("toListItem/fromListItem keep what cards and filters read", () => {
     assert.equal(!!c.pinned, !!b.pinned);
     assert.equal(c.date_listed, b.date_listed ? String(b.date_listed) : "", `${b.slug} date`);
     if (b.generatedDescription) assert.equal(c.description, "");
-    else assert.ok((b.description ?? "").trim().startsWith(c.description.replace(/…$/, "")));
+    else {
+      const full = (b.description ?? "").trim();
+      const shown = c.description.replace(/…$/, "");
+      assert.ok(full.startsWith(shown));
+      if (shown.length < full.length) assert.match(full.slice(shown.length), /^[\s,.;:&—–-]/, `${b.slug} teaser cut mid word`);
+    }
     for (const d of ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"] as const) {
       assert.equal(c.hours?.[d] ?? "", b.hours?.[d] ?? "", `${b.slug} ${d}`);
     }

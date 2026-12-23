@@ -19,7 +19,6 @@ If you've been anywhere near Edmonton's food scene lately, you've probably heard
 | **Halal** | Yes, halal beef |
 | **Rating** | 4.8 stars from 229 Google reviews |
 | **Options** | Dine in, takeout, family friendly, free parking |
-| **Menu** | [middlechildburger.ca](https://middlechildburger.ca) |
 
 ## The menu
 

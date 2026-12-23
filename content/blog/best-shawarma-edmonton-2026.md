@@ -42,7 +42,7 @@ First visit to a new shop? Get the wrap. If it's good, come back for the platter
 
 Every shawarma shop in this guide is halal. If halal certification matters to you specifically, ask at the counter, most shops will show you the certificate on request, and reputable ones display it near the till.
 
-## Best neighborhoods for shawarma in Edmonton
+## Best neighbourhoods for shawarma in Edmonton
 
 - **South Edmonton Common:** La Shish, and a rotating cast of shops around 23 Ave and Gateway Blvd.
 - **Meadowlark / West End:** Captain Shawarma is the anchor.

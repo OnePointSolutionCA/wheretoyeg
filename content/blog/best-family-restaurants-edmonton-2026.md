@@ -24,7 +24,7 @@ Finding a restaurant where your kids won't get side-eyed for being loud is harde
 
 Let's start with the places kids will beg you to revisit:
 
-- **[Moons Sweet Lil Pancakes](/cafes-coffee-shops/moons-sweet-lil-pancakes):** Mini pancakes with toppings at West Edmonton Mall. The portions are fun-sized, the toppings are colorful, and kids get to pick their own combos. Women-owned, family-run, and genuinely kid-friendly. After shopping at WEM, this is the reward.
+- **[Moons Sweet Lil Pancakes](/cafes-coffee-shops/moons-sweet-lil-pancakes):** Mini pancakes with toppings at West Edmonton Mall. The portions are fun-sized, the toppings are colourful, and kids get to pick their own combos. Women-owned, family-run, and genuinely kid-friendly. After shopping at WEM, this is the reward.
 - **[D Spot Dessert Cafe](/cafes-coffee-shops/d-spot-dessert-cafe-edmonton):** Waffles, cookie skillets, and milkshakes big enough to share. The menu is designed for sharing, which means less "I want what they have" drama at the table.
 - **[Drip N Whip](/cafes-coffee-shops/drip-n-whip):** Soft serve with creative toppings. Quick in-and-out, no long waits, and kids can watch their dessert being made.
 

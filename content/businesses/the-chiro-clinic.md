@@ -8,7 +8,7 @@ description: ""
 address: "17 Boudreau Rd Unit 50, St. Albert, AB T8N 7K5"
 neighborhood: "St. Albert"
 phone: "(780) 460-2290"
-website: "http://www.thechiroclinic.ca/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=5091190240687629720&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.636610
 longitude: -113.570763

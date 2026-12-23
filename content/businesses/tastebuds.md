@@ -8,7 +8,7 @@ description: ""
 address: "5641 Riverbend Rd NW, Edmonton, AB T6H 5K4"
 neighborhood: "West Edmonton"
 phone: "(780) 757-3433"
-website: "http://www.enjoytastebuds.ca/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=11560118969029522558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.494598
 longitude: -113.576756

@@ -40,4 +40,4 @@ Wings are a takeout order. The dine in rooms at most Edmonton wing shops are sma
 
 Hungry for more? Try the [best fried chicken](/restaurants/fried-chicken), the [burger scene](/blog/edmonton-halal-smash-burgers) or [late night food](/collections/late-night-eats).
 
-Browse every [wing spot in Edmonton](/restaurants/wings) with ratings and hours. Filter by neighborhood, open now, or price.
+Browse every [wing spot in Edmonton](/restaurants/wings) with ratings and hours. Filter by neighbourhood, open now, or price.

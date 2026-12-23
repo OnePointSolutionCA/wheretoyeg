@@ -8,7 +8,7 @@ description: ""
 address: "6613A 177 St NW, Edmonton, AB T5T 4K3"
 neighborhood: "West Edmonton"
 phone: "(780) 244-9080"
-website: "https://www.marveloustropical.com/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=14094596259000735401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.502470
 longitude: -113.626872

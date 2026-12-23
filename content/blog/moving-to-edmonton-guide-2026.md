@@ -1,10 +1,10 @@
 ---
 title: "Moving to Edmonton in 2026 | What You Actually Need to Know"
-seoTitle: "Moving to Edmonton 2026 | Neighborhoods, Cost of Living & Local Guide | WhereToYEG"
+seoTitle: "Moving to Edmonton 2026 | Neighbourhoods, Cost of Living & Local Guide | WhereToYEG"
 slug: "moving-to-edmonton-guide-2026"
-description: "Everything you need to know about moving to Edmonton in 2026. Neighborhoods, cost of living, weather prep, transit, and where to find the best local businesses."
+description: "Everything you need to know about moving to Edmonton in 2026. Neighbourhoods, cost of living, weather prep, transit, and where to find the best local businesses."
 publishedDate: "2026-07-28"
-tags: ["edmonton", "moving", "neighborhoods", "guide"]
+tags: ["edmonton", "moving", "neighbourhoods", "guide"]
 ---
 
 People move to Edmonton for the jobs, the housing prices, and the space. They stay because the city grows on you, slowly, then all at once. If you're planning a move in 2026, here's what the relocation brochures won't tell you.
@@ -22,7 +22,7 @@ But Edmonton also gets more sunshine than Toronto. Summer days stretch past 10 P
 - Insulated boots with grip
 - A plug-in extension cord for your parking stall
 
-## Neighborhoods, where to live
+## Neighbourhoods, where to live
 
 ### Affordable and family-friendly
 
@@ -44,9 +44,9 @@ But Edmonton also gets more sunshine than Toronto. Summer days stretch past 10 P
 
 **Downtown / Oliver:** High-rises, condos, walkable to restaurants and the river valley. Parking is expensive. Nightlife is close. Best transit access in the city.
 
-**Whyte Ave / Old Strathcona:** Edmonton's most walkable neighborhood. Independent shops, live music, restaurants. Rents are higher but you can actually live without a car here.
+**Whyte Ave / Old Strathcona:** Edmonton's most walkable neighbourhood. Independent shops, live music, restaurants. Rents are higher but you can actually live without a car here.
 
-Find businesses in every neighborhood on WhereToYEG's [neighborhood pages](/neighborhoods).
+Find businesses in every neighbourhood on WhereToYEG's [neighbourhood pages](/neighborhoods).
 
 ## Cost of living
 
@@ -85,7 +85,7 @@ All major banks have branches everywhere. If you're new to Canada, RBC, TD, and 
 
 That's literally what WhereToYEG is for. Start here:
 
-- [Restaurants](/restaurants): filter by cuisine, neighborhood, and halal
+- [Restaurants](/restaurants): filter by cuisine, neighbourhood, and halal
 - [Grocery stores](/grocery-markets): including halal markets, Asian groceries, and specialty shops
 - [Auto repair](/auto-repair): you'll need a mechanic eventually
 - [Barbers](/barbers) and [hair salons](/hair-salons): because you'll need a new one

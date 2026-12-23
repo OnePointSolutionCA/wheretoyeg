@@ -186,7 +186,7 @@ export function HeroSearch({ neighborhoods, categories = [] }: { neighborhoods: 
           value={n}
           onChange={(e) => setN(e.target.value)}
           className="w-full appearance-none bg-transparent text-teal focus:outline-none"
-          aria-label="Neighborhood"
+          aria-label="Neighbourhood"
         >
           <option value="">All Edmonton</option>
           {neighborhoods.map((nh) => (

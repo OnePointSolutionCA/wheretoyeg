@@ -12,7 +12,7 @@ export const revalidate = 86400;
 
 const TITLE = "Edmonton Guides & Best Of Lists | The WhereToYEG Blog";
 const DESCRIPTION =
-  "Neighborhood guides, best of lists and local Edmonton picks from the WhereToYEG team. Where to eat, who to call, and what to do in Edmonton and nearby towns.";
+  "Neighbourhood guides, best of lists and local Edmonton picks from the WhereToYEG team. Where to eat, who to call, and what to do in Edmonton and nearby towns.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

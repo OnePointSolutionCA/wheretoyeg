@@ -67,7 +67,7 @@ export default function NeighborhoodPage({ params }: { params: { slug: string } 
     <>
       <JsonLd data={breadcrumbSchema([
         { name: "Home", href: "/" },
-        { name: "Neighborhoods", href: "/neighborhoods" },
+        { name: "Neighbourhoods", href: "/neighborhoods" },
         { name },
       ])} />
       {businesses.length > 0 && (
@@ -87,11 +87,11 @@ export default function NeighborhoodPage({ params }: { params: { slug: string } 
           <nav className="flex flex-wrap items-center gap-x-1.5 text-xs text-white/70" aria-label="Breadcrumb">
             <Link href="/" className="hover:text-white">Home</Link>
             <span aria-hidden>›</span>
-            <Link href="/neighborhoods" className="hover:text-white">Neighborhoods</Link>
+            <Link href="/neighborhoods" className="hover:text-white">Neighbourhoods</Link>
             <span aria-hidden>›</span>
             <span className="font-semibold text-white">{name}</span>
           </nav>
-          <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-coral-300">Neighborhood guide</p>
+          <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-coral-300">Neighbourhood guide</p>
           <h1 className="mt-2 font-display text-4xl font-extrabold leading-[1.05] tracking-tight drop-shadow-lg sm:text-6xl">
             Best local businesses in <span className="text-coral">{name}</span>
           </h1>
@@ -163,7 +163,7 @@ export default function NeighborhoodPage({ params }: { params: { slug: string } 
 
       <section className="container-page mb-20 mt-10">
         <p className="eyebrow">Keep exploring</p>
-        <h2 className="section-title mt-1">Other neighborhoods</h2>
+        <h2 className="section-title mt-1">Other neighbourhoods</h2>
         <div className="mt-5 flex flex-wrap gap-2">
           {others.map((n) => (
             <Link key={n} href={`/neighborhoods/${toSlug(n)}`} className="chip min-h-[40px]">{n}</Link>

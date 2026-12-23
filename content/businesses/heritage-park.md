@@ -8,7 +8,7 @@ description: ""
 address: "5100 41 Ave, Stony Plain, AB T7Z 0B4"
 neighborhood: "Stony Plain"
 phone: "(780) 963-2151"
-website: "https://www.stonyplain.com/en/play/community-halls.aspx"
+website: "https://www.stonyplain.com/play/parks-and-recreation/facility-rentals/"
 google_maps_url: "https://maps.google.com/?cid=3327342869022975456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.538621
 longitude: -114.012792

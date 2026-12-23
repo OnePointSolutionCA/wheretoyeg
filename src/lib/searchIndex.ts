@@ -15,7 +15,7 @@ export function buildSearchIndex(): SearchIndexItem[] {
     ...cats.flatMap((c) =>
       (c.subcategories ?? []).map((s) => ({ kind: "category" as const, name: s.name, href: `/${c.slug}/${s.slug}`, hint: `${c.name} · in Edmonton` })),
     ),
-    ...SITE.neighborhoods.map((n) => ({ kind: "neighborhood" as const, name: n, href: `/neighborhoods/${toSlug(n)}`, hint: "Neighborhood" })),
+    ...SITE.neighborhoods.map((n) => ({ kind: "neighborhood" as const, name: n, href: `/neighborhoods/${toSlug(n)}`, hint: "Neighbourhood" })),
     ...getBusinesses().map((b) => {
       const terms = SPONSORED_LISTINGS.get(b.slug);
       const hint = `${catBySlug[b.category] ?? b.category} · ${b.neighborhood}`;

@@ -7,7 +7,7 @@ publishedDate: "2024-11-19"
 tags: ["barbers", "haircut", "fades", "grooming", "guides"]
 ---
 
-Booking a barber in Edmonton isn't hard. Booking the right barber is. There are neighborhood shops that turn out identical bowl cuts for $18, and there are barbers with three-week waitlists doing $65 skin fades that hold shape for a month. This is a guide to the second kind.
+Booking a barber in Edmonton isn't hard. Booking the right barber is. There are neighbourhood shops that turn out identical bowl cuts for $18, and there are barbers with three-week waitlists doing $65 skin fades that hold shape for a month. This is a guide to the second kind.
 
 ## What separates a great barber from a cheap one
 
@@ -66,10 +66,10 @@ For a special occasion (wedding, big trip), yes. As a weekly habit, expensive. A
 - **Downtown / Jasper Ave:** Quick lunch cuts for office workers.
 - **124 Street:** Higher-end, style-forward shops.
 - **South Edmonton:** Strong halal and multicultural barber scene along 34 Ave and Gateway.
-- **North Edmonton:** Neighborhood shops with regulars going back years.
+- **North Edmonton:** Neighbourhood shops with regulars going back years.
 
 ## Related reading
 
 - Browse all [hair salons in Edmonton](/hair-salons) if you want a full colour + cut service instead
 - [Best lash techs in Edmonton](/blog/best-lash-techs-edmonton-2026)
-- Every barbershop, filterable by neighborhood, on [WhereToYEG barbers](/barbers)
+- Every barbershop, filterable by neighbourhood, on [WhereToYEG barbers](/barbers)

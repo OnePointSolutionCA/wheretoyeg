@@ -89,7 +89,7 @@ export function Navbar({ categories = [] }: { categories?: NavCategory[] }) {
           <Link href="/halal-restaurants" className={navLink}>Halal</Link>
           <Link href="/events" className={navLink}>Events</Link>
           <Link href="/collections" className={navLink}>Vibes</Link>
-          <Link href="/neighborhoods" className={navLink}>Neighborhoods</Link>
+          <Link href="/neighborhoods" className={navLink}>Neighbourhoods</Link>
           <Link href="/blog" className={navLink}>Blog</Link>
           <Link href="/about" className={"hidden xl:inline " + navLink}>About</Link>
           <Link href="/contact" className={"hidden xl:inline " + navLink}>Contact</Link>

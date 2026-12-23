@@ -13,7 +13,7 @@ Adults should have an eye exam every 1 to 2 years. Kids should have their first 
 A full exam takes about 30 to 45 minutes and covers:
 
 - **Visual acuity:** the classic letter chart
-- **Refraction:** the "1 or 2, better or worse?" part, dialing in your prescription
+- **Refraction:** the "1 or 2, better or worse?" part, dialling in your prescription
 - **Eye pressure test:** a puff of air, checks for glaucoma
 - **Retinal imaging:** photos of the back of the eye. Detects diabetic retinopathy, macular degeneration, and other conditions early.
 - **Peripheral vision test** if warranted

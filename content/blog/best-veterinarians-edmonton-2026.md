@@ -57,6 +57,6 @@ Most Edmonton clinics close at 6 or 7 pm. For nights, weekends and holidays, the
 
 ## Browse more
 
-See every [veterinarian in Edmonton](/medical/veterinarians) with ratings and hours. Filter by neighborhood or open now when something comes up unexpectedly.
+See every [veterinarian in Edmonton](/medical/veterinarians) with ratings and hours. Filter by neighbourhood or open now when something comes up unexpectedly.
 
 For other medical needs, see our [chiropractic](/blog/edmonton-chiropractic-guide), [eye care](/blog/edmonton-eye-care-guide) and [hearing care](/blog/hearing-aids-edmonton-guide) guides.

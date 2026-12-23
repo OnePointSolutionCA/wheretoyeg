@@ -65,7 +65,7 @@ Deluxe pedicures add a scrub, mask, and hot towel wrap. Worth the upgrade every 
 - **South Edmonton (Ellerslie, South Edmonton Common):** Most options, most competitive pricing.
 - **West End (WEM area):** Multi-service beauty studios.
 - **Downtown:** Convenient for lunch-break gel touch-ups.
-- **North Edmonton:** Neighborhood studios with loyal regulars.
+- **North Edmonton:** Neighbourhood studios with loyal regulars.
 
 ## Related reading
 

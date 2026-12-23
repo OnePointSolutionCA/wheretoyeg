@@ -30,9 +30,9 @@ Browse all [cafes and coffee shops in Edmonton](/cafes-coffee-shops).
 ## Drink cheat sheet, what to order
 
 - **Classic milk tea:** the entry drink. Solid at any shop. Get 50% sugar.
-- **Brown sugar milk tea (Tiger Sugar style):** deep caramel, no tea flavor to speak of. Dessert in a cup. Skip if you actually want tea.
+- **Brown sugar milk tea (Tiger Sugar style):** deep caramel, no tea flavour to speak of. Dessert in a cup. Skip if you actually want tea.
 - **Fresh jasmine milk tea:** the best drink at a fresh-brew shop like Presotea.
-- **Taro milk tea:** purple taro flavor, mildly sweet, works with or without boba.
+- **Taro milk tea:** purple taro flavour, mildly sweet, works with or without boba.
 - **Matcha latte:** grassy, needs milk to soften. Get with red bean instead of tapioca.
 - **Peach fruit tea:** refreshing, lighter, no milk. Good hot-day drink.
 
@@ -45,7 +45,7 @@ Browse all [cafes and coffee shops in Edmonton](/cafes-coffee-shops).
 - **Red bean:** creamy, mild, best paired with matcha.
 - **Pudding:** silky egg pudding, best with brown sugar drinks.
 
-## Best neighborhoods for boba in Edmonton
+## Best neighbourhoods for boba in Edmonton
 
 - **South Edmonton (near WEM and Ellerslie):** Densest cluster, most competition, most consistent quality.
 - **Whyte Ave:** Tiger Sugar and a couple others make this a solid stop.

@@ -107,7 +107,7 @@ export function SearchClient({ neighborhoods, categories }: { neighborhoods: str
         </label>
         <div className="hidden w-px shrink-0 self-stretch bg-line sm:block" />
         <label className="flex items-center gap-3 border-t border-line px-4 py-3 sm:min-w-[200px] sm:border-t-0">
-          <span className="sr-only">Neighborhood</span>
+          <span className="sr-only">Neighbourhood</span>
           <select
             value={n}
             onChange={(e) => setN(e.target.value)}

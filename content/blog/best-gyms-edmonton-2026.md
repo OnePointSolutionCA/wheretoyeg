@@ -62,7 +62,7 @@ After that you can go solo if you want. Bad form for 5 years is how you end up w
 - **Westmount / West End:** Anytime Fitness, Club Pilates Meadowlark
 - **South Edmonton:** Boutique studios cluster around Windermere and Ellerslie
 - **Downtown:** Convenient for office workers, mostly full-service clubs
-- **North Edmonton:** Neighborhood 24/7 gyms and CrossFit boxes
+- **North Edmonton:** Neighbourhood 24/7 gyms and CrossFit boxes
 
 ## Signing up in January vs. any other time
 

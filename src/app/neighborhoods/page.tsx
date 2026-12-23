@@ -10,7 +10,7 @@ import { AreaTile } from "@/components/AreaTile";
 // so a once a day safety refresh is enough and keeps Vercel cache writes low.
 export const revalidate = 86400;
 
-const TITLE = "Edmonton Neighborhoods & Nearby Towns | Local Guides";
+const TITLE = "Edmonton Neighbourhoods & Nearby Towns | Local Guides";
 const DESCRIPTION =
   "Browse local businesses by area: Downtown, Whyte Ave, 124 Street, Mill Woods and Windermere, plus Sherwood Park, St. Albert, Spruce Grove, Leduc and more.";
 
@@ -27,12 +27,12 @@ export default function NeighborhoodsPage() {
     <>
       <section className="border-b border-line bg-gradient-to-b from-mist to-white">
         <div className="container-page py-12 sm:py-16">
-          <p className="eyebrow">Neighborhoods</p>
+          <p className="eyebrow">Neighbourhoods</p>
           <h1 className="mt-2 font-display text-4xl font-extrabold tracking-tight text-teal sm:text-6xl">
             Edmonton, by where you are.
           </h1>
           <p className="mt-4 max-w-2xl text-teal-500 sm:text-lg">
-            Every corner of the city has spots worth knowing. Pick a neighborhood to see what&apos;s nearby.
+            Every corner of the city has spots worth knowing. Pick a neighbourhood to see what&apos;s nearby.
           </p>
         </div>
       </section>

@@ -641,7 +641,7 @@ function BusinessView({ business: b, category: cat }: { business: ReturnType<typ
                     )}
                     {b.website && (
                       <li>
-                        <a href={b.website} target="_blank" rel="noreferrer" className="flex min-h-[40px] items-center gap-2.5 text-teal hover:text-coral">
+                        <a href={b.website} target="_blank" rel={b.website.includes("onepointsolution.ca") ? "nofollow noopener noreferrer" : "noreferrer"} className="flex min-h-[40px] items-center gap-2.5 text-teal hover:text-coral">
                           <GlobeIcon className="text-teal-300" /> {displayUrl(b.website)}
                         </a>
                       </li>

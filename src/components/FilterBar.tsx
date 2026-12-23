@@ -134,7 +134,7 @@ export function FilterableList({
               onClick={(e) => { e.stopPropagation(); setOpenMenu(openMenu === "neighborhoods" ? null : "neighborhoods"); }}
               className={"chip " + (selNeighborhoods.length ? "chip--active" : "")}
             >
-              {selNeighborhoods.length ? `${selNeighborhoods.length} neighborhood${selNeighborhoods.length === 1 ? "" : "s"}` : "All neighborhoods"}
+              {selNeighborhoods.length ? `${selNeighborhoods.length} neighbourhood${selNeighborhoods.length === 1 ? "" : "s"}` : "All neighbourhoods"}
               <span className="ml-1">▾</span>
             </button>
             {openMenu === "neighborhoods" && (

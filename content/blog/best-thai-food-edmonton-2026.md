@@ -11,7 +11,7 @@ Edmonton's Thai food scene covers everything from classic pad thai joints to res
 
 ## For adventurous eaters
 
-[Zaab Thai: YEG](/restaurants/zaab-thai---yeg) brings Isaan (northeastern Thai) flavors. "Zaab" means delicious in Isaan dialect, and the food lives up to it. Think som tum (papaya salad) with proper funk, larb with toasted rice powder, and grilled meats with sticky rice.
+[Zaab Thai: YEG](/restaurants/zaab-thai---yeg) brings Isaan (northeastern Thai) flavours. "Zaab" means delicious in Isaan dialect, and the food lives up to it. Think som tum (papaya salad) with proper funk, larb with toasted rice powder, and grilled meats with sticky rice.
 
 ## Hidden gems
 
@@ -26,6 +26,6 @@ Edmonton's Thai food scene covers everything from classic pad thai joints to res
 
 ## The heat question
 
-Most Edmonton Thai restaurants ask your spice level on a 1-to-5 scale. A 3 is "Thai medium" and will have real heat. If you want it authentic, ask for Thai spicy, just know what you're signing up for. No shame in ordering mild either. The flavors are still all there.
+Most Edmonton Thai restaurants ask your spice level on a 1-to-5 scale. A 3 is "Thai medium" and will have real heat. If you want it authentic, ask for Thai spicy, just know what you're signing up for. No shame in ordering mild either. The flavours are still all there.
 
 Edmonton's Thai restaurants punch above their weight. Skip the chains, hit these local spots, and eat well.

@@ -8,7 +8,7 @@ description: ""
 address: "5930 153 Ave NW, Edmonton, AB T5Y 2W4"
 neighborhood: "North Edmonton"
 phone: "(780) 436-1815"
-website: "https://kabsatheultimatecuisine.com/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=3851450248965767548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.616402
 longitude: -113.431474

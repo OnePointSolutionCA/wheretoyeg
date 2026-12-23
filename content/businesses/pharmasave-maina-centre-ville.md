@@ -8,7 +8,7 @@ description: ""
 address: "5010 50 St #104, Beaumont, AB T4X 1E7"
 neighborhood: "Beaumont"
 phone: "(587) 855-8468"
-website: "https://shop.pharmasave.com/store313"
+website: "https://pharmasave.com/store/beaumont/"
 google_maps_url: "https://maps.google.com/?cid=9353557593198741420&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.352719
 longitude: -113.415905

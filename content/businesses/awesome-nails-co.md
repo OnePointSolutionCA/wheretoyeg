@@ -8,7 +8,7 @@ description: ""
 address: "1115 St Albert Trl, St. Albert, AB T8N 7X6"
 neighborhood: "St. Albert"
 phone: "(780) 218-3821"
-website: "https://awesomenails.ca/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=4397801561664755979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.673616
 longitude: -113.637750

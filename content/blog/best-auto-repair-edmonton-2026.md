@@ -25,7 +25,7 @@ Finding an honest mechanic in Edmonton is like finding an honest dentist, hard, 
 
 **[Schwabe's Automotive Centre](/auto-repair/schwabes-automotive):** Full-service shop, tires, brakes, alignments. Family-run for decades.
 
-**[Tichi Auto Repair](/auto-repair/tichi-auto-repair):** Neighborhood shop with a strong walk-in following. Diagnostics and general repair.
+**[Tichi Auto Repair](/auto-repair/tichi-auto-repair):** Neighbourhood shop with a strong walk-in following. Diagnostics and general repair.
 
 **[Full Service Automotive](/auto-repair/full-service-automotive):** Family owned shop on Provincial Avenue in Sherwood Park. Maintenance and oil changes, brakes, suspension, alignments, tires, diagnostics and more.
 
@@ -81,7 +81,7 @@ Skip the fancy "winterization packages" for $300. Cover those five things and yo
 ## Best areas for auto repair in Edmonton
 
 - **South Edmonton (Ellerslie, South Common):** Densest, most competitive.
-- **North Edmonton (137 Ave, Northgate):** Neighborhood shops with regulars.
+- **North Edmonton (137 Ave, Northgate):** Neighbourhood shops with regulars.
 - **Sherwood Park:** Fix Auto and others just outside city limits.
 - **West End:** Mix of chain and independent shops.
 

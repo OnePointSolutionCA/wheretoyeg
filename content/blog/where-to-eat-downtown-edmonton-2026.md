@@ -19,7 +19,7 @@ faq:
       - { label: "Downtown restaurants", href: "/restaurants/downtown" }
 ---
 
-Downtown Edmonton has quietly become a legitimate food neighborhood. Rogers Place brought foot traffic. Ice District brought development. And a wave of new restaurants, plus long-standing institutions, means you can eat well from morning coffee to post-hockey late-night snacks.
+Downtown Edmonton has quietly become a legitimate food neighbourhood. Rogers Place brought foot traffic. Ice District brought development. And a wave of new restaurants, plus long-standing institutions, means you can eat well from morning coffee to post-hockey late-night snacks.
 
 ## Quick-service lunch (11am to 2pm)
 
@@ -38,7 +38,7 @@ Downtown Edmonton has strong halal representation. Filter [halal restaurants](/h
 For a proper sit-down dinner:
 
 - **[Paramount Fine Foods](/restaurants/paramount-fine-foods):** Not downtown proper but close, premium halal Lebanese, charcoal grills. Good for family dinners.
-Browse all [Edmonton restaurants](/restaurants) and filter by [Halal](/halal-restaurants), price, or neighborhood.
+Browse all [Edmonton restaurants](/restaurants) and filter by [Halal](/halal-restaurants), price, or neighbourhood.
 
 ## Post-Rogers Place late-night
 

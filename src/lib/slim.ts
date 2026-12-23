@@ -1,5 +1,12 @@
 import type { Business } from "./types";
 
+/** Card teaser: at most 180 characters, always cut at the end of a word. */
+function teaser(desc: string): string {
+  if (desc.length <= 180) return desc;
+  const cut = desc.slice(0, 178);
+  return `${cut.slice(0, cut.search(/\s\S*$/)).replace(/[\s,.;:&—–-]+$/, "")}…`;
+}
+
 /** Only the fields a BusinessCard and the filter bar read, so client payloads stay small. */
 export function toCard(b: Business): Business {
   const desc = b.generatedDescription ? "" : b.description ?? "";
@@ -11,7 +18,7 @@ export function toCard(b: Business): Business {
     tier: b.tier,
     pinned: b.pinned,
     logo: b.logo,
-    description: desc.length > 180 ? `${desc.slice(0, 177)}…` : desc,
+    description: teaser(desc),
     generatedDescription: b.generatedDescription,
     neighborhood: b.neighborhood,
     hours: b.hours,
@@ -63,7 +70,7 @@ export function toListItem(b: Business): ListItem {
   const desc = b.generatedDescription ? "" : (b.description ?? "").trim();
   if (b.photos?.[0]) out.photo = b.photos[0];
   if (b.logo) out.logo = b.logo;
-  if (desc) out.description = desc.length > 180 ? `${desc.slice(0, 177)}…` : desc;
+  if (desc) out.description = teaser(desc);
   if (b.rating) out.rating = b.rating;
   if (b.review_count) out.reviews = b.review_count;
   if (b.price_range) out.price = b.price_range;

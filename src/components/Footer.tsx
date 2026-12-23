@@ -38,7 +38,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <div className="text-xs font-bold uppercase tracking-wider text-coral">Neighborhoods</div>
+          <div className="text-xs font-bold uppercase tracking-wider text-coral">Neighbourhoods</div>
           <ul className="mt-3 space-y-2 text-sm">
             {SITE.neighborhoods.slice(0, 8).map((n) => (
               <li key={n}>
@@ -70,7 +70,7 @@ export function Footer() {
           <a
             href="https://onepointsolution.ca"
             target="_blank"
-            rel="noreferrer"
+            rel="nofollow noopener noreferrer"
             className="inline-flex items-center gap-1.5 font-semibold text-teal-500 transition hover:text-coral"
           >
             Powered by <span className="text-teal">OnePoint Solutions Marketing Agency</span>

@@ -17,7 +17,7 @@ Dim sum is a weekend tradition in Edmonton, and the city has proper cart-service
 
 ## Szechuan and spice
 
-[Szechuan Castle](/restaurants/szechuan-castle) is Edmonton's go-to for the mala (numbing-spicy) flavors of Sichuan province. Mapo tofu with real Szechuan peppercorns, dan dan noodles, and dry-fried green beans that'll ruin you for any other version. If you like heat with complexity, this is your spot.
+[Szechuan Castle](/restaurants/szechuan-castle) is Edmonton's go-to for the mala (numbing-spicy) flavours of Sichuan province. Mapo tofu with real Szechuan peppercorns, dan dan noodles, and dry-fried green beans that'll ruin you for any other version. If you like heat with complexity, this is your spot.
 
 ## What to know before you go
 
@@ -25,6 +25,6 @@ Dim sum is a weekend tradition in Edmonton, and the city has proper cart-service
 - **Family style:** most Chinese restaurants are built for sharing. Order one dish per person plus one extra, put everything in the middle, and pass it around.
 - **Tea service:** at dim sum, your tea is refilled for free. Flip the teapot lid open when you need more: that's the signal to the server.
 - **Cash vs. card:** some of the older spots still prefer cash. Check before you sit down.
-- **MSG:** many traditional Chinese restaurants use MSG. It's a flavor enhancer, not something to fear. If you have a sensitivity, ask, but don't assume it's bad.
+- **MSG:** many traditional Chinese restaurants use MSG. It's a flavour enhancer, not something to fear. If you have a sensitivity, ask, but don't assume it's bad.
 
 Edmonton's Chinese food is the real thing. Skip the food court versions and eat where the families eat.

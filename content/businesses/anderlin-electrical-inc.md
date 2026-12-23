@@ -8,7 +8,7 @@ description: ""
 address: "6104 45 St, Leduc, AB T9E 7C2"
 neighborhood: "Leduc"
 phone: "(780) 984-5706"
-website: "http://www.anderlinelectrical.com/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=15003182850979037583&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 latitude: 53.275405
 longitude: -113.542287

@@ -19,7 +19,7 @@ Pho is the gateway, and Edmonton does it right.
 
 [Pho Ngon](/restaurants/pho-ngon) is a go-to for clean, aromatic broth. The rare beef pho is the move, thin slices that cook in the hot broth right at your table.
 
-[Pho Anh Huyen](/restaurants/pho-anh-huyen) has been serving Edmonton for years. Their special combination pho is loaded, brisket, tendon, tripe, rare beef, and the broth has that deep, star anise-forward flavor that pho purists want.
+[Pho Anh Huyen](/restaurants/pho-anh-huyen) has been serving Edmonton for years. Their special combination pho is loaded, brisket, tendon, tripe, rare beef, and the broth has that deep, star anise-forward flavour that pho purists want.
 
 ## Beyond pho
 

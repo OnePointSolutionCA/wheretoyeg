@@ -8,7 +8,7 @@ description: "Drip N Whip — desserts in Edmonton, Edmonton. 262 Google reviews
 address: "C Nisku, Intl Airport, 1 Outlet Collection Way Ab 617C, Edmonton, AB T9E 1J5"
 neighborhood: "Edmonton"
 phone: "(780) 708-2055"
-website: "https://dripnwhip.com/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=3175495483974535146&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
   monday: "10:00 AM–9:00 PM"

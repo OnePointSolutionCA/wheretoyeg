@@ -56,12 +56,12 @@ If someone's advertising a $60 full set, that's a red flag. Cheap glue, rushed a
 - **Cleanse daily** with a lash-safe foam cleanser. Oils break down the glue bond.
 - **Refill every 2 to 3 weeks.** Not every 4. Once you're past 50% shed, a refill turns into a full set anyway.
 
-## Best Edmonton neighborhoods for lash studios
+## Best Edmonton neighbourhoods for lash studios
 
 - **South Edmonton:** Dense cluster of studios, easy parking, most competitive pricing.
 - **West End (WEM area):** Frilly Lilly and multi-service spas.
 - **Downtown:** Convenient for lunch-break refills.
-- **North Edmonton:** Neighborhood studios, loyal regulars.
+- **North Edmonton:** Neighbourhood studios, loyal regulars.
 
 ## Related reading
 

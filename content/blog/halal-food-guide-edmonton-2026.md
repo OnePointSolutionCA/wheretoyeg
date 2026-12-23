@@ -1,8 +1,8 @@
 ---
-title: "The Halal Food Guide to Edmonton (2026) | Every Cuisine, Every Neighborhood"
+title: "The Halal Food Guide to Edmonton (2026) | Every Cuisine, Every Neighbourhood"
 seoTitle: "Best Halal Food in Edmonton 2026 | Halal Restaurants Near Me | WhereToYEG"
 slug: "halal-food-guide-edmonton-2026"
-description: "Complete guide to halal food in Edmonton, restaurants, cafes, bakeries, meat markets, and catering. Every cuisine covered, every neighborhood mapped."
+description: "Complete guide to halal food in Edmonton, restaurants, cafes, bakeries, meat markets, and catering. Every cuisine covered, every neighbourhood mapped."
 publishedDate: "2025-04-22"
 tags: ["halal", "restaurants", "food-guide", "muslim-friendly", "guides"]
 faq:
@@ -117,7 +117,7 @@ For cooking at home. See the full [Halal Meat Markets guide](/blog/halal-meat-ma
 
 On WhereToYEG, use the [Halal filter](/halal-restaurants), only businesses that list Halal in their amenities show up.
 
-## Halal by neighborhood
+## Halal by neighbourhood
 
 - **South Edmonton (Ellerslie, Mill Woods):** densest halal scene in the city, most competition, most consistency.
 - **West Edmonton (Meadowlark, WEM area):** Captain Shawarma and cluster of others.

@@ -4,10 +4,10 @@ seoTitle: "Whyte Ave Guide 2026 | Best Restaurants & Coffee in Old Strathcona | 
 slug: "whyte-ave-old-strathcona-guide-2026"
 description: "The complete Whyte Ave guide, coffee, brunch, halal restaurants, farmers market, spa breaks, and the shops that keep locals coming back."
 publishedDate: "2025-06-03"
-tags: ["whyte-ave", "old-strathcona", "neighborhoods", "guides"]
+tags: ["whyte-ave", "old-strathcona", "neighbourhoods", "guides"]
 ---
 
-Whyte Ave is Edmonton's oldest cool neighborhood. Old Strathcona was its own city until 1912, and the walkable grid of shops, cafes, and restaurants still has more density than anywhere else in Edmonton. Weekend or weekday, this guide is what locals actually do here.
+Whyte Ave is Edmonton's oldest cool neighbourhood. Old Strathcona was its own city until 1912, and the walkable grid of shops, cafes, and restaurants still has more density than anywhere else in Edmonton. Weekend or weekday, this guide is what locals actually do here.
 
 ## Morning: coffee + breakfast (7 to 10am)
 

@@ -68,7 +68,7 @@ The best time of year for Edmonton's soup, stew, and ramen spots. A few categori
 
 ### Coffee shop season
 
-If you're a patio-coffee person in summer, fall is when you discover your favorite indoor coffee shop. Edmonton has dozens of independent cafes worth settling into with a book. Browse our [coffee shop guide](/blog/best-coffee-shops-edmonton-2026).
+If you're a patio-coffee person in summer, fall is when you discover your favourite indoor coffee shop. Edmonton has dozens of independent cafes worth settling into with a book. Browse our [coffee shop guide](/blog/best-coffee-shops-edmonton-2026).
 
 ## Getting ready for winter
 

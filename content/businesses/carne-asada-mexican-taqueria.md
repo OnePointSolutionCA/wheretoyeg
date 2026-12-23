@@ -8,7 +8,7 @@ description: "Carne Asada Mexican Taqueria — a popular latin spot in Downtown,
 address: "10508 Jasper Ave, Edmonton, AB T5J 1Z7"
 neighborhood: "Downtown"
 phone: "(780) 757-8857"
-website: "http://carneasada.ca/"
+website: ""
 google_maps_url: "https://maps.google.com/?cid=17586305837697341440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
   monday: "11:00 AM - 9:00 PM"

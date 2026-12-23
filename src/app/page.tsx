@@ -162,7 +162,7 @@ export default function HomePage() {
     { q: "Is WhereToYEG free?", a: "Yes. Browsing and listing are both free. We're building the most complete Edmonton business directory, and the more businesses on it, the more useful it is." },
     { q: "How do you pick which businesses appear?", a: "Every listing is a real Edmonton-area business. Ratings and review counts come from Google Maps, so they match what you'd see there." },
     { q: "Do you cover halal businesses?", a: "Yes. Filter any category by the Halal amenity, or start with the curated halal collection. We list halal restaurants, cafés, bakeries, meat markets, and caterers.", links: [{ label: "Halal restaurants", href: "/halal-restaurants" }, { label: "Halal foodie tour", href: "/collections/halal-foodie-tour" }] },
-    { q: "Which Edmonton neighborhoods does the site cover?", a: `All of Edmonton plus nearby communities, including ${SITE.neighborhoods.slice(0, 6).join(", ")}, Sherwood Park, St. Albert, and Spruce Grove.`, links: [{ label: "Browse neighborhoods", href: "/neighborhoods" }] },
+    { q: "Which Edmonton neighbourhoods does the site cover?", a: `All of Edmonton plus nearby communities, including ${SITE.neighborhoods.slice(0, 6).join(", ")}, Sherwood Park, St. Albert, and Spruce Grove.`, links: [{ label: "Browse neighbourhoods", href: "/neighborhoods" }] },
   ];
 
   return (
@@ -211,7 +211,7 @@ export default function HomePage() {
                 [totalBusinesses.toLocaleString("en-CA"), "local businesses"],
                 [String(cats.length), "categories"],
                 [String(guideCount), "local guides"],
-                [String(SITE.neighborhoods.length), "neighborhoods"],
+                [String(SITE.neighborhoods.length), "neighbourhoods"],
               ].map(([n, l]) => (
                 <div key={l} className="text-center">
                   <dt className="sr-only">{l}</dt>
@@ -451,7 +451,7 @@ export default function HomePage() {
 
       {/* 08 NEIGHBORHOODS */}
       <section className="container-page mt-24 sm:mt-32" data-reveal="up">
-        <SectionHead index="08" kicker="Neighborhoods" title="Explore by" accent="where you are." href="/neighborhoods" linkLabel="All neighborhoods" />
+        <SectionHead index="08" kicker="Neighbourhoods" title="Explore by" accent="where you are." href="/neighborhoods" linkLabel="All neighbourhoods" />
         <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:auto-rows-[230px] lg:grid-cols-4">
           {featuredAreas.map((a, i) => (
             <AreaTile
@@ -525,10 +525,10 @@ export default function HomePage() {
               </div>
             </div>
             <div className="relative mt-6 flex flex-wrap gap-3">
-              <a href="https://onepointsolution.ca" target="_blank" rel="noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-coral px-5 text-sm font-bold text-white transition hover:bg-coral-500">
+              <a href="https://onepointsolution.ca" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-coral px-5 text-sm font-bold text-white transition hover:bg-coral-500">
                 Visit OnePoint Solutions <span aria-hidden>↗</span>
               </a>
-              <a href="https://onepointsolution.ca/free-seo-audit/" target="_blank" rel="noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-teal bg-white px-5 text-sm font-bold text-teal transition hover:bg-mist">
+              <a href="https://onepointsolution.ca/free-seo-audit/" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-teal bg-white px-5 text-sm font-bold text-teal transition hover:bg-mist">
                 Free SEO audit
               </a>
             </div>

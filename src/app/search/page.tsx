@@ -7,7 +7,7 @@ import { getBusinesses, getCategories } from "@/lib/content";
 
 const TITLE = "Search Edmonton businesses";
 const DESCRIPTION =
-  `Search every business listed on ${SITE.name} by name, cuisine, service, or neighborhood.`;
+  `Search every business listed on ${SITE.name} by name, cuisine, service, or neighbourhood.`;
 
 export const metadata: Metadata = {
   title: TITLE,
