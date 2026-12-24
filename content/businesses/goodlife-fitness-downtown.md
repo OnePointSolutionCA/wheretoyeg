@@ -27,7 +27,7 @@ amenities:
   - "Personal Training"
   - "Locker Rooms"
 tags: ["gym", "fitness", "classes", "downtown"]
-active: true
+active: false
 date_listed: "2026-08-18"
 reviews:
   - name: "Vanessa Verreault"

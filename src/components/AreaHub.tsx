@@ -7,6 +7,7 @@ import { FilterableList } from "@/components/FilterBar";
 import { FaqSection } from "@/components/FaqSection";
 import { RelatedGuides } from "@/components/RelatedGuides";
 import { ListingIndex } from "@/components/ListingIndex";
+import { AtAGlance } from "@/components/AtAGlance";
 import { breadcrumbSchema, itemListSchema, JsonLd } from "@/lib/schema-extra";
 import { categoryFaq, subLabel, subNoun } from "@/lib/faq";
 import { relatedPosts } from "@/lib/related";
@@ -71,7 +72,7 @@ export function areaHubMetadata({ category: c, sub, area, businesses }: HubProps
     title: { absolute: title },
     description,
     ...pageMeta({ path: canonical, title, description, image: `/photos/_hero/${c.slug}.jpg` }),
-    ...(!hubIndexed(n, sub?.slug, hubHref(c.slug, area, sub?.slug)) ? { robots: { index: false, follow: true } } : {}),
+    ...(!hubIndexed({ category: c.slug, sub: sub?.slug, area, count: n }) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 
@@ -101,7 +102,8 @@ export function AreaHub({ category: c, sub, area, businesses }: HubProps) {
   const areaPage = `/neighborhoods/${areaSlug(area)}`;
 
   const intro = [
-    AREA_INTRO[area],
+    // The category hub for this area already introduces it; a subcategory hub gets its own facts below.
+    sub ? "" : AREA_INTRO[area],
     `We list ${nf(n)} ${noun} in ${whereFull}, ranked by Google rating and review volume.`,
     picks.length >= 2
       ? `Top rated right now: ${listJoin(picks.map((b) => `${b.name} (${Number(b.rating).toFixed(1)}★, ${nf(b.review_count)} reviews)`))}.`
@@ -186,6 +188,16 @@ export function AreaHub({ category: c, sub, area, businesses }: HubProps) {
       <section className="container-page py-10" data-reveal="right">
         <FilterableList items={ranked.map(toListItem)} categoryName={c.name} neighborhoods={[]} amenities={amenities} />
       </section>
+
+      {sub && (
+        <AtAGlance
+          businesses={ranked}
+          title={`${label} in ${where} at a glance`}
+          where={where}
+          groupNoun={CATEGORY_PLURAL[c.slug] ?? c.name.toLowerCase()}
+          groupCount={hubCount(c.slug, area)}
+        />
+      )}
 
       <ListingIndex businesses={ranked} title={`${label} in ${where}, A to Z`} showArea={false} className="container-page" />
 

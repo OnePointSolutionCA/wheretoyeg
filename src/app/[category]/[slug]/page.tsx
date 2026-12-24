@@ -38,6 +38,7 @@ import { SITE } from "@/lib/site";
 import { areaSlug, isOutOfProvince, placeLabel } from "@/lib/place";
 import { toListItem } from "@/lib/slim";
 import { ListingIndex } from "@/components/ListingIndex";
+import { AtAGlance } from "@/components/AtAGlance";
 import { AreaHub, areaHubMetadata } from "@/components/AreaHub";
 import { itemListSchema } from "@/lib/schema-extra";
 import {
@@ -361,6 +362,17 @@ function SubcategoryView({ category: c, sub }: { category: ReturnType<typeof get
           </div>
         )}
       </section>
+
+      {/* A subcategory holding most of its category (movers) would otherwise repeat the category page. */}
+      {businesses.length >= SUB_INDEX && businesses.length <= 40 && businesses.length > 0.7 * getBusinessesByCategory(c.slug).length && (
+        <AtAGlance
+          businesses={[...businesses].sort(byRank)}
+          title={`${label} in Edmonton at a glance`}
+          where="Edmonton"
+          groupNoun={CATEGORY_PLURAL[c.slug] ?? c.name.toLowerCase()}
+          groupCount={getBusinessesByCategory(c.slug).length}
+        />
+      )}
 
       <ListingIndex businesses={businesses} title={`${label} in Edmonton, A to Z`} className="container-page" />
 

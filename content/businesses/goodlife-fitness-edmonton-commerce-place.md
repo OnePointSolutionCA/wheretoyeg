@@ -4,7 +4,7 @@ slug: "goodlife-fitness-edmonton-commerce-place"
 category: "gyms-fitness"
 subcategory: "gyms"
 tier: "featured"
-description: ""
+description: "GoodLife Fitness in Commerce Place, downtown Edmonton: a full service gym with cardio, weights, group fitness classes, personal training and locker rooms."
 address: "Commerce Place, 10155 102 St NW #230, Edmonton, AB T5J 4G8"
 neighborhood: "Downtown"
 phone: "(780) 421-1719"
@@ -25,7 +25,13 @@ photos:
   - "/photos/goodlife-fitness-edmonton-commerce-place-g2.jpg"
 rating: 4.3
 review_count: 255
+price_range: "$$"
 amenities:
+  - "Cardio"
+  - "Weights"
+  - "Classes"
+  - "Personal Training"
+  - "Locker Rooms"
   - "Wheelchair Accessible"
 tags: ["edmonton", "gyms"]
 active: true

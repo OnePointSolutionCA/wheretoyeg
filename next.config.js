@@ -1,4 +1,10 @@
 const listingRedirects = require("./redirects.json");
+// Subcategory + town pages that listed nearly the same places as their category + town page
+// (2026-12-23). src/lib/areas.ts reads the same list, so nothing on the site links to them.
+const foldedHubs = require("./folded-hubs.json").map((source) => {
+  const [, category, , area] = source.split("/");
+  return { source, destination: `/${category}/${area}`, statusCode: 301 };
+});
 
 /** @type {import('next').NextConfig} */
 // Baseline security headers on every response. No CSP yet (it needs a Report-Only trial first).
@@ -33,6 +39,7 @@ const nextConfig = {
         destination: "/restaurants/:slug",
         permanent: true,
       },
+      ...foldedHubs,
       ...listingRedirects,
     ];
   },

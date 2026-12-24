@@ -9,6 +9,7 @@ import type { Business } from "./types";
 import { getBusinesses, getCategories } from "./content";
 import { SITE } from "./site";
 import { areaSlug } from "./place";
+import foldedHubs from "../../folded-hubs.json";
 
 export const HUB_MIN = 3;
 // Raised 2026-12-03: Search Console showed 6 listing hubs as "Crawled, not indexed".
@@ -16,6 +17,14 @@ export const HUB_INDEX = 8;
 export const SUB_HUB_INDEX = 10;
 /** Subcategory pages (e.g. /auto-repair/windshield) are indexed from this many listings. */
 export const SUB_INDEX = 5;
+/**
+ * A subcategory hub holding more than this share of its category hub's listings reads like a copy
+ * of it, so it is not indexed (2026-12-23: 18 such pages were folded, see folded-hubs.json).
+ */
+export const SUB_HUB_MAX_SHARE = 0.55;
+
+/** Subcategory hubs that now redirect to their category hub (next.config.js). Never listed or linked. */
+export const FOLDED_HUBS = new Set<string>(foldedHubs);
 
 /**
  * Small hubs that already earn Google traffic stay indexed even under the thresholds above
@@ -26,11 +35,17 @@ export const TRAFFIC_HUBS = new Set([
   "/auto-repair/tires/spruce-grove",
   "/medical/massage-therapy/north-edmonton",
   "/bakeries/pastries/south-edmonton",
+  // Kept 2026-12-23: over the share limit, but people already find them in search.
+  "/medical/dentists/windermere",
+  "/restaurants/pizza/beaumont",
+  "/restaurants/pizza/spruce-grove",
+  "/auto-repair/mechanics/stony-plain",
 ]);
 
-export function hubIndexed(count: number, sub?: string, href?: string): boolean {
-  if (href && TRAFFIC_HUBS.has(href) && count >= HUB_MIN) return true;
-  return count >= (sub ? SUB_HUB_INDEX : HUB_INDEX);
+export function hubIndexed({ category, sub, area, count }: Hub): boolean {
+  if (count >= HUB_MIN && TRAFFIC_HUBS.has(hubHref(category, area, sub))) return true;
+  if (!sub) return count >= HUB_INDEX;
+  return count >= SUB_HUB_INDEX && count <= SUB_HUB_MAX_SHARE * hubCount(category, area);
 }
 
 /**
@@ -112,7 +127,9 @@ function counts(): Counts {
   return out;
 }
 
+/** Listings on a hub page. A folded hub counts as 0, so every list and link leaves it out. */
 export function hubCount(category: string, area: string, sub?: string): number {
+  if (sub && FOLDED_HUBS.has(hubHref(category, area, sub))) return 0;
   const c = counts();
   return sub ? c.sub.get(`${category}/${sub}|${area}`) ?? 0 : c.cat.get(`${category}|${area}`) ?? 0;
 }

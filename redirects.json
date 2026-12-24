@@ -2843,5 +2843,10 @@
     "source": "/medical/northgate-family-dental",
     "destination": "/medical/the-dentists-at-northgate-edmonton",
     "permanent": true
+  },
+  {
+    "source": "/gyms-fitness/goodlife-fitness-downtown",
+    "destination": "/gyms-fitness/goodlife-fitness-edmonton-commerce-place",
+    "statusCode": 301
   }
 ]
