@@ -22,7 +22,7 @@ photos:
   - "/photos/health-matters-store-wellness-clinic-g0.jpg"
   - "/photos/health-matters-store-wellness-clinic-2.jpg"
 rating: 4.6
-review_count: 133
+review_count: 135
 price_range: "$$"
 amenities:
 
@@ -30,6 +30,10 @@ tags: ["edmonton", "health-food"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "N M"
+    rating: 5
+    comment: |
+      Such a wonderful store and clinic. The staff are so lovely and helpful. Also, the customer appreciation discount provides great prices for amazing products. If you want to try out their clinic for a facial I would highly recommend it. Deepika is so knowledgeable and kind. You know that you will be well taken care of whenever you enter this place. A bonus was entering this store around Halloween and everyone had costumes on. The face painting was incredible. Great vibes!!
   - name: "Abounding Health"
     rating: 5
     comment: |
@@ -47,12 +51,8 @@ reviews:
     rating: 5
     comment: |
       The staff are really friendly, helpful and knowledgeable! I’ve also seen their master herbalist, Jean, who was incredible. He was very thorough and I loved how he took the time to explain and connect things for me. I noticed immediate results with his recommendations and look forward to continuing working with him.
-  - name: "Kara Murray"
+  - name: "Lora Weir"
     rating: 5
     comment: |
-      Love this place. Kim and her staff deliver incredible customer service and they always have such fun events. Can’t recommend enough!!!
-  - name: "Cathy Foster"
-    rating: 5
-    comment: |
-      I popped in to Health Matters to purchase more Magnesium bi glycinate, I spoke to Paul, who was approachable and very knowledgeable, I had many questions and he answered them all…I would like to learn more about supplements…I’ll be watching for the next class!
+      Always easy to shop and find what I need. Super helpful.
 ---

@@ -23,7 +23,7 @@ photos:
   - "/photos/helping-hands-family-movers-g2.jpg"
   - "/photos/helping-hands-family-movers-2.jpg"
 rating: 4.8
-review_count: 440
+review_count: 451
 price_range: "$$$$"
 amenities:
 
@@ -31,6 +31,20 @@ tags: ["edmonton", "moving"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Ebonii-Rose Scarlet Marie Grace"
+    rating: 5
+    comment: |
+      I recently had the pleasure of hiring Helping Hands Moving Company for my move, and I cannot express enough how impressed I was with the level of service and professionalism they provided. Having used other moving companies in the past, I can confidently say that Helping Hands has been the best experience I’ve had, and I would recommend them without hesitation.
+      
+      From my initial inquiry to the completion of the move, Austine and his team demonstrated exceptional professionalism, efficiency, and care. They handled all of my belongings with great attention, took precautions to prevent damage to both my belongings and the properties, and worked incredibly efficiently throughout the entire process. Their pricing was also very reasonable, especially considering the quality of service they provided.
+      
+      I encountered some last-minute challenges during my move, but Austine and his team handled everything with flexibility and a positive attitude, ensuring the move was completed successfully. Moving can be an incredibly stressful experience, but their hard work, reliability, commuincation and willingness to go above and beyond made the entire process significantly less stressful for me.
+      
+      I am genuinely grateful to Austine and his team for making what could have been a very overwhelming experience feel manageable and seamless. They work incredibly hard, take pride in what they do, and truly go the extra mile for their customers.
+      
+      I have found a moving company I will continue to use for every move in the future as long as I live in Edmonton! If you are looking for a reliable, professional, efficient, and reasonably priced moving company, that also is experienced in AISH moves, I cannot recommend Helping Hands Moving Company enough.
+      
+      Thank you, Austine for going out of your way and truly helping me navigate the moving process and to your team, for your outstanding service! It is not unnoticed, you are all pretty remarkable!
   - name: "Juliette Moore"
     rating: 5
     comment: |
@@ -39,28 +53,27 @@ reviews:
       The professionalism was greatly appreciated.
       Call “Helping Hands Family Movers” and save your back. No job is too little or too big.
       Helping Hands you made my dream come true.. thank you ! ❤️
-  - name: "Caleb Arnold"
+  - name: "Allison Strickland"
     rating: 5
     comment: |
-      I contacted Helping Hands a few weeks prior to my move-out date. They were very clear and concise throughout the booking process, and once the deposit was made, the date and time were confirmed.
+      Austine and his team were a tremendous help moving our furniture a couple of weeks ago. We had to downsize from a town house with lots of stairs to a condo, but we still had a lot of furniture to move. I really do appreciate the amount of work it took to get it all moved to the new condo. We never would have been able to do it ourselves.
       
-      Three very professional and skilled movers arrived at the residence early, which was greatly appreciated. They handled all of my belongings with care and worked efficiently throughout the move. I actually ended up paying less than I was originally quoted because the move did not take as long as expected.
-      
-      Overall, I had a great experience and would definitely use Helping Hands again if I ever need moving services in the future.
-  - name: "official imaworld"
+      We even received some advise from one of his crew members on how to arrange our furniture in one of the condo's bedrooms to maximize space and it turned out fantastic!
+  - name: "Jackie Kiarie"
     rating: 5
     comment: |
-      Master class is who Austine is…  our move to Medicine Hat was stress less and our items well taken care of.
-      Highly recommend Helping Hands Family Movers.
-      I recommend Austine as well, highly knowledgeable in this job💯
-  - name: "E H"
+      I had such a great experience with Austin and his crew. From the very beginning, getting in touch with Austin was easy, he was quick to respond, and everything was straightforward. There was never any back and forth or confusion about anything.
+      On moving day, they were so fast but still really careful with everything. They moved everything efficiently, nothing was damaged, and I honestly didn’t have to worry about a thing. The whole move went so smoothly from start to finish.
+      I didn’t have one issue the entire time, which is honestly rare when you’re moving. Austin and his crew made the whole thing so much easier than I expected. I would definitely use them again and recommend them to anyone looking for good, reliable movers.
+  - name: "Saviour Vin-nwafor"
     rating: 5
     comment: |
-      Huge shoutout to Austin and the team for a stellar move. I was blown away by how they fit everything together. Their efficiency and attention to detail were next level. They treated my sisters belongings with total respect and made a stressful day feel easy. Hands down the best experience I’ve had with a moving company!
-      
-      *A picture is attached in the early phase to show the efficiency.
-  - name: "T Banks"
-    rating: 5
-    comment: |
-      I had an amazing experience with Helping Hands Family Movers in Edmonton! The team was professional, punctual, respectful, and handled all my belongings with great care. From start to finish, the move was smooth, stress free, and very organized. They worked efficiently, communicated well, and went above and beyond to make sure everything arrived safely. Their customer service was top notch and the pricing was fair for the excellent service provided. I highly recommend Helping Hands Family Movers to anyone looking for reliable and trustworthy movers in Edmonton. Definitely a 5-star experience! ⭐️⭐️⭐️⭐️⭐️🥰🥰🥰🥰
+      We used Helping Hands Family Movers for our move last week.
+      My mother used their service last year so she recommended them.
+      They did a stellar job.
+      Austin and his two helpers rocked it.
+      They helped us with building our new furniture as well.
+      Clean truck, clean movers, experienced, strong muscles, and playful personalities.
+      Also communication was exceptional too.
+      I highly recommend them if you are looking to hire movers.
 ---

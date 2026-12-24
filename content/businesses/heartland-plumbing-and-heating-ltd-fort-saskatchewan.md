@@ -24,36 +24,34 @@ photos:
   - "/photos/heartland-plumbing-and-heating-ltd-fort-saskatchewan-g1.jpg"
   - "/photos/heartland-plumbing-and-heating-ltd-fort-saskatchewan-g2.jpg"
 rating: 4.9
-review_count: 385
+review_count: 394
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Jocelyn Burke"
+    rating: 5
+    comment: |
+      There were visible signs of our water heater starting to leak and being on its way out so we contacted Jaxon for a quote. He came by that Sunday and had the quote completed and sent to us by the next day (Monday). Well wouldn't you know that come Friday afternoon the thing finally quit on us altogether and we found ourselves without hot water. Jaxon didn't only source our replacement immediately, but he and his nephew fit us into their incredibly busy and packed schedule to ensure we had a fully installed and functioning tank by Saturday evening at 8 pm. 🤯 They also hauled away our old one - they took care of everything!
+      
+      Needless to say we are blown away by the level of dedication and care Jaxon and his nephew showed our family today. They both had an incredibly long work day but ensured that we were made whole again. I cannot recommend them enough - insanely nice and personable folks, too. What a blessing they have been! 💖
+      
+      You will not regret contacting Jaxon if you are looking for some honest, dependable, and hardworking guys. 12/10 for sure! 👌
+  - name: "Matt M"
+    rating: 5
+    comment: |
+      Jaxon did an excellent job with the repair. He was very professional, responsive, and got everything taken care of quickly. The quality of the work was excellent, and he took the time to make sure everything was working properly before wrapping up. Really appreciated the prompt service and professionalism. Would definitely recommend Jaxon!
+  - name: "Tana Saint"
+    rating: 5
+    comment: |
+      Amazing service.  Jaxon was professional, let us know exactly what was wrong and what needed to be done.  Greatly appreciated texts when he was in his way and updates on what was going on. Provided quotes and persevered finding is the parts needed.  Went the extra mile and called the next day to make sure house was warming up and things were working.   This is the phone number we will be saving for the future and providing to anyone who asks.
+  - name: "Hector Lloyd"
+    rating: 5
+    comment: |
+      Had a leak from shower drain. Heartland came same day to diagnose and repaired issue within 24hrs. Very fast and professional service. Great company!
   - name: "Peter Ferguson"
     rating: 5
-    date: "2026-03-30"
     comment: |
       I would recommend Heartland Plumbing for any of your plumbing requirements. Our Hot Water Heater had shut down and we were unable to restart it. We called Heartland plumbing and they came within 1 hour of our call. They diagnosed the problem within 30 minutes and by noon the next day had replaced the faulty burner parts and new control valve. They were very professional and got us up and running with our hot water tank very efficiently. We recommend them for any of your plumbing and servicing work.
-  - name: "Omkar Malik"
-    rating: 5
-    date: "2026-05-28"
-    comment: |
-      Doing business with Jaxon's team was an absolute pleasure. Booking was quick and easy, and Evan arrived right on schedule. The leak was fixed perfectly, but the best part was the follow-up. Jaxon messaged me later that evening just to make sure the issue was 100% resolved. Highly recommend for top-notch service.
-  - name: "Darcy Joubert"
-    rating: 5
-    date: "2026-04-15"
-    comment: |
-      I had Jaxon and Heartland Plumbing to my home to replace a hot water tank and change out exterior water line to frost free. From first contact to the completion of the job, Jacob was prompt and polite with communication. He provided an in depth quote, a followed up the quote with quality and timely work, friendly service answered all my questions. The price was very reasonable and products are top quality. I h
-      Highly recommend Jaxon and Heartland Plumbing for your next plumbing needs. Thanks Jaxon!
-  - name: "Matt Turel"
-    rating: 5
-    date: "2026-04-03"
-    comment: |
-      Our main line was backed up and Jaxon came out within a couple hours and had it fixed quick! He was very informative on what he was going to do and provided pictures of the inside of the pipe when he was done. Would definitely use Heartland again!
-  - name: "Collision Forensics"
-    rating: 5
-    date: "2026-06-02"
-    comment: |
-      Called Heartland plumbing and heating about our leaking water heater. They responded quickly and replaced the water heater. Amazing service and very good communication. They went above and beyond to help. I would highly recommend to anyone in the future.
 ---

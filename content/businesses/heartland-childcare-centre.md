@@ -33,12 +33,10 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Krystle Caldwell"
     rating: 5
-    date: "2026-07-20"
     comment: |
       My son has attended Heartland for 3 years and we can't say enough about how happy we have been with Heartland's staff. The educators truly care about the kiddos that attend and my son learned and grew so much in both the daycare and preschool program.
   - name: "Michele Mariacci"
     rating: 5
-    date: "2025-10-06"
     comment: |
       Heartland Daycare has been an incredible part of our lives for the past 6 ½ years. My daughter started attending when she was just one year old, and now at 6½, I can confidently say this daycare has helped shape her into the happy, confident child she is today.
       
@@ -49,18 +47,15 @@ reviews:
       Heartland Daycare is truly a hidden gem in Fort Saskatchewan. I couldn’t be happier with the care and experiences my daughter has received here, and I wholeheartedly recommend it to any parent looking for a nurturing, fun, and reliable place for their child.
   - name: "Anna Okun"
     rating: 5
-    date: "2025-10-08"
     comment: |
       Our child has been at Heartland Childcare Center for over three years and we absolutely love it. The staff are warm, professional, and truly dedicated to each child’s needs. Our little one is always excited to go there and comes home happy every day. We have seen incredible growth in our child’s social skills, love of learning and easy going through the language barrier.
       Highly recommend this place to any parent looking for a loving and supportive daycare.
   - name: "Nic Cropper"
     rating: 5
-    date: "2025-10-05"
     comment: |
       My kids have been going to Heartland for over 2 years now. My daughter is in the after school program and my son is pre-school. They absolutely adore their teachers, and so do I. The staff have the biggest hearts and truly care about my kids. They do so many wonderful activities with them. From art, playground trips, family daycare outings. It’s just a fantastic experience being a part of their community.
   - name: "Tarra Larson"
     rating: 5
-    date: "2025-10-05"
     comment: |
       We have been with Heartland Daycare for a few years now. The staff always goes above and beyond. My son loves how much they go outside, do arts and crafts and I love that they minimize screen time. They put on the best family fun nights from Christmas parties to field trips they make every experience enjoyable. I would highly recommend Heartland Daycare.
 ---

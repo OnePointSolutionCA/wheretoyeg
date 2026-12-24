@@ -22,46 +22,39 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 4.8
-review_count: 160
+review_count: 165
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "day-spas"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Tea Edgar"
+  - name: "Shauna Babiuk"
     rating: 5
-    date: "2026-03-03"
     comment: |
-      Spent most of the day here for my birthday (Massage, Facial and Pedicure) and couldn't be more impressed.
+      Kailyn is absolutely amazing! I've had several services with her, including facials, manicures, and pedicures, and every experience has been exceptional. My recent facial was one of the most relaxing treatments I've ever had, and it was clear from start to finish how much she genuinely cares about her clients and the quality of the services she provides.
       
-      Hadeal is incredibly kind and genuine. She did an amazing job with the massage and will Definitely be booking monthly appointments with her.
+      Kailyn always takes the time to understand exactly what I need and makes sure I leave happy with the results. And she deserves an award for happily listening to me chatter throughout my appointments! 😊
       
-      Kailyn put me to sleep with an incredible Facial, 10/10.
-      
-      All the staff were very lovely and I am excited to come back and bring my mom and daughters :)
-  - name: "Lisa Brown"
+      Every visit with Kailyn feels like a treat, and she always makes me feel like a princess. Her attention to detail, professionalism, and warm personality keep me coming back. I highly recommend Kailyn to anyone looking for a wonderful spa experience.
+  - name: "Sarinna H"
     rating: 5
-    date: "2026-06-11"
     comment: |
-      I just had a wonderful facial at Heaven Essence with one of their new estheticians, Riley, and I couldn’t be happier with my experience. She was professional, knowledgeable, and made me feel completely comfortable from the moment I arrived. The facial itself was so relaxing, and my skin felt refreshed, hydrated, and glowing afterward. The massage included was an amazing experience.
-      
-      You can tell she genuinely cares about her clients and takes pride in her work. I highly recommend booking with Riley if you’re looking for a little self-care and a fantastic spa experience. I booked again before I left. 🥰
-  - name: "Curtis Poirier"
+      I had the Vitamin C Hydration Brightening treatment with Leanne, and she was absolutely amazing! She is knowledgeable and explained every step of the treatment clearly. It was such a relaxing experience, and my skin felt refreshed and glowing afterward. I’ll definitely be booking with her again soon!
+  - name: "Alara Hedebring"
     rating: 5
-    date: "2026-04-19"
     comment: |
-      I had a phenomenal experience at Heaven Essence Day Spa! Summer Lebsack did an amazing job on my men's pedicure and manicure!  She is truly skilled, genuine, and incredibly personable. This spa is a total hidden gem in St. Albert - it’s a high-end luxury spot with a plethora of options including a sauna,  massage options and so much more!  Believe it or not, their prices are quite reasonable on the services offered for an outstanding experience!  I still can't believe that I did not know that they have been in business right here in St. Albert for 15 years!  However, it is the staff that make the experience truly remarkable!  It is clear that Summer truly cares for her clientele, and it really shows in her work. There are four seasons to the year but Summer is the best - highly recommended if you are looking to pamper yourself!  Customer for life...
+      Holly and her team welcomed our 12 team members in for a day of relaxation which was awesome. I could not believe how easy booking everything was and the lunch was top notch. Multiple team members raved about their facials. I highly recommend this Spa to anyone who'd like a kind, thoughtful and definitely skilled touch. Thank you so much for a beautiful day!!!
   - name: "Tiffany Santos"
     rating: 5
-    date: "2026-01-28"
     comment: |
       I went on the 16th for a pre surgery day spa treat. And I was treated so great! The body scrub was a first for me and a lovely experience, the massage was exactly what I needed to de stress!
       
       My facial, mani and pedi were also just amazing. I left feeling like I was ready to e joy the remainder of my day. I had a lovely conversation with a retired nurse who was such a pleasure to chat with and lunch was . . . Well I wonder if they will let me jist go back for a sandwich and cupcake haha
-  - name: "Jill Nielsen"
+  - name: "Lisa Brown"
     rating: 5
-    date: "2026-06-10"
     comment: |
-      I started going to Heaven Essence close to a year ago for a face wax and was lucky enough to be scheduled with Summer! Summer is an absolute gem, she is my go to for everything! She makes every visit comforting, relaxing and makes you feel like more than a client. Thank you so much Summer for always being so thoughtful & kind, you’re amazing at all that you do!
+      I just had a wonderful facial at Heaven Essence with one of their new estheticians, Riley, and I couldn’t be happier with my experience. She was professional, knowledgeable, and made me feel completely comfortable from the moment I arrived. The facial itself was so relaxing, and my skin felt refreshed, hydrated, and glowing afterward. The massage included was an amazing experience.
+      
+      You can tell she genuinely cares about her clients and takes pride in her work. I highly recommend booking with Riley if you’re looking for a little self-care and a fantastic spa experience. I booked again before I left. 🥰
 ---

@@ -11,16 +11,16 @@ phone: "(587) 287-6243"
 website: "https://hellamaid.ca/house-cleaning-services-edmonton/?utm_source=gmb"
 google_maps_url: "https://maps.google.com/?cid=17893121770109818042&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "7:00 AM–7:00 PM"
-  tuesday: "7:00 AM–7:00 PM"
-  wednesday: "7:00 AM–7:00 PM"
-  thursday: "7:00 AM–7:00 PM"
-  friday: "7:00 AM–7:00 PM"
-  saturday: "7:00 AM–7:00 PM"
-  sunday: "7:00 AM–7:00 PM"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
+  sunday: "Open 24 hours"
 photos: ["/photos/hellamaid-cleaning-services-edmonton-1.jpg", "/photos/hellamaid-cleaning-services-edmonton-2.jpg", "/photos/hellamaid-cleaning-services-edmonton-3.jpg"]
 rating: 4.7
-review_count: 226
+review_count: 229
 price_range: "$$"
 amenities:
 
@@ -28,28 +28,36 @@ tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Isabelle Chauvet"
+  - name: "Natalia Doctor"
     rating: 5
     comment: |
-      Just had a move-out clean done and it was fantastic! The process to schedule the clean was nice and simple, and I appreciated the quote ahead of time. Lots of flexibility for my hectic schedule. Shannon and Kaylyne showed up promptly, and were ready to go right away! They communicated clearly and did a truly incredibly job. This place honestly looks better than when I moved in! Highly recommend!
-  - name: "Jeremy"
+      We booked a deep clean, and Mimi, Danielle, and Kendra were prompt in their arrival and got right to work! They were so kind and funny and very professional, and we are looking forward to having them clean our home again! They had all the necessary tools with them, and they even folded our toilet paper rolls into pretty shapes which was a really nice surprise!
+  - name: "Leah Fitzgerald"
     rating: 5
     comment: |
-      Rental needed some tidying up after a rainy month of applicants walking through.  Hailey's attention to detail was very apparent on the baseboards/window sills and the floor was shades cleaner than before.  I'd be happy to use this service again should this or other rental require cleaning in the future.  Thanks for the easy booking, good communication, prompt/efficient service from the office as well.  Cheers.
-  - name: "Madeleine Pye"
+      I recently started receiving biweekly cleaning from Hellamaid. Yesterday was my second time, and Krista was the cleaner. She was excellent, even hand washed my kitchen and bathroom floor. (Keep in mind my apartment is only 600 ft.² or so). She arrived promptly, was polite, and very efficient! Overall, I think the services are definitely worth the price paid, and Krista is golden!
+  - name: "Sophia Papailiadis"
     rating: 5
     comment: |
-      We’ve been having Hailey T come to do a weekly, 3 hour clean recently, and have been super happy with her service. The amount of cleaning that she manages to squeeze into our 3 hour window is impressive, and she leaves sweet touches like arranging our kiddos’ toys in a cute way, even nicely making the beds, too. She’s also so kind to our anxious little dog, which is a relief for when we’re out and about when she’s over. Would highly recommend, thanks Hailey!
-  - name: "Nav S"
-    rating: 5
+      Carol and Bev always do a great job cleaning our home - they are thorough, efficient, on time and professional. And they are dog friendly! Highly recommend them if you’re looking for reliable, high-quality help keeping your home clean and well cared for.
+  - name: "Zack Busch"
+    rating: 4
     comment: |
-      I recently used this cleaning service for a move-out clean, and I couldn’t be happier with the experience. Moving is already stressful, but Santana made the whole process so much easier. She was incredibly thorough, detail-oriented, and left the apartment looking spotless, honestly better than when I first moved in.
+      Updated review:
       
-      She paid attention to all the little things that are easy to miss, and you can tell she takes real pride in her work. Everything from the floors to the kitchen and bathroom was sparkling clean.
+      I wanted to update my review after Hellamaid came back to complete a re-clean.
       
-      If you’re looking for a reliable and high-quality cleaning service, I highly recommend them, especially Santana. I would absolutely use them again!
-  - name: "Glen R"
+      The re-clean was phenomenal. This time, the house looked exactly how you would expect it to look after paying for a professional deep clean. Counters were properly wiped, floors were cleaned, dust was gone, and the overall result was a night-and-day difference from the original appointment. The team that came back did an excellent job, and I want to give credit where it is due.
+      
+      To be clear, our frustration was never simply that the first clean was not perfect. Things happen. People have off days, staffing issues come up, and sometimes a job does not go the way it should. What upset us was how difficult it felt to get meaningful help afterward, despite providing photos, videos, and a detailed explanation of the issues.
+      
+      In the end, Hellamaid did come back and provided the deep clean we originally expected. Based on the quality of the re-clean, I am willing to believe that this is the standard Hellamaid typically aims for, and the final result was genuinely impressive.
+      
+      I would recommend Hellamaid for a deep clean based on the work completed during the re-clean. My only hope is that their customer-care process improves so that when something does go wrong, customers do not feel like they have to push so hard to get it properly resolved.
+      
+      The final cleaning result was excellent.
+  - name: "Christina M"
     rating: 5
     comment: |
-      Our house cleaner was meticulous!! Money well spent. We were very impressed with Justine. I highly recommend this agency
+      Have used Hellamaid twice. I appreciate there is a website login to make changes a needed. The second time I had a cleaning I had mentioned that the cleaners required more time and they sent an additional cleaner. I had pointed out that there was something missed in the cleaning and Hellamaid sent someone out to make sure it was completed.
 ---

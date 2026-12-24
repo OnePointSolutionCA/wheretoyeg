@@ -24,7 +24,7 @@ photos:
   - "/photos/healthcare-solutions-g1.jpg"
   - "/photos/healthcare-solutions-g2.jpg"
 rating: 4.5
-review_count: 784
+review_count: 800
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -32,39 +32,29 @@ tags: ["edmonton", "medical-supplies"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Sandra Goerz"
+  - name: "Eunice Bokstrom"
     rating: 5
-    date: "2026-03-13"
     comment: |
-      My dad is at Chartwell,  a 100 year old veteran. We had to order a power bed for him. Salvador was very helpful over the phone. Helped with getting a quote to send to veterans affairs. It was a very quick turnover.  The bed was delivered and set up today by two lovely gentlemen,  Serkii and Vadym.  They were quick, friendly, and cleaned everything up.  Showed us how to operate the bed.  Excellent!!
-  - name: "London Skyline"
+      Could not be happier with the products and service. We purchased a new stairlift and lift chairs for my parents who live in rural BC. Ron willingly brought out and installed all items right on schedule to coordinate with their move-in. Fast and hassle free installation , great cleanup. Ron took the time to explain how to operate both the chair and the lift, helping them practice riding it, and was really personable and kind with my parents.
+  - name: "Ashley Chromik"
     rating: 5
-    date: "2026-05-07"
     comment: |
-      Dear Healthcare solutions I had the wonderful pleasure of being served by Aaliyah. She has helped me several times at the South side location as well as a few times at the North gate store. I find her to be very efficient and quick on her feet. She is always ready to assist with a smile and is quick as well. She is definitely an asset to your company. Thank you Aaliyah and much success with Healthcare Solutions. I look forward to seeing you again.
-  - name: "Lynn Gilmour"
-    rating: 5
-    date: "2026-07-28"
-    comment: |
-      Awesome experience buying a pride Lift chair from Chelsy for my  husband who was not able to come in-store. Very helpful in choosing model and correct size  as well as both bath items needed. Delivery today was awesome. Both Beecher and Serhii got the chair assembled and placed and took the time to ensure Barry was comfortable with the controlls and operation
-      Thank you!
-      This afternoon another staff member coming to our home to trial wheelchairs
-      Very impressed!
-  - name: "Donna Fradley"
-    rating: 5
-    date: "2026-05-12"
-    comment: |
-      I just moved my 91 year old mother in with me.  My home is an older home so it posed some challenges for my mother.  I went to Healthcare Solutions to find mobility devices for my home so that my mom can be more comfortable. Chantal assisted me.  Her product knowledge was excellent and she spent time explaining to me my options.  I did not fell rushed or pressured, and received excellent customer service in this store.  I wished that I had made Healthcare Solutions my first stop when shopping for mobility devices because the selection of products is excellent, the prices are fair and I received warm, friendly and knowledgeable customer service.  I found exactly what I needed with Chantal’s assistance.  I will definitely be going back to this store!
-  - name: "Marilyn McCulloch"
-    rating: 5
-    date: "2026-06-21"
-    comment: |
-      We took our elderly family member to purchase a walker last week and the process was seamless, due to Chelsey.
-      Chelsey was very efficient, courteous and knowledgeable!
+      I have had the best experience ever with healthcare solutions. Both through ADAP and through my own purchases. My sales associate on my chair was amazing. We went in depth about my disease and found a perfect chair the second one I tried. He also helped me secure it for the sale price and reminded me when the sale ended. Bonus!!
       
-      I was so impressed with Chelsey’s level of customer service and professionalism that I purchased a walker for myself, to replace my 8 year old one!
+      Today Serghii and Taras went above and beyond for me. I had sleep country botch my room order 3 times. And my room was left in chaos that I cannot lift. They moved the items out of the way. Kindly even offered to fix my bed if they could!!! I would give these guys an accolade and treat. They were amazing towards my 93 year old father in law as well. Explained it to him so easily and kindly. And now he wants to go and get a power chair too!! Thanks again. You have helped mend the heart of a girl who has been through a whirlwind lately. From floods, displacement, death in the family, and now rebuilding. You have always come through and did also while I was in the hotel. 💚💜
+  - name: "John Eshenko"
+    rating: 5
+    comment: |
+      I really enjoyed my experience with Chantal today at “Healthcare Solutions” She was very intuitive in the knowledge of the products I was inquiring about.  She was pleasant and sweet. She made me feel comfortable in the products I was going to purchase. Healthcare solutions is lucky to have her. Thank you!
+  - name: "A.P."
+    rating: 5
+    comment: |
+      Tim, your technician, installed two items in my home this morning . He was punctual at 10:00 a.m. and did an excellent job ... finished in half an hour with the installations. This is the first time I had got anything from Healthcare Solutions and it won't be the last. But I will ask for Tim again if that's possible. He even took the two Red Cross items I had on loan and said that they could be returned by your Company. Much appreciated and saved someone from going to the General hospital downtown. Definitely five star service.
+      Thank you, A. P.
+  - name: "Elroy S."
+    rating: 5
+    comment: |
+      I was at Healthcare Solutions Northgate around 3pm Aug 27th 2026. I entered the store  and was greeted by a staff member, a few seconds later I was greeted again by another staff member.  The 2nd staff member that greeted me was able to assist me in my search of an item. I appreciate that level of attentiveness, kindness and professionalism that I experienced in store during my visit. I don't remember any of their names but The 4 staff members I saw were absolutely delightful. They worked as a team to assist customers and I love seeing that.
       
-      Chelsey was very respectful to our family member and listened vs. hearing.
-      
-      I highly recommend accessing Healthcare Solutions for your requirements and ask for Chelsey!
+      Thank you
 ---

@@ -24,40 +24,39 @@ photos:
   - "/photos/henday-dental-g1.jpg"
   - "/photos/henday-dental-g2.jpg"
 rating: 4.9
-review_count: 220
+review_count: 259
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Malesha C"
+  - name: "Danite Tekle"
     rating: 5
-    date: "2026-05-12"
     comment: |
-      We had such an amazing experience at Henday Dental! Dr. Shirazi and his entire team, especially Maria, Christin, and the front staff, were all so kind and welcoming. Both of my girls had procedures done and felt completely comfortable the entire time.
+      I’ve been going to Henday Dental for the past three years, and I can honestly say I’ve never been to a dental office as clean and beautiful as this one. The receptionists are always so kind, welcoming, and professional.
       
-      Dr. Shirazi and Christin were especially wonderful with the kids, taking the time to explain everything clearly to both me and my girls so they knew exactly what to expect. Their patience, care, and professionalism made the whole experience stress-free.
+      Dr. S is incredibly innovative and knowledgeable, always finding solutions for anything related to dental care. I recently got semi-permanent veneers on my front teeth, and I absolutely love how they turned out!
       
-      I highly recommend this office, especially for families with little ones!
-  - name: "Michele"
+      I also appreciate how organized and accommodating the clinic is. They send reminders for upcoming appointments and are always understanding and flexible when it comes to rescheduling.
+      
+      I would highly recommend Henday Dental to anyone looking for exceptional customer service, a beautiful and spotless environment, and highly skilled dental professionals. Truly an excellent dental clinic!
+      
+      I'm so glad my sister Amleek referred me to this clinic!
+  - name: "Bairagaber Gebrekidan"
     rating: 5
-    date: "2026-07-07"
     comment: |
-      What a wonderful dental office! Everyone is so kind and helpful! Dr. Shirazi is very personable and gentle. He takes the time to explain what is happening and answered all of my questions. I was never rushed. I definitely recommend this Dental office to anyone looking for a Dentist!
-  - name: "Sonja B"
+      A huge thank you to Amlik for the amazing job she did as a dental assistant! She was incredibly professional, friendly, welcoming, and attentive throughout the entire visit. She made the experience comfortable and stress-free, and her kindness and positive attitude really stood out. You can tell she genuinely cares about patients and takes pride in her work. Excellent service from start to finish. Highly recommend Amlik! Keep up the great work!
+  - name: "Bana Qnibi"
     rating: 5
-    date: "2026-05-15"
     comment: |
-      Dr. Shirazi, his assistants, dental hygienists and front staff were absolutely excellent.  From filling cavities to cleanings and X-rays, they explained everything thoroughly and kept me fully informed at every step of the process.  As well, they always made sure I was comfortable throughout the procedures. They are welcoming, lighthearted, professional and my husband and I can't say enough great things!
-  - name: "J O"
+      I had such an amazing experience at Henday Dental! The entire team was so welcoming and professional. My dental hygienist, Nada, was absolutely wonderful! She was incredibly gentle, thorough, and attentive throughout my cleaning and made sure I felt comfortable the entire time. You can tell she genuinely cares about her patients and takes pride in her work. I would highly recommend this clinic, especially Nada, to anyone looking for exceptional dental care!
+  - name: "Miles Will"
     rating: 5
-    date: "2026-07-30"
     comment: |
-      Amazing dental office. Dr. S is by far the best dentist I have had and the dental assistants are amazing as well. I would refer anyone to come here you won’t be disappointed.
-  - name: "Sultan Quraishi"
+      My 4 year old daughter coco went for her first dental clinic and had the best experience. The staff were so nice to her and made her feel comfortable. She got her teeth polished and got free goodie bags that included tooth brush, tooth paste and flosses. She was so happy to be there. The office is sparking clean. They have a nice waiting area and very kid friendly environment . Thank you Amleek for recommending the clinic to our family. Billing was so fast and we were out of there very quickly. 10\10 experience!
+  - name: "Carolina Ortiz"
     rating: 5
-    date: "2026-02-05"
     comment: |
-      Dr. Shirazi and the entire team were fantastic and an absolute joy to deal with. They went above and beyond to make sure I received proper treatment, took the time to explain everything clearly, and made the whole experience smooth and stress-free. The professionalism, kindness, and attention to detail really stood out. I truly felt cared for from start to finish. Highly recommend Dr. Shirazi and his team to anyone looking for top-notch dental care.
+      I had a wonderful experience with Maria the dental assistant. She was incredibly kind, friendly, and professional. She took great care of both my daughter and me, making sure we felt comfortable and well cared for throughout our visits. Her patience, warm personality, and attention to detail made a big difference. We truly appreciated her excellent service. Thank you for making our experience so pleasant!
 ---

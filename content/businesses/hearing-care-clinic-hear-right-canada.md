@@ -5,8 +5,8 @@ category: "medical"
 subcategory: "hearing-care"
 neighborhood: "Edmonton"
 address: "1 Londonderry Mall NW Unit 184A, Edmonton, AB T5C 3C8"
-rating: 4.8
-review_count: 69
+rating: 4.7
+review_count: 70
 tier: "featured"
 phone: "(780) 413-8833"
 website: "https://hearrightcanada.ca/hearing-aids/locations/alberta/edmonton/edmonton-hearing-aids-clinic/"

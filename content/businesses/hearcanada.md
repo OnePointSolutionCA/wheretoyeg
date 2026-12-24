@@ -5,7 +5,7 @@ category: "medical"
 subcategory: "hearing-care"
 neighborhood: "Edmonton"
 address: "9499 137 Ave NW #2008, Edmonton, AB T5E 6K9"
-rating: 4.6
+rating: 4.5
 review_count: 36
 tier: "featured"
 phone: "(780) 900-3580"
@@ -14,6 +14,10 @@ google_maps: "https://maps.google.com/?cid=13821735506754044573&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/hearcanada.jpg"
 reviews:
+  - name: "Jackie Stanton"
+    rating: 1
+    comment: |
+      I was invited to come in for ear wax removal. She shot water into my ear and then told me not much was coming out. I thought they were professionals. She said I could go to a medical clinic. Why did I drive all the way here to be told that? I have not been able to hear out of that ear since I left there. She could see i was upset that I couldn't hear anything and told me it should work itself out. She was a joke and I  think once she realized my earwax was so impacted and It wasn't hearing aids I needed, she didn't care because it wasn't going to make them any money. ."free earwax removal" is nothing but a ploy and a lie.
   - name: "Erich Schlag"
     rating: 5
     comment: |
@@ -26,10 +30,6 @@ reviews:
     rating: 5
     comment: |
       Very professional place to go every question was explained in detail and made sure I understood  everything it was  a very nice experience thank you so much...
-  - name: "Rhianna Wrubleski"
-    rating: 5
-    comment: |
-      Staff were very kind and very helpful. Walked me through every step of the process and my results. Thank you!
   - name: "Manar Ab"
     rating: 2
     comment: |

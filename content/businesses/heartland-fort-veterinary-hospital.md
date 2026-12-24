@@ -23,46 +23,35 @@ hours:
 photos:
   - "/photos/heartland-fort-veterinary-hospital-g1.jpg"
 rating: 4.8
-review_count: 257
+review_count: 274
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "CSTJeffyo0"
+  - name: "Michelle Cotesta"
     rating: 5
-    date: "2026-07-22"
     comment: |
-      The best vet I've ever been too. They treated me and my new puppy super well! Definitely recommend them to anyone with dog or cat!
-  - name: "Cssndrb"
+      I can’t say enough wonderful things about Heartland Veterinary Clinic in Fort Saskatchewan! The entire team always goes above and beyond to make sure Kona receives the best possible care whenever she needs to be seen. They are caring, compassionate, and genuinely invested in her well-being, which means so much to me as a pet owner.
+      
+      It’s such a comfort knowing that when Kona isn’t feeling her best, she is in such good hands. Their kindness, dedication, and willingness to go the extra mile never go unnoticed, and I’m so grateful for everything they do for her.
+      
+      Thank you to the entire team at Heartland Veterinary Clinic for treating Kona with such love and care. You truly make a difference, and I wouldn’t hesitate to recommend you to anyone looking for a veterinary clinic that genuinely cares about their patients! 🐾❤️
+  - name: "Lisa Power"
     rating: 5
-    date: "2025-12-11"
     comment: |
-      From the moment we walked in the door we were welcomed and felt so comfortable. This was our puppy’s first appointment and Dr Janes answered every question we had. She made sure our puppy was comfortable when examining her. She definitely went above and beyond and we plan on seeing her going forward. I’ve already recommended this vet to a couple people we know. Thank you for making this such a great first experience for our pup!
-  - name: "Crystal Lasseter"
+      Great service , very friendly and helpful , we loved the cat room with the heated pad and cat trinkets. Just  took a long time to get an appointment as I am sure you guys are very busy . I loved the care that DrJanes  took with her . Very pleased and happy .
+  - name: "Pat Johnson"
     rating: 5
-    date: "2026-08-21"
     comment: |
-      Dr Janes was excellent. She got right down on the floor with us and my normally suspicious floof went right over and greeted her. Great energy. She did a full exam using force and fear free methods. All staff were welcoming and friendly.  Dr Janes is also knowledgeable in dog sports and supporting my floof nutritionally.
-  - name: "allison berglund"
+      Both Kinder and I love Dr. Tara.  She took care of him when I first adopted him 12 years ago.  So nice to reconnect with her in the Fort now.
+  - name: "Amy Rigters"
     rating: 5
-    date: "2025-11-26"
     comment: |
-      The entire staff was extremely friendly, the booking system/app they use is very helpful for someone who is busy during the day. The vet we saw was so kind and informative. We were very happy with how well the price was, especially for 3 kittens at once! We have 4 other pets and will be bringing them here going forward too.
-  - name: "Joanna Dyndor (Dyndorian)"
+      Dr Janes is the BEST!  She sits on the floor with your fur baby and gets to their level instead of putting them up on a cold table. She makes even my most skittish puppy feel safe. She is absolutely fantastic. All the staff there are so friendly and they treat your pet like family.
+  - name: "Payton"
     rating: 5
-    date: "2025-02-14"
     comment: |
-      I already left a good review, but I wanted to leave a more detailed one about Dr Janes.
-      
-      She is an incredible veterinarian and truly cares about her patients. I had such a nice visit with her today about my dog and her anxiety, fussy eating, diet and teeth. I requested the medical records from this visit to forward to the acupuncture place. Dr Janes listened to absolutely everything I said, and I talk a lot when it comes to my dogs. I was blown away by the detail and effort she made documenting my concerns. She’s very good at her job and so loving to my dogs.
-      
-      I was recommended to see Dr Janes a couple years ago, and at first I suspected that I was paying less for services than what I paid in the past at other veterinary clinics. When she quoted me a basic dental procedure today, yes, they definitely charge less here than the other clinics I’ve been to in the past. Of course the price goes up if they need to make extractions, but I definitely paid more for basic dental elsewhere in the past.
-      
-      Someone made a post in a Facebook group saying Dr Janes was leaving. So I phoned to see if this was true, and was told they recieved multiple calls that day asking the same thing. It looks like many people really like her, not just me. I was relieved to find out she wasn’t leaving.
-      
-      Also, all her staff are very friendly and knowledgeable. I’m always treated with kindness at this practice. I definitely recommend this clinic.
-      
-      I would like to add that a staff member here went above and beyond to get me reimbursed for some glucosamine chews from the insurance company. I know this insurance company is very difficult to deal with and I’m sure all that extra work was a hassle. The money at the time was really helpful to me, and I appreciate it. I wish I remembered her name, but thank you so much!
+      Heartland Vet has always shown nothing but care to my pets. They have helped us navigate puppy/kitten care, ear infections, mites, neutering/spaying, and so much more. They’ve even hosted holiday pet photos before at a reasonable price. Every time I go there, the vet techs and ladies at the front desk remember me and my pets, and Dr Jane has always been great with handling my nervous pup during check ups. I would recommend them in a heartbeat! Thank you for the care you show to my beloved animals.
 ---

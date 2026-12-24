@@ -23,31 +23,37 @@ photos:
   - "/photos/health-pro-medical-clinic-g1.jpg"
   - "/photos/health-pro-medical-clinic-g2.jpg"
 rating: 4.3
-review_count: 210
+review_count: 217
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "walk-in-clinics"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Cay Jg"
+  - name: "Juleen Fattah"
     rating: 5
-    date: "2026-06-16"
     comment: |
-      This clinic is excellent.  The doctors are throughout, reasonable and understanding.  They will call you back to over rest results which is great.  Even if you are a walk in, they take the time to diagnose and help you.   I cannot recommend this clinic and Dr.Elfazani enough! 11/10
-  - name: "G C"
+      Manal at HealthPro Medical Clinic is absolutely amazing! She is always so welcoming, kind, professional, and helpful. She goes above and beyond to make patients feel comfortable and cared for. HealthPro is truly lucky to have such a wonderful receptionist! ❤️
+  - name: "Pavndeep Chauhan"
     rating: 5
-    date: "2026-06-14"
     comment: |
-      Both the doctor's office an pharmacy were fantastic.  Staff were helpful and friendly.  Dr. Elfazani is a kind, understanding physician.  Best of all I didn't feel rushed.
-  - name: "Melissa Megan"
+      I truly can’t say enough wonderful things about Dr. Khalid Elfazanie and his entire team. I’ve been his patient for many years, and I honestly couldn’t recommend another doctor more.
+      
+      Dr. Elfazanie is kind, compassionate, understanding, and genuinely cares about his patients. Over the years, I’ve always felt listened to and supported, and I’m incredibly grateful to have him as my doctor.
+      
+      His front desk team is just as amazing. They are always friendly, patient, and incredibly helpful. Communication is excellent, and whenever I’ve needed extra help or accommodations, they’ve always gone above and beyond to make things easier for me. You can genuinely tell that the people working here care about the patients they help.
+      
+      It’s rare to find an entire medical office where you feel so welcomed, respected, and cared for. I’m extremely thankful for Dr. Elfazanie and everyone at his office. I would wholeheartedly recommend them to anyone looking for a doctor and medical team who truly care. ❤️
+  - name: "leslie schaupmeyer"
     rating: 5
-    date: "2026-06-16"
     comment: |
-      I came yesterday with my young son as walk-in patients. It took about an hour overall for us to go through the intake with reception, be brought to a waiting room, seen by the doctor, and then have our prescription filled right away at the attached pharmacy and be on our way. Whenever I consider going to a walk-in clinic, I always expect a long wait, and so I felt that for all that was done within that hour was a good use of our time. The care we received was excellent, the receptionist, doctor and pharmacist were all incredibly kind with my son. Thank you for your care and if we are needing walk-in care again, we will come back!
-  - name: "Michelle Campbell"
+      The nurses at reception and Dr. Embia are excellent.  I was seen quickly, sent for x-rays and called back with the results the same day.  They made a painful situation painless.  Thank you!
+  - name: "Ann Schimpf"
+    rating: 2
+    comment: |
+      The one front desk lady who has been there for awhile is very rude just worried about $$$, they just sit there and speak their own language even in a English speaking environment, she always has a very very rude attitude and tone and thinks she runs the place. She treats patients like garbage. I miss the other lady that was there she was the best and brought light to the wait room! The new girl is being tainted by her and hopefully doesn’t turn into her. If it was not for my amazing doctor I wouldn’t be back.
+  - name: "Brad L"
     rating: 5
-    date: "2026-04-01"
     comment: |
-      We have been unable to secure a family Doctor so this clinic has become our "go to" health provider for the past several years.   All of the Doctors on staff are kind and efficient, the front desk team are professional and welcoming, and Ahmed is an exceptional Pharmacist who is both knowledgeable and kind.    The clinic itself is very clean, has easy access and extended hours.  From sports injuries to Specialty referrals, this clinic has provided our family with complete health care and for this we are so very grateful.
+      After losing my Family doctor due to retirement I found this place and Dr. Embia. Dr Embia is a great doctor he is caring thorough and has his patients best interest at heart. Very thankfully to have found this place and Dr Embia. The staff is also very friendly and helpful.
 ---

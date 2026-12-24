@@ -16,10 +16,6 @@ reviews:
     rating: 5
     comment: |
       Lori went above and beyond with the help given to my mother who did not want hearing aids. She made sure they fit properly as well as continually checking with us to ensure mom was getting the most of them. If you need them, see Lori and you cannot go wrong.
-  - name: "Maryann Bolen"
-    rating: 5
-    comment: |
-      Lorraine Callahan has done a most EXCELLENT job with up grades to my hearing aids system,  fit, connection and sound.  Thank you very much 😊.
   - name: "kevin warner"
     rating: 5
     comment: |
@@ -32,6 +28,10 @@ reviews:
     rating: 5
     comment: |
       Great experience! I can't say enough good things. Jessica was kind, empathetic, patient and very knowledgeable. I highly recommend her to anyone for their hearing needs
+  - name: "Maryann Bolen"
+    rating: 5
+    comment: |
+      Lorraine Callahan has done a most EXCELLENT job with up grades to my hearing aids system,  fit, connection and sound.  Thank you very much 😊.
 hours:
   monday: "9:00 AM–4:30 PM"
   tuesday: "9:00 AM–4:30 PM"

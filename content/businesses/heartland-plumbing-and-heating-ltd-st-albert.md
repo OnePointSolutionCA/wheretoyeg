@@ -24,35 +24,30 @@ photos:
   - "/photos/heartland-plumbing-and-heating-ltd-st-albert-g1.jpg"
   - "/photos/heartland-plumbing-and-heating-ltd-st-albert-g2.jpg"
 rating: 5.0
-review_count: 102
+review_count: 104
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Stephen Boulet"
+    rating: 5
+    comment: |
+      I had a great experience with heartland plumbing. We had a leaking pipe and they answered the call and took care of the issue on the weekend! Our sink never looked better and they took the time to show us what had been done and even followed up days later to make sure all was working well. I'd call them back for any plumbing needs.
   - name: "Garth Howe"
     rating: 5
-    date: "2026-04-04"
     comment: |
       Our boiler broke down, called heartland on Good Friday. It came out same day fixed everything I needed. The gentleman was very knowledgable and didn't leave things half done but completely finished the job and walked us through how things work I'd recommend them.
-  - name: "Chantal Fournier"
-    rating: 5
-    date: "2026-02-24"
-    comment: |
-      Jaxon from Heartland helped me out big time back in December. He came within a few hours, was upfront about next steps for my furnace, and got the job done the next day. He was also responsive to my questions outside of the call, until he could return the next day to finish the job, which gave me peace of mind! Thanks so much! Will definitely use Heartland in the future.
   - name: "David McKenna"
     rating: 5
-    date: "2023-04-14"
     comment: |
       I wanted to thank Jaxon and Heartland Plumbing for fixing my new bathroom plumbing issue. After 2 failed attempts of replacing a 4 way valve in a bathtub replacement, he came in and quickly remedied my problem. Very reasonable price and we were very pleased with the outcome. He discussed what needed to be done. Gave a quote before beginning his work. Cleaned up after completion. I would highly recommend Heartland Plumbing and they are now my go to plumber for future plumbing fixes/jobs.
-  - name: "Devon Weller"
+  - name: "Chantal Fournier"
     rating: 5
-    date: "2025-12-13"
     comment: |
-      Jaxon showed up after hours to help me out, even went out of his way to help with a few other questions I had as well. Very happy with the service and will be using Heartland again! 5/5
-  - name: "Kevin DaSilva"
+      Jaxon from Heartland helped me out big time back in December. He came within a few hours, was upfront about next steps for my furnace, and got the job done the next day. He was also responsive to my questions outside of the call, until he could return the next day to finish the job, which gave me peace of mind! Thanks so much! Will definitely use Heartland in the future.
+  - name: "Cindy Vandenberg"
     rating: 5
-    date: "2026-04-12"
     comment: |
-      Great experience. Came out on a Saturday within an hour of calling. Very professional, easy to work with. Was able to identify the problem and checking in later to make sure everything was ok.
+      Heartland was responsive and quick when my hot water tank started to leak, they were able to work around my schedule, great follow up after the work was done to make sure everything was working well, and good quality work too!
 ---

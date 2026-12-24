@@ -11,8 +11,8 @@ phone: "(587) 408-8982"
 website: "https://www.heavenlydesserts.ca/"
 google_maps_url: "https://maps.google.com/?cid=4498136272726641030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "11:00 AM–11:00 PM"
-  tuesday: "11:00 AM–11:00 PM"
+  monday: "Closed"
+  tuesday: "Closed"
   wednesday: "11:00 AM–11:00 PM"
   thursday: "11:00 AM–11:00 PM"
   friday: "11:00 AM–1:00 AM"
@@ -20,7 +20,7 @@ hours:
   sunday: "10:00 AM–11:00 PM"
 photos: ["/photos/heavenly-desserts-edmonton-1.jpg", "/photos/heavenly-desserts-edmonton-2.jpg", "/photos/heavenly-desserts-edmonton-3.jpg"]
 rating: 4.6
-review_count: 418
+review_count: 449
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -30,28 +30,30 @@ tags: ["edmonton", "dessert-cafes"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Mohammed Haydar"
+  - name: "amal g"
     rating: 5
     comment: |
-      I visited this place this morning and honestly loved it. The atmosphere was lively and full of people, which already gave a great vibe. The service was excellent—friendly, fast, and very welcoming.
-      The food was just as impressive. Everything looked fresh and well presented.
-      Overall, it’s a great spot for breakfast or brunch. Definitely worth visiting—I’ll be coming back for sure!
-  - name: "Nick"
+      such a lovely experience at heavenly desserts, the food was great, 10/10 will definitely be coming back they also helped us find an area to pray which i thought was super considerate🥹🥹
+  - name: "Anna Martin-Pearson"
+    rating: 3
+    comment: |
+      The customer service could've been a bit better. I came with my girlfriend at about 11:30pm. When we came in, we didn't know if we should order at the counter or just grab a seat and we were told we could just sit and take a menu. We took some time to pick what we wanted. No one ever came to our table to welcome us or anything. When we were ready to order, we went back to the counter and they said we could order there or at the table. Since we were already at the counter, we ordered there. We got strawberries with chocolate sauce, gluten free waffles with chocolate drizzle, raspberries and ice cream. As well as 2 teas. She brought out the teas and said everything else will be another 5-10 minutes. After another 10 minutes or so, she said they don't actually have any more gluten free waffle mix. It just seems surprising that it took that long to figure that out when the two coworkers were sitting there eating ice cream together. We ended up just getting the make your own bowl without any waffles. She reconfirmed multiple times what we ordered and then when she brought it out, they forgot the pistachio topping so we had to go back to the counter again to get them too add it. The desserts themselves were tasty once we got everything but the service was awkward and didn't really make us feel welcomed.
+      
+      Of course its Whyte Ave at night so people kept coming in and out drunk and it just seemed like they were so annoyed. There was 2 different groups that came and sat at tables and never got served, and then just ended up getting up and leaving.
+      
+      There's a nightclub on the roof so the whole place was vibrating with bass the whole time.
+      
+      It wasn't the worst experience I've ever had but it could've been better if the service was more welcoming!
+  - name: "Samara Ahmad"
     rating: 5
     comment: |
-      A top spot just outside London and England! Honestly, the team here has stayed true to what made Heavenly Dessert special. It's the same beloved place from 2008, just with a bit more space now. I enjoyed a lovely chat with the lads, and the coffee was truly excellent! Five stars all around.
-  - name: "Tanavush Ishtiaq"
+      Literally HEAVENLY 😍😍 Everything we tried was fresh, beautifully presented, and tasted even better than it looked. The desserts are rich without being overwhelming, the atmosphere is gorgeous. Definitely the perfect place when you’re craving something sweet. Service on point as well.
+  - name: "Camille Rosevear"
     rating: 5
     comment: |
-      Such an amazing place with the best food. The taste is so good. We enjoyed everything.
-  - name: "Sean Clair"
-    rating: 4
-    comment: |
-      Beautiful restaurant, great menu, but I found the food to just be ok. I've tried 2 different French toasts and they were both basically just thick pieces of bread with toppings on in. Tasted half as good as the photo.
-  - name: "Julia Davis"
+      had a wonderful experience at this café! The coffee was delicious, the dessert was amazing, and the atmosphere was lovely. The girls who served us were incredibly kind, attentive, and welcoming. They made us feel comfortable and made sure we had everything we needed. It’s always nice to find a place with such great customer service. Definitely recommend it and would love to come back!
+  - name: "Iftu Taju"
     rating: 5
     comment: |
-      Heavenly Desserts feels like a little escape from the busy city. The moment you step inside, it’s as if you’ve entered a completely different world—a cozy and elegant space filled with soft colors, warm lighting, and the inviting aroma of freshly made desserts. The atmosphere is relaxing and beautifully designed, making it a wonderful place to slow down and enjoy the moment.
-      The desserts are absolutely delicious, with great presentation and rich flavors that make every bite enjoyable. The staff is friendly and welcoming, adding to the overall pleasant experience. While the prices are a bit above average, the quality of the desserts and the unique ambiance make the visit feel worthwhile.
-      The only downside was that the restroom could have been cleaner. Aside from that, the visit left a very positive impression, thanks to the beautiful interior, comforting atmosphere, and excellent desserts.
+      Came in with a group and we were treated with nothing but kindness and top-notch service. From the staff and atmosphere to the food, everything was 100/100! Definitely recommend the heavenly crispy chicken croffle. It was sooo good! 🤤
 ---

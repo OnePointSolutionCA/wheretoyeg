@@ -24,41 +24,32 @@ photos:
   - "/photos/heartland-plumbing-and-heating-ltd-g1.jpg"
   - "/photos/heartland-plumbing-and-heating-ltd-g2.jpg"
 rating: 5.0
-review_count: 274
+review_count: 281
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Arden Lazorko"
+    rating: 5
+    comment: |
+      When we discovered our tankless water heater was leaking, I started looking for someone to address it, as well as someone that could look at our furnace before it got cold.  We noticed Heartland plumbing stickers on the unit, so I did a search and found that there were great reviews of their work.  I contacted Jaxxon, and set up a time.  He showed up when scheduled, very quickly diagnosed the problem, and gave us a quote to do a proper fix.  Afterward he completed a health check on our furnace as well, and found a few items that needed to be addressed.  Rather than pushing parts and repairs on us, he did a little maintenance, and showed me how to do it myself next time.  He did a great job, saved us some money, and was completely open and honest about everything he found and fixed.  Heartland will be the place a call going forward for any plumbing/HVAC issues.
+  - name: "John Ottens"
+    rating: 5
+    comment: |
+      Jaxon responded quickly, and replaced our broken furnace on the timeline he promised even when unforeseen obstacles came up. He went out of his way to make sure the experience was a positive one for our family. Professional, knowledgeable, and pleasant.
+  - name: "Robert Oatway"
+    rating: 5
+    comment: |
+      He came by the same day i called. He is prompt replaced the gas valve , everything works fine. Texted about a week later to make sure everything good still. I would recommend him .
   - name: "Robert Jones Jr"
     rating: 5
-    date: "2026-03-15"
     comment: |
       I got Heartland Plumbing to come in and replace 2 shut-off valves for the toilets.
       Communication with Jaxon befor hand and sent pictures of what I needed done so he knows befor hand.
       Jaxon showed up on time and came and looked at what he had to do and got his tools and shut off the water and did the job in a timely matter and did a great job and cleaned up the water mess.
-  - name: "Stella"
-    rating: 5
-    date: "2026-04-04"
-    comment: |
-      We are very happy with our experience with Heartland Plumbing. They were able to provide a quote before starting any of the work. There were no hidden fees or surprise costs. Their communication was wonderful and we felt well informed throughout the entire install. Everyone who came to work in the house was very kind and respectful. Also the work they did was well done and looked nice as well. We chose to go with this company as their pricing was fair and they used higher quality materials in comparison to the other companies we were looking at.
-  - name: "thomas"
-    rating: 5
-    date: "2026-04-27"
-    comment: |
-      Jaxon is very professional and efficient, doing a great job with my furnace repair arriving within the same hour of calling on the morning of the motor issue. Excellent work, honest, and helpful. Would recommend.
   - name: "Florence Boschman"
     rating: 5
-    date: "2024-03-26"
     comment: |
       Jackson came out for emergency shower fix. Was prompt and efficient. He ended up doing an additional job for a much larger scope and completed the same day. Will definitely use his services again
-  - name: "Kristine O."
-    rating: 5
-    date: "2026-03-24"
-    comment: |
-      Late last night, my toilet needed repair, so I called Heartland Plumbing and Heating first thing in the morning. By that same afternoon, I had a brand-new toilet installed!
-      
-      Their service was prompt, professional, and efficient from start to finish. I truly appreciated how quickly they responded and resolved the issue.
-      
-      I would highly recommend them to anyone needing reliable plumbing services. Thank you again for the excellent work!
 ---

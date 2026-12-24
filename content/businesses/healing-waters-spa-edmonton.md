@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/healing-waters-spa-edmonton-1.jpg", "/photos/healing-waters-spa-edmonton-2.jpg", "/photos/healing-waters-spa-edmonton-3.jpg"]
 rating: 4.9
-review_count: 522
+review_count: 541
 price_range: "$$"
 amenities:
 
@@ -28,30 +28,32 @@ tags: ["edmonton", "day-spas"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Jennifer Foy"
+  - name: "Michelle Rose"
     rating: 5
     comment: |
-      I love this place. I’ve seen a few different staff for massage and brows and I always leave happy. They are client-focused with every aspect (booking to billing) and all of the providers are professional and knowledgeable. I wish I could book an extra hour to just lay in the bed after service.
-  - name: "Nadine"
-    rating: 5
-    comment: |
-      Nicole is absolutely amazing! She is professional and genuinely cares about making sure you feel comfortable and relaxed. She really takes the time to understand what your body needs. I highly recommend Nicole to anyone looking for an exceptional massage therapist. I’ll definitely be back!
-  - name: "Bella Belle"
-    rating: 5
-    comment: |
-      My experience with Candance was great. She was super friendly, did an amazing job and recommended an after wax product for me. I will be back and I strongly recommend her services.
+      I've been to Healing Waters Spa a few times now, and I absolutely love this place! I recently treated myself to a 90-minute massage, and it was fantastic. Such a relaxing experience and exactly what I needed!
       
-      The lady at the reception was also very friendly. The spa is neat and quiet.
+      I also enjoyed another treatment while I was there, and the esthetician was wonderful. She took the time to chat with me about my skin and recommended some really great skincare products, which I appreciated.
       
-      My husband and I had hammam. Candance n Jenna did an amazing job. We both loved the experience, thanks ladies. See u guys on our next appointment
-  - name: "Jody Sloan"
+      What I really love about this place, aside from how beautiful and peaceful it is, is how genuinely kind and welcoming everyone is. You feel so well taken care of, and the whole experience just feels like a lovely little escape from the everyday hustle and bustle.
+      
+      I've had nothing but wonderful experiences here, and I'll definitely be back. Highly recommend!
+  - name: "Megs"
     rating: 5
     comment: |
-      I loved today. The lady doing my treatments (I’m sorry I don’t think I got her name, my bad!) was amazing. I had a bit of an emotional release while getting wrapped, and she was very kind and comforting about it. Plus, when I had my facial, she was diplomatic but honest in the best way when she said ‘your face is compromised.’ I knew she meant ‘your skin is fighting for its life, girl!!!’ But she made me feel safe to ask questions and she asked good questions and helped me find a new skincare routine that will work wonders for me. She also did an extraction on a tricky spot on my face and she did it beautifully. After not trusting dermatologists for decades due to a horrific experience as a kid, she really went the extra mile for me. It felt more like helping than just trying to sell product. Plus, I trust the products at Healing Waters because they have been brilliant in the past and well priced for their quality. The pedicure was also lovely, and she even put my smelly socks on for me so my nails wouldn’t smudge. Bless her heart. I always have a wonderful time at Healing Waters, and this was no different. Front of house staff are also always amazing. Honestly, I’d go to war for Healing Waters.
-      
-      Thank you all for another brilliant experience.
-  - name: "Jess F"
+      First time going to this spa as well as a first time for a steam room and it was a great experience. Sharan was taking care of us and right from the first entrance she was so friendly, professional and welcoming. We booked for the Steam 45 Minute Tandem Luxury and it was a really great experience for my boyfriend and I. For first timers the 45 minutes may have been a bit longer than we needed, but we were very happy we went with it as we never felt rushed, and we could take breaks from the steam room when needed without feeling like we were wasting any time. The room was set up for us quickly, it was very clean, and the entire spa was calm and relaxing. We will definitely be booking again and trying other services. Thank you!
+  - name: "Maria Romanova"
     rating: 5
     comment: |
-      Had my first experience at Healing Waters Spa this weekend for a birthday pedicure and it was a lovely experience. The facility has some lovely spaces for pre and post treatment relaxation and calmness. And my service provider, Jenna, made my feet look and feel wonderful while engaging with me throughout the appointment.
+      My fiancé and I visited Healing Waters Spa for a special birthday experience. We booked a massage for him and facials for both of us. It was a lovely way to spend quality time together. Thank you to Jessica, Brooklyn, Jenna, and Teagan for helping make our visit special. We would happily recommend Healing Waters Spa
+  - name: "Betty Abanda"
+    rating: 4
+    comment: |
+      God bless you Madison,  and thank you so much for your wonderful massage service. I came to Healing Water and Spa with intense shoulder pain, but by the time I left, I felt so much relief.
+      I truly appreciate how attentively you listen to your clients, communicate effectively, and focus on the areas that need the most attention. What impressed me most was your genuine concern for your clients’ well-being and satisfaction, rather than just financial gain.
+      It is evident that you do your job with passion, dedication, and your whole heart. May God continue to bless the work of your hands. Thanks a bunch! ❤️
+  - name: "Alana D"
+    rating: 5
+    comment: |
+      I have gone to Healing Water Spa for both pedicures and massages. The staff are all amazing and make you feel welcome. The polish I got a month ago is still going strong. When I get a massage I always book with the same person but when she was sick, they were able to arrange for another therapist (or offered to rebook me) before I arrived. Both massage therapists are amazing so I cannot just recommend one.
 ---
