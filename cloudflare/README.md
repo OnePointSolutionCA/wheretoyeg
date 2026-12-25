@@ -69,8 +69,8 @@ needed for step 4 (about 15 minutes) and should be reachable from 9:30 to 10:30 
 
 Before, on the same day, nothing visitors can see:
 
-1. Rebase, run `npm test`, build and compare the test copy once more. Then merge branch `cloudflare-static` into main.
-   Vercel keeps building from main as today.
+1. Rebase, run `npm test` and `npm run build` (the normal Vercel build), build and compare the test copy once more. Then merge branch `cloudflare-static` into main.
+   Vercel keeps building from main as today: wait until that deploy is green and wheretoyeg.ca still works.
 2. `npx wrangler d1 create wheretoyeg-ads`, put its id in `wrangler.jsonc` (env live), then
    `npx wrangler d1 execute wheretoyeg-ads --env live --remote --file cloudflare/schema.sql`.
 3. Build with `--live`, deploy with `--env live`. Live Worker address: https://wheretoyeg.onepointsolutions-alberta.workers.dev
@@ -81,11 +81,11 @@ Before, on the same day, nothing visitors can see:
    |---|---|---|
    | `RESEND_API_KEY` (type Secret) | [Worker wheretoyeg, Settings, Variables and Secrets](https://dash.cloudflare.com/ec03cf0d594ed601bffc8e7b2cb20356/workers/services/view/wheretoyeg/production/settings), Add | A new key with "Sending access" only, from [Resend, API Keys](https://resend.com/api-keys) |
    | `AD_STATS_TOKEN` (type Secret) | The same page, Add | The same value as today, so the daily report keeps working. `tr -d '\n' < ~/.config/wheretoyeg/ad-stats-token \| pbcopy` puts it on the clipboard without showing it |
-   | `CLOUDFLARE_API_TOKEN` | [GitHub, new repository secret](https://github.com/OnePointSolutionCA/wheretoyeg/settings/secrets/actions/new) | [Cloudflare, API Tokens](https://dash.cloudflare.com/profile/api-tokens), template "Edit Cloudflare Workers", only the onepointsolutions.alberta account and the wheretoyeg.ca zone |
+   | `CLOUDFLARE_API_TOKEN` | [GitHub, new repository secret](https://github.com/OnePointSolutionCA/wheretoyeg/settings/secrets/actions/new) | [Cloudflare, API Tokens](https://dash.cloudflare.com/profile/api-tokens), template "Edit Cloudflare Workers", plus the permission Account, D1, Edit if the list lacks it; only the onepointsolutions.alberta account and the wheretoyeg.ca zone |
 
    The Worker page exists only after step 3. Press Deploy after adding the two secrets.
 5. Check that they are there, names only: `npx wrangler secret list --env live` and `gh secret list`.
-6. `node scripts/cloudflare/import-ad-history.mjs --db wheretoyeg-ads`.
+6. `node scripts/cloudflare/import-ad-history.mjs --db wheretoyeg-ads --source https://wheretoyeg.vercel.app`.
 7. Check on the Worker address: compare.py and check-redirects.py against wheretoyeg.ca, pages have no noindex header,
    `/llms.txt` and `/robots.txt` have no noindex, `/about.txt` has it, one real test of each form lands in the info@
    inbox, `/api/ad-stats` matches Vercel.
@@ -93,17 +93,19 @@ Before, on the same day, nothing visitors can see:
 The switch, about 10 minutes, with no gap for visitors (the zone already has its certificate):
 
 8. wheretoyeg.ca zone settings: Email Address Obfuscation off (it would rewrite the email links in our pages).
-   Keep the managed robots.txt and every AI bot block off. Keep SSL on Full.
+   Keep the managed robots.txt and every AI bot block off. Keep SSL on Full. Browser Cache TTL to "Respect Existing Headers" (now 4 hours, which can
+   override the cache times of our files).
 9. In `wrangler.jsonc`, env live: `"workers_dev": false` and `"routes": [{ "pattern": "wheretoyeg.ca/*", "zone_name":
-   "wheretoyeg.ca" }]`, deploy, commit to main. It has to be in this file, not only in the dashboard, or a later deploy
+   "wheretoyeg.ca" }]`, then `node scripts/cloudflare/build.mjs --live && npx wrangler@4.81.1 deploy --env live` (never deploy
+   a test build here, it carries noindex). Commit to main, with the D1 id from step 2. It has to be in this file, not only in the dashboard, or a later deploy
    can bring the extra address back. Visitors notice nothing yet, the record is DNS only.
 10. Turn the proxy on (orange cloud) for the existing `A wheretoyeg.ca 76.76.21.21` on the
     [DNS page](https://dash.cloudflare.com/ec03cf0d594ed601bffc8e7b2cb20356/wheretoyeg.ca/dns/records). This is the switch. The Vercel address stays in the record. Then turn
     Always Use HTTPS on.
-11. www: turn the proxy on for the CNAME and add a free Redirect Rule, `www.wheretoyeg.ca/*` to `https://wheretoyeg.ca/*`,
-    308, keep the query. Leave the TXT record (Google verification) alone.
+11. www: first add a free Redirect Rule (wildcard): request URL `http*://www.wheretoyeg.ca/*`, target
+    `https://wheretoyeg.ca/${2}`, 308, keep the query. Then turn the proxy on for the CNAME. Leave the TXT record (Google verification) alone.
 12. Set the GitHub variable `CLOUDFLARE_DEPLOY` to `on`, run the workflow once by hand.
-13. Run the ad import again, with `--source` set to the Vercel project's own vercel.app address: it picks up the last
+13. Run the import of step 6 again: it picks up the last
     clicks counted on Vercel and can be repeated safely. Look for `failed-forms/` in the Vercel Blob store too.
 
 ## Live checks right after the switch

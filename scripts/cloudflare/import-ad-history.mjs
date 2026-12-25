@@ -1,7 +1,8 @@
 // Copies the sponsor ad counts from the Vercel site into D1. Reads Vercel, deletes nothing.
 // Safe to run again: it overwrites the "imported" column and never touches what D1 counted itself.
-//   node scripts/cloudflare/import-ad-history.mjs --db wheretoyeg-ads-test [--from 2026-11-23] [--to YYYY-MM-DD] [--source https://wheretoyeg.ca]
-// Once the domain points at Cloudflare, use the project's own vercel.app address as --source.
+//   node scripts/cloudflare/import-ad-history.mjs --db wheretoyeg-ads-test --source https://wheretoyeg.vercel.app [--from 2026-11-23] [--to YYYY-MM-DD]
+// The source is always the vercel.app address. After the switch wheretoyeg.ca answers from D1 itself, and
+// importing that would count everything twice, so any other address is refused.
 // The token is read from ~/.config/wheretoyeg/ad-stats-token and is never printed.
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -14,7 +15,8 @@ const arg = (name, fallback) => {
 };
 const db = arg("db");
 if (!db) throw new Error("Say which database: --db <name>");
-const source = arg("source", "https://wheretoyeg.ca");
+const source = arg("source");
+if (!source || !new URL(source).hostname.endsWith(".vercel.app")) throw new Error("Use --source https://wheretoyeg.vercel.app");
 const from = arg("from", "2026-11-23"); // the day tracking started
 const to = arg("to", new Date(Date.now() - 6 * 3_600_000).toISOString().slice(0, 10));
 const token = fs.readFileSync(path.join(os.homedir(), ".config/wheretoyeg/ad-stats-token"), "utf8").trim();
