@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { timingSafeEqual } from "node:crypto";
 import { list } from "@vercel/blob";
 import { AD_PREFIX, edmontonDate } from "@/lib/adStore";
+import { countFailedForms } from "@/lib/failedForms";
 import { AD_PLACEMENTS, ROTATION } from "@/lib/advertisers";
 
 const SPONSORS = new Set<string>(ROTATION);
@@ -79,7 +80,7 @@ export async function GET(req: Request) {
   }
 
   return NextResponse.json(
-    { from, to, timezone: "Edmonton (UTC-6)", totals, bySponsorPlacement, byDay, generatedAt: new Date().toISOString() },
+    { from, to, timezone: "Edmonton (UTC-6)", totals, bySponsorPlacement, byDay, failedForms: await countFailedForms(), generatedAt: new Date().toISOString() },
     { headers: { "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } },
   );
 }

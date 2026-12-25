@@ -1,9 +1,12 @@
 import { NextResponse } from "next/server";
 import { clientIp, isRateLimited } from "@/lib/rateLimit";
-import { sendContactEmail } from "@/lib/email";
+import { NOT_SENT_MESSAGE, sendContactEmail, type ContactPayload } from "@/lib/email";
+import { saveFailedForm } from "@/lib/failedForms";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+// Worst case is 15 s: 10 for the email, 5 to keep a copy.
+export const maxDuration = 30;
 
 function validEmail(s: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s);
@@ -31,7 +34,14 @@ export async function POST(req: Request) {
     if (!message || message.length < 5) return NextResponse.json({ error: "Message is too short." }, { status: 400 });
     if (message.length > 5000) return NextResponse.json({ error: "Message is too long." }, { status: 400 });
 
-    await sendContactEmail({ name, email, message, subject: subject || undefined });
+    const mail: ContactPayload = { name, email, message, subject: subject || undefined };
+    try {
+      await sendContactEmail(mail);
+    } catch (err) {
+      console.error("contact email failed", err);
+      await saveFailedForm("contact", mail);
+      return NextResponse.json({ error: NOT_SENT_MESSAGE }, { status: 502 });
+    }
     return NextResponse.json({ ok: true });
   } catch (err) {
     console.error("contact POST failed", err);

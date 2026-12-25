@@ -1,4 +1,6 @@
-import { Resend } from "resend";
+import { Resend, type CreateEmailOptions } from "resend";
+import { SITE } from "./site";
+import { within } from "./within";
 
 /** Get Listed and Contact form notifications land here (Moe reads this inbox). */
 const TO_EMAIL = "info@onepointsolutionsca.com";
@@ -13,6 +15,15 @@ function getClient(): Resend {
   }
   return resend;
 }
+
+/** Resend returns its errors instead of throwing them. Unchecked, a refused email looked like "sent". */
+async function send(mail: CreateEmailOptions): Promise<void> {
+  const { error } = await within(10_000, "Resend", getClient().emails.send(mail));
+  if (error) throw new Error(`Resend refused the email: ${error.name}: ${error.message}`);
+}
+
+/** Shown when the email did not go out. */
+export const NOT_SENT_MESSAGE = `Sorry, your message was not sent. Please try again in a few minutes, or email us at ${SITE.deliveryEmail}.`;
 
 function escapeHtml(s: string): string {
   return s
@@ -54,13 +65,13 @@ export type ContactPayload = {
 // Subjects come from form input: keep them on one line and a sane length.
 const oneLine = (s: string, max = 200) => s.replace(/[\r\n]+/g, " ").slice(0, max);
 
-export async function sendContactEmail(p: ContactPayload) {
+export async function sendContactEmail(p: ContactPayload): Promise<void> {
   const fields = {
     "From": `${p.name} <${p.email}>`,
     ...(p.subject ? { "Subject": p.subject } : {}),
     "Message": p.message,
   };
-  return getClient().emails.send({
+  await send({
     from: FROM_EMAIL,
     to: TO_EMAIL,
     replyTo: p.email,
@@ -89,7 +100,7 @@ export type GetListedPayload = {
   homeBased?: boolean;
 };
 
-export async function sendGetListedEmail(p: GetListedPayload) {
+export async function sendGetListedEmail(p: GetListedPayload): Promise<void> {
   const fields: Record<string, string> = {
     "Business": p.businessName,
     "Contact": `${p.contactName} <${p.email}>`,
@@ -107,7 +118,7 @@ export async function sendGetListedEmail(p: GetListedPayload) {
     ...(p.tier ? { "Plan": p.tier } : {}),
     ...(p.notes ? { "Notes": p.notes } : {}),
   };
-  return getClient().emails.send({
+  await send({
     from: FROM_EMAIL,
     to: TO_EMAIL,
     replyTo: p.email,

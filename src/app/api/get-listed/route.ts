@@ -1,10 +1,13 @@
 import { NextResponse } from "next/server";
 import { clientIp, isRateLimited } from "@/lib/rateLimit";
-import { sendGetListedEmail } from "@/lib/email";
+import { NOT_SENT_MESSAGE, sendGetListedEmail, type GetListedPayload } from "@/lib/email";
+import { saveFailedForm } from "@/lib/failedForms";
 import { OUTSIDE_AREA_MESSAGE, POSTAL_FORMAT_MESSAGE, checkServiceArea, formatPostal } from "@/lib/serviceArea";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+// Worst case is 15 s: 10 for the email, 5 to keep a copy.
+export const maxDuration = 30;
 
 // Senders Moe asked to block (2026-12-01): Coast2Coast First Aid/CPR keeps
 // resubmitting. Their requests get a normal "ok" but no email is sent.
@@ -102,10 +105,17 @@ export async function POST(req: Request) {
 
     if (isBlocked(businessName, email, website)) return answer(200, { ok: true });
 
-    await sendGetListedEmail({
+    const mail: GetListedPayload = {
       businessName, contactName, email, phone, businessPhone, website, category, subcategory, tier,
       description, hours, notes, address, city, postalCode: formatPostal(postal), homeBased,
-    });
+    };
+    try {
+      await sendGetListedEmail(mail);
+    } catch (err) {
+      console.error("get-listed email failed", err);
+      await saveFailedForm("get-listed", mail);
+      return answer(502, { error: NOT_SENT_MESSAGE });
+    }
     return answer(200, { ok: true });
   } catch (err) {
     console.error("get-listed POST failed", err);

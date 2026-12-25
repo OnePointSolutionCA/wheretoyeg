@@ -36,7 +36,7 @@ const sections: LegalSection[] = [
     body: <>
       <p><b>Browsing the website.</b> We use Google Analytics (with shortened IP addresses) and Ahrefs Web Analytics to count visits and see which pages are useful: pages viewed, the site you came from, device and browser type, and general area. Google Analytics uses cookies for this. We do not use this information to identify you or to show you ads.</p>
       <p><b>Browsing in the app.</b> Nothing that identifies you. If you allow location, the app uses it on your phone to show places near you. It is not sent to us.</p>
-      <p><b>Forms on the website.</b> When you contact us or ask to get your business listed, we receive what you type (such as your name, email, phone, business details and message) by email, and use it to answer you and handle your request.</p>
+      <p><b>Forms on the website.</b> When you contact us or ask to get your business listed, we receive what you type (such as your name, email, phone, business details and message) by email, and use it to answer you and handle your request. If the email cannot be delivered, we keep a private copy so your message is not lost.</p>
       <p><b>Rewards cards.</b> When you get a card: the name you type, and a phone number or email if you choose to give one. We then keep your stamps or points, visits, rewards used, which staff member stamped your card and when, and the random code in your card&apos;s QR. We use this to run your card, to let staff find your card by phone if the code does not scan, and to give the business its numbers.</p>
       <p><b>Offers.</b> Whether you said yes to offers from a business, the exact words you agreed to, and when. This is our record of your consent.</p>
       <p><b>Staff.</b> A staff member&apos;s name, a scrambled version of their PIN (never the PIN itself), and a log of the stamps and rewards they give. To stop PIN guessing we keep a one way code made from the device&apos;s internet address for 30 days. We never keep the address itself.</p>
@@ -140,7 +140,7 @@ export default function PrivacyPage() {
   return (
     <LegalDoc
       title="Privacy Policy"
-      effective="November 13, 2026"
+      effective="December 25, 2026"
       intro={<p>This explains what WhereToYEG collects, why, who can see it, and the choices you have. We wrote it in plain words on purpose.</p>}
       sections={sections}
     />

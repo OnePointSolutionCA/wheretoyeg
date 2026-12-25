@@ -1,6 +1,7 @@
 import Link from "@/components/Link";
 import type { Metadata } from "next";
 import { OUTSIDE_AREA_MESSAGE } from "@/lib/serviceArea";
+import { SITE } from "@/lib/site";
 
 // Only reached when the Get Listed form is sent without JavaScript. Never indexed.
 export const metadata: Metadata = {
@@ -14,7 +15,7 @@ const COPY: Record<string, { title: string; body: string }> = {
     body: "We check every request by hand. If your business fits WhereToYEG, we'll email you to confirm a few details before your free listing goes live.",
   },
   outside: { title: "Sorry, we can't list this business.", body: OUTSIDE_AREA_MESSAGE },
-  failed: { title: "Something went wrong.", body: "Your request was not sent. Please go back and try again in a few minutes." },
+  failed: { title: "Something went wrong.", body: `Your request was not sent. Please go back and try again in a few minutes, or email us at ${SITE.deliveryEmail}.` },
   busy: { title: "Too many requests.", body: "Please wait a few minutes and try again." },
   error: {
     title: "Something was missing.",
