@@ -58,7 +58,7 @@ Last full run, 25 Dec 2026, test copy against live: 4,306 sitemap pages, all 200
 H1s the same on all of them. 642 pages the same in full, 3,664 different only in the sponsor ad, the daily picks and one
 event that ended the day before. A build with the clock set to 24 Dec matched live on all 3,664.
 
-## Switch plan (only after Moe says yes)
+## Switch plan (Moe said yes on 25 Dec 2026: Tuesday 29 Dec 2026, 9:30 PM)
 
 Best time: a Sunday, Monday or Tuesday at 9:30 PM, Edmonton time. Clients are done for the day, the 9 PM portal queue run
 has started and can be checked, there are over 2 hours before the ads and picks change at midnight, and the first automatic
@@ -71,7 +71,7 @@ Before, on the same day, nothing visitors can see:
 
 1. Rebase, run `npm test` and `npm run build` (the normal Vercel build), build and compare the test copy once more. Then merge branch `cloudflare-static` into main.
    Vercel keeps building from main as today: wait until that deploy is green and wheretoyeg.ca still works.
-2. `npx wrangler d1 create wheretoyeg-ads`, put its id in `wrangler.jsonc` (env live), then
+2. Done on 25 Dec 2026: database `wheretoyeg-ads` made, its id is in `wrangler.jsonc` (env live). Safe to repeat:
    `npx wrangler d1 execute wheretoyeg-ads --env live --remote --file cloudflare/schema.sql`.
 3. Build with `--live`, deploy with `--env live`. Live Worker address: https://wheretoyeg.onepointsolutions-alberta.workers.dev
    It has no noindex, so do steps 3 to 10 on the same day; step 9 turns that address off.
