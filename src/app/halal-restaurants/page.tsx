@@ -131,6 +131,19 @@ export default function HalalRestaurantsPage() {
       ],
     },
     {
+      q: "Is Tim Hortons halal in Edmonton?",
+      a: "Tim Hortons does not say on its Canadian website or in its help centre that its food is halal, so we do not list it as halal. Its menu also includes bacon sandwiches. If you still want to go, check the ingredients of each item and ask the restaurant directly before you order. For coffee and a snack, see our halal cafés.",
+      links: [{ label: "Halal cafés in Edmonton", href: "/cafes-coffee-shops?amenity=Halal" }],
+    },
+    {
+      q: "Is Karahi Boys halal in Edmonton?",
+      a: "Yes. Karahi Boys calls itself a halal Pakistani restaurant on its own website. The Edmonton restaurant is at 309 Parsons Rd SW. If you need to see a certificate, ask the restaurant directly.",
+      links: [
+        { label: "Karahi Boys in Edmonton", href: "/restaurants/karahi-boys" },
+        { label: "Best Pakistani food in Edmonton", href: "/blog/best-pakistani-food-edmonton-2026" },
+      ],
+    },
+    {
       q: "Is every restaurant on this page halal certified?",
       a: "Every restaurant here is marked halal on WhereToYEG. Halal status and suppliers can change, so if certification matters to you, confirm it with the restaurant directly before you go.",
     },

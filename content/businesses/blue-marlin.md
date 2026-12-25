@@ -23,6 +23,7 @@ rating: 4.8
 review_count: 221
 price_range: "$$"
 amenities:
+  - "Halal"
   - "Dine-In"
   - "Takeout"
   - "Family Friendly"

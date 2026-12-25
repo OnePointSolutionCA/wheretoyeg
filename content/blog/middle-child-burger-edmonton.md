@@ -56,4 +56,4 @@ Open seven days a week. Sunday to Thursday, 11 AM to 9 PM. Friday and Saturday, 
 
 ## Related
 
-See the [Middle Child Burger listing](/restaurants/middle-child-burger) for photos, reviews and directions, read about [Edmonton's halal smash burger scene](/blog/edmonton-halal-smash-burgers), browse every [burger spot in Edmonton](/restaurants/burgers), or browse all [restaurants in Edmonton](/restaurants) on WhereToYEG.
+See the [Middle Child Burger listing](/restaurants/middle-child-burger) for photos, reviews and directions, read about [Edmonton's halal smash burger scene](/blog/edmonton-halal-smash-burgers), browse every [burger spot in Edmonton](/restaurants/burgers), see all [halal restaurants in Edmonton](/halal-restaurants), or browse all [restaurants in Edmonton](/restaurants) on WhereToYEG.

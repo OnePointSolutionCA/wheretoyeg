@@ -45,7 +45,7 @@ These are the "we're celebrating something" restaurants, where the meal feels li
 
 ## Halal date night
 
-Edmonton's best halal restaurants are some of its best date spots, full stop.
+Edmonton's best halal restaurants are some of its best date spots, full stop. For more choices, see our full list of [halal restaurants in Edmonton](/halal-restaurants).
 
 **[Tajine House](/restaurants/tajine-house-restaurant-moroccan-and-mediterranean-cuisine)** (4.9★, 960+ reviews) serves Moroccan and Mediterranean dishes. Slow-cooked tagines are made for sharing and lingering over.
 

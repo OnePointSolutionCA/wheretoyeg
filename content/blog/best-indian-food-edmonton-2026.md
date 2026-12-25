@@ -48,7 +48,7 @@ Many of the best "Indian" restaurants in Edmonton are actually Pakistani or Punj
 
 - **Spice levels are real.** When they ask "how spicy?" and you say "medium," know that medium at an Indian restaurant is not the same as medium at an Earls. Start mild if you're unsure: you can always ask for more heat.
 - **Lunch buffets are the best deal.** Many of these restaurants offer weekday lunch buffets for $15 to $20 that let you try a dozen dishes.
-- **Halal matters.** Most Indian restaurants in Edmonton serve halal meat: but not all. If it matters to you, ask before ordering.
+- **Halal matters.** Most Indian restaurants in Edmonton serve halal meat: but not all. If it matters to you, ask before ordering, or start with our list of [halal restaurants in Edmonton](/halal-restaurants).
 - **Naan should be fresh.** If it arrives cold or stiff, that's a red flag. Good tandoor naan comes out puffy, slightly charred, and hot enough to burn your fingers.
 
 Edmonton's Indian food scene doesn't need hype. It needs people to stop sleeping on it. These restaurants are the reason this city eats better than most.

@@ -49,6 +49,6 @@ Most Lebanese restaurants in Edmonton are halal. Confirm with each spot, especia
 
 ## Explore more
 
-Browse every [Lebanese spot](/restaurants/lebanese), every [Mediterranean restaurant](/restaurants/mediterranean), or the full [halal food guide](/blog/halal-food-guide-edmonton-2026).
+Browse every [Lebanese spot](/restaurants/lebanese), every [Mediterranean restaurant](/restaurants/mediterranean), our list of [halal restaurants in Edmonton](/halal-restaurants), or the full [halal food guide](/blog/halal-food-guide-edmonton-2026).
 
 For related guides try [best shawarma](/blog/best-shawarma-edmonton-2026), [halal meat markets](/blog/halal-meat-markets-edmonton), and [best Pakistani food](/blog/best-pakistani-food-edmonton-2026).

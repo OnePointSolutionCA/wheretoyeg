@@ -85,7 +85,7 @@ All major banks have branches everywhere. If you're new to Canada, RBC, TD, and 
 
 That's literally what WhereToYEG is for. Start here:
 
-- [Restaurants](/restaurants): filter by cuisine, neighbourhood, and halal
+- [Restaurants](/restaurants): filter by cuisine, neighbourhood, and halal, or go straight to the [halal restaurants in Edmonton](/halal-restaurants)
 - [Grocery stores](/grocery-markets): including halal markets, Asian groceries, and specialty shops
 - [Auto repair](/auto-repair): you'll need a mechanic eventually
 - [Barbers](/barbers) and [hair salons](/hair-salons): because you'll need a new one

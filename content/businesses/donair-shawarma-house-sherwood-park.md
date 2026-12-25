@@ -27,6 +27,7 @@ rating: 4.6
 review_count: 1491
 price_range: "$"
 amenities:
+  - "Halal"
   - "Dine-In"
   - "Takeout"
   - "Delivery"

@@ -59,6 +59,6 @@ It's not just about having a big table. The things that matter when you're 10+:
 
 ## Halal-friendly group dining
 
-For halal groups, **Paramount Fine Foods** handles big parties and everything is halal-certified. **Sultan Shinwari** can accommodate large groups for Pakistani/Afghan cuisine, call ahead for their group platters.
+For halal groups, **Paramount Fine Foods** handles big parties and everything is halal-certified. **Sultan Shinwari** can accommodate large groups for Pakistani/Afghan cuisine, call ahead for their group platters. You can compare more places on our list of [halal restaurants in Edmonton](/halal-restaurants).
 
 Browse all [Edmonton restaurants](/restaurants) on WhereToYEG, filter by amenity, neighbourhood, or cuisine to find the right fit.
