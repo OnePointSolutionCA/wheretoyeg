@@ -24,27 +24,32 @@ photos:
   - "/photos/heritage-hills-veterinary-clinic-g1.jpg"
   - "/photos/heritage-hills-veterinary-clinic-g2.jpg"
 rating: 4.4
-review_count: 179
+review_count: 186
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Leanne Findlay"
+    rating: 5
+    comment: |
+      I have been taking my babies here for over 15 years. New doc, Dr Marco is wonderful with the animals and a very friendly and thoughtful man. He truly cares. 😊❤️ Also love Carla, who’s been there forever. She truly loves her job. 🩷
+      Thank you to all the staff, for always being there for us, when we need you the most.
+  - name: "Maksym Romanenko"
+    rating: 5
+    comment: |
+      We are very grateful to the entire team for taking such great care of our cat, Sonya. Thank you for the successful dental procedure and for your professionalism, kindness, and attention throughout the process. The whole team was wonderful, caring, and supportive. We truly appreciate everything you have done for Sonya. Highly recommend this clinic! ❤️
+  - name: "Jess Jelles (Jess)"
+    rating: 5
+    comment: |
+      I couldn't get in to Granada for a last minute appointment, I called everywhere in Sherwood park and Heritage Hills was the only one with an open spot and even offered to call Granada for the file for my kitty. I was there less than 30 minutes later and they had received her file, read it, and were well-versed in her history. I was very impressed. The veterinarian was such a sweet man. I was clearly stressed so after he gave my kitty a treat, he disappeared and came back with a tiny Aero chocolate bar for me as a treat. It was the sweetest gesture. They made me feel heard, calm, and relaxed considering I was very worried about my kitty. They will definitely be my back up in the future :)
+  - name: "Tiffany F"
+    rating: 1
+    comment: |
+      My dog ripped his dew claw sideways and our regular vet wasn’t open and groomer was away so I took him to Heritage. They took him in the back and brought him back out with his hole leg bandaged including his paw and said he needed pain meds and antibiotic ointment. Over $300 later. Took him to his regular vet a couple days later and his groomer a few days after that (he was quite shaggy so I couldn’t see his nail) and both our vet & groomer said his dew claw was just cut short and this was a completely overboard treatment and bill. Thanks for ripping me off $300 Heritage Hills. We won’t ever be back. I would give a zero if I could. Save yourself lots of money and go to Lakeside or Granada!
   - name: "Ashley Almond"
     rating: 5
-    date: "2026-08-06"
     comment: |
       I recommend this vet to anyone who has a pet. My dog and cat have had a few surgeries and health issues and it has always been handled with top care. They treat me and my family so kindly every visit and make every step easy. They are always available to answer and questions or concerns I call with and its easy refill my pets meds and order food.
-  - name: "Tanya l"
-    rating: 5
-    date: "2026-06-05"
-    comment: |
-      I’m on my 4th the large dog in the past 20 year , I recently moved to Heritage hills vet in Sherwood park , left my vet for many reasons,
-      I have to say Dr Marco is truly one of a kind , honest and to the basics, I greatly appreciate him and the clinical staff ! So does Mj highly recommend if you need a vet go here !
-  - name: "Candace Chapman"
-    rating: 5
-    date: "2026-05-18"
-    comment: |
-      This vet came highly recommended to me and I can definitely see why. Each time I've had my dog in they go above and beyond and are always very transparent and conscious about the costs of treatment. I find them very reasonably priced compared to other vets. My dog also absolutely loves going there, which really says a lot.
 ---

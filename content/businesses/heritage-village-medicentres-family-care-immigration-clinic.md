@@ -15,57 +15,51 @@ longitude: -113.513781
 hours:
   monday: "8:30 AM–10:00 PM"
   tuesday: "8:30 AM–10:00 PM"
-  wednesday: "9:00 AM–6:00 PM"
+  wednesday: "9:00 AM–5:00 PM"
   thursday: "8:30 AM–5:00 PM"
-  friday: "8:30 AM–10:00 PM"
-  saturday: "9:00 AM–4:00 PM"
+  friday: "Closed"
+  saturday: "8:30 AM–1:00 PM"
   sunday: "Closed"
 photos:
   - "/photos/heritage-village-medicentres-family-care-immigration-clinic-g1.jpg"
   - "/photos/heritage-village-medicentres-family-care-immigration-clinic-g2.jpg"
 rating: 4.4
-review_count: 2599
+review_count: 2663
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "walk-in-clinics"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "M. Javed"
+  - name: "Jashanpreet Aulakh"
     rating: 5
-    date: "2026-08-09"
     comment: |
-      I have been a patient of Dr. Omor Bhuiyan for the past 16 years, and I cannot recommend them highly enough. Dr. Omer Bhuiyan exemplifies what it means to be a true healthcare professional.
+      I had a great experience at Heritage Village Medicentre for my immigration medical examination. Dr. Angelova was very professional, kind, and welcoming. She made the entire process comfortable and explained everything clearly. The staff were also friendly, helpful, and organized, making the appointment smooth and stress-free.
       
-      From my very first appointment, Dr. Omer Bhuiyan demonstrated a commitment to providing top-notch care. They take the time to listen attentively to my concerns and always make me feel valued and heard. Their ability to explain medical issues in a clear and understandable manner has helped me feel more informed about my health.
-      
-      One of the things I appreciate most about Dr. Omer bhuiyan is their approach to patient care. They are not only knowledgeable but also very experienced in their field, which instills confidence in me as a patient. I have always received sound medical advice tailored to my specific needs, and I feel empowered to be an active participant in my health decisions.
-      
-      Moreover, the office environment is welcoming and organized, which reflects Dr. [Last Name]'s professionalism. Appointments are scheduled efficiently, and the staff is always friendly and helpful.
-      
-      In summary, Dr. Omer Bhuiyan is an exceptional family doctor who genuinely cares about their patients' well-being. If you are looking for a healthcare provider who is attentive, knowledgeable, and supportive, I would highly recommend scheduling an appointment with Dr. [Last Name].
-      
-      Thank you, Dr. Omer Bhuiyan, for your dedication and outstanding care!
-  - name: "Kristen Hyde"
+      I truly appreciate Dr. Angelova’s professionalism and care. Highly recommend this clinic to anyone needing an immigration medical examination!
+  - name: "Ross Wheaton"
     rating: 5
-    date: "2026-08-16"
     comment: |
-      Dr. Charity Okwuosa is an amazing family physician. My mom and I enjoy our visits with her and feel as though she genuinely cares and listens to us. She is a kind person, very smart and truly a wonderful doctor to have. We are lucky! Also the front end health care staff are also incredible. They work hard and treat everyone with so much respect. Huge kudos to this clinic!
-  - name: "Galaxy"
+      I truly appreciate and value the professionalism of this doctor and the staff at the check in desk too. I’m not used to a doctor actively listening to me and asking questions that have never been addressed regarding a chronic condition I’ve been to a couple family practice doctors and several specialists.  She was thorough and didn’t rush me out the door. I have recommended her to everyone especially my family because that’s what one does is wish the best for family and friends.
+  - name: "Paula"
     rating: 5
-    date: "2026-05-24"
     comment: |
-      For over 15 years, Dr. Bhuiyan has been an exceptional family physician whose dedication, compassion, and professionalism have made a profound difference in my life and the well‑being of my family. His ability to listen attentively, explain medical concerns clearly, and provide thoughtful, evidence‑based care has always given me complete confidence in his guidance.
-      What truly sets Dr. Bhuiyan apart is his genuine concern for his patients. He never rushes appointments, always takes the time to understand the full picture, and consistently goes above and beyond to ensure the best possible outcomes. His calm manner, deep knowledge, and steady support have been invaluable through every stage of my health journey.
-      I am deeply grateful for the outstanding care he has provided over the years. It is rare to find a doctor who combines expertise, empathy, and integrity so seamlessly. Thank you, Dr. Bhuiyan, for your unwavering commitment and for being a trusted partner in my health for more than a decade.
-  - name: "Muazzam Shah"
+      I had a great experience with Dr. Okwuosa and the entire team!
+      
+      Dr. Okwuosa was kind, efficient, and took the time to explain everything clearly. The staff were also very friendly and welcoming. The wait time was not long, and I really appreciated seeing how well the staff worked together and supported one another.
+      
+      Overall, it was a very positive experience. I would definitely recommend this clinic!
+  - name: "Ewong"
     rating: 5
-    date: "2026-07-31"
     comment: |
-      The front desk staff is very courteous and cooperative. Jamica and Roma and a couple of others(sorry I forgot their names)They always welcome with a smile. All the girls at the front desk are very nice. The doctors are very experienced and very nice particularly Dr. Omor Bhuiyan and Dr Syeda Tahira. The only problem is with phone calls. The management should take steps to improve this issue. The calls are on hold for a very long time and sometimes after a long hold on the call drops. Management should change the phone system to call back option.
-  - name: "surendra acharya"
-    rating: 5
-    date: "2026-08-02"
+      So thankful to have found Dr. Stephen Enamine as my family doctor.
+      
+      Dr. Enamine is just so kind, patient and easy to talk to. Instead of rushing through the appointment, he truly took the time to listen and explain my condition.  Going in, I was so worried and stressed about my symptoms, but after hearing him explain things, a huge weight was lifted off my shoulders, and I left feeling totally at ease.  I absolutely loved how he reassuring and comfortable he made the whole experience feel. It's such a relief knowing my health is in good hands.
+      
+      The whole clinic team was friendly as well, and everything ran right on time with my appointment.  Overall, it was just an awesome experience.
+  - name: "maralee imai"
+    rating: 2
     comment: |
-      I can’t say enough good things about Dr. Stephen and the entire team. From the moment you walk through the door, the staff makes you feel genuinely welcomed, comfortable, and cared for. Dr. Stephen is exceptionally skilled, patient, and thorough taking the time to explain everything clearly and answer every question. The level of professionalism across the whole clinic is top-tier. Highly recommend Dr. Stephen to anyone looking for outstanding care!
+      I waited 75 minutes to see the doctor from the start of my appointment time.  I was asked to be there 10 minutes early and I was there 15 minutes before my appointment.  Total time at the office was 90 minutes.
+      Honestly, I know doctors are very busy but a 75 minute wait is too long.  A 30 minute wait is acceptable.  There were only 6 people in the waiting room including myself.
 ---

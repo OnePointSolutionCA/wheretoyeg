@@ -21,7 +21,7 @@ hours:
 photos:
   - "/photos/hey-i-am-yogost-3.jpg"
 rating: 4.7
-review_count: 95
+review_count: 106
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -31,33 +31,34 @@ tags: ["edmonton", "bubble-tea"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Kelsey Chow"
+  - name: "Helia"
     rating: 5
     comment: |
-      Super tasty drinks that you don't really find elsewhere in the city.
-      The drinks were very fresh and tasty. The interior space is beautiful with a modern aesthetic.
-      Our dogs were a big fan of the pup cup and it was a generous portion.
-      Yay for pup friendly places! We will be back to try more of the menu.
-  - name: "tygrabix3522"
+      Really enjoyed our drinks!
+      We ordered the Mango Mochi 🥭, Rice Yogurt with Oats 🧋, and Oreo Pearls Yogurt Slush 🍪, all at 50% sugar, and the sweetness was just right.
+      Everything tasted fresh and creamy without being too sweet. My favorite was definitely the Mango Mochi! 🥹
+      😍 The service was friendly, and our drinks came out quickly. We’ll definitely be back!
+  - name: "Chidinma Ndukwe"
+    rating: 4
+    comment: |
+      Peach mochi seems to be one of their popular drinks, I got that, didn’t like the first sip, but after a good stir, it hit the spot! The fresh mango is so refreshing and delicious, definitely my favorite, both at first sip, and afterwards.
+      I love everything about the yogurt here. Fresh, tasty and delicious.
+      
+      There’s a little construction going on inside when I visited, so might be best to do a take out. However, the ambiance and seating looks pretty minimalist, and modern.
+  - name: "Ninico"
     rating: 5
     comment: |
-      Can taste yogurt on their drink.  Chose 50% sugar and ice always with my drink.  Taste never disappoint.  Not too busy when I visited on a Sunday after lunch. Bag is optional, I chose the box instead to carry my drinks. No complaints about service.   I do not mind a little wait, flavor is guaranteed fresh.
+      I always have a great experience here, and Katherine is especially friendly and welcoming! She provides excellent customer service and always makes the visit enjoyable.
+      
+      I absolutely love their frozen yogurt bars, especially the Oreo flavour! However, I’ve noticed that the Oreo version seems to have changed recently. The Oreo pieces don’t seem to be evenly distributed throughout the bar anymore, which makes some bites taste overly rich and heavy. I personally preferred the previous version, when the flavours were more balanced.
+      
+      I really hope they consider improving the Oreo distribution or bringing back the original recipe, because it’s honestly one of my favourite treats!
   - name: "Lourdes Laco"
     rating: 5
     comment: |
       Yummy drinks and we liked the minimalist atmosphere. Awesome customer service as well!
-  - name: "Daniel Tran"
-    rating: 4
+  - name: "Sam Lai Kwan"
+    rating: 5
     comment: |
-      Visit: March 2026
-      
-      Really enjoyed the drinks here. I was able to try a bit of a drink at 100% sugar and 50% sugar and both were good!
-      
-      I had a strawberry yogurt with added purple rice at 0% sugar and 50% ice. Surprisingly it tasted okay for me! A slight sweetness and you can taste the strawberry through the yogurt. My friends didn't like it too much though. Theirs definitely had a much sweeter taste in comparison, which was also good. I think 50% is a good spot for sweetness
-      
-      Only thing I don't like so much is the price. My drink came out to about $10 as free tip for the small drink
-  - name: "Kin Yeung"
-    rating: 1
-    comment: |
-      It’s disgusting, save your money and go somewhere else! The drink is too sweet even without sugar and i don’t see them using any fresh fruits. Don’t trust the ig influencers.
+      Very yummy and they gave me some Greek yogurt for my pup too ❤️
 ---

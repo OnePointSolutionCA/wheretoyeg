@@ -23,56 +23,34 @@ hours:
 photos:
   - "/photos/hermes-plumbing-heating-service-ltd-g1.jpg"
 rating: 5.0
-review_count: 236
+review_count: 238
 amenities: []
 tags: ["edmonton", "hvac"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Heather MacLeod"
+  - name: "Ye H."
     rating: 5
-    date: "2026-07-31"
     comment: |
-      Excellent service from the first phone call to the plumbing done.
-      
-      Mindy in the office was knowledgeable, helpful and quick to respond to queries.
-      
-      Sarah was time efficient, pleasant, and very capable as a plumber.
-      
-      The quote from Hermes was cheapest of the 3 quotes I had collected for our plumbing job.
-      
-      I would recommend Hermes plumbing to others and am happy to have Sarah here any time.
-      
-      Heather MacLeod.
+      Hermes Plumbing & Heating Service LTD deserves not just a 5-star review, but double that! At first, I had doubts about whether they were trustworthy, skilled, clean, and truly serious about their work—but all of those doubts vanished into thin air.
+      The way Mindy spoke to me on the phone, treated me, and answered my questions leaves no doubt that she is a respected asset to their company, thanks to her assertive yet kind approach. Although I didn't catch the name of the technician who serviced our hot water tank—replacing the shut-off valve and installing a dirt pocket (sediment trap)—I really appreciated his friendly attitude and willingness to answer all our questions. Because of this, I highly recommend them to anyone in need of plumbing and heating services. Thumbs up!
+  - name: "Pat Wig"
+    rating: 5
+    comment: |
+      We had Hermes install a new toilet and bathroom sink and vanity. It was a fantastic experience from start to finish. We received a quote and were able to get the work scheduled quickly.
+      They sent Sarah to do the installation. She was professional, on time, friendly and did a beautiful job. The also did a great job cleaning up before she left…..I think the bathroom was cleaner after she left than when she arrived!
+      The price was fair and the bathroom looks wonderful. We will definitely continue to rely on Hermes’ for our home and would highly recommend this company and their staff.
+      Thank you Hermes.
   - name: "Richard. Scott Howell"
     rating: 5
-    date: "2026-08-08"
     comment: |
       Needed a new hot water tank. We called Wednesday. Came Thursday for estimate and installed Friday.  Very professional. Never tried to upsell actually told me a tankless system is overkill for my needs. Could have easily upselled but declined.  We will be using them for all our plumbing and heating needs.
-  - name: "Mandy Garritty"
+  - name: "Julie Howell"
     rating: 5
-    date: "2026-06-25"
     comment: |
-      I had an excellent experience with Hermes Plumbing! From start to finish, the service was professional, reliable, and top-notch. Our technician, Sarah, was incredibly friendly, efficient, and knowledgeable. She quickly diagnosed the issue, clearly explained the solution, and completed the work with great attention to detail. She was even able to troubleshoot some other plumbing issues we have been having.
-      
-      What really stood out was the quality of workmanship, prompt service, and commitment to customer satisfaction. Sarah left the work area spotless and made sure everything was functioning perfectly before she left. It's refreshing to work with a company that values professionalism and takes pride in doing the job right.
-      
-      I highly recommend Hermes Plumbing to anyone looking for trustworthy, dependable plumbing services. I'll definitely be calling them again for any future plumbing needs!
-  - name: "Maria Joines"
+      Hermes Plumbing & Heating came to my rescue when my hot water tank went down while I was away at work. The team’s professionalism was impeccable from my very first emergency phone call  right through the install the next day! The initial consult was informative and honest - much appreciated! Iris was utterly fantastic! I will be calling Hermes for all future work! Thank you for everything you did for me in such a short period of time - truly grateful! 🙏🏻
+  - name: "Robert Lipka"
     rating: 5
-    date: "2026-07-22"
     comment: |
-      Professional and friendly service.
-      Arrived on time same day!
-      Honest advice with no pressure
-      Excellent workmanship, explained  what he was doing as he worked.
-      Left everything clean
-      Fair pricing
-      
-      Hermes Plumbing & Heating is the best plumbing company I've used in Edmonton. I wouldn't hesitate to call them again!
-  - name: "Tom Moellenbeck"
-    rating: 5
-    date: "2026-01-29"
-    comment: |
-      Hermes Plumbing was recommended to us for our plumbing requirements for our renovation. At the same time as the renovation we also had them address the replacement of all our Poly B lines throughout the house. When we began I was expecting a good plumbing contractor, however what we experienced was much beyond that. The crew was very professional and very personable. The work completed was detailed and meticulous. We always felt like we were in very capable hands and when a couple of tricky items came up with our renovation, they were there right away with solutions. We are so thrilled that we were introduced to Hermes Plumbing ..... I highly, highly recommend them.
+      The team at Hermes were excellent. Right from my first call when I spoke to Iris in their office to book my appointment to when Cole arrived at our home on time to clean and check our furnaces. I will definitely be contacting your firm again when we need any plumbing or heating work! Cheers and have a great day, Robert
 ---

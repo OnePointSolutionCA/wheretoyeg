@@ -22,38 +22,32 @@ hours:
   sunday: "Open 24 hours"
 photos:
   - "/photos/himmat-auto-glass-ltd-g2.jpg"
-rating: 4.8
-review_count: 38
+rating: 4.9
+review_count: 79
 amenities: []
 tags: ["edmonton", "windshield"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Andre Mejia"
+    rating: 5
+    comment: |
+      I was travelling from out of town and broke a rear windshield, needing a replacement in the next 2 days. They responded instantly and quoted me a very affordable price and could fix it the day of.  They also cleaned the interior exceptionally well. Unreal service and experience.
+  - name: "vivek chaudhary"
+    rating: 5
+    comment: |
+      I highly recommend this shop! I absolutely love their work. The quality of service is excellent, the prices are very reasonable, and professional work. They really pay attention to detail and make sure customers are satisfied. Definitely worth visiting. Highly recommended!
+  - name: "john lloyd lavilla"
+    rating: 5
+    comment: |
+      Excellent service! Everything was installed properly, and everything is working perfectly now. Very happy with the results. Great workmanship and highly recommended!
   - name: "Dilpreet Singh"
     rating: 5
-    date: "2026-09-01"
     comment: |
       Great experience and price, called em at 1 pm on a tuesday for a driver side front window replacement, guys were here at 3:30pm at my place, were very professional and cleaned up after themselves. Highly recommend 🫡
-  - name: "Mr. Gill"
+  - name: "simran thind"
     rating: 5
-    date: "2026-06-02"
     comment: |
-      Superior quality work. I really recommend these guys for windshield change or repair. They came to my hood for my car. I really like their work. Nobody can judge the windshield is either repaired or it is new.
-      Thanks broskies….
-  - name: "ISHPREET KAUR"
-    rating: 5
-    date: "2026-06-02"
-    comment: |
-      I really recommend Himmat auto glass guys for any kind of windshield repair or replacement. My car got a stone hit and they repaired it as a new one and it is really affordable too.
-      Thank you guys
-  - name: "Cory Thompson"
-    rating: 5
-    date: "2026-07-16"
-    comment: |
-      "Had a great experience getting a new windshield installed here. The service was super fast, and the staff was friendly and professional. I'll definitely be back for any future auto glass needs!"
-  - name: "Gurmukh Mand"
-    rating: 5
-    date: "2026-07-05"
-    comment: |
-      I recommend them to everyone. I had to get windshield replaced on my Chevy Cruze got quoted from different shops but they were reasonably priced and their service is top class.
+      Great service from start to finish.The staff were friendly, professional and very helpful. My windshield was replaced quickly and the workmanship was excellent. Everything was clean and done properly and the whole process was hassle free.
+      I highly recommend this auto glass company. 5star service all around!
 ---

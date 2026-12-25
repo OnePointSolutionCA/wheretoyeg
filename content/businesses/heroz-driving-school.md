@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/heroz-driving-school-1.jpg", "/photos/heroz-driving-school-2.jpg", "/photos/heroz-driving-school-3.jpg"]
 rating: 4.9
-review_count: 628
+review_count: 643
 price_range: "$$"
 amenities:
 
@@ -28,34 +28,31 @@ tags: ["edmonton", "driving-school"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "miguel possi"
+  - name: "Chibueze Ogbonnaya"
     rating: 5
     comment: |
-      My experience was truly excellent. Koffi was very professional during the lessons and training sessions. He demonstrated great patience and motivated me a lot by giving me advice to succeed. And yes, I passed my category 5 driving test! I highly recommend the Heroz driving school. A big thank you again!
-  - name: "Maryan Podilnyak"
+      "Huge shoutout to Heroz driving school and my instructor, Koffi Allangba for helping me become a confident, safe driver. Lessons were always on time, well-paced, and focused on practical habits rather than just memorizing steps for the test. The communication around scheduling was easy, the car was clean and comfortable, and the guidance made a big difference in how ready I felt for the road. Highly recommend!"
+      Thank you so much mr Koffi Allangba,I am grateful.
+  - name: "Peniel Agoua"
     rating: 5
     comment: |
-      I had an amazing experience with Hero’s Driving School! My instructor, Riz, was awesome. He was friendly, funny, and made every lesson enjoyable while explaining everything clearly and making sure I understood each skill.
-      
-      He was very patient, gave great tips, and made me feel confident behind the wheel. I highly recommend Hero’s Driving School, especially Riz. Thanks for making learning to drive such a great experience!
+      I had an excellent experience! A special thanks to Mr. Koffi Allangba, who guided me throughout the process with great professionalism, patience, and kindness. He was always helpful, supportive, and willing to answer my questions. His guidance made my experience smooth and enjoyable. I truly appreciate his dedication and highly recommend this place. Thank you again, Mr. Allangba, for your outstanding support!
   - name: "shanti youmbi"
     rating: 5
     comment: |
       I highly recommend Hero's Driving School! My instructor, Koffi, was patient, professional, and very knowledgeable. He explained everything clearly, helped me build my confidence, and made sure I was well prepared for my Class 5 road test. Thanks to his excellent teaching, I passed my Class 5 successfully! If you're looking for a great driving instructor, Koffi is definitely the right choice. Thank you for all your support!
-  - name: "Deniz Koç"
+  - name: "Lucius K."
     rating: 5
     comment: |
-      I had an excellent experience with Heroz Driving School (Callingwood) and my instructor, Sim. Thanks to his guidance and support, I passed my Class 5 road test.
+      I couldn't be happier to share that I passed my Class 5 road test and officially have my driver’s license, and I owe a huge thanks to Koffi!
       
-      Sim was patient, professional, and very knowledgeable throughout the entire process. He took the time to explain things clearly, helped me correct bad habits, and made sure I understood not just what to do, but why it was important. His feedback was always constructive and helped build my confidence behind the wheel.
+      From day one, Koffi was an exceptionally knowledgeable and thorough instructor. He knows the road rules inside and out and gave me practical, invaluable tips that made a real difference during the actual exam. His coaching on tricky maneuvers, parallel parking, and hazard perception gave me the exact confidence I needed to succeed.
       
-      The lessons were focused, well organized, and tailored to what I needed to improve. The mock road test and practical tips were especially helpful in preparing me for the actual exam.
+      If there’s one small caveat, it’s that Koffi takes driving safety extremely seriously—so whenever I made a mistake, his immediate reaction could be a bit sharp or stern. While his attitude in those specific moments felt a little intense, it quickly became clear that it came from a genuine desire to keep me safe and make sure I didn't repeat those errors on test day.
       
-      I appreciated that Sim emphasized safe driving habits and defensive driving, not just passing the test. I left the program feeling much more confident and prepared as a driver.
-      
-      I highly recommend Heroz Driving School and Sim to anyone looking for quality driver training and road test preparation. Thank you for helping me achieve my goal and pass my road test!
-  - name: "Rostand Kamta"
+      Ultimately, his tough and sharp guidance paid off completely. If you want an instructor who will truly prepare you to pass your Class 5 test on the first try, Koffi is your guy!
+  - name: "miguel possi"
     rating: 5
     comment: |
-      I’m very satisfied with the training I received from Koffi. Thanks to his professionalism, patience, and valuable guidance, I successfully passed my Class 5 road test. I highly recommend him to anyone preparing for their Class 5 driving test. Thank you again, Koffi!
+      My experience was truly excellent. Koffi was very professional during the lessons and training sessions. He demonstrated great patience and motivated me a lot by giving me advice to succeed. And yes, I passed my category 5 driving test! I highly recommend the Heroz driving school. A big thank you again!
 ---

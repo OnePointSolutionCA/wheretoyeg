@@ -23,7 +23,7 @@ photos:
   - "/photos/hi-tea-g1.jpg"
   - "/photos/hi-tea-g2.jpg"
 rating: 5.0
-review_count: 132
+review_count: 138
 amenities:
   - "Dine-In"
   - "Takeout"
@@ -34,7 +34,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Harshavardhan reddy Kandula"
     rating: 5
-    date: "2026-06-14"
     comment: |
       Recently, I came across this hidden gem called HI TEA, and honestly, I went in with zero expectations. To my surprise, it turned out to be a fantastic spot for bubble tea.
       
@@ -43,27 +42,22 @@ reviews:
       I tried the Mango Bubble Tea, and it was delicious fresh, flavorful, and perfectly balanced in sweetness. Definitely one of the better bubble teas I’ve had recently.
       
       If you’re looking for affordable and tasty bubble tea, this place is definitely worth checking out. Highly recommended! 😋👍
-  - name: "Trecian"
+  - name: "Darcy Semeniuk"
     rating: 5
-    date: "2026-07-03"
     comment: |
-      Clean store and quick service. The man at the counter is polite and takes time to answer questions and provides recommendations. The drinks are affordable and the cups are durable and sturdy.
-  - name: "Chippy George"
+      Amazing service, fantastic prices, and outstanding quality! This place is a true hidden gem in the area. You can really tell they care about their customers and take pride in what they offer. The experience is excellent from start to finish, making it easy to see why people keep coming back. Once you try it, you’ll understand what makes this place so special—and trust me, you’ll definitely want to return! Highly recommended!
+  - name: "Mischa Haub"
     rating: 5
-    date: "2026-07-17"
     comment: |
-      Great variety of drinks, very welcoming staff, and everything tasted amazing. Loved the QQ Passion Fruit...
-  - name: "Wilson"
+      10/10 boba spot! I believe it’s the best boba place on the south side! I love the mango green tea it’s super good and refreshing also comes with mango pieces which I love! Lots of selection of drinks, it’s clean and the person at the front desk is always so friendly and nice! It is also slightly cheaper than other places which is a plus! It also has student discounts and stuff which is pretty cool! I love to come here and get myself a treat on a hard day! The boba always brings me joy! So 10/10 I would recommend!
+  - name: "Maxine Oco"
     rating: 5
-    date: "2026-08-29"
     comment: |
-      This shop serves the best‑value bubble tea in the SW area. The brown sugar milk tea is my favorite. I’ll definitely visit again.
-  - name: "Izabela Saikaly"
+      What a fantastic bubble tea find !! Such a variety of flavours to choose from. You can tell that the owner puts all his passion into his work- every detail from the cups to the efficiency to the taste :) Will definitely be a new go-to place for me!
+  - name: "Danny M"
     rating: 5
-    date: "2026-02-21"
     comment: |
-      Absolutely the BEST bubble tea in the city.
-      My son went in for a brown pearl sugar and it was so good, we went back in to try a fruity one. Great prices as well.
-      The owner is extremely friendly.
-      Our new fave :).
+      Always tasty and delicious me and my family always come here to try new flavors of the milk smoothies. I love the Taro slush!!
+      
+      Still amazing, still love this place! if you love Bubble Tea check it out!
 ---

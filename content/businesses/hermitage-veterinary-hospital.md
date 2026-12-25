@@ -24,39 +24,34 @@ photos:
   - "/photos/hermitage-veterinary-hospital-g1.jpg"
   - "/photos/hermitage-veterinary-hospital-g2.jpg"
 rating: 4.5
-review_count: 993
+review_count: 1020
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "veterinarians"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "lu yanning"
+  - name: "andrealowthers"
     rating: 5
-    date: "2026-05-05"
     comment: |
-      Highly recommend Dr. Kayla!
-      
-      She was extremely patient, thorough, and considered all possible causes for my cat’s condition. I really appreciated how careful and thoughtful she was with medication, making sure the treatment plan was safe and appropriate. I felt very reassured by her professionalism and kindness.
+      Dr Boddington offered exceptional care and gave an easy to understand narrative while she was doing a comprehensive exam of eyes, ears, heart sounds, knees and hips.
+      Rambo is pretty squirmy and she did most of her exam on the floor for his comfort and safety.
+      She took samples from a small growth on his side, examined them under the microscope while we were waiting and gave us the good news that there was no sign of anything concerning.
+      Vet techs and front staff are always a perfect mix of friendly and professional.
+  - name: "Jody Reid"
+    rating: 5
+    comment: |
+      Dr. Boddington is absolutely wonderful! She is patient, kind, compassionate, and genuinely cares about the animals she treats. She takes the time to sit with you, listen to your concerns, and thoroughly discuss what is best for your pet without ever making you feel rushed. It is such a comfort to have a veterinarian who truly understands how much our pets mean to us. I am so grateful to have found her and will definitely be bringing all of my animals to her from now on. I highly recommend her!
   - name: "Dionne Shiloff"
     rating: 5
-    date: "2026-06-15"
     comment: |
       I have 4 dogs , honestly all of them have no real problems going to see the Doctor Haas. She is absolutely fantastic with my dogs My one dog happens to be excited to go. 2 were booked in for vaccination and she took the 3rd one with no issues at all. Thank you for accommodating us , and of course them. You are greatly appreciated.
-  - name: "Pink Lady"
+  - name: "Janaya Kenyon"
     rating: 5
-    date: "2026-06-25"
     comment: |
-      All staff are very caring and empathetic. We have had our dogs seeing Dr. Wells and she is absolutely 💯!!! Doesn't order unnecessary tests and is very efficient in getting answers as quickly as possible. We recently had our senior dog in for a Uti and then about 2 days later lost our rabbit 🐇to unknown causes . We phoned about cremation services and came in within 1 hr with our bunny. Both situations were made much easier due to all staffs caring nature!!
-      We cant thank you enough.
-  - name: "Dana Hunter"
-    rating: 4
-    date: "2026-09-02"
-    comment: |
-      We took our two one year old kittens to this vet for vaccinations. It was just shy of 500$ The vet was pretty good. I find the vets are not as thorough in Alberta with their physical examination of the animals as in Ontario but still.. I would have given a 5 star however when I called the front desk they advised what would be done at the appointment apparently nail clippings were included and neither pets nails was clipped. If the service is included it should be done Im sure it would've been worked into the charge.
-  - name: "Syd Maciocha"
+      Fantastic vet office. Able to get my dog in on short notice. Did a thorough exam even though we were just there for an ear infection. Love that they were open on a Sunday!! In and out fairly quickly! Over all great experience.
+  - name: "Claire Budnarchuk"
     rating: 5
-    date: "2026-03-17"
     comment: |
-      We have been using Hermitage Vet for over 40 years. During that time the doctors and staff have turned over a number of times, BUT the care of our pets has always been top notch. The staff, from the receptionist to the medical assistants are always friendly and answer any questions you have. You can tell that the doctors care for and want what's best for your pet. Highly recommend them and will continue to rely them for the care of our pack.
+      I can’t say enough about Dr. Boddington and the entire team at Hermitage Vet. Lupe has always received wonderful care, even when he makes sure the whole clinic knows he’s arrived with his anxious little cries! Everyone is always so patient and gentle with him. Thank you all for making sure my boy is so well looked after. Your kindness and care never go unnoticed, and I wouldn’t trust him with anyone else!
 ---

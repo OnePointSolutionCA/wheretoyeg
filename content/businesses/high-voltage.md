@@ -23,7 +23,7 @@ photos:
   - "/photos/high-voltage-g1.jpg"
   - "/photos/high-voltage-g2.jpg"
 rating: 4.6
-review_count: 1203
+review_count: 1226
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -34,32 +34,42 @@ tags: ["edmonton", "greek"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Karan malhi"
+  - name: "Grey Ape"
     rating: 5
-    date: "2026-05-20"
     comment: |
-      I’ve been coming here for almost a couple of years now, and they honestly have one of the best donairs I’ve ever had. The food is always fresh, tasty, and worth the drive.
-      The only downside is that lately there have been a few times when they were unexpectedly closed or out of certain meats/items. Driving all the way there for lunch and finding out they’re closed can be pretty disappointing and misleading.
-      That being said, the food is so good that I’ll still keep coming back no matter what. Definitely worth trying if you love a good donair.
-  - name: "Jennifer Smith"
-    rating: 4
-    date: "2026-07-26"
+      My wife had many friends recommend this place and this was our first time going. Staff were friendly and helpful understanding the options and making suggestions of items to try.
+      
+      We got the reg sized Hog 2.0 with the milder 2 alarm hot sauce & Tzatziki and the NY donair with the blue spicy sauce - both with all the veg except olives. They were grilled and crispy with seasonings and corse salt on the outside that gave a satisfying flavor punch - Amazing! New favorite donair location!
+  - name: "Phat Boy"
+    rating: 2
     comment: |
-      After much hype online regarding this place. My hubby and I decided to try. I give 5 stars to the food for sure. Donairs are done differently here and they taste amazing!
-      Service..ok well the guy working..tall has a beard. Well..im not sure if its an act or he really is rude. The guy in front of us asked for double meat..and its like he was mad..cause he told the guy he should have said something earlier..though it definitely wasnt too late. I went to tell him what toppings I wanted and I guess he was wanting to do my husbands first cuz he said "ok well I guess we are doing urs first then" . I also dont like how u cant see them assembling it and then they have this alcove thing where they finish it...but u cant see them or ur food. I dunno maybe I'm just being overly cautious.  The restaurant was quite dirty too. And he kept barking orders at the younger kid working there like some drill sergeant.  Anyways despite the staff and cleanliness..cuz I took it to go anyway. I would eat there again.  Their wild west BBQ sauce is very good!
-  - name: "Ryan Spotowski"
+      Definitely not your typical Donair. Tried this place because of all the recommendations but, unfortunately,it didn’t hit for me! I found the meat was cut too thick(making it more of a chewy texture), didn’t like how it was grilled into a flat sandwich and definitely didn’t like the seasoning on the outside of the pita…overpowered the taste of the Donair. Staff were friendly and fast and there are a lot of unique options to choose from. Give them a go if you’d like to try a different version of Donair.
+  - name: "Big Filz"
+    rating: 2
+    comment: |
+      Thought I try this place out. Guy making donair is sarcastic rude and snappy.  Customer service is lacking.  Food was ok, not enough meat or sauce.  Placed smelled like Donair’s (no surprise) poor ventilation my clothes smelled like a donair shop had to throw them in the wash.  The guy at checkout was super nice and friendly he was great.
+  - name: "Michelle"
     rating: 5
-    date: "2026-06-08"
     comment: |
-      Always a great place for lunch. The wrap was filling and rich. Recommended.
-  - name: "Jeremie Matte"
+      Wow! First time trying a donair from this establishment, and the first thing I had to do afterward was write a review. Hands down, the BEST donair I’ve ever had in my life!
+      
+      Everything was done right. I loved the flattened, grilled, panini-style donair, especially whatever delicious seasoning they sprinkle on the outside. It was hot, slightly crispy, and the pressed preparation meant the toppings were evenly distributed in every single bite. Such a great touch!
+      
+      The sweet sauce was also a little different than what I’m used to. It leans more toward the tangy side of sweet, but I genuinely enjoyed it!
+      
+      And the meat… wow! They must use a different distributor than the other donair shops around Edmonton, because the flavour was noticeably different from anything I’ve had elsewhere. Between the meat itself and the unique cooking and preparation style, the entire experience was something special.
+      
+      Got it as take-out and drove all the way home, about 15-20 minutes away. The Donair was still extremely hot & fresh. I absolutely loved it! I have a feeling it’s going to be very hard to enjoy a donair anywhere else moving forward. That was easily the best donair I’ve ever eaten, and trust me, I’ve eaten A LOT over the years. I’ll definitely be back!
+  - name: "ang ee"
     rating: 5
-    date: "2026-05-29"
     comment: |
-      This is quite literally the best donair I've ever eaten and I love my donairs so ive eaten a lot. Me and my buddy stopped in here for a quick bite before a concert and were totally blown away by how good it was, also the dude that served us was a real sweetheart
-  - name: "Dave Gates"
-    rating: 5
-    date: "2026-09-04"
-    comment: |
-      Awesome grilled wrap, spicy and perfect. Also was tucked into a little pocket so it didn’t leak all over you. 10/10, would recommend
+      The food here is delicious tho I only ever get a gyro - either the New York (seen in my photos from today’s visit) or the chicken.
+      
+      The toasted and pressed seasoned wrap is chefs kiss 👌I wish they sold the seasoning!
+      
+      Contrary to some of these other reviews, the staff, when I’ve been in, have always been friendly and pleasant.
+      
+      The only reason I took one star off the atmosphere is that during peak rush times, they are extremely busy so it can make parking a bit tricky as their lot is small and you may be waiting in line for a bit.
+      
+      The food is worth it tho! Go when it’s quieter if you don’t want to wait.
 ---

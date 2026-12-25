@@ -24,13 +24,25 @@ photos:
   - "/photos/her-gymvmt-fitness-club-whitemud-g1.jpg"
   - "/photos/her-gymvmt-fitness-club-whitemud-g2.jpg"
 rating: 4.5
-review_count: 1151
+review_count: 1152
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "gyms"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Ravneet Maan"
+    rating: 1
+    comment: |
+      Extremely disappointed with GYMVMT, especially with Ruban, who signed me up for my membership.
+      
+      As a first-time gym member, I expected genuine guidance. Instead of explaining the monthly membership option, she pushed me towards a yearly contract without properly explaining the policies, additional fees or cancellation conditions. Her attitude was overconfident, and I felt her main priority was making a sale for her own benefit rather than helping a new customer make an informed decision.
+      
+      After my car accident, I was physically unfit to attend the gym. I froze my membership, and they extended my contract without informing me about the change to my membership end date. Even after submitting my cancellation notice, they continue to deduct additional charges.
+      
+      Such unprofessional and money-minded behaviour is extremely disappointing. It feels like collecting money matters more to them than customer satisfaction or someone’s medical circumstances.
+      
+      I would never recommend this gym, especially to first-time members. Be very careful before signing anything.
   - name: "Purplepineapple"
     rating: 1
     comment: |
@@ -49,14 +61,4 @@ reviews:
     rating: 5
     comment: |
       Loving my experience here so far - the facilities and equipment are always clean and well-maintained and the staff are so lovely and supportive. I’ve been able to get variety in my workouts through the classes (shoutout to yoga instructor Chi!) and by participating in group personal training with Sam, who has helped me gain confidence and learn new techniques and movements to incorporate into my routines. For the first time, I look forward to the gym!
-  - name: "Arashdeep Kaur"
-    rating: 5
-    comment: |
-      I absolutely love this gym! It provides a safe, welcoming, and non-judgmental environment, especially because it is exclusively for women. It makes working out feel comfortable and helps you focus on yourself without feeling intimidated.
-      
-      The gym has all the equipment you need, and I really appreciate that they offer complimentary sessions to teach you how to use the equipment properly, along with personal training sessions to help guide you in the right direction.
-      
-      What really stands out is the effort they put into understanding you as an individual during the sign-up process. They take the time to learn about your overall lifestyle, fitness goals, and well-being rather than simply focusing on working out. You can tell they genuinely care about helping women build healthy habits and feel confident in their fitness journey.
-      
-      I highly recommend this gym to any woman looking for a supportive, comfortable, and encouraging place to work on her health and fitness!
 ---

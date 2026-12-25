@@ -16,32 +16,33 @@ photos:
   - "/photos/heritage-park-g1.jpg"
   - "/photos/heritage-park-g2.jpg"
 rating: 4.5
-review_count: 423
+review_count: 433
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "outdoor"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Steve Mihaichuk"
+    rating: 5
+    comment: |
+      Trunk or treat was a huge success lots of treats and info, small petting zoo was a hit and the haunted house had everyone enjoying the spooky season
+      See you next year for sure
+  - name: "Arun Mathew"
+    rating: 5
+    comment: |
+      Wonderful ambience for events around 500+ people both indoor and outdoor can be utilised, with good number of parking.
+  - name: "Lance Cardinal"
+    rating: 5
+    comment: |
+      Beautiful space for public events, plus you can visit the lovely town of Stony Plain
   - name: "Nick"
     rating: 5
-    date: "2025-11-24"
     comment: |
       Recently went to Heritage Park for the True North Grappling Championship and was impressed with the venue. It was my first time visiting Heritage Park and it surpassed my expectations. Beautiful facility, clean and the staff that I interacted with on my way in and out of the event were very welcoming.
   - name: "Kwokman Ng"
     rating: 5
-    date: "2024-09-21"
     comment: |
       Date: Sept 21/24
       We went there every year for craft show. Many good and talent vendors. We enjoyed it very much. This time we bought those hand made beautiful 3D cards and decorative pumpkins.
-  - name: "Brian Thostenson"
-    rating: 5
-    date: "2024-12-05"
-    comment: |
-      Beautiful facility. Staff always helpful with our set up and tear down. Thanks from Quick Sit Seating Ltd. If you are looking for a place to hold an event give them a shout. If you require seating give us a call.
-  - name: "Hotwheelskd"
-    rating: 5
-    date: "2025-12-10"
-    comment: |
-      Exclent facility, very clean and well layed out.
 ---

@@ -10,16 +10,16 @@ neighborhood: "Edmonton"
 phone: "(587) 982-2998"
 google_maps_url: "https://maps.google.com/?cid=532876611062170195&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "12:00 PM–9:30 PM"
-  tuesday: "12:00 PM–9:30 PM"
-  wednesday: "12:00 PM–9:30 PM"
-  thursday: "12:00 PM–9:30 PM"
-  friday: "12:00 PM–9:30 PM"
-  saturday: "12:00 PM–9:30 PM"
-  sunday: "12:00 PM–9:30 PM"
+  monday: "4:00 PM–8:00 PM"
+  tuesday: "4:00 PM–8:00 PM"
+  wednesday: "4:00 PM–8:00 PM"
+  thursday: "4:00 PM–8:00 PM"
+  friday: "4:00 PM–8:00 PM"
+  saturday: "4:00 PM–8:00 PM"
+  sunday: "4:00 PM–8:00 PM"
 photos: ["/photos/hibachi-house-food-truck-1.jpg", "/photos/hibachi-house-food-truck-2.jpg", "/photos/hibachi-house-food-truck-3.jpg"]
 rating: 4.8
-review_count: 49
+review_count: 76
 price_range: "$"
 amenities:
   - "Halal"
@@ -30,6 +30,14 @@ tags: ["edmonton", "uyghur", "halal"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Levi Hornak"
+    rating: 5
+    comment: |
+      Great food. Dont be afraid to eat here if you have an allergy. They know the ingredients and will let you know if there is something you cannot have. Very kind and excellent tasting food.
+  - name: "Albert Ho Si"
+    rating: 5
+    comment: |
+      Always love the food here! They are extremely generous as well. Best teppanyaki in the city! Thanks for the unexpected free pop and spring rolls :)
   - name: "Jamie Oram"
     rating: 5
     comment: |
@@ -38,16 +46,8 @@ reviews:
     rating: 5
     comment: |
       I learnt about this place on some Facebook page. First time tried on Aug 17, 2026. We tried a few of their food items shrimp/beef platters/spring rolls. Everything was so fresh and tasty. The serving staff was very accommodating and friendly. I do not reside close to this place but it is worth to drive down here to try some unique food items.
-  - name: "YEGHalalFoodie"
+  - name: "RYAN H"
     rating: 5
     comment: |
-      Delicious Japanese Teppanyaki Grill. Halal. Lots of protein options to choose from. A great addition to Edmonton Halal Food Scene
-  - name: "Mohamed Hussein"
-    rating: 5
-    comment: |
-      Great food and great service. First visiting today and was quite impressed with the food and service was offered a complimentary drink as well, which  appreciated !
-  - name: "nath tagalog"
-    rating: 5
-    comment: |
-      We ordered the beef poutine, hibachi shrimp and hibachi combo shrimp and salmon. It was amazing and will be back for more to try out the other menus!
+      Pretty good food, just abit overpriced in my opinion. My thought process has always been food trucks have less overhead than restaurants so you would expect it to be cheaper. Other than that, the food is actually very good and came out very quick.
 ---
