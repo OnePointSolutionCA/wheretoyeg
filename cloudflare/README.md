@@ -58,13 +58,13 @@ Last full run, 25 Dec 2026, test copy against live: 4,306 sitemap pages, all 200
 H1s the same on all of them. 642 pages the same in full, 3,664 different only in the sponsor ad, the daily picks and one
 event that ended the day before. A build with the clock set to 24 Dec matched live on all 3,664.
 
-## Switch plan (Moe said yes on 25 Dec 2026: Tuesday 29 Dec 2026, 9:30 PM)
+## Switch plan (Moe said yes on 25 Dec 2026: Sunday 27 Dec 2026, 9:30 PM)
 
 Best time: a Sunday, Monday or Tuesday at 9:30 PM, Edmonton time. Clients are done for the day, the 9 PM portal queue run
 has started and can be checked, there are over 2 hours before the ads and picks change at midnight, and the first automatic
 build (after the 4 AM refresh) is checked the next morning. Not on a Wednesday: the weekly events refresh publishes on
-Thursday at 5 AM. No other session may push to main that evening. First choice Tuesday 29 Dec 2026, second choice Tuesday
-5 Jan 2027, at the latest Monday 18 Jan 2027 (Vercel prices change on 21 Jan). Steps 1 to 7 are done that afternoon; Moe is
+Thursday at 5 AM. No other session may push to main that evening. Date: Sunday 27 Dec 2026, fallback Tuesday
+29 Dec 2026, at the latest Monday 18 Jan 2027 (Vercel prices change on 21 Jan). Steps 1 to 7 are done that afternoon; Moe is
 needed for step 4 (about 15 minutes) and should be reachable from 9:30 to 10:30 PM.
 
 Before, on the same day, nothing visitors can see:
