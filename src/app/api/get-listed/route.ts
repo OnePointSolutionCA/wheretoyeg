@@ -86,6 +86,12 @@ export async function POST(req: Request) {
     if (!city) return answer(400, { error: "City or town is required." });
     if (!postal) return answer(400, { error: "Postal code is required." });
 
+    // Needed to make a listing without asking again (Moe 2026-12-24). Same limits as GetListedForm.
+    if (!category) return answer(400, { error: "Please pick a category, or Not sure." });
+    if (businessPhone.replace(/\D/g, "").length < 10) return answer(400, { error: "Business phone with the area code is required." });
+    if (description.length < 20) return answer(400, { error: "Please tell us what the business does, in a sentence or two." });
+    if (!hours) return answer(400, { error: "Business hours are required. You can write By appointment." });
+
     // Edmonton and surrounding area only (Moe 2026-12-21). Outside requests get a message and no email.
     const area = checkServiceArea(city, postal);
     if (!area.ok) {

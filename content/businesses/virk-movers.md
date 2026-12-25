@@ -8,19 +8,19 @@ description: "Virk Movers is an Edmonton moving company based on Parsons Road SW
 address: "560 Parsons Rd SW, Edmonton, AB T6X 1N4"
 neighborhood: "South Edmonton"
 phone: "(825) 865-9005"
-email: "virkmovingedmonton@gmail.com"
+email: "info@virkmovers.ca"
 website: "https://virkmovers.ca/"
 google_maps_url: "https://maps.google.com/?cid=10962268596319925615"
 latitude: 53.4282314
 longitude: -113.4813061
 hours:
-  monday: "Open 24 hours"
-  tuesday: "Open 24 hours"
-  wednesday: "Open 24 hours"
-  thursday: "Open 24 hours"
-  friday: "Open 24 hours"
-  saturday: "Open 24 hours"
-  sunday: "Open 24 hours"
+  monday: "7:00 AM–9:00 PM"
+  tuesday: "7:00 AM–9:00 PM"
+  wednesday: "7:00 AM–9:00 PM"
+  thursday: "7:00 AM–9:00 PM"
+  friday: "7:00 AM–9:00 PM"
+  saturday: "7:00 AM–9:00 PM"
+  sunday: "Closed"
 photos: []
 rating: 4.8
 review_count: 302

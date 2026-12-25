@@ -18,7 +18,7 @@ const COPY: Record<string, { title: string; body: string }> = {
   busy: { title: "Too many requests.", body: "Please wait a few minutes and try again." },
   error: {
     title: "Something was missing.",
-    body: "Please go back and check your business name, your name, your email, the street address, the city and the postal code.",
+    body: "Please go back and check the address, the postal code, the category, the business name and phone, what you do, your hours, your name and your email.",
   },
 };
 

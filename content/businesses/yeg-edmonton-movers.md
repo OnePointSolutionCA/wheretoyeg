@@ -5,13 +5,13 @@ category: "moving-storage"
 subcategory: "moving"
 tier: "featured"
 description: ""
-address: "4924 93 Ave NW, Edmonton, AB T6E 3N9"
+address: "4905 72 Ave NW, Edmonton, AB T6B 2M6"
 neighborhood: "Edmonton"
 phone: "(587) 442-3322"
 website: "https://www.yegedmontonmovers.ca/?utm_source=gmb&utm_medium=click&utm_campaign=gmb_listing"
 google_maps_url: "https://maps.google.com/?cid=857982553754763645&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-latitude: 53.530653
-longitude: -113.415828
+latitude: 53.5080066
+longitude: -113.4169091
 hours:
   monday: "Open 24 hours"
   tuesday: "Open 24 hours"

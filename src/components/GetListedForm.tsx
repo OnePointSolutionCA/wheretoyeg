@@ -32,10 +32,19 @@ const REQUIRED_MESSAGES: Record<string, string> = {
   address: "Please enter the street address.",
   city: "Please pick your city or town.",
   postalCode: "Please enter your postal code.",
+  subcategory: "Pick the closest one, or Not sure.",
   businessName: "Please enter the business name.",
+  businessPhone: "Please enter the phone number customers should call.",
+  description: "Please tell us what you do, in a sentence or two.",
+  hours: "Please enter your hours, or write By appointment.",
   contactName: "Please enter your name.",
   email: "Please enter an email we can reply to.",
 };
+
+// More answers are required since 2026-12-24 (Moe), so a listing can be made without asking again.
+// The same limits are checked in /api/get-listed.
+const PHONE_DIGITS = 10;
+const DESCRIPTION_MIN = 20;
 
 const field =
   "w-full rounded-xl border border-line bg-white px-4 py-3 text-base text-teal focus:border-coral focus:outline-none focus:ring-2 focus:ring-coral/20 aria-[invalid=true]:border-coral";
@@ -63,7 +72,6 @@ export function GetListedForm({ categories }: { categories: FormCategory[] }) {
   const [city, setCity] = useState("");
   const [postalCode, setPostalCode] = useState("");
   const [category, setCategory] = useState("");
-  const [subcategory, setSubcategory] = useState("");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [serverError, setServerError] = useState("");
@@ -112,6 +120,16 @@ export function GetListedForm({ categories }: { categories: FormCategory[] }) {
     if (key === "where" && !next.postalCode && postalCode && !outside && !isPostalFormat(postalCode)) {
       next.postalCode = "Please enter a full postal code, like T5J 0N3.";
     }
+    if (key === "business") {
+      const value = (name: string) => (st.querySelector<HTMLInputElement | HTMLTextAreaElement>(`[name="${name}"]`)?.value ?? "").trim();
+      const phone = value("businessPhone");
+      if (!phone) next.businessPhone = REQUIRED_MESSAGES.businessPhone;
+      else if (phone.replace(/\D/g, "").length < PHONE_DIGITS) next.businessPhone = "Please enter the full number with the area code.";
+      const about = value("description");
+      if (!about) next.description = REQUIRED_MESSAGES.description;
+      else if (about.length < DESCRIPTION_MIN) next.description = "Please add a little more, a sentence or two is enough.";
+      if (!value("hours")) next.hours = REQUIRED_MESSAGES.hours;
+    }
     if (key === "category" && !category) next.category = "Pick the closest one, or Not sure.";
     setErrors((prev) => {
       const kept = { ...prev };
@@ -119,8 +137,8 @@ export function GetListedForm({ categories }: { categories: FormCategory[] }) {
       delete kept.category;
       return { ...kept, ...next };
     });
-    const firstBad = Object.keys(next)[0];
-    if (firstBad) st.querySelector<HTMLElement>(`[name="${firstBad}"]`)?.focus();
+    // First problem in page order, not in the order it was found.
+    [...st.querySelectorAll<HTMLInputElement>("[name]")].find((el) => next[el.name])?.focus();
     return Object.keys(next).length === 0 && !(key === "where" && outside);
   }
 
@@ -275,7 +293,7 @@ export function GetListedForm({ categories }: { categories: FormCategory[] }) {
             {[...categories.map((c) => c.name), NOT_SURE].map((name) => (
               <label key={name} className={chip}>
                 <input type="radio" name="category" value={name} required className="sr-only"
-                  onChange={() => { setCategory(name); setErrors((p) => ({ ...p, category: "" })); picked("category"); }} />
+                  onChange={() => { setCategory(name); setErrors((p) => ({ ...p, category: "", subcategory: "" })); picked("category"); }} />
                 <span>{name}</span>
               </label>
             ))}
@@ -293,16 +311,18 @@ export function GetListedForm({ categories }: { categories: FormCategory[] }) {
           <fieldset ref={(el) => { stepRefs.current.type = el; }} hidden={hidden("type")}
             onPointerDown={() => { pointerPick.current = Date.now(); }}>
             <legend tabIndex={-1} className={legendCls}>
-              {STEP_TITLES.type} <span className="block text-sm font-normal text-teal-500">{category}. Optional, pick the closest one.</span>
+              {STEP_TITLES.type} <span className="block text-sm font-normal text-teal-500">{category}. Pick the closest one, or Not sure.</span>
             </legend>
             <div key={category} className="flex flex-wrap gap-2">
               {[...subs, NOT_SURE].map((name) => (
                 <label key={name} className={chip}>
-                  <input type="radio" name="subcategory" value={name} className="sr-only" onChange={() => { setSubcategory(name); picked("type"); }} />
+                  <input type="radio" name="subcategory" value={name} required className="sr-only"
+                    onChange={() => { setErrors((p) => ({ ...p, subcategory: "" })); picked("type"); }} />
                   <span>{name}</span>
                 </label>
               ))}
             </div>
+            <FieldError id="subcategory" msg={errors.subcategory} />
           </fieldset>
         ) : null}
 
@@ -316,21 +336,24 @@ export function GetListedForm({ categories }: { categories: FormCategory[] }) {
           </label>
           <div className="grid gap-4 sm:grid-cols-2">
             <label className="block">
-              <span className={label}>Website <span className={optional}>(optional)</span></span>
+              <span className={label}>Website <span className={optional}>(if you have one)</span></span>
               <input name="website" type="text" inputMode="url" autoComplete="url" className={field} placeholder="yourbusiness.com" />
             </label>
             <label className="block">
-              <span className={label}>Business phone <span className={optional}>(optional)</span></span>
-              <input name="businessPhone" type="tel" autoComplete="tel" className={field} placeholder="780-555-0100" />
+              <span className={label}>Business phone</span>
+              <input name="businessPhone" type="tel" required autoComplete="tel" className={field} placeholder="780-555-0100" {...err("businessPhone")} />
+              <FieldError id="businessPhone" msg={errors.businessPhone} />
             </label>
           </div>
           <label className="block">
-            <span className={label}>What do you do? <span className={optional}>(optional)</span></span>
-            <textarea name="description" rows={3} maxLength={2000} className={field} placeholder="A few lines about your business, what you offer and who you serve." />
+            <span className={label}>What do you do?</span>
+            <textarea name="description" required rows={3} maxLength={2000} className={field} placeholder="A few lines about your business, what you offer and who you serve." {...err("description")} />
+            <FieldError id="description" msg={errors.description} />
           </label>
           <label className="block">
-            <span className={label}>Hours <span className={optional}>(optional)</span></span>
-            <input name="hours" maxLength={500} className={field} placeholder="Mon to Fri 9 to 6, Sat 10 to 4" />
+            <span className={label}>Hours</span>
+            <input name="hours" required maxLength={500} className={field} placeholder="Mon to Fri 9 to 6, or By appointment" {...err("hours")} />
+            <FieldError id="hours" msg={errors.hours} />
           </label>
         </fieldset>
 
@@ -369,7 +392,7 @@ export function GetListedForm({ categories }: { categories: FormCategory[] }) {
           )}
           {ready && !isLast ? (
             <button key="next" type="button" onClick={(e) => { e.preventDefault(); nextStep(); }} disabled={current === "where" && outside} className="btn-primary min-h-[44px] disabled:opacity-50">
-              {current === "type" && !subs.includes(subcategory) && subcategory !== NOT_SURE ? "Skip" : "Next"}
+              Next
             </button>
           ) : (
             <button key="send" type="submit" disabled={state === "sending"} className="btn-primary min-h-[44px] disabled:opacity-60">

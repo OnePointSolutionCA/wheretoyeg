@@ -387,5 +387,49 @@
       "why": "Owner (Traci Bateman) sent these spa hours on Dec 19 2026 and the contact page on blissmedispa.ca shows the same",
       "checked": "2026-12-21"
     }
+  },
+  "virk-movers": {
+    "monday": {
+      "google": "Open 24 hours",
+      "use": "7:00 AM–9:00 PM",
+      "why": "The business asked for Monday to Saturday 7 AM to 9 PM, closed Sunday; its website footer shows the same office hours",
+      "checked": "2026-12-24"
+    },
+    "tuesday": {
+      "google": "Open 24 hours",
+      "use": "7:00 AM–9:00 PM",
+      "why": "The business asked for Monday to Saturday 7 AM to 9 PM, closed Sunday; its website footer shows the same office hours",
+      "checked": "2026-12-24"
+    },
+    "wednesday": {
+      "google": "Open 24 hours",
+      "use": "7:00 AM–9:00 PM",
+      "why": "The business asked for Monday to Saturday 7 AM to 9 PM, closed Sunday; its website footer shows the same office hours",
+      "checked": "2026-12-24"
+    },
+    "thursday": {
+      "google": "Open 24 hours",
+      "use": "7:00 AM–9:00 PM",
+      "why": "The business asked for Monday to Saturday 7 AM to 9 PM, closed Sunday; its website footer shows the same office hours",
+      "checked": "2026-12-24"
+    },
+    "friday": {
+      "google": "Open 24 hours",
+      "use": "7:00 AM–9:00 PM",
+      "why": "The business asked for Monday to Saturday 7 AM to 9 PM, closed Sunday; its website footer shows the same office hours",
+      "checked": "2026-12-24"
+    },
+    "saturday": {
+      "google": "Open 24 hours",
+      "use": "7:00 AM–9:00 PM",
+      "why": "The business asked for Monday to Saturday 7 AM to 9 PM, closed Sunday; its website footer shows the same office hours",
+      "checked": "2026-12-24"
+    },
+    "sunday": {
+      "google": "Open 24 hours",
+      "use": "Closed",
+      "why": "The business asked for Monday to Saturday 7 AM to 9 PM, closed Sunday; its website footer shows the same office hours",
+      "checked": "2026-12-24"
+    }
   }
 }
