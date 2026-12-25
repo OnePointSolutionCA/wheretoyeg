@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { clientIp, isRateLimited } from "@/lib/rateLimit";
+import { overFormLimit } from "@/lib/rateLimit";
 import { NOT_SENT_MESSAGE, sendContactEmail, type ContactPayload } from "@/lib/email";
 import { saveFailedForm } from "@/lib/failedForms";
 
@@ -13,9 +13,6 @@ function validEmail(s: string): boolean {
 }
 
 export async function POST(req: Request) {
-  if (isRateLimited(`contact:${clientIp(req)}`)) {
-    return NextResponse.json({ error: "Too many messages. Please wait a few minutes and try again." }, { status: 429 });
-  }
   try {
     const data = await req.json().catch(() => ({}));
 
@@ -33,6 +30,10 @@ export async function POST(req: Request) {
     if (!validEmail(email)) return NextResponse.json({ error: "Valid email is required." }, { status: 400 });
     if (!message || message.length < 5) return NextResponse.json({ error: "Message is too short." }, { status: 400 });
     if (message.length > 5000) return NextResponse.json({ error: "Message is too long." }, { status: 400 });
+
+    if (await overFormLimit("contact", req)) {
+      return NextResponse.json({ error: "Too many messages. Please wait a few minutes and try again." }, { status: 429 });
+    }
 
     const mail: ContactPayload = { name, email, message, subject: subject || undefined };
     try {

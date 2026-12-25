@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { clientIp, isRateLimited } from "@/lib/rateLimit";
+import { overFormLimit } from "@/lib/rateLimit";
 import { NOT_SENT_MESSAGE, sendGetListedEmail, type GetListedPayload } from "@/lib/email";
 import { saveFailedForm } from "@/lib/failedForms";
 import { OUTSIDE_AREA_MESSAGE, POSTAL_FORMAT_MESSAGE, checkServiceArea, formatPostal } from "@/lib/serviceArea";
@@ -46,7 +46,6 @@ async function readBody(req: Request): Promise<{ data: Record<string, unknown>; 
 const s = (v: unknown, max: number) => String(v ?? "").trim().slice(0, max);
 
 export async function POST(req: Request) {
-  const limited = isRateLimited(`get-listed:${clientIp(req)}`);
   let isForm = false;
   // Without JavaScript the browser lands on a plain result page instead of reading JSON.
   const answer = (status: number, body: { ok?: true; error?: string; outsideArea?: true }) => {
@@ -58,7 +57,6 @@ export async function POST(req: Request) {
     const parsed = await readBody(req);
     const data = parsed.data;
     isForm = parsed.isForm;
-    if (limited) return answer(429, { error: "Too many messages. Please wait a few minutes and try again." });
 
     if (typeof data.website_url === "string" && data.website_url.length > 0) {
       return answer(200, { ok: true });
@@ -104,6 +102,10 @@ export async function POST(req: Request) {
     }
 
     if (isBlocked(businessName, email, website)) return answer(200, { ok: true });
+
+    if (await overFormLimit("get-listed", req)) {
+      return answer(429, { error: "Too many messages. Please wait a few minutes and try again." });
+    }
 
     const mail: GetListedPayload = {
       businessName, contactName, email, phone, businessPhone, website, category, subcategory, tier,

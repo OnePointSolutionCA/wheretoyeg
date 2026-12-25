@@ -9,7 +9,8 @@
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
   "preview_urls": false,
-  "alias": { "next/server": "./cloudflare/shims/next-server.ts", "resend": "./cloudflare/shims/resend.ts" },
+  "alias": { "next/server": "./cloudflare/shims/next-server.ts", "resend": "./cloudflare/shims/resend.ts",
+    "@/lib/rateLimit": "./cloudflare/shims/form-limit.ts", "@/lib/failedForms": "./cloudflare/shims/failed-forms.ts" },
   "assets": {
     "directory": "cloudflare/out",
     "binding": "ASSETS",
@@ -21,7 +22,8 @@
   },
   "vars": { "FORMS_MODE": "test", "RESEND_API_KEY": "not-used-in-test" },
   "d1_databases": [{ "binding": "AD_DB", "database_name": "wheretoyeg-ads-test", "database_id": "f4d6e996-4a35-43de-9d20-0e62f14f84c1" }],
-  "ratelimits": [{ "name": "FORM_LIMIT", "namespace_id": "4301", "simple": { "limit": 5, "period": 60 } }],
+  "ratelimits": [{ "name": "FORM_LIMIT", "namespace_id": "4301", "simple": { "limit": 5, "period": 60 } },
+                 { "name": "AD_LIMIT", "namespace_id": "4303", "simple": { "limit": 20, "period": 60 } }],
   "observability": { "enabled": false },
   "env": {
     "live": {
@@ -32,7 +34,8 @@
       // Secrets to set before the switch (names only): RESEND_API_KEY, AD_STATS_TOKEN
       "vars": { "FORMS_MODE": "live" },
       "d1_databases": [{ "binding": "AD_DB", "database_name": "wheretoyeg-ads", "database_id": "CREATE-AT-SWITCH" }],
-      "ratelimits": [{ "name": "FORM_LIMIT", "namespace_id": "4302", "simple": { "limit": 5, "period": 60 } }]
+      "ratelimits": [{ "name": "FORM_LIMIT", "namespace_id": "4302", "simple": { "limit": 5, "period": 60 } },
+                     { "name": "AD_LIMIT", "namespace_id": "4304", "simple": { "limit": 20, "period": 60 } }]
     }
   }
 }

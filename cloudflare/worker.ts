@@ -7,12 +7,14 @@ import { POST as contact } from "@/app/api/contact/route";
 import { POST as getListed } from "@/app/api/get-listed/route";
 import { AD_PLACEMENTS, ROTATION } from "@/lib/advertisers";
 import { edmontonDate } from "@/lib/openNow";
+import { countFailedForms, useDb, type Db } from "./shims/failed-forms";
+import { allowed, useLimiter, type Limiter } from "./shims/form-limit";
 
-interface Statement { bind(...values: unknown[]): Statement; all<T>(): Promise<{ results: T[] }> }
 interface Env {
   ASSETS: { fetch(req: Request): Promise<Response> };
-  AD_DB: { prepare(sql: string): Statement; batch(list: Statement[]): Promise<unknown> };
-  FORM_LIMIT: { limit(o: { key: string }): Promise<{ success: boolean }> };
+  AD_DB: Db;
+  FORM_LIMIT: Limiter; // 5 a minute
+  AD_LIMIT: Limiter; // 20 a minute
   AD_STATS_TOKEN?: string;
 }
 
@@ -37,6 +39,9 @@ async function adEvent(req: Request, env: Env): Promise<Response> {
       if (typeof s === "string" && typeof p === "string" && SPONSORS.has(s) && PLACES.has(p)) pairs.set(`${s}_${p}`, [s, p]);
     }
     if (!type || !pairs.size || (type === "click" && pairs.size > 1)) return empty();
+    // Per visitor and minute: 20 view requests (a page sends one or two) or 5 clicks. The address is not kept.
+    const key = `ad-${type}:${req.headers.get("cf-connecting-ip") ?? "unknown"}`;
+    if (!(await allowed(type === "click" ? env.FORM_LIMIT : env.AD_LIMIT, key))) return empty();
     const add = env.AD_DB.prepare(
       "INSERT INTO ad_counts (day, type, sponsor, placement, n) VALUES (?, ?, ?, ?, 1) ON CONFLICT DO UPDATE SET n = n + 1",
     );
@@ -86,28 +91,8 @@ async function adStats(req: Request, env: Env): Promise<Response> {
     ((bySponsorPlacement[r.sponsor] ??= {})[r.placement] ??= zero())[k] += r.n;
     ((byDay[r.day] ??= {})[r.sponsor] ??= zero())[k] += r.n;
   }
-  return Response.json({ from, to, timezone: "Edmonton (UTC-6)", totals, bySponsorPlacement, byDay, generatedAt: new Date().toISOString() });
+  return Response.json({ from, to, timezone: "Edmonton (UTC-6)", totals, bySponsorPlacement, byDay, failedForms: await countFailedForms(), generatedAt: new Date().toISOString() });
 }
-
-/**
- * Runs a form handler from src/app/api. It reads the visitor's address from x-real-ip (Vercel's header)
- * for its own 5 per 10 minutes brake, which each Worker instance counts alone, so Cloudflare's shared
- * limit of 5 a minute goes first.
- */
-const form = (handler: (req: Request) => Promise<Response>) => async (req: Request, env: Env) => {
-  const ip = req.headers.get("cf-connecting-ip") ?? "unknown";
-  const path = new URL(req.url).pathname;
-  if (!(await env.FORM_LIMIT.limit({ key: `${path}:${ip}` })).success) {
-    // Same answers as the get-listed route: a page for a plain form post, JSON for the script.
-    if (/form-urlencoded|multipart/.test(req.headers.get("content-type") ?? "")) {
-      return new Response(null, { status: 303, headers: { Location: "/get-listed/result?status=busy" } });
-    }
-    return Response.json({ error: "Too many messages. Please wait a few minutes and try again." }, { status: 429 });
-  }
-  const headers = new Headers(req.headers);
-  headers.set("x-real-ip", ip);
-  return handler(new Request(req, { headers }));
-};
 
 /** The page after a form sent without JavaScript. build.mjs makes one plain page per result. */
 const RESULTS = new Set(["sent", "outside", "failed", "busy", "error"]);
@@ -117,14 +102,16 @@ async function formResult(req: Request, env: Env): Promise<Response> {
 }
 
 const ROUTES: Record<string, { method: string; run: (req: Request, env: Env) => Promise<Response> }> = {
-  "/api/contact": { method: "POST", run: form(contact) },
-  "/api/get-listed": { method: "POST", run: form(getListed) },
+  "/api/contact": { method: "POST", run: contact },
+  "/api/get-listed": { method: "POST", run: getListed },
   "/api/ad-event": { method: "POST", run: adEvent },
   "/api/ad-stats": { method: "GET", run: adStats },
 };
 
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
+    useDb(env.AD_DB);
+    useLimiter(env.FORM_LIMIT);
     const { pathname } = new URL(req.url);
     if (pathname === "/get-listed/result" && (req.method === "GET" || req.method === "HEAD")) return formResult(req, env);
     const route = ROUTES[pathname];

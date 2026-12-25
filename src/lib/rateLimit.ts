@@ -27,3 +27,8 @@ export function isRateLimited(key: string, max = 5, windowMs = 10 * 60 * 1000): 
   hit.count += 1;
   return hit.count > max;
 }
+
+/** Asked once a submission has passed every check, so typing mistakes never use up a visitor's tries. */
+export async function overFormLimit(form: string, req: Request): Promise<boolean> {
+  return isRateLimited(`${form}:${clientIp(req)}`);
+}

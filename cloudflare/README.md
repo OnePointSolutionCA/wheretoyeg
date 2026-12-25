@@ -20,7 +20,15 @@ or analytics on the test copy.
 
 - Forms: `FORMS_MODE` is "test" on the test copy: the form is checked and says thank you, but no email is sent.
 - Ad counts: D1 table `ad_counts`. `/api/ad-stats` has the same address, login and answer as on Vercel.
-- Limits: 20,000 files per deploy on the free plan (100,000 on Workers Paid). On 25 Dec 2026 we had 18,226: 4,810
+- An email that cannot be sent: the visitor sees an error with our email address, and the submission is kept in the D1
+  table `failed_forms`. `/api/ad-stats` shows the number waiting as `failedForms`. Read them with
+  `npx wrangler d1 execute wheretoyeg-ads --env live --remote --command "SELECT * FROM failed_forms"`.
+  On Vercel they are kept in the private Blob store, under `failed-forms/`.
+- Per visitor limits, keyed on cf-connecting-ip: 5 valid form submissions a minute (`FORM_LIMIT`), 20 ad view requests
+  a minute (`AD_LIMIT`) and 5 ad clicks a minute (`FORM_LIMIT`). Mistakes in a form do not count. Cloudflare counts
+  these per location, not worldwide, so they stop floods but are not an exact quota. Each Worker instance also keeps
+  the old 5 per 10 minutes for forms.
+- File limit: 20,000 files per deploy on the free plan (100,000 on Workers Paid). On 25 Dec 2026 we had 18,226: 4,810
   pages, 4,814 .txt files and about 8,600 photos, logos and scripts. A new listing adds about 4 files (2 plus its
   photos), so about 440 more listings fit, around 10 months at the pace of December (41 in 30 days). The build prints
   the count. At about 19,500, drop the .txt twins of the pages: that frees 4,800 files and no page goes away
@@ -96,7 +104,7 @@ The switch, about 10 minutes, with no gap for visitors (the zone already has its
     308, keep the query. Leave the TXT record (Google verification) alone.
 12. Set the GitHub variable `CLOUDFLARE_DEPLOY` to `on`, run the workflow once by hand.
 13. Run the ad import again, with `--source` set to the Vercel project's own vercel.app address: it picks up the last
-    clicks counted on Vercel and can be repeated safely.
+    clicks counted on Vercel and can be repeated safely. Look for `failed-forms/` in the Vercel Blob store too.
 
 ## Live checks right after the switch
 
@@ -110,7 +118,7 @@ Wait 5 minutes for the DNS cache. Undo at once if one of the first four fails.
 4. One real test of each form lands in the info@ inbox.
 5. compare.py and check-redirects.py: the vercel.app address against https://wheretoyeg.ca.
 6. `http://wheretoyeg.ca/about` and `https://www.wheretoyeg.ca/about?x=1` end on https://wheretoyeg.ca/about, query kept.
-7. `/api/ad-stats` answers with the token (401 without) and today's views go up after opening a page.
+7. `/api/ad-stats` answers with the token (401 without) and today's views go up after opening a page. `failedForms` is 0.
 8. Google Analytics Realtime shows the visit. Search Console "Test live URL" passes on 2 pages.
 9. The GitHub workflow run is green.
 
