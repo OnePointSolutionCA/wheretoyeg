@@ -26,6 +26,22 @@ for (const f of ["src", "content", "redirects.json", "folded-hubs.json", "next.c
   fs.cpSync(path.join(ROOT, f), path.join(WORK, f), { recursive: true });
 }
 fs.rmSync(path.join(WORK, "src/app/api"), { recursive: true });
+// The Get Listed result page (forms sent without JavaScript) reads ?status= on the server. A static copy has
+// no server, so it becomes one plain page per result and worker.ts picks the right one.
+const result = path.join(WORK, "src/app/get-listed/result");
+fs.renameSync(path.join(result, "page.tsx"), path.join(result, "view.tsx"));
+fs.mkdirSync(path.join(result, "[status]"));
+fs.writeFileSync(
+  path.join(result, "[status]/page.tsx"),
+  `import Result from "../view";
+export { metadata } from "../view";
+export const dynamicParams = false;
+export const generateStaticParams = () => ["sent", "outside", "failed", "busy", "error"].map((status) => ({ status }));
+export default function Page({ params }: { params: { status: string } }) {
+  return <Result searchParams={{ status: params.status }} />;
+}
+`,
+);
 fs.symlinkSync(path.join(ROOT, "node_modules"), path.join(WORK, "node_modules"));
 
 run("node", ["node_modules/next/dist/bin/next", "build"], {

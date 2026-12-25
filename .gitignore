@@ -13,3 +13,4 @@ brand-kit/*.pdf
 cloudflare/out
 .wrangler
 .dev.vars
+compare-diff.json

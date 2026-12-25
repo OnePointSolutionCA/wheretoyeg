@@ -20,9 +20,16 @@ or analytics on the test copy.
 
 - Forms: `FORMS_MODE` is "test" on the test copy: the form is checked and says thank you, but no email is sent.
 - Ad counts: D1 table `ad_counts`. `/api/ad-stats` has the same address, login and answer as on Vercel.
-- Limits: 20,000 files per deploy on the free plan (100,000 on Workers Paid). On 14 Dec 2026 we had about 18,400.
-  A new listing adds 2 files plus its photos. The .txt twins of the pages can be dropped if we ever get close
+- Limits: 20,000 files per deploy on the free plan (100,000 on Workers Paid). On 25 Dec 2026 we had 18,226: 4,810
+  pages, 4,814 .txt files and about 8,600 photos, logos and scripts. A new listing adds about 4 files (2 plus its
+  photos), so about 440 more listings fit, around 10 months at the pace of December (41 in 30 days). The build prints
+  the count. At about 19,500, drop the .txt twins of the pages: that frees 4,800 files and no page goes away
   (clicks then load the full page).
+- The page after a form sent without JavaScript (`/get-listed/result?status=`) needs a server in Next, so build.mjs makes
+  one plain page per result and worker.ts picks the right one.
+- Sponsor ads, daily picks and past events change with the build, so between midnight and the 4 AM refresh the page
+  files still show the day before. On Vercel most pages were up to a day behind, so this is the same or better. The
+  events list corrects itself in the browser.
 - Photos still come from wheretoyeg-thumbs and wheretoyeg-photos (see scripts/thumbs/README.md). A photo without
   a small copy loads as the original file.
 
@@ -31,49 +38,92 @@ or analytics on the test copy.
 `.github/workflows/deploy-cloudflare.yml` builds and deploys after every push to main and after the 4 AM listing
 refresh. It does nothing until the repository variable `CLOUDFLARE_DEPLOY` is `on`.
 
+## Checks
+
+```bash
+python3 -m venv /tmp/v && /tmp/v/bin/pip install aiohttp lxml
+/tmp/v/bin/python scripts/cloudflare/compare.py <address A> <address B>          # every sitemap page
+/tmp/v/bin/python scripts/cloudflare/check-redirects.py <address A> <address B>  # every redirect
+```
+
+Last full run, 25 Dec 2026, test copy against live: 4,306 sitemap pages, all 200 on both. Titles, metas, canonicals and
+H1s the same on all of them. 642 pages the same in full, 3,664 different only in the sponsor ad, the daily picks and one
+event that ended the day before. A build with the clock set to 24 Dec matched live on all 3,664.
+
 ## Switch plan (only after Moe says yes)
 
-Before, nothing visitors can see:
+Best time: a Sunday, Monday or Tuesday at 9:30 PM, Edmonton time. Clients are done for the day, the 9 PM portal queue run
+has started and can be checked, there are over 2 hours before the ads and picks change at midnight, and the first automatic
+build (after the 4 AM refresh) is checked the next morning. Not on a Wednesday: the weekly events refresh publishes on
+Thursday at 5 AM. No other session may push to main that evening. First choice Tuesday 29 Dec 2026, second choice Tuesday
+5 Jan 2027, at the latest Monday 18 Jan 2027 (Vercel prices change on 21 Jan). Steps 1 to 7 are done that afternoon; Moe is
+needed for step 4 (about 15 minutes) and should be reachable from 9:30 to 10:30 PM.
 
-1. Merge branch `cloudflare-static` into main. Vercel keeps building from main as today.
+Before, on the same day, nothing visitors can see:
+
+1. Rebase, run `npm test`, build and compare the test copy once more. Then merge branch `cloudflare-static` into main.
+   Vercel keeps building from main as today.
 2. `npx wrangler d1 create wheretoyeg-ads`, put its id in `wrangler.jsonc` (env live), then
    `npx wrangler d1 execute wheretoyeg-ads --env live --remote --file cloudflare/schema.sql`.
 3. Build with `--live`, deploy with `--env live`. Live Worker address: https://wheretoyeg.onepointsolutions-alberta.workers.dev
    It has no noindex, so do steps 3 to 10 on the same day; step 9 turns that address off.
-4. Moe enters two secrets on the Worker `wheretoyeg` (Cloudflare dashboard, Settings, Variables and Secrets):
-   `RESEND_API_KEY` (a send only key from Resend) and `AD_STATS_TOKEN` (same value as today, so the daily report
-   keeps working).
-5. Moe makes a Cloudflare API token (template "Edit Cloudflare Workers", only the onepointsolutions.alberta account
-   and the wheretoyeg.ca zone)
-   and saves it in GitHub as the repository secret `CLOUDFLARE_API_TOKEN`.
-6. `node scripts/cloudflare/import-ad-history.mjs --db wheretoyeg-ads`.
-7. Check on the Worker address: pages answer 200 with no noindex header, `/llms.txt` and `/robots.txt` have no
-   noindex, `/about.txt` has it, one real test of each form lands in the info@ inbox, `/api/ad-stats` matches Vercel.
+4. Moe enters 3 secrets, himself, on these pages. Never in a chat, an email or a file in this repository.
 
-The switch, about 10 minutes, on a quiet morning, with no gap for visitors (the zone already has its certificate):
+   | Secret | Enter it here | Where the value comes from |
+   |---|---|---|
+   | `RESEND_API_KEY` (type Secret) | [Worker wheretoyeg, Settings, Variables and Secrets](https://dash.cloudflare.com/ec03cf0d594ed601bffc8e7b2cb20356/workers/services/view/wheretoyeg/production/settings), Add | A new key with "Sending access" only, from [Resend, API Keys](https://resend.com/api-keys) |
+   | `AD_STATS_TOKEN` (type Secret) | The same page, Add | The same value as today, so the daily report keeps working. `tr -d '\n' < ~/.config/wheretoyeg/ad-stats-token \| pbcopy` puts it on the clipboard without showing it |
+   | `CLOUDFLARE_API_TOKEN` | [GitHub, new repository secret](https://github.com/OnePointSolutionCA/wheretoyeg/settings/secrets/actions/new) | [Cloudflare, API Tokens](https://dash.cloudflare.com/profile/api-tokens), template "Edit Cloudflare Workers", only the onepointsolutions.alberta account and the wheretoyeg.ca zone |
+
+   The Worker page exists only after step 3. Press Deploy after adding the two secrets.
+5. Check that they are there, names only: `npx wrangler secret list --env live` and `gh secret list`.
+6. `node scripts/cloudflare/import-ad-history.mjs --db wheretoyeg-ads`.
+7. Check on the Worker address: compare.py and check-redirects.py against wheretoyeg.ca, pages have no noindex header,
+   `/llms.txt` and `/robots.txt` have no noindex, `/about.txt` has it, one real test of each form lands in the info@
+   inbox, `/api/ad-stats` matches Vercel.
+
+The switch, about 10 minutes, with no gap for visitors (the zone already has its certificate):
 
 8. wheretoyeg.ca zone settings: Email Address Obfuscation off (it would rewrite the email links in our pages).
    Keep the managed robots.txt and every AI bot block off. Keep SSL on Full.
 9. In `wrangler.jsonc`, env live: `"workers_dev": false` and `"routes": [{ "pattern": "wheretoyeg.ca/*", "zone_name":
    "wheretoyeg.ca" }]`, deploy, commit to main. It has to be in this file, not only in the dashboard, or a later deploy
    can bring the extra address back. Visitors notice nothing yet, the record is DNS only.
-10. Turn the proxy on (orange cloud) for the existing `A wheretoyeg.ca 76.76.21.21`. This is the switch. The Vercel
-    address stays in the record. Then turn Always Use HTTPS on.
+10. Turn the proxy on (orange cloud) for the existing `A wheretoyeg.ca 76.76.21.21` on the
+    [DNS page](https://dash.cloudflare.com/ec03cf0d594ed601bffc8e7b2cb20356/wheretoyeg.ca/dns/records). This is the switch. The Vercel address stays in the record. Then turn
+    Always Use HTTPS on.
 11. www: turn the proxy on for the CNAME and add a free Redirect Rule, `www.wheretoyeg.ca/*` to `https://wheretoyeg.ca/*`,
     308, keep the query. Leave the TXT record (Google verification) alone.
 12. Set the GitHub variable `CLOUDFLARE_DEPLOY` to `on`, run the workflow once by hand.
 13. Run the ad import again, with `--source` set to the Vercel project's own vercel.app address: it picks up the last
     clicks counted on Vercel and can be repeated safely.
-14. Check live: the sitemap comparison, both forms, ad stats, http to https, www, robots.txt, Search Console
-    "Test live URL" on 2 pages. Check Vercel usage the next day.
+
+## Live checks right after the switch
+
+Wait 5 minutes for the DNS cache. Undo at once if one of the first four fails.
+
+1. `curl -sI https://wheretoyeg.ca/` says 200 and `server: cloudflare`, has no `x-robots-tag`, and still has
+   strict-transport-security, x-frame-options, x-content-type-options, referrer-policy and permissions-policy.
+2. `/`, `/restaurants`, one listing, one blog post, `/events`, `/search?q=pizza` and `/get-listed` open on a real phone, off Wi-Fi.
+3. `/robots.txt`, `/sitemap.xml` (same number of addresses as before) and `/llms.txt` answer 200 with no noindex, and robots.txt has
+   no block added by Cloudflare. Googlebot, GPTBot, ClaudeBot and PerplexityBot user agents all get 200.
+4. One real test of each form lands in the info@ inbox.
+5. compare.py and check-redirects.py: the vercel.app address against https://wheretoyeg.ca.
+6. `http://wheretoyeg.ca/about` and `https://www.wheretoyeg.ca/about?x=1` end on https://wheretoyeg.ca/about, query kept.
+7. `/api/ad-stats` answers with the token (401 without) and today's views go up after opening a page.
+8. Google Analytics Realtime shows the visit. Search Console "Test live URL" passes on 2 pages.
+9. The GitHub workflow run is green.
+
+Next morning: the run after the 4 AM refresh is green, the date sensitive parts changed, the daily ad report arrived, Cloudflare
+shows no Worker errors, and Vercel requests have dropped.
 
 Keep the Vercel project for 14 days, as the undo. Then disconnect it from GitHub so its daily builds stop. Delete nothing
 in the Blob store until the history has been compared.
 
 ## Undo
 
-Turn the proxy off (grey cloud) on the two records and set `CLOUDFLARE_DEPLOY` to `off`. Vercel still has the newest
-site, so visitors are back there within about 5 minutes (the record's cache time). Then remove the route. For one bad
+Turn the proxy off (grey cloud) on the two records, on the [DNS page](https://dash.cloudflare.com/ec03cf0d594ed601bffc8e7b2cb20356/wheretoyeg.ca/dns/records), and
+set `CLOUDFLARE_DEPLOY` to `off`. Vercel still has the newest site, so visitors are back there within about 5 minutes (the record's cache time). Then remove the route. For one bad
 deploy: `npx wrangler rollback --env live`.
 
 ## Cost

@@ -98,12 +98,23 @@ const form = (handler: (req: Request) => Promise<Response>) => async (req: Reque
   const ip = req.headers.get("cf-connecting-ip") ?? "unknown";
   const path = new URL(req.url).pathname;
   if (!(await env.FORM_LIMIT.limit({ key: `${path}:${ip}` })).success) {
+    // Same answers as the get-listed route: a page for a plain form post, JSON for the script.
+    if (/form-urlencoded|multipart/.test(req.headers.get("content-type") ?? "")) {
+      return new Response(null, { status: 303, headers: { Location: "/get-listed/result?status=busy" } });
+    }
     return Response.json({ error: "Too many messages. Please wait a few minutes and try again." }, { status: 429 });
   }
   const headers = new Headers(req.headers);
   headers.set("x-real-ip", ip);
   return handler(new Request(req, { headers }));
 };
+
+/** The page after a form sent without JavaScript. build.mjs makes one plain page per result. */
+const RESULTS = new Set(["sent", "outside", "failed", "busy", "error"]);
+async function formResult(req: Request, env: Env): Promise<Response> {
+  const status = new URL(req.url).searchParams.get("status") ?? "";
+  return env.ASSETS.fetch(new Request(new URL(`/get-listed/result/${RESULTS.has(status) ? status : "error"}`, req.url)));
+}
 
 const ROUTES: Record<string, { method: string; run: (req: Request, env: Env) => Promise<Response> }> = {
   "/api/contact": { method: "POST", run: form(contact) },
@@ -114,7 +125,9 @@ const ROUTES: Record<string, { method: string; run: (req: Request, env: Env) => 
 
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
-    const route = ROUTES[new URL(req.url).pathname];
+    const { pathname } = new URL(req.url);
+    if (pathname === "/get-listed/result" && (req.method === "GET" || req.method === "HEAD")) return formResult(req, env);
+    const route = ROUTES[pathname];
     if (!route) {
       const page = await env.ASSETS.fetch(new Request(new URL("/404", req.url)));
       return new Response(req.method === "HEAD" ? null : page.body, { status: 404, headers: page.headers });
