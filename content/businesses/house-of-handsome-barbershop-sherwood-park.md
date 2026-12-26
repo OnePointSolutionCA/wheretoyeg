@@ -24,7 +24,7 @@ photos:
   - "/photos/house-of-handsome-barbershop-sherwood-park-g1.jpg"
   - "/photos/house-of-handsome-barbershop-sherwood-park-g2.jpg"
 rating: 4.9
-review_count: 1153
+review_count: 1164
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -33,35 +33,42 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Kelly Lefebvre"
+  - name: "Yogesh Kothiya"
     rating: 5
-    date: "2026-05-07"
     comment: |
-      10+ stars, in the two years I have been going here I have been so grateful and happy! Had a minor mi communication the other day and Moe and Abe were absolutely phenomenal in helping. Lear up the miscommunication and made everything come together perfectly as always! Best Barber shop I have ever been too! Highly recommend! Only place I ever go since moving to Edmonton and that won’t change! Thanks so much to all of the owners and staff!
-  - name: "Jordan"
+      I was served by Daniel and he did fabulous job. I would also like to thank Alex for going above and beyond for the great customer service. I have never seen saloon caring to such extent for the customer.
+  - name: "Ocean VanOhm"
     rating: 5
-    date: "2026-02-15"
     comment: |
-      Happened to be in the area, long overdue for a haircut, and went to the closest one. Let’s just say that was pure luck as it happened to be one of the best places I’ve been to!
+      Adam is THE BEST!!!!!
       
-      Dan the barber was such a great guy, very calm and friendly person, who definitely knew what he was doing!!! Even touched up my beard and made it look great.
+      I have very unique, edgy hair - burst fade textured mohawk kinda style - and NOT very many barbers have the skill to work with unique cuts like mine.
       
-      5 stars for Dan, the atmosphere, and location. It felt like a salon for men! Price is a bit steep, but I can’t give any less than 5 stars on the basis of the final product. Looking sharp if I do say so myself.
-  - name: "Dan Garon"
-    rating: 5
-    date: "2026-06-02"
-    comment: |
-      My first time at this establishment and I was so very pleased. Excellent service everyone was super friendly and the place had a really nice atmosphere. Adam cleaned up my goatee and offered lots of professional advice. I am definitely going back. Great value for the cost as well.
-  - name: "kieran nield"
-    rating: 5
-    date: "2026-03-16"
-    comment: |
-      I’ve been going to House of Handsome Barbershop for a while now and the experience is always top notch. The shop has a great atmosphere—clean, welcoming, and professional—but the real highlight is my barber, Ali.
+      (I’ve tried many; and many of them effed my hair up 😔).
       
-      Ali consistently delivers an amazing haircut and pays attention to every detail. You can tell he really cares about his craft and making sure his clients leave looking their best.
-  - name: "Melanie Schultz"
-    rating: 5
-    date: "2026-06-05"
+      Adam really took the time to learn my style and has mastered it. I’m so grateful! 🤘🏼🩵⚡️
+      
+      If you’re looking for an artist, he’s your guy.
+  - name: "Collin Mitchell"
+    rating: 1
     comment: |
-      They were awesome! My son wanted a huge change and they helped us achieve it. Before and after photos to show the transformation! Kelly was professional and so kind! We will definitely be back!
+      Great Barber, Disappointing Front Desk Experience
+      
+      I’ve been coming to this barbershop for some time because my barber consistently does an excellent job. I’ve always been happy with the quality of his work, which is why I’ve continued to return.
+      
+      Unfortunately, my most recent visit was overshadowed by a very disappointing interaction with the receptionist. I found her behaviour unprofessional, particularly her use of foul language with young children present. Regardless of the circumstances, I believe there should be a basic standard of professionalism and respect in a customer-facing environment.
+      
+      I do want to give credit to my barber, who handled the situation with professionalism and maturity. He made a genuine effort to de-escalate the situation, which I appreciated. His conduct demonstrated the level of customer service I would expect from a reputable business.
+      
+      It’s unfortunate when the actions of one employee can negatively impact an otherwise positive experience. I have nothing but good things to say about my barber and the quality of his work, but the front desk experience left a lasting negative impression.
+      
+      I hope management takes this feedback seriously, as loyal customers should feel welcomed and respected when visiting a business they’ve supported over time.
+  - name: "Mick Alberta"
+    rating: 4
+    comment: |
+      They have a great attitude and if you need a shave or a fade this is the place for you. You want a style other than a fade, look elsewhere. Went there 4 times with curly hair, and showed them the same picture of what i wanted each time, while stating ‘trying to grow it out’. Well almost 2 years later my latest haircut looks like the first. Short curly. I even went to the same guy 3 times. ‘Need to layer it’ he said.  I continued to give benefit of the doubt - it’s just hair, it will grow back (i kept telling myself). Like i said, great fades and shaves, but they give you the haircut they want. Great energy, and people. I guess I’ll look elsewhere to try to get what I want. It is just hair after all - it will grow back.
+  - name: "Thomas Khalaf"
+    rating: 5
+    comment: |
+      Daniel is an amazing barber with an immaculate level of attention to detail. He will not let you go without looking perfect, there is not a single haircut I get from Daniel that I don’t love. Thank you for your wonderful service and energy!
 ---

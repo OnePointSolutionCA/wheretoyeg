@@ -24,7 +24,7 @@ photos:
   - "/photos/honeys-bbq-g1.jpg"
   - "/photos/honeys-bbq-g2.jpg"
 rating: 4.9
-review_count: 138
+review_count: 140
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -34,43 +34,32 @@ tags: ["edmonton", "bbq"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Chris Sanders"
+  - name: "Marc D."
     rating: 5
-    date: "2026-05-10"
     comment: |
-      An absolutely unique and fantastic experience!!! Getting there is adventure, it’s kinda in middle but once you arrive, it all makes sense. By far the best brisket in Edmonton, same for the beef ribs, and the coleslaw…..it’s all so damn good. And I’ll say this, the fact the owner is so involved with her stories and love for BBQ!! Go to Honey’s!! It’s an experience and so much more!
-  - name: "alt5z"
-    rating: 5
-    date: "2026-05-09"
-    comment: |
-      I travel all over the province and look for places that smoke brisket.  This place is by far the best. Honey's uses maple wood to smoke the meats. The brisket has great bark on it. Is moist. And most importantly has smoked taste that you know is there. Not like many places where the meat is dry or your taste buds are trying to figure out if it was "smoked". Unlike most other places that give you more bun than meat, here, you get a lot of brisket. That wonderful taste stayed on my tongue for quite a while, making me wish I had ordered another one to take home for later.  This is a place you will want to come back to again and again.  Thank ya' Honey.
+      I finally was able to make it to Honey's BBQ and boy was I not disappointed. This very much reminds me of some of the 'cue you'd get in the Southern US.
+      
+      I grabbed a brisket grilled cheese which was one hefty sandwich. The brisket had a beautiful bark to it and was extremely flavourful and juicy. I never pass on cornbread when I see it on the menu, and this one was delicious. It has a slightly smoky flavour and seemed to radiate some honey flavour as well.  I really enjoyed their white sauce as well.
+      
+      I wish there was more time to enjoy some more deliciousness, but I may have to wait until next season.
   - name: "Trisha Peakman"
     rating: 5
-    date: "2025-05-13"
     comment: |
       What a hidden gem to stumble upon!
       
       After a round of golf, I was hoping to find a good lunch—and Honey did not disappoint. It’s tucked away so well that even with Google Maps, I couldn’t quite figure out where it was hiding. Turns out, it’s inside a gated compound. Luckily, my trusty nose caught the scent of the smoker, and I knew I was close!
       
       Definitely worth a visit. Just be sure to check Google for the latest hours—she updates them frequently depending on what smoked meats are available.
-  - name: "Phil Weiss"
+  - name: "Melissa Wong"
     rating: 5
-    date: "2026-06-15"
     comment: |
-      Oh boy! I had the brisket and chicken at someone's party- they got a few big take out trays. The brisket was amazing - first restaurant to beat my home smoked brisket in Edmonton since I have started smoking meat. I want to ask them the trick to the thick bark, maybe a little brown sugar?  The chicken and mac and cheese were good too.
-  - name: "Kyle Ex"
+      Honey's is our all time favorite place to get BBQ. Found it through a social media group a few years ago and have been coming every year since! We always get the brisket grilled cheese but the pork ribs, mac and cheese, cornbread, and sauces are delicious! Honey, herself, is an absolute delight, she's so friendly and kind!
+  - name: "BandR Moreno"
     rating: 5
-    date: "2026-04-05"
     comment: |
-      Fantastic service.
-      
-      The owner was phenomenal to deal with and extremely warm and caring when chatting while my order was packed.
-      
-      The food was delicious and on par with a lot of the Texas BBQ I've had. The brisket had a healthy smoke and beautiful crust that was amazing!
-      
-      On-top of that I found the price to be very reasonable, especially in the BBQ realm.
-      
-      I can't wait for summer to come sit and enjoy it again!
-      
-      Thanks for the love in a foil pan. :)
+      Come here if you want the most delicious BBQ ever! We ordered the brisket grilled cheese and a chicken grilled cheese and they were both phenomenal! The BBQ and aioli sauces were also to die for. The customer service was also amazing and the shack is such a vibe. We were there yesterday and are going back tonight for more!
+  - name: "Josh R Hemond"
+    rating: 5
+    comment: |
+      This is by far the best memory of a restaurant I get from this trip. You cannot have a funnier and friendlier person helping you out and picking your food. The atmosphere is unbeatable and the food is outstanding. When you’re driving you will wonder what happened and where you are but 30 seconds in you will find the spot and it is just amazing..
 ---

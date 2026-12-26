@@ -24,7 +24,7 @@ photos:
   - "/photos/hourglass-games-g1.jpg"
   - "/photos/hourglass-games-g2.jpg"
 rating: 4.9
-review_count: 86
+review_count: 87
 amenities: []
 tags: ["edmonton", "outdoor"]
 active: true
@@ -32,22 +32,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Chandel Beaubien"
     rating: 5
-    date: "2026-03-06"
     comment: |
       We visited here before new ownership and weren't overly impressed. Decided to try it again tonight and had a great time! She was super helpful with clues and we were able to beat the "Bait and Switch" room. Will definitely be be back to do the rest of the rooms!
   - name: "Ashley Schn"
     rating: 5
-    date: "2026-04-11"
     comment: |
       We had a such a great time doing the candy room! It's was the perfect level of challenge. Unlimited hints (thankfully). loved the sensory aspect of it! So glad we have this business in ouur community!
   - name: "TK"
     rating: 5
-    date: "2026-02-20"
     comment: |
       Very fun! We didn't solve all the puzzles but we were very close. They gave us an extra 5 minutes to try and finish too. We ended up being two puzzles away from finishing. Went with a group of eight people and it was a little crowded but still very fun! Would do this again but maybe with a group of five or six.
-  - name: "Candace Cleveland"
+  - name: "Thea Klassen"
     rating: 5
-    date: "2026-07-02"
     comment: |
-      We had a great time! Can’t wait to do part two to the room we did. Will definitely be back.
+      My boyfriend and I had a wonderful time here tonight!! The owner was incredibly nice & the room was very well thought out. We’ve been to a lot of escape rooms and were super excited to see that this one had a unique theme and puzzles that were completely new to us! We would highly highly recommend spending a night out here :)
+  - name: "Pauline Chomyszyn"
+    rating: 5
+    comment: |
+      We rocked it! Had a group of 5 VERY SMART people and had so much fun!  The puzzles were hard and by beating the clock we felt very smart...lol. Can't wait for the next room to be ready! Thank you for a great evening.
 ---

@@ -17,14 +17,14 @@ hours:
   tuesday: "9:00 AM–8:00 PM"
   wednesday: "9:00 AM–8:00 PM"
   thursday: "9:00 AM–8:00 PM"
-  friday: "9:00 AM–8:00 PM"
+  friday: "Closed"
   saturday: "9:00 AM–7:00 PM"
   sunday: "10:00 AM–6:00 PM"
 photos:
   - "/photos/house-of-handsome-barbershop-west-edmonton-g1.jpg"
   - "/photos/house-of-handsome-barbershop-west-edmonton-g2.jpg"
 rating: 4.9
-review_count: 856
+review_count: 890
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -33,29 +33,28 @@ tags: ["edmonton", "beard-grooming"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Kadom Fuad"
+  - name: "Khirs"
     rating: 5
-    date: "2026-07-24"
     comment: |
-      Amazing experience at House of Handsome Barbershop! The entire team is friendly, professional, and highly skilled. The shop is clean, welcoming, and has a great atmosphere from the moment you walk in. Muneer did an incredible job with my haircut—his attention to detail, precision, and professionalism really stood out. You can tell everyone here takes pride in their work and cares about their clients. Definitely one of the best barbershops in Edmonton. Highly recommend Muneer and the whole team. I’ll be coming back for sure!
-  - name: "Sadegh Aghapour Aktij"
+      Ryan is absolutely AMAZING! He cut my husband’s hair and both of our boys’ hair, and we couldn’t be happier with the results! The boys weren’t even sure what they wanted, but Ryan knew EXACTLY what would suit them and how to cut and style their hair. They look SOOO HANDSOME! 😍
+      
+      Ryan is incredibly talented, skilled, and knowledgeable, and you can tell he genuinely knows his craft. He made the whole experience great, and we will definitely be coming back to him for every haircut!
+      
+      I HIGHLY recommend Ryan to anyone looking for a fresh cut, a great style, and someone who truly knows what they’re doing. You’ve definitely gained some loyal customers! ⭐⭐⭐⭐⭐
+  - name: "A Person"
     rating: 5
-    date: "2026-05-03"
     comment: |
-      Excellent experience at House of Handsome Barbershop. The quality of the haircut was outstanding — very clean, detailed, and exactly what I asked for. Ehsan did an amazing job and showed great attention to detail throughout the entire appointment. He was professional, skilled, friendly, and made the experience very comfortable. Beyond the haircut itself, the customer service was exceptional. The atmosphere was welcoming, and you can tell they genuinely care about their clients and take pride in their work. Highly recommend Ehsan and this barbershop to anyone looking for both great results and a great experience.
-  - name: "Brandon Stewart"
+      Came in today because we went to a barber shop in keswick and they absolutely annihilated my son's hair. It was the worst haircut I had ever seen, I could have done a better job. Desperate, I came to this barbershop because of their reviews and landed Brian. He did an AMAZING job on my son's hair, he fixed the horrid cut the other barber gave him and was so sweet, kind, and patient. I highly recommend! The other barbers were there and were very accommodating and kind as well. House of Handsome will definitely be my familys go to from here on out .
+  - name: "Glory Pelayo"
     rating: 5
-    date: "2026-07-05"
     comment: |
-      Ehsan gave me a fade to perfection. He listened to my concerns and took everything into consideration. I left refreshed and satisfied with the quality of the cut. Hard to try and find a barber these days but I will definitely be back. Also side note. There was someone next to me with a child getting their cut done as well and Ryan handled the interaction beautifully. So great for the kids as well! If I could give 6 stars. I would.
-  - name: "Emmanuel Guray"
+      It’s my son second time here for a hair cut. It went well for both days. There was an escalation from my son(autistic) today, but Ehsan handled it well. Even for my son’s first time here with Monir,everything went well. Fair prices, great and friendly service. Clean and quiet place which my son really likes. We will definitely be back again and again. Found our favorite barbershop now! Thank you!
+  - name: "Erfan Ghasemi"
     rating: 5
-    date: "2026-05-30"
     comment: |
-      I had a great experience with Monir. He took the time to understand exactly what I wanted and delivered a clean, professional haircut. His attention to detail, skill, and friendly attitude made the whole experience enjoyable. The shop was welcoming, and I left feeling confident with my haircut. I highly recommend Monir to anyone looking for a talented barber. I'll definitely be coming back! 💯✂️
-  - name: "Gracielle Dongbo"
+      Great experience at House of Handsome Barbershop! Ehsan did an excellent job with my haircut. He was professional, friendly, and paid great attention to detail. The haircut turned out exactly how I wanted it. The shop has a great atmosphere, and the overall service was excellent. Highly recommend Ehsan to anyone looking for a great haircut!
+  - name: "Matin Movahedi"
     rating: 5
-    date: "2026-05-23"
     comment: |
-      We had such a great experience at the barbershop. I came with my brother-in-law who had a stroke and has difficulty with mobility, and the staff were incredibly patient, kind, and helpful from start to finish. They assisted him with care and respect, and they were also wonderful with my son. They listened carefully to the haircut instructions we wanted and delivered exactly what we asked for. Their professionalism, respectfulness, and compassion truly stood out. Highly recommend this place to anyone looking for excellent service and genuinely caring barbers.
+      Ehsan did an amazing job with my haircut and beard trim. He’s professional, friendly, and pays great attention to detail. I’m really happy with the results and would highly recommend him to anyone looking for a skilled barber. Definitely coming back!
 ---

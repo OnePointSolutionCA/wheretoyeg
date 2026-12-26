@@ -24,30 +24,27 @@ photos:
   - "/photos/home-pros-group-g1.jpg"
   - "/photos/home-pros-group-g2.jpg"
 rating: 4.9
-review_count: 47
+review_count: 48
 amenities: []
 tags: ["edmonton", "duct-cleaning", "furnace-cleaning"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Cole&steph Stewart"
+  - name: "Brandon Dol"
     rating: 5
-    date: "2026-06-02"
     comment: |
-      Awesome service, super professional, friendly and he did an amazing job! We would highly recommend this company and we will continue to use his services.
+      Keith and his crew just finished our home duct cleaning. I have nothing but wonderful things to say. Keith is highly experienced and as a local business owner he is invested in doing a superb job. My only wish is that I had booked sooner. If you are even considering Home Pros, book it well in advance especially come winter.
+      Thank-you Keith for being trustworthy, reputable and safe. Keep up the fantastic work and God bless.
+  - name: "Ivan Korostelev"
+    rating: 5
+    comment: |
+      Keith at Home Pros was honest, professional, and quick to help me with diagnozing a vent issue. He gave clear and practical advice. I really appreciate his integrity and willingness to help.
   - name: "A W"
     rating: 5
-    date: "2025-09-12"
     comment: |
       Keith & Eric did a fantastic job at cleaning our ducts, AC coil & dryer vent. They were in & out relatively quick, offered some free educational information on our humidifier, furnace etc. Turns out, we were buying furnace filters that were not compatible with a high efficiency furnace. Very thankful that we booked them!! Professional & friendly guys.
-  - name: "Jenna Pretty"
-    rating: 5
-    date: "2025-11-18"
-    comment: |
-      The communication with Keith was excellent and Eric was so friendly and helpful. Will use them again next time we need our ducts cleaned!
   - name: "Kelsey Trimble"
     rating: 5
-    date: "2022-03-24"
     comment: |
       Home Pros Group came today to clean our furnace, ducting/vents and dryer venting.
       I appreciated their timeliness, professionalism and extremely reasonable pricing.
@@ -56,7 +53,6 @@ reviews:
       ⭐️⭐️⭐️⭐️⭐️
   - name: "Kirsten Savill"
     rating: 5
-    date: "2025-04-29"
     comment: |
       Keith was professional, friendly, quick and thorough! He’s competitively priced and even showed us before and after pictures of our ducts once he was done. We will absolutely be recommending and calling him again in the future.
 ---

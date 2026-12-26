@@ -13,47 +13,43 @@ google_maps_url: "https://maps.google.com/?cid=5057399566419342242&g_mp=Cidnb29n
 latitude: 53.527544
 longitude: -113.297647
 hours:
-  monday: "9:00 AM–8:00 PM"
-  tuesday: "9:00 AM–8:00 PM"
-  wednesday: "9:00 AM–8:00 PM"
-  thursday: "9:00 AM–8:00 PM"
-  friday: "9:00 AM–8:00 PM"
-  saturday: "9:00 AM–8:00 PM"
+  monday: "9:00 AM–7:00 PM"
+  tuesday: "9:00 AM–7:00 PM"
+  wednesday: "9:00 AM–7:00 PM"
+  thursday: "9:00 AM–7:00 PM"
+  friday: "9:00 AM–7:00 PM"
+  saturday: "9:00 AM–7:00 PM"
   sunday: "10:00 AM–6:00 PM"
 photos:
   - "/photos/hw-produce-sherwood-park-g1.jpg"
   - "/photos/hw-produce-sherwood-park-g2.jpg"
 rating: 4.6
-review_count: 261
+review_count: 273
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "bulk-health"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Monique Ninassi"
+  - name: "Gavin Ermantrout"
     rating: 5
-    date: "2026-06-21"
     comment: |
-      The Sherwood park location has amazing prices, top quality produce and great variety. During these trying times, you can't bet these prices.  I also love that you get a free item when you spend $30.  You just have to remind them to get your free item.
-  - name: "W Poon"
-    rating: 5
-    date: "2026-03-15"
-    comment: |
-      Well organized, great lighting, plenty of parking, This H&W Produce in Sherwood Park had a lovely basket of nutritious fruit for the children, and these free delicious peanut snaps bars with purchase.
+      My grandfather and I have been frequently shopping here over the last couple of months. The produce tastes good and the prices are affordable. The service from the till workers are efficient and they are kind. I also appreciate that some of the products there are locally sourced from Alberta.
   - name: "Kirk Dewhurst"
     rating: 5
-    date: "2024-06-26"
     comment: |
       My wife and I enjoyed our visit.  We have shopped at several H&W locations and this one was very nice.  The store has great ambiance with great lighting.  The store is clean and there is lots of room to move around in.  There is plenty of parking and easy access to the store. This is a produce store  so what is the produce like? 👍🏻 it is great. Everything looked fresh and delicious.  There everything from apples to yellow peppers. There is also some grocery items in store.
-  - name: "Lisa McAvany"
-    rating: 5
-    date: "2026-04-10"
+  - name: "Laurie Thomas"
+    rating: 2
     comment: |
-      Great store and products and I especially liked the chashier we had yesterday. (April 9) He was great with my 3 year old especially when she was showing him her Mario toy. He definitely made her day. Great customer service!
-  - name: "lisa strang"
-    rating: 5
-    date: "2026-04-12"
+      So I finally went into H&W Sherwood Park. I couldn’t find a lemon orange or head of lettuce that wasn’t rotten or going bad. My understanding of H&W produce is just this,
+      produce on its last leg so prices should reflect this. Unfortunately this is not the case at this location. Poor quality produce at regular to high prices. Not sure what’s going on here but I won’t waste my time returning.
+  - name: "L T"
+    rating: 3
     comment: |
-      The store is clean and well organized with great prices.  Good selection of local products as well.  This location never feels crazy busy where you just want to get out of there.  Staff and other customers always pleasant.
+      Not comparable to the prices and selection from Edmonton locations that some of us are used to even from 2 years ago. Far too many American foods (both fresh produce and packaged/processed) for what I was looking for. There are a few non-American options but not many. Prices are okay but not an amazing discount. So not the cheapest, not the best options if “avoid American” matters and not perhaps the best way to really support local producers.
+  - name: "Сергей Шаповал"
+    rating: 5
+    comment: |
+      I love this store—great selection of Canadian fruit and better prices than the big supermarket chains.
 ---

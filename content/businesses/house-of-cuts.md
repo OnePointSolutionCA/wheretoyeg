@@ -23,7 +23,7 @@ hours:
 photos:
   - "/photos/house-of-cuts-g1.jpg"
 rating: 4.8
-review_count: 535
+review_count: 544
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -32,33 +32,26 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Ahmad Rifai"
+  - name: "Amira Mohamoud"
     rating: 5
-    date: "2026-04-17"
     comment: |
-      The team is professional, welcoming, and really pays attention to detail. The barber took the time to understand exactly what I wanted and delivered a clean, sharp cut with precision.
+      I brought my son to Amazing Barbar - True House of Cuts, and we had an incredible experience! I was truly impressed by their professionalism and the outstanding quality of their services. If I could, I would give them millions of stars! I highly recommend this place, especially for families with young children. AKA Ahmed, KAY!
+  - name: "Jaspal Singh"
+    rating: 5
+    comment: |
+      Had a great experience at House of Cuts! Kay did an amazing job with my haircut and I’m really happy with how it turned out. I came in after hours when they were almost closing, but Kay still took the time to help me out and gave me a great haircut. Really appreciate the extra effort and excellent service. Definitely recommend Kay and House of Cuts! 🙌
+  - name: "Victory"
+    rating: 5
+    comment: |
+      I am quite picky when getting a haircut.  But I didn’t get a haircut at home so I had to find somewhere to get one in Edmonton.  Am I ever glad I found this place.  Kai was a real master and did the small things that showed his abilities.  I showed him a picture of what my wife told me to get and he nailed it!  I’ve found my new place to get a haircut when in Edmonton!
+  - name: "Jimmy Longston"
+    rating: 1
+    comment: |
+      A minimum tip of 27 percent, disregard for preferences, a nick on my neck that caused bleeding, pressure for five-star reviews, and repeated rude service. One barber here provided a false name after choosing to keep talking to me; I had asked only because he had delivered a good cut.
       
-      The shop itself is clean, well-organized, and has a great atmosphere. You can tell they care about quality and customer satisfaction.
-      
-      Highly recommend House of Cuts if you’re looking for a reliable spot with skilled barbers and consistent results. I’ll definitely be coming back!
-  - name: "Riz Lipit"
+      This was easily among the worst haircuts I have received. My initial words were “don’t cut the sides on the top, and just give me a fade.” The first action was cutting 90 percent of the hair I asked him to leave. Later, he told me “it’s too long bro” about the remaining hair. I requested a fade and received a skin fade instead of a regular one, and it was uneven. This is unprofessional. I will take my business elsewhere and advise my friends to avoid this place.
+  - name: "Dawson Hamel"
     rating: 5
-    date: "2026-04-05"
     comment: |
-      Khalid and his team are amazing people! Their customer service is topnotch, they create friendship and family. When it comes to haircut, I highly recommend them. I’m a regular customer, I go get my haircut every 2-3weeks. I don’t go anywhere else. Khalid’s attention to detail and just knows how to work with my hair type gives me the confidence that my hair will always turn out great. They have 2 locations, I tried both locations already and get the same quality of service. ❤️
-  - name: "M J"
-    rating: 5
-    date: "2026-05-10"
-    comment: |
-      My husband and son has been going this place for over 4+ years now and they absolutely love their haircut. They cut exactly what you ask them to do. This time it was me visiting instead of my husband for our son and Moe was very patient and great with my kiddo. We've been recommending them from a while now and will always be back.
-  - name: "kelvin chalut"
-    rating: 5
-    date: "2026-05-08"
-    comment: |
-      Kay and his team always provide very professional service with excellent attention to detail. Clean environment, punctual appointments, and consistently high-quality cuts.One of the best barber experiences I’ve had. Great atmosphere, great conversation, and even better haircuts. Definitely recommend to anyone looking for a reliable barber.
-  - name: "Adam Al Rashid"
-    rating: 5
-    date: "2025-10-16"
-    comment: |
-      Moe is hands down one of the best barbers I’ve ever had! He’s super professional, easy to talk to, and takes his time to make sure every detail is perfect. You can tell he really cares about his craft and his clients. I always leave the chair feeling fresh and confident. Highly recommend booking with Moe at House of Cuts!
+      Hamza is a phenomenal barber. He cut my hair for years at Mr. Barber Tamarack and has recently moved here. 10/10 service every time. Thank you!
 ---

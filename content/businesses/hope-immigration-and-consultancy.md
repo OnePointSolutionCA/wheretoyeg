@@ -24,47 +24,51 @@ photos:
   - "/photos/hope-immigration-and-consultancy-g1.jpg"
   - "/photos/hope-immigration-and-consultancy-g2.jpg"
 rating: 4.9
-review_count: 601
+review_count: 623
 amenities: []
 tags: ["edmonton", "immigration"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Hussei Sa"
+  - name: "sandeep singh"
     rating: 5
-    date: "2026-03-18"
     comment: |
-      I had an excellent experience with my immigration lawyer. They provided outstanding support and guidance throughout multiple complex cases for my family. Thanks to their expertise, my sister was able to successfully obtain her PR and work permit from the UK, and my wife was granted both her PR and a visitor visa while waiting here in Canada.
-      
-      Their professionalism, clear communication, and deep knowledge of immigration processes made a stressful journey much easier. They were always responsive, honest, and truly cared about our situation.
-      
-      I highly recommend their services to anyone looking for a reliable and experienced immigration lawyer. Thank you again for your incredible help!
-      
-      धन्यवाद (Dhanyavaad)!
-  - name: "Karthick Raj"
+      I am extremely thankful to the entire Hope Immigration Team for their excellent service and support. My study permit was approved within just 17 days, which was beyond my expectations!
+      The team was very professional, supportive, and efficient throughout the entire process. They guided me at every step, handled my application with great care, and kept me confident throughout the journey.
+      A special thanks to the whole team for their hard work, dedication, and efforts in making this possible. I truly appreciate your service and would highly recommend Hope Immigration to anyone looking for reliable immigration assistance.
+      Thank you, Hope Immigration Team 🙏❤
+  - name: "Manraj Kaur"
     rating: 5
-    date: "2026-02-26"
     comment: |
-      I am having a great experience with Hope Immigration and Consultancy Inc., as they are currently handling my Permanent Residency application. From the beginning, their team has been very professional, supportive, and responsive to all my questions.
-      
-      A special thanks to Rupinder Kaur, who is extremely kind, patient, and knowledgeable. She clearly explained every step of the process and always takes the time to answer my questions. Her positive attitude and guidance give me a lot of confidence in my application.
-      
-      The entire team at Hope Immigration has a very positive approach and is very helpful throughout the process. I truly appreciate their support and professionalism.
-      
-      Highly recommended for anyone looking for reliable immigration services
-  - name: "sehaj sidhu"
+      I'd personally rate ‘em 5+ if I could. Exceptional and outstanding customer service. Front desk was amazing and friendly. Will certainly recommend them if you're looking for any kind of consultancy regarding immigration.
+      Appreciate the team.
+  - name: "Adnan Shah"
     rating: 5
-    date: "2026-02-07"
     comment: |
-      I applied for an work permit extension through hope  Immigration, and I had a great experience. The team was incredibly helpful and guided me through the entire process. Especially, Miss Rupinder mam , thanks to their support, I received my work permit very quickly. I truly appreciate their professionalism and efficiency. Highly recommended!”They truly go above and beyond to help their clients, and they made a potentially stressful situation so much easier to handle. I’m beyond grateful for their support! They truly go above and beyond to help their clients, and they made a potentially stressful situation so much easier to handle. I’m beyond grateful for their support!
-  - name: "Guri sandhu"
+      I cannot thank Hope Immigration enough for the incredible support and guidance they provided throughout my immigration journey. They have been a true blessing during one of the most stressful and challenging periods of my life.
+      
+      My journey with Hope Immigration began when I approached them for my work permit, which was successfully approved. I then started my Permanent Residency (PR) process through them, and they submitted my PR application. Unfortunately, as I received my AOR for PR application, I decided to apply for Bridging Open Work Permit myself, but my application was refused. This unexpected refusal turned my life upside down. I had to leave my job, my family had to return to our home country, and I was extremely worried about the future of my PR application, as I no longer had a valid work permit. I was under tremendous stress and had almost lost all hope.
+      
+      During this difficult time, Hope Immigration stood by me. They prepared a strong reconsideration request to the immigration officer and worked hard to help restore my status as a worker. Their efforts and professional guidance helped bring my situation back on track. I was eventually able to get my work permit, and shortly after receiving it, my PR application was also approved!
+      
+      Words cannot fully express how grateful I am to the team at Hope Immigration. A very special thanks to Neha, who kept me updated on every correspondence sent to and received from IRCC. Her consistent communication, dedication and support meant a lot to me. They did not just help me with paperwork; they helped me navigate a very difficult situation, gave me hope when I had almost none left, and helped me move forward with my life. Their support made a tremendous difference to me and my family.
+      
+      Today, I am very happy and relieved to have successfully received my PR and to be looking forward to reuniting with my family. This journey taught me the importance of having the right immigration professionals by your side, especially when things do not go as planned.
+      
+      I wholeheartedly recommend Hope Immigration to anyone looking for professional and dedicated immigration assistance. My personal experience with them has been truly meaningful, and I will always appreciate everything they did for me during my toughest times.
+      
+      Thank you, Hope Immigration, for helping me turn a stressful and uncertain situation into a happy ending. You have made a lasting difference in my and my family's life. I will always be thankful for your support!
+  - name: "Anuradha"
     rating: 5
-    date: "2026-07-14"
     comment: |
-      I can't tell u how happy i am ! my experience with hope consultancy they were nice and genuine guided me really well rupinder mam was really nice guided me with all pros and cons for my immigration journey
-  - name: "Anjorin Moyosore"
+      I am extremely grateful to Hope Immigration and Consultancy for their outstanding support in applying for my brother’s visitor visa. His visa was approved within just 7 days, despite having already faced four visa refusals from India.
+      A special thanks to Neha for her professionalism, guidance, and commitment throughout the entire process. Her expertise and seamless assistance made the experience stress-free and gave us confidence at every step.
+      I highly recommend Hope Immigration and Consultancy to anyone looking for reliable and professional visa services.
+      Thank you for your incredible support.
+  - name: "Manoj Singh"
     rating: 5
-    date: "2026-07-08"
     comment: |
-      I had an excellent experience with this immigration consultation service. The team was professional, knowledgeable, and always available to answer my questions throughout the process. They explained every step clearly and kept me informed about the progress of my application. They are the best in what they do.
+      I am extremely grateful to Hope Immigration & Consultancy for helping me achieve my Canadian PR! The entire process was smooth and much faster than I expected. My AAIP application was submitted in March and I received nomination in April end. They submitted my PR application in June and today I finally received my eCOPR.
+      The team at Hope Immigration was incredibly helpful and supportive throughout the process. They always answered my questions, provided crystal clear guidance at every step and properly communicated everything.
+      I want to thank to the entire team for their hard work. I truly appreciate everything they did to help me fulfill my dream. ❤️❤️
 ---

@@ -11,16 +11,16 @@ phone: "(780) 451-3700"
 website: "http://handwproduce.com/"
 google_maps_url: "https://maps.google.com/?cid=644812926187657850&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "9:00 AM–8:00 PM"
-  tuesday: "9:00 AM–8:00 PM"
-  wednesday: "9:00 AM–8:00 PM"
-  thursday: "9:00 AM–8:00 PM"
-  friday: "9:00 AM–8:00 PM"
-  saturday: "9:00 AM–8:00 PM"
+  monday: "9:00 AM–7:00 PM"
+  tuesday: "9:00 AM–7:00 PM"
+  wednesday: "9:00 AM–7:00 PM"
+  thursday: "9:00 AM–7:00 PM"
+  friday: "9:00 AM–7:00 PM"
+  saturday: "9:00 AM–7:00 PM"
   sunday: "10:00 AM–6:00 PM"
 photos: ["/photos/hw-produce-1.jpg", "/photos/hw-produce-2.jpg", "/photos/hw-produce-3.jpg"]
 rating: 4.4
-review_count: 918
+review_count: 927
 price_range: "$$"
 amenities:
 
@@ -40,17 +40,16 @@ reviews:
     rating: 5
     comment: |
       This is our favorite place to shop for fruits and vegetables. They have a great selection and everything is well displayed and the staff is always very friendly and helpful and they always have time to answer questions. They'll let us know if it's Canadian or imported for those who would like to know and are willing to help you with your purchase if you are disabled. They always try to keep the shelves stocked and neatly displayed and even the managers are working with their staff and helping customers which is always a welcome sight. These guys go out of their way to make the customers happy and I appreciate that a lot. Sometimes they have really nice sale prices and if you buy a certain amount they usually give you a free gift which is always welcome. Keep up the good work.
-  - name: "Laura Bolton"
-    rating: 5
-    comment: |
-      Older store but we'll kept. Food is usually fresh and staff works hard to keep it nice and clean. They always say hello and are very polite. Couldn't ask for better!
   - name: "Kirk Dewhurst"
     rating: 5
     comment: |
       Really enjoyed the visit to this store. The ambiance is great and the store is clean and well lit. Great selection of fresh fruit and vegetables.  Prices are reasonable and depending on the season some great deals can be had.  I shop regularly at the Clareview H&W and have always enjoyed the experience and this location does not disappoint.
-  - name: "Mayada McLean"
+  - name: "Moh Cht"
     rating: 1
     comment: |
-      I’ve came to this H&W location for over 15 years. 3 generations in our family have supported this location. After overseeing their employees gossiping and, giving dirty looks to my child whom was eating a red pepper; when this incident has happened before and, the floor manager including the supervisor said never to worry about it.
-      Even after the fact I always offer paying way over the listed retail price for an individual fruit or, vegetable for the “inconvenience”. Today, I of course paid for the bitten red pepper; I grabbed a fresh one of the same size and paid the lb price. Super unfortunate that they’ve lost a high valued customer. I won’t be supporting this individual location anymore. The employees really need better communication and customer service skills. After reading their previous reviews I’m not surprised they treat children and, mothers this way.
+      I bought a 16 mangoes 🥭 case last weekend they look fine from the outside but rotten from the inside and that was not the first time that I encountered such rotten fruits, it happened before with bananas papayas and pineapples... I had no time ro return the case so I tossed it. Don't tell me that you're not aware of what you're selling us, please make sure you are selling something not stealing your customers! I shop here cause I consider it a local business and because of the good deals that you offer sometimes but I'm really disappointed of my last visit!
+  - name: "Murdoch Guitar"
+    rating: 2
+    comment: |
+      Given the mood these days, I was disappointed to see how many items with Product of USA on the label. Especially when in big bold signs saying...we support local on the walls. The items i was looking for were from Canada or Mexico, and priced very well. There were also deceptive or no information on loose/bulk items so it is difficult to see what/where I am buying from. I guess I will have to go to more farmers markets or greenhouses to be sure I'm not purchasing items sourced from the USA. Hopefully H&W changes their purchase ordering. To A.B.USA (Anyone but USA)
 ---

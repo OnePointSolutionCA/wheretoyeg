@@ -24,7 +24,7 @@ photos:
   - "/photos/home-health-store-inc-g1.jpg"
   - "/photos/home-health-store-inc-g2.jpg"
 rating: 4.6
-review_count: 176
+review_count: 187
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -32,25 +32,25 @@ tags: ["edmonton", "medical-supplies"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "irma favero"
-    rating: 5
-    date: "2026-04-22"
+  - name: "Ishtar K"
+    rating: 4
     comment: |
-      The staff at this store go over and above to look after patients /Customers I have been very amazed on their patient care and coustomer care.I have been dealing with Alexis and she is the queen of Lipedema and she has done so much for me and has a wealth of information.All the staff there really take time and concern when i purchase my scooter I also have a lot of pain with my Lymphedema and need stockings with compression everyone is fantastic. I totally recommend this store Over any health store in edmonton.I have been to all of them!
-      Irma Favero
+      Honesty and genuine professionalism, thanks to Sam.
+      i am a first time buyer from Home health Store located in Edmonton, my experience was a refreshing exception, in an age when on line purchases can feel like a leap of faith. I was helped over the phone by Sam whose courtesy and professionalism made all the difference.Everything unfolded exactly as he had promised. Honesty and trustworthiness are sadly, quite rare on the internet, and they deserve to be acknowledged, Sam has earned my sincere thanks and a very good review. I recommend this store without hesitation.
+  - name: "Joe Bogovics"
+    rating: 1
+    comment: |
+      Purchased a new Actius Rodillera knee support from them and after 1 hour it started to make my knee cap feel like it was being ripped out of its socket.  I called to see if there was something that could be done and I was clearly told by the woman who answered, "All knee supports are final sale".  This is complete BS and I advise people if their health is important to them go somewhere else.  These people are only concerned about making  a sale. Not your health.  I am forwarding this to the manufacturer as well.
   - name: "Rennie Brown"
     rating: 5
-    date: "2025-05-21"
     comment: |
       Great price and great customer service on our purchase of a Golden Buzzaround Carry-on travel scooter for my wife. Sam was super helpful and informative on the product, warranty and experience of other customers who had bought the product, and he even helped us with an issue we had placing our order online. We're very satisfied and would highly recommend this store! We bought the airline travel bags as well.
-  - name: "Gerald Slamko"
+  - name: "Barry Kennedy"
     rating: 5
-    date: "2026-04-21"
     comment: |
-      Dealing with this company was a definite 10 out of 10. They made sure we got exactly what the nursing home suggested. Not only were the items top quality but they were received very quickly at a very good price. They were a bright light in dealing with the dark reality of a terminally ill partner.
-  - name: "Nella DeSalvo"
-    rating: 5
-    date: "2025-11-07"
+      Very courteous, efficient, and professional service. They are always prompt in returning calls and responding to inquiries. I would highly recommend them for any of your medical supply needs.
+  - name: "S F"
+    rating: 1
     comment: |
-      I am a return customer and am thrilled that i received the same exceptional service from Sam that i did the first time.  My father is getting the right products at a great price. This company is very reliable and trustworthy. I'm relieved to have found a a medical supplier that has everything an elderly person (or other) could need.  I'll definitely keep coming back for all my dad's medical supply needs.
+      This business seems to be running some kind of scam. I placed an online, local order for some items that were shown as in stock. It’s been two weeks and I have reached out via email twice and phone call 4 separate times, and I have not been able to talk to ANYONE about my order and why it’s taking so long to process. They take the payment and then it’s impossible to get a hold of anyone to get updates, and not because I didn’t try. The only thing I can do at this point is a chargeback with my credit card company. This is very disappointing and a caution for others to avoid this store.
 ---

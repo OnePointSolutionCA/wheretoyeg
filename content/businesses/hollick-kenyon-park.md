@@ -32,22 +32,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Kirk Dewhurst"
     rating: 5
-    date: "2020-11-30"
     comment: |
       Great park even in the winter time. Lots of space with a nice playground.  There is no washroom facilities.  I imagine that it would be a great place in the summertime also.  The park is fairly new so the playground equipment is in good condition.
   - name: "Reem Ibarhim"
     rating: 5
-    date: "2017-06-18"
     comment: |
       No sand , big place , suitable for toddlers and older , big green fields around
+  - name: "Sharon Abalo"
+    rating: 3
+    comment: |
+      We used to play at that park all the time. Today my sisters and nephews were held at gunpoint by sum creepy person. Now we don't feel safe going to that park.
   - name: "Charles F. Gray"
     rating: 5
-    date: "2024-06-21"
     comment: |
       Excellent park with a wide variety of structures. Sadly, no washrooms and no spray park. Close to nature and school.
   - name: "Gymrat55"
     rating: 5
-    date: "2019-05-27"
     comment: |
       Nice clean park.
       Smaller and larger kids areas

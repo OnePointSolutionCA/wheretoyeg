@@ -20,7 +20,7 @@ hours:
   sunday: "10:00 AM–6:00 PM"
 photos: ["/photos/house-of-handsome-barbershop-1.jpg", "/photos/house-of-handsome-barbershop-2.jpg", "/photos/house-of-handsome-barbershop-3.jpg"]
 rating: 4.9
-review_count: 491
+review_count: 505
 price_range: "$$"
 amenities:
 
@@ -28,25 +28,24 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Boy VOYCE"
+  - name: "Shawn Harvey"
     rating: 5
     comment: |
-      Abdo is hands down the best barber I’ve had. Super professional, chill vibe, and he really takes the time to get the cut exactly how you want it. Every time I leave the chair, the fade is clean and the details are on point. You can tell he genuinely cares about his craft
-  - name: "Oscar"
+      I have been  coming here for a few years already . ABDUL , MOHIT AND ABE ARE THE BEST GUYS . Owners Eddie , Alex and Moe  are amazing as well . Just got a fresh cut and hot shave was great as always  one you go there they will look after you . Walk ins are welcome,  life is busy and they understand walk in for me is way better . THANKS MOHIT APPRECIATE YOU IMMENSELY LOOKING AFTER ME ONCE AGAIN!!! . COME down to Whyte Avenue location or any of the Edmonton locations tell them Shawn sent you . Keep up the great work guys . See you sooner rather than later
+  - name: "Jessica Belyea Steblyk"
     rating: 5
     comment: |
-      ⭐⭐⭐⭐⭐
-      “I’ve tried many barbers in Edmonton, but Abdo truly stands out. Smooth fades, sharp edges, and everything blended perfectly. He listens carefully and treats clients with respect. Highly recommend Abdo for a professional, fresh haircut!”
-  - name: "William Case"
+      Abdo was so wonderful and patient with our 4-year-old. He’s a great guy. Our son is still getting used to haircuts and wiggles a little with the trimmer, so he offered to play a show to keep him focused. Abdo did a fantastic job with our son’s hair, he looks great. Thank you, again! We’ll be back.
+  - name: "Taylor Chambers"
     rating: 5
     comment: |
-      Great experience, I needed a beard trim on vacation and got a haircut and ear waxing as well. He listened and made great suggestions. It was a wonderful experience for a walk-in. I just had to wait five minutes for one of the two barbers.  Great stop!
-  - name: "Yomi agunbiade"
+      I brought my son in last week to get his hair cut by ryan. ryan did an excellent job with great service. definitely would recommend to anyone looking for a new barber
+  - name: "Julia Wong"
     rating: 5
     comment: |
-      Absolutely top-tier experience. From the moment you walk in, the shop is clean, welcoming, and well-run. The barbers are true professionals—skilled, detail-oriented, and they actually listen to what you want. My fiances cut was flawless and exactly what he asked for.
-  - name: "Basel Abou Hamrah"
-    rating: 5
+      Made my boys look and feel great! Friendly staff and very clean shop. We've been to many barbers since moving to Edmonton, with some questionable service and getting an ear cut at one of them :( I think we've found the one who actually takes their time and pays attention to detail.
+  - name: "Blair Dary"
+    rating: 1
     comment: |
-      Had an amazing experience at this barbershop. Got both a haircut and beard trim, and everything was perfect. ABE Karout was my barber and he was the best of the best super skilled, attention to detail on point, and really knows his craft. Highly, highly recommend!
+      Disappointing experience and a bad haircut. The stylist's station was a complete mess and I'm not even sure the combs were clean. In the end, he just used a razor and shaved my head, rather than following rhe contours of how my hair grows and 'cutting it.' It looks awful. Definitely would not recommend.
 ---
