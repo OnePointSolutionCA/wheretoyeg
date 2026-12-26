@@ -431,5 +431,31 @@
       "why": "The business asked for Monday to Saturday 7 AM to 9 PM, closed Sunday; its website footer shows the same office hours",
       "checked": "2026-12-24"
     }
+  },
+  "relief-psychological-services": {
+    "monday": {
+      "google": "10:00 AM–12:00 PM, 4:00 PM–7:00 PM",
+      "use": "9:00 AM–7:00 PM",
+      "why": "The practice's own website shows these hours in its footer and schema; Google shows shorter ones",
+      "checked": "2026-12-26"
+    },
+    "tuesday": {
+      "google": "10:00 AM–2:00 PM",
+      "use": "9:00 AM–5:00 PM",
+      "why": "The practice's own website shows these hours in its footer and schema; Google shows shorter ones",
+      "checked": "2026-12-26"
+    },
+    "wednesday": {
+      "google": "10:00 AM–2:00 PM",
+      "use": "9:00 AM–5:00 PM",
+      "why": "The practice's own website shows these hours in its footer and schema; Google shows shorter ones",
+      "checked": "2026-12-26"
+    },
+    "friday": {
+      "google": "11:00 AM–2:00 PM",
+      "use": "9:00 AM–5:00 PM",
+      "why": "The practice's own website shows these hours in its footer and schema; Google shows shorter ones",
+      "checked": "2026-12-26"
+    }
   }
 }
