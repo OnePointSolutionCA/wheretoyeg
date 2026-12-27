@@ -21,39 +21,34 @@ hours:
   sunday: "Closed"
 photos: []
 rating: 4.5
-review_count: 80
+review_count: 81
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "cuts-styling"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Sherry Zelli"
-    rating: 5
-    date: "2026-03-19"
-    comment: |
-      I have been seeing Naz as my hairstylist for many many years.
-      She is amazing and very professional!
-  - name: "Rodney Preiss"
-    rating: 5
-    date: "2026-08-29"
-    comment: |
-      I cannot say enough good things about Naz.
   - name: "Marcell Mcivor"
     rating: 5
-    date: "2024-09-13"
     comment: |
       Amazing hair salon, the owner is the best of the best! Recommended x100000000% best price in all of Edmonton! Highly favoured and does one of the best men’s fades around regardless of how thick my hair is! Will continue to come as I’m not able to find better quality and a better price! Good job to the amazing owner
+  - name: "Rodney Preiss"
+    rating: 5
+    comment: |
+      I cannot say enough good things about Naz.
   - name: "Kelsey Keuris"
     rating: 5
-    date: "2025-10-04"
     comment: |
       Amazing service from two incredible women I apologize I don’t remember your names. I’m so pleased and blessed with the wonderful job a total 360. I had two light tones to get the red tone out of my hair as well as a tone up.
       
       THANK YOU So Much 😊
-  - name: "Jayson Tourond"
-    rating: 5
-    date: "2025-08-19"
+  - name: "Arun Menon"
+    rating: 1
     comment: |
-      Best professional hair stylist in all of Edmonton, highly recommend! Affordable and always walk out with stunning work!!! the owner can do wonders with anyone’s hair !!!!
+      Very disrespectful and she is not even ready to listen what customer wants so rude
+  - name: "Sherry Zelli"
+    rating: 5
+    comment: |
+      I have been seeing Naz as my hairstylist for many many years.
+      She is amazing and very professional!
 ---

@@ -11,16 +11,16 @@ phone: "(825) 772-5939"
 website: "http://www.inasalcorner.ca/"
 google_maps_url: "https://maps.google.com/?cid=16762067578568289263&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "11:00 AM–10:00 PM"
-  tuesday: "11:00 AM–10:00 PM"
-  wednesday: "11:00 AM–10:00 PM"
-  thursday: "11:00 AM–10:00 PM"
-  friday: "11:00 AM–10:00 PM"
+  monday: "11:00 AM–9:00 PM"
+  tuesday: "11:00 AM–9:00 PM"
+  wednesday: "11:00 AM–9:00 PM"
+  thursday: "11:00 AM–9:00 PM"
+  friday: "11:00 AM–9:00 PM"
   saturday: "11:00 AM–10:00 PM"
   sunday: "11:00 AM–10:00 PM"
 photos: ["/photos/inasal-corner-1.jpg", "/photos/inasal-corner-2.jpg", "/photos/inasal-corner-3.jpg"]
 rating: 4.6
-review_count: 297
+review_count: 324
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -30,32 +30,26 @@ tags: ["edmonton", "filipino"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Francis Sinday"
+  - name: "Phat Boy"
     rating: 5
     comment: |
-      Great ambiance and a spotlessly clean restaurant. We were warmly welcomed by the cashier as soon as we walked in, making us feel right at home.
-      
-      Our food arrived in less than 10 minutes, which was impressively fast. We also didn't realize they offered unlimited rice until our server kindly let us know—a thoughtful gesture that we truly appreciated.
-      
-      Most importantly, the food was absolutely delicious. Every dish was flavorful, authentic, and exactly how I expect Filipino cuisine to taste. Masarap!
-      
-      Highly recommended for anyone looking for great Filipino food, excellent service, and a wonderful dining experience. 👍👍💯❤️
-  - name: "Enrico Santos"
+      I love Filipino food and glad I tried this joint out! The chicken and pork were cooked perfectly and had a great sweet and savoury flavour. The rice was a bit to bland and definitely needed soya sauce and chicken sauce…unlimited rice with meal. The staff were friendly and the joint was bright and clean. I did find it a bit pricey for what you get. I’ll definitely come back to try other menu items.
+  - name: "Maria Fhelda Viva"
     rating: 5
     comment: |
-      I'm impressed with the restaurant's vibe. It's cozy and cool. Ordered the pork sisig, chicken inasal and the Halo-Halo, a bit pricey but you get what you paid for. Service is good as well. Staff is nice and accommodating. Even the washroom is clean and tidy.
+      My boyfriend recommended this inasal corner (filipino restaurant) to me, saying that the food here is really delicious, and he was absolutely right! We’ve been coming back several times now, usually with my boyfriend and his friends. The food never disappoints!!💯 Everything tastes so good, and the halo-halo was definitely a highlight!😍❤️ The atmosphere is just as amazing. The staff are always friendly, welcoming, and accommodating. Definitely worth the drive from leduc to st. albert. We’ll surely keep coming back! ❤️
+      
+      Sorry we barely have any pictures of the food whenever we come here because we’re too busy enjoying every bite and making the most of our meals. Haha! 😂✌️
+  - name: "csalcedo"
+    rating: 5
+    comment: |
+      Have this place a try and it was fantastic!  Servings were great and the food was tasty and flavorful.  Will definitely return.
   - name: "Erika B"
     rating: 4
     comment: |
       Food was good. All came out hot and delicious. Quick and friendly service. Thank you for the delicious taste if home!
-  - name: "khikhoe valencia"
+  - name: "HamBall BeeLiver"
     rating: 5
     comment: |
-      I have seen the page of inasal corner in facebook and tried it when we went to the city. Food taste so great, service is so quick, food servings are big, unlimited drink, unlimited soup, place is so clean, staff are so attentive, courteous and care so much for customers needs. Money well spent on this place.
-      
-      100% highly recommended and for sure we will be back.
-  - name: "Ronalyn Joy Portigo"
-    rating: 5
-    comment: |
-      The food was really good and the staff was kind i would love to come back again!
+      Good Filipino Food. We’ll be back and try something else again. Tasted traditional flavor. No fusion taste. Unli soup…It’s so good it should have been banned 🥴
 ---

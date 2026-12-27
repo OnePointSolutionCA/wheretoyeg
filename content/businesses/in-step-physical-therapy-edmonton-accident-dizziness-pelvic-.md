@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/in-step-physical-therapy-edmonton-accident-dizziness-pelvic--1.jpg", "/photos/in-step-physical-therapy-edmonton-accident-dizziness-pelvic--2.jpg", "/photos/in-step-physical-therapy-edmonton-accident-dizziness-pelvic--3.jpg"]
 rating: 4.9
-review_count: 891
+review_count: 947
 price_range: "$$"
 amenities:
 
@@ -28,44 +28,40 @@ tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Lawrence Sparkes"
+  - name: "Rochell Sedoriosa"
     rating: 5
     comment: |
-      In Step Physical Therapy is the best physiotherapy clinic I have ever used in my 49 years.  They have helped me rehabilitate my body after two surgeries on my leg and also with painful nerve impingements in my low back.
+      I would like to express my heartfelt and sincere gratitude to my physiotherapist, Ms. Neha Saraf, for her exceptional care, patience, and dedication during my recovery from back and arm injuries. Neha has been incredibly supportive throughout my rehabilitation journey. Her understanding, genuine care, and encouraging approach always make me feel comfortable and motivated.
       
-      The assessments they have administered have always been thorough and accurate in their diagnosis.  The treatments I have received from In Step are top notch and I have always felt relief almost immediately.
+      I would also like to recognize the entire team at STEP Physical Therapy. Every staff member has been welcoming, friendly, and accommodating, making every visit a positive experience. I highly recommend STEP Physical Therapy to anyone seeking compassionate and professional care. Thank you, Neha, and the team, for all your support!
+      ❤️❤️❤️
       
-      The staff at In Step have always been very caring and empathetic.  They are great listeners, and they communicate clearly, effectively, and with compassion.
-      
-      They are knowledgeable in their selection, and great at teaching the rehabilitative exercises.
-      
-      You will not find a better Physio clinic than this.
-  - name: "James Varghese"
+      God bless you all😇
+  - name: "Debbie Dagoon"
     rating: 5
     comment: |
-      I had been dealing with persistent tennis elbow pain caused by snow shovelling and finally decided to visit InStep Physical Therapy. I am incredibly glad I did. Cyprian, Laura and Roop were fantastic throughout my recovery process that is ongoing. They utilized a comprehensive treatment plan that included dry needling, shockwave therapy, IFC, and ultrasound, which completely turned things around for me. My pain is now almost entirely gone. They also provided me with a tailored home exercise routine, which is crucial to follow consistently for long-term results. For anyone hesitating to see a physiotherapist, my advice is simple: don’t wait. Visit the professionals at InStep and recover faster. Truly great service!
-  - name: "Ulises Savignon"
+      We couldn't be happier with the care and service at this clinic. From the moment you walk in, the front desk staff is friendly and efficient. Most importantly, the physical therapist Loriann who's working with him has done an amazing job
+      What truly sets this place apart is the Giri personally take the time every visit to sit down and explain the outcome of the session and his overall progress. It gives us so much peace of mind. Strongly recommend!
+  - name: "KinG Aj Official"
     rating: 5
     comment: |
-      I was injured at work, and thanks to the professionals at this physiotherapy clinic, I’m finally able to return to work in just a few days.
+      I had an excellent experience at In Step Physical Therapy with both Neha Saraf and Cam Graber. Neha is an amazing physiotherapist who is knowledgeable, patient, and genuinely cares about her patients’ recovery. Cam is an excellent massage therapist who is professional, friendly, and attentive to your needs.
       
-      I would also like to extend my sincere thanks to the reception staff for their professionalism, kindness, and consistently positive and welcoming attitude. From the moment I arrived, I felt well taken care of and supported.
-      
-      I truly recommend this clinic to anyone looking for excellent physiotherapy care and a friendly, professional environment.
-      
-      5 stars — and then some! ⭐⭐⭐⭐⭐
-  - name: "heydi johanna preciado"
+      Both of them take the time to listen, explain everything clearly, and make sure you feel comfortable throughout your treatment. Their professionalism, kindness, and dedication really stand out. I truly appreciate the care they provided and highly recommend both Neha and Cam to anyone looking for quality physiotherapy and massage therapy in Edmonton. Thank you both for the outstanding service!
+  - name: "Bob LeBlah"
     rating: 5
     comment: |
-      I highly recommend my physiotherapist! They are professional, knowledgeable, and genuinely care about their patients’ recovery. From the very first session, they took the time to understand my condition and created a personalized treatment plan. I have noticed significant improvement in my pain and mobility thanks to their expertise and encouragement. The clinic is welcoming, clean, and appointments are always well organized. I truly appreciate their patience, kindness, and dedication. Thank you for helping me get back to feeling my best!
-  - name: "Test009"
+      My experience with In Step Physio Therapy was great. The staff are very well trained and professional through and through. I never had to wait more than a few minutes to be seen by one of their specialists . Any questions I had were answered clearly and to the point. The staff here felt more like a family than co workers in every respect. It's clear that they enjoy their jobs and have all been there for a good length of time. While I was a client, I received acupuncture, massage and physio to help me recover from getting run over by a car while riding my bike earlier this year. I would definately recommend this place to anyone who has been injured as they are quite qualified and able to help with your recovery. Thanks to everyone at In Step for your care and treatment!
+  - name: "Pauline Makhathini"
     rating: 5
     comment: |
-      I highly recommend InStep Physio in Edmonton! They are truly amazing and treat you like family with such kindness and professionalism.
+      After my injury I was scared that I might not be able to use my right lower arm again after surgery I waited 5 weeks to start physical therapy and I felt even worse about my recovery, my hope at that point was zero. After going for my first choice physiotherapist I even lost more hope until I decided to look around for another Physiotherapist in the City so I came across InStep Physio on google and it had high great reviews and I thought, that is it.
+      I walked at In step physio and immediately I was received with friendliness , respectful way from the ladies in from desk and I was booked for an appointment on the same day. And Neha Saraf my Physio Therapist with her crew(physiotherapist assistants)
+      Are amazing and my recovery is at 120%
+      and I able to do so much that I was not able to do or achieve physically, emotionally and mentally.
+      What I like with Neha she treats all her patients the same. Neha is knowledgeable, patient and very calm.  I am so grateful.
+      And I God that I switched the Physiotherapists. InStep Physio is a very much Professional business and they  operate as such.
+      Thank You so much for giving me my hope back.
       
-      The clinical staff is excellent; they take every case seriously and provide accurate diagnoses and effective treatment plans. The reception team is also outstanding—very welcoming and extremely helpful with all the paperwork and administrative tasks, making the whole process stress-free.
-      
-      Their communication is top-notch. They handle appointments and phone calls very professionally, and I love the convenient email and text reminders. They also deal with insurance companies expertly, which saves a lot of hassle.
-      
-      They provide everything you need, from personalized exercises to dedicated care. If you are looking for a place that truly cares about your recovery, this is the one!
+      You know someone is professional if they are not just acting professional to you but everyone around them❤️
 ---

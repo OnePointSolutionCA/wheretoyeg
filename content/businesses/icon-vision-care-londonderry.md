@@ -6,7 +6,7 @@ subcategory: "eye-care"
 neighborhood: "Edmonton"
 address: "Londonderry Mall, 140 Ave NW #134, Edmonton, AB T5C 3C8"
 rating: 4.9
-review_count: 322
+review_count: 326
 tier: "featured"
 phone: "(780) 475-4888"
 website: "http://www.iconvisioncare.ca/"
@@ -29,24 +29,34 @@ reviews:
       
       As a newcomer family to Canada, navigating the healthcare system can sometimes feel overwhelming, especially when English is not our first language. Being able to communicate in Cantonese with Dr. Chong has made a tremendous difference. His patience and willingness to answer questions have always made us feel comfortable and respected. The same can be said of Anna, whose kindness and honest advice have been invaluable to our family.
       It is increasingly rare to find healthcare professionals who combine expertise with such sincerity and genuine care. We are grateful for their continued support and would highly recommend them to anyone looking for quality eye care in Edmonton. No matter how far the drive may be, we will gladly continue making the trip.
-  - name: "Annisa Turco"
+  - name: "Christie mattiussi"
     rating: 5
     comment: |
-      I’ve always had such a great experiences with Icon Vision Care! I’ve never had to wait, and the entire process is always so fast, easy, and straightforward. The staff is incredibly friendly, welcoming, and helpful, and the doctor is always so kind, professional, and thorough. You can tell they genuinely care about their patients and making sure you have a great experience. I highly recommend Icon Vision Care and wouldn’t go anywhere else!
-  - name: "Brooke Marian"
+      I recently had an exceptional experience at ICON VISION CARE in Londonderry Mall and cannot recommend them highly enough.
+      From start to finish, the entire process was seamless, professional, and deeply patient focused.
+      All the members of the staff assisted me in selecting my new glasses as there are so many to choose from!  They were incredibly attentive, offering expert guidance as they walked me through the complexities of progressive lenses, and took time to ensure the frames were perfect for my face.
+      Additionally, I want to extend a huge shout-out to the optometrist who conducted my eye exam.  He was thorough, professional, and took the time to fully explain my individual eye care needs, leaving me feeling completely informed and confident in my care.  I am absolutely overjoyed with my experience here.
+      Thank you to the wonderful team for their outstanding service!
+  - name: "Lanie Nicdao"
     rating: 5
     comment: |
-      Christina was absolutely fantastic to work with! She was so kind, helpful, and patient, and helped me find exactly what I was looking for. She made the whole experience easy and enjoyable, and you can tell she genuinely cares about helping her customers. Such a wonderful person and amazing at what she does. I would highly recommend asking for Christina. You won’t be disappointed!
-  - name: "Prakriti Bhattarai"
-    rating: 5
-    comment: |
-      Me and my husband visited Icon Vision Care at Londonderry Mall for the first time for our eye checkups, and we had a great experience. The service was excellent, and Cristina, one of the managers, was especially helpful. She patiently guided us through the process and showed us a variety of eyewear options to choose from. We really appreciated her help and professionalism.
+      This is the best eye clinic I have ever been to. Dr. David Chong is an amazing optometrist. I have been to a few eye clinics, but he is by far the best. He helped us so much when my daughter had a minor accident.
       
-      Overall, we’re very happy with the service and would definitely recommend the clinic to others!
-  - name: "Felicia Dakin"
+      We arrived at the clinic just 15 minutes before they were about to close, but Dr. Chong still took the time to examine my daughter. He even called the hospital and the pharmacy to make sure we had everything we needed. That was truly exceptional.
+      
+      I know he went above and beyond to help us, and we are very grateful for his kindness and care. He genuinely went the extra mile when we needed help the most. The front desk staff are also very helpful, friendly, and polite.
+      
+      I highly recommend this eye clinic and Dr. David Chong. Thank you so much for the outstanding care!
+  - name: "Riya Hassan"
     rating: 5
     comment: |
-      Probably one of the best eye glass purchasing experience I've ever had. Not only are their prices great but the service is outstanding. Also Dr Chong is a great dr. If you are in need of glasses please come here. You wont be disappointed.
+      Christine is an amazing person, and our whole family absolutely loves her. She has helped us so much with our eye care and always makes us feel comfortable, welcomed, and cared for. She is kind, patient, professional, and always takes the time to make sure we understand everything.
+      
+      Christine truly goes above and beyond for her patients. You can tell that she genuinely cares about the people she helps, and she always does her best to make every experience a positive one. Our family is extremely grateful for all of her help and support. She is such an important part of the clinic, and we feel very lucky to have her helping our family.
+  - name: "EDF Studios"
+    rating: 5
+    comment: |
+      I stopped into Icon Vision Care with a pair of expensive sunglasses I love. One of the arms had come off, and no one else had been able to fix it. An associate was happy to take a look and managed to repair them—and didn’t charge me for her time. I was so grateful for her kindness and the excellent customer service. I’m looking for a new eye doctor, and after this experience, I’ll definitely consider Icon Vision Care.
 hours:
   monday: "10:00 AM–8:00 PM"
   tuesday: "10:00 AM–8:00 PM"

@@ -14,20 +14,42 @@ latitude: 53.418852
 longitude: -113.420206
 photos: []
 rating: 5.0
-review_count: 194
+review_count: 197
 amenities: []
 tags: ["edmonton", "wedding"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Harjot Aulakh"
+    rating: 5
+    comment: |
+      We had such a great experience working with Mohit for our wedding! He was professional, knowledgeable, and incredibly helpful throughout the entire process. What really stood out was his attention to detail and ability to bring our vision to life. He knew exactly how to guide us with posing, angles, positioning, and even the smallest adjustments to make sure every shot looked its best.
+      
+      Mohit has a clear creative vision and communicates his direction confidently, which made the entire experience feel organized and seamless. Rather than simply taking photos, he was intentional with every shot, making sure the lighting, composition, and overall aesthetic came together beautifully.
+      
+      The final photos were absolutely stunning! They were crisp, beautifully composed, and had that timeless, high-end editorial finish we were hoping for. His work strikes the perfect balance between capturing genuine moments and creating elegant, polished images.
+      
+      You can really tell Mohit takes pride in his craft and has an eye for the details that make a photograph stand out. We are so happy with how our wedding photos turned out and would highly recommend him to anyone looking for a photographer who is both professional and creatively talented!
+  - name: "Fareen Momin"
+    rating: 5
+    comment: |
+      Mohit from Impressions by Mohit was absolutely amazing! From start to finish, he made our wedding photography experience seamless and enjoyable. His attention to detail, creativity, and ability to capture the most beautiful candid moments truly exceeded our expectations. He made us feel comfortable in front of the camera and captured every special moment so naturally. Our photos turned out stunning, and we couldn't be happier with the memories he created for us.
   - name: "Anu Upadhyay"
     rating: 5
-    date: "2026-01-15"
     comment: |
       From the moment my husband and I connected with Mohit, we knew he was the perfect person to capture the most important weekend of our lives. We wanted to have our Banff destination wedding photographed by someone who understood the nuances of South Asian culture - yet allowed us to express our individuality in a bold and cinematic way. When we first reviewed his portfolio, I gravitated immediately to his editorial-style and dramatic shots. A few months after connecting, my husband and I decided to do an engagement shoot and had the most incredible experience with Mohit! He was funny, kind, easy to talk to, and highly thoughtful in dealing with us. Mohit truly got us outside of our comfort zones to help capture the most beautiful shots we’ve ever seen. This left such an impression on us since we traveled all the way from NY and NJ for our photoshoot and didn’t know what to expect. For our wedding weekend, we were more than pleased with his work. Mohit went above and beyond to make me feel like a complete Queen for all of my events. For our Great Gatsby welcome party night, he captured some of the most jaw dropping shots I’ve ever seen - they look like they’re straight out of a movie! Mohit was by our side every step of the way and we couldn’t have chosen a better photographer for our wedding weekend. Overall, Mohit is a remarkable artist, professional, and human! Going through our wedding gallery made us feel every single emotion..all thanks to his dedication and passion for storytelling through photography. He has our highest recommendation and we would do it all over again if we could!
+  - name: "Kamisha Gill"
+    rating: 5
+    comment: |
+      Mohit is not only an incredibly talented photographer but also a genuinely wonderful person to be around.
+      
+      Your photographer is typically with you throughout the entire day/week, so it is essential to have someone you can trust and enjoy spending time with.
+      
+      From the planning stages to the final results and beyond, Mohit is fully engaged in the process. It's evident that he genuinely cares about your experience and how you feel throughout.
+      
+      I cannot recommend Mohit enough!
   - name: "Jasmine Chawla"
     rating: 5
-    date: "2025-01-27"
     comment: |
       I honestly can't say enough good things about Impressions by Mohit Photography! He shot our engagement pre-shoot in Vancouver as well as our destination wedding in Cabo, and I am beyond thrilled with the results. From the very first moment, Mohit made me feel like a bride in every sense of the word. He also has this incredible ability to make you feel so comfortable and confident while still capturing the most beautiful, artistic moments.
       
@@ -40,29 +62,4 @@ reviews:
       Mohit is not only an amazing photographer but also a genuinely kind, accommodating person. He listened to all of my requests and was always so flexible, making sure we were having fun throughout the day. It felt more like working with a friend than a photographer.
       
       I truly couldn’t recommend anyone better—he’s become like family to us now. If you're looking for someone who can deliver exceptional work while making you feel comfortable and at ease, Mohit is your guy! Thank you so much for capturing these unforgettable moments for us. You’ll always be part of our story!
-  - name: "Kamisha Gill"
-    rating: 5
-    date: "2024-10-23"
-    comment: |
-      Mohit is not only an incredibly talented photographer but also a genuinely wonderful person to be around.
-      
-      Your photographer is typically with you throughout the entire day/week, so it is essential to have someone you can trust and enjoy spending time with.
-      
-      From the planning stages to the final results and beyond, Mohit is fully engaged in the process. It's evident that he genuinely cares about your experience and how you feel throughout.
-      
-      I cannot recommend Mohit enough!
-  - name: "V K"
-    rating: 5
-    date: "2026-06-15"
-    comment: |
-      Mohit is a creative genius. We hired him to be our photographer for our wedding week in Mexico and he produced everything we dreamed of and wanted. I can’t begin to express the quality of his work and the way we are in complete awe. I’d love to have him hired again for the next wedding I attend as I’ll always be recommending him!!!
-  - name: "Edna Barrera"
-    rating: 5
-    date: "2023-12-13"
-    comment: |
-      If you want someone who is passionate, who loves what they do, who pays attention to detail, and overall has amazing energy, MOHIT is your person.
-      
-      I am so eternally grateful we were able to have Impressions by Mohit capture our multi-cultural wedding. When we first met, I explained my vision; and he was just as excited as me to make it happen. When I say he pays attention to detail, he will guide you on your poses, take pictures of all the little details you worked-on because just like you he finds them important.
-      I never thought I would find someone who likes to take pictures as much as I do.  He is so passionate you see him smile behind the camera enjoying his work.
-      At the end of it all Mohit became part of the family, til this day everyone raves about him, he will forever be our Mojito! I can honestly go on and on about Mohit and his work, but his work speaks more than words can describe. We can’t wait to work with Mohit again, to capture our future memories.
 ---

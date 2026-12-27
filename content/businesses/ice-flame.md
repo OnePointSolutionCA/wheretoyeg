@@ -13,18 +13,18 @@ google_maps_url: "https://maps.google.com/?cid=17035796154263190802&g_mp=Cidnb29
 latitude: 53.426211
 longitude: -113.483783
 hours:
-  monday: "12:00 PM–1:00 AM"
-  tuesday: "12:00 PM–1:00 AM"
-  wednesday: "12:00 PM–1:00 AM"
-  thursday: "12:00 PM–1:00 AM"
+  monday: "12:00 PM–12:00 AM"
+  tuesday: "12:00 PM–12:00 AM"
+  wednesday: "12:00 PM–12:00 AM"
+  thursday: "12:00 PM–12:00 AM"
   friday: "12:00 PM–2:00 AM"
   saturday: "12:00 PM–2:00 AM"
-  sunday: "12:00 PM–1:00 AM"
+  sunday: "12:00 PM–12:00 AM"
 photos:
   - "/photos/ice-flame-g1.jpg"
   - "/photos/ice-flame-g2.jpg"
-rating: 4.8
-review_count: 1022
+rating: 4.7
+review_count: 1074
 amenities:
   - "Dine-In"
   - "Takeout"
@@ -34,32 +34,35 @@ tags: ["edmonton", "ice-cream"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Anu Saripalli"
+  - name: "Christopher YEUNG"
     rating: 5
-    date: "2025-12-21"
     comment: |
-      Ice Flame Restaurant in Edmonton is a wonderful place for authentic Indian flavors with a modern touch. The ambience is stylish and inviting, making it perfect for family dinners or special occasions.
-      The food truly stands out — rich, well-balanced spices, generous portions, and beautifully presented dishes. Every item we tried was fresh, flavorful, and cooked to perfection.
-      Loved my Vada pav , & Masala fries.
+      Wonderful find as we ventured to the south side of the city.  I would say better than some of the other rolled ice cream spots.  Staff was great and even brought out our orders.  The rolled ice cream itself was very flavourful and the price wasn’t bad at all.  We ended up ordering cardamom tea after the ice cream and that was great as well.  Will definitely come back!
+  - name: "Joey"
+    rating: 5
+    comment: |
+      You. Have to eat here. It is worth your time and hard earned money. Vegetarian, spicy balanced. Phenomenal. Good price, phenomenal food and service. My order totaled $43 i tipped $10 because the food and service was just so nice.
       
-      Service was attentive and courteous, adding to the overall pleasant experience. Ice Flame delivers both quality and consistency, making it a restaurant we’ll definitely return to.
-      Highly recommended for anyone looking to enjoy delicious Indian cuisine in Edmonton.
-  - name: "Bennis Lam"
-    rating: 4
-    date: "2026-05-09"
-    comment: |
-      The ice cream rolls weren't too sweet and tasted really good. The mango shake was great as well. The staff were friendly and provided good service. This is a good place for dessert.
-  - name: "Saloni Grover"
-    rating: 5
-    date: "2026-02-25"
-    comment: |
-      We arrived just fifteen minutes before closing, but Arpan was extremely friendly and patiently guided us to choose exactly what we wanted. Muskan prepared our falloda  ice cream perfectly — it was absolutely delicious!
+      I don't tip unless I am blown away. This is the best lunch/dessert spot in the city. No hyperbole.
       
-      Kudos to both of them for their excellent service and warm attitude. We will definitely visit again! 😊
-  - name: "Rahul Singhal"
+      Thank you very much - Muskan ya made my whole week!
+  - name: "Hassan Kamran"
     rating: 5
-    date: "2026-02-25"
     comment: |
-      Went there in search of ice cream late night when every other stores shows closed this place is  Devine …… we tried there richer and coffee flavours in rolls and it was absolute beauty….. Anu and Muskaan are great there. Anu explained the other flavours so well and made the place so welcomin…
-      The paan was another best thing we ate there…. Better than any paan I ever tasted in Edmonton
+      Absolutely loved this place! 🔥
+      
+      I tried the Strawberry Kunafa and the Brownie with Vanilla Ice Cream, and oh man… both were SO good! The kunafa was incredibly flavorful and perfectly crispy — I honestly couldn’t stop eating it. The brownie was super soft, warm, and tasted amazing with the vanilla ice cream.
+      
+      Definitely going to be my go-to spot whenever I’m craving dessert. It was 100% worth the drive at midnight! 😍
+      
+      Highly recommend Ice Flame!
+  - name: "Navjeet Singh"
+    rating: 5
+    comment: |
+      The ice cream rolls are amazing, and even though the place was completely busy there was only one staff member komal, genuinely i saw her running here and there taking orders making them and still managing to do things flawlessly, genuinely amazed by her multi tasking. This review is purely dedicated to her only.
+      And note to business owner you better be either paying her salary of two or keep an extra employee.
+  - name: "Anita"
+    rating: 5
+    comment: |
+      Had a wonderful experience today! The momos were absolutely delicious, fresh, and full of flavour. I can say best momos in Edmonton . Komal was so sweet, friendly, and welcoming. Her excellent customer service made the experience even better.   Also , the ferrero rocher milkshake was delicious. Highly recommend this place! Will definitely visit again.
 ---

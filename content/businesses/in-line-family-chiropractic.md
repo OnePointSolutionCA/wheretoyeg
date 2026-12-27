@@ -32,18 +32,22 @@ reviews:
     rating: 5
     comment: |
       I mainly see Dr Craig here but have also seen Dr Kellie and both are great! I’ve been seeing chiropractors for about 20 years now and this is the most thorough experience I have ever had. This was the first time x-rays were done as well as muscle testing to determine where pain is originating from. While I still have a ways to go, I have noticed major improvements in my day to day life already like being able to actually garden without major back pain following and being able to stand for longer periods of time at a concert which I haven’t been able to do for a long time. I’ve come in with a migraine and left with it gone! I’ve never felt rushed through an appointment and have always had a great experience. Ashley at the front desk is also amazing and very warm and welcoming! I send clients and friends whenever they mention body pain.
+  - name: "Element Automation Inc"
+    rating: 5
+    comment: |
+      Our team sees Dr. Wing and his team regularly and they are exceptional. Everyone is friendly, welcoming, and genuinely invested in their patients’ well-being.
+      
+      The level of care Dr. Wing provides goes far beyond a simple adjustment. He takes the time to explain what is happening in our bodies, how the nervous system works, and why restoring proper pathways is so important for healing. His approach helped us understand how proper nervous system function supports healing, changing the way we view our health.
+      
+      The care we’ve received has been truly life-changing, both physically and mentally. We leave each appointment feeling better informed and more confident in our health journey. We highly recommend Dr. Wing and his team to anyone looking for compassionate, knowledgeable, and effective chiropractic care.
+  - name: "Carla Jenkins"
+    rating: 5
+    comment: |
+      I've been seeing Dr. Craig Wing for several years now. He is really great at adjusting and finding the issues that are causing me pain/discomfort. I've worked outdoor/labour jobs the whole time I've seen him and he's always great at giving me stretches or exercises to help if I have recurring issues. The reception staff is always friendly, welcoming and attentive. Highly recommend coming here.
   - name: "Karen Hudson"
     rating: 5
     comment: |
       I love coming being a patient at In-Line Chiropractic.   Every adjustment is different and focused on whatever is an issue for me at the time.   Dr. Wing is knowledgeable and willing to try different approaches to help me feel my best-and I appreciate that.   He listens first, and then adjusts.   I am grateful for he and Ashley and always leave feeling great.   I cannot say enough about the care I receive here.
-  - name: "Grace Gray"
-    rating: 5
-    comment: |
-      Dr. Wing is fantastic! The clinic is so welcoming and everyone is so friendly. I came in with neck and back pain, and his adjustments have really made a difference. He listens and addresses any concerns I have, and I always leave feeling a lot better. Highly recommend!
-  - name: "Hope Fretz"
-    rating: 5
-    comment: |
-      This is honestly my favourite place to get care. I have been wrestling with a number of issues for over 20 years including chronic tendinitis and migraines. I have been going regularly to see Dr Wing for the last 2 months and for the first time in years I am finally getting relief from my migraines. I am also starting to experience an improvement in my tendency to get tendinitis over nothing. Numb spots on my butt that I’ve had for the last several years are disappearing. My digestion has improved and his treatment is producing lasting results. I always feel so much better after seeing him. I have gone to quite a few different chiropractors and most of them either don’t help or scare me. I always feel like the adjustments Dr Wing gives me are safe and gentle. He has found triggers I didn’t know I had and no one else has found. I am so thrilled and thankful I was directed here. I will not go anywhere else. On top of the incredible treatment is the fantastic service. Ashley is so friendly and works so hard to accommodate our schedule. If I could give this place 10 stars I would!
   - name: "Chris Bowers"
     rating: 5
     comment: |

@@ -5,7 +5,7 @@ category: "professional-services"
 neighborhood: "Edmonton"
 address: "12804 82 St NW, Edmonton, AB T5E 2V9"
 rating: 3.6
-review_count: 607
+review_count: 631
 tier: "featured"
 phone: "(780) 478-8832"
 website: "http://edmontonregistry.com/"
@@ -13,37 +13,44 @@ google_maps: "https://maps.google.com/?cid=12598839041195883761&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/in-and-out-registry-north-central.jpg"
 reviews:
-  - name: "Nehah Ahmed Taleb"
-    rating: 5
-    comment: |
-      I took the driving test, and it went very well. The instructor, named Ahmet, was very knowledgeable, and I didn’t feel any pressure during the test. I performed very well and felt comfortable throughout the experience. He was calm, respectful, and didn’t talk unnecessarily, which allowed me to focus on driving effectively. As a result, I passed the test. Thank you! I highly recommend this kind, respectful, and calm instructor.
-  - name: "Marijo Ugalde"
+  - name: "امة المليار"
     rating: 1
     comment: |
-      I went for a Class 5 road test with Samson and the overall experience was very disappointing.
+      It was one of the worst experiences I’ve had with them. The driving examiner was incredibly dull; from the very first time I went out with him, he kept saying, "You’re the best driver, but you have a few minor issues." After that, I took the test three more times, and each time he just kept    that’s all.saying, "You’re close to passing."
+      😥😩
       
-      From the beginning, the examiner had a noticeably cold attitude that made the entire test feel unnecessarily stressful. Communication was minimal and often dismissive, which added to the pressure during the drive.
-      The test itself lasted around an hour of driving while I followed all instructions given. During the assessment I received positive feedback on several aspects of my driving, including parking, mirror checks, and general vehicle control. Despite this, I was failed based on a single speed limit situation in an area where signage was not clear to me at the time.
-      What was most frustrating is that it felt like the evaluation was focused on finding a reason not to pass rather than fairly assessing overall driving ability across the full test.
-      
-      Regardless of the outcome, professionalism and clear communication matter during a driving exam, and unfortunately that was not my experience.
-      
-      I hope this feedback helps improve future testing experiences for other drivers.
-  - name: "Craig Wisdom"
+      After he said that— "best driver"—he insisted that I should go to a driving school; they just want the money,
+  - name: "Leila Warsame bishar"
     rating: 1
     comment: |
-      I am writing to formally submit a complaint regarding my experience with the same driving examiner, Randy, across three road test attempts.
-      After completing three tests with Randy as my examiner, I have serious concerns about the fairness, consistency, and objectivity of the evaluations. On multiple occasions, I felt that certain driving actions were either not properly acknowledged or were interpreted in a way that negatively affected my results. This has led me to question whether the assessments were being applied consistently according to standard testing criteria.
-      In addition, I found Randy’s demeanor and some of the comments made during the tests to be discouraging and not reflective of a neutral or supportive testing environment. Given the importance, cost, and impact of these examinations, I believe all candidates should be assessed in a strictly fair and impartial manner.
-      I am not requesting a passing result or any special consideration. I am requesting a formal review of my experience and confirmation that the assessments were conducted in line with established standards. I would also appreciate guidance on whether it is possible to be assigned a different examiner for any future attempts to ensure an impartial evaluation process.
-  - name: "Alana F"
+      The woman who assisted me was extremely rude and unprofessional. I don’t know her name, but she was an Asian woman working at the front desk.
+      
+      Her attitude and the way she communicated with me were unacceptable. Instead of being polite, patient, and helpful, she made me feel uncomfortable when I was simply seeking assistance. Her tone of voice, manner of speaking, and lack of courtesy were disappointing.
+      
+      People who come seeking help deserve to be treated with respect, kindness, and professionalism. I strongly believe staff should know how to communicate properly with customers and members of the public.
+      
+      I hope management can identify the employee and address this behaviour to ensure other people do not experience the same treatment.
+  - name: "Loreto Castillo Salvo"
     rating: 5
     comment: |
-      I came recently to get my registration renewed and the lady that helped me was sooo helpful, kind And efficient! Which is hard to come by these days. Her name was jasmine and her desk was #4. Anytime I need something done I’m coming here just for her now. The 2 ladies on either side of her had stank faces though and seemed pretty grumpy. Super lucky I didn’t get one of them.. and the lady greeting people was really nice too!
-  - name: "Kelsey Rempel"
+      I had a wonderful experience at this registry! I want to especially thank Hilda at the front desk for being so kind, friendly, and helpful.
+      
+      A special thank you to Randy, my road test examiner. He was incredibly kind and professional, made me feel comfortable throughout the entire test, and provided really helpful and constructive feedback. His positive attitude made a big difference in my experience.
+      
+      I’m truly grateful to both of them for their excellent service. Highly recommend this registry!
+  - name: "So Lar"
+    rating: 1
+    comment: |
+      Very disappointing and unprofessional customer service.
+      Approximately two months ago, I visited this registry office to update my identification and Alberta Health Care information following a legal name change. The manager specifically instructed me to return with my physical Alberta Health Care card. Today, I returned with all the same documents, including the physical health card as requested. However, a different employee refused to assist me, telling me that there was no need to make the changes I was requesting. I explained that I had received an email from Alberta Health regarding updating my information because my documents were under different last names. Instead of reviewing my documents, explaining the requirements, or offering a solution, the employee simply dismissed my request. What I find particularly unacceptable is that I followed the manager’s instructions, only to receive completely different information from another employee at the same location. Customers deserve consistent information, respectful treatment, and professional assistance — not to be dismissed simply because an employee believes the requested service is unnecessary. A very frustrating experience and a serious lack of customer service.
+  - name: "Benjamin Topinka"
     rating: 5
     comment: |
-      Came in today with my fiance to get our marriage license. We had Jasmine help us out and she was incredibly amazing !! She was very quick with her work and made the situation so welcoming.
+      Jasmine and her team provided friendly and professional service that exceeded my expectations.
+      
+      Processing times as well as wait times were significantly better than the Strathcona Registry I have been struggling with for months.
+      
+      Highly recommended!
 hours:
   monday: "9:00 AM–5:30 PM"
   tuesday: "9:00 AM–5:30 PM"

@@ -23,35 +23,30 @@ hours:
 photos:
   - "/photos/incentre-pilates-sherwood-park-g2.jpg"
 rating: 5.0
-review_count: 29
+review_count: 31
 amenities: []
 tags: ["edmonton", "pilates"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Carla Reiter"
+  - name: "Jillian Pedrick"
     rating: 5
-    date: "2024-02-10"
     comment: |
-      Incentre Pilates has changed my overall wellness.  I have noticed that I am stronger and more flexible.  I take classes twice a week with Cindy or Nicole instructing.  I like that I am enrolled specifically in certain classes, but if I miss I can join another class as a "make up" session.   The studio is clean and bright with lots of space.  The instructors are very knowledgeable and will modify exercises for all fitness levels and injuries.  I highly recommend this studio.
-  - name: "Anne C"
+      Cyndi is the best instructor I have ever had at any fitness class I have ever taken. She is incredibly knowledgeable, watchful, but demonstrates the movements and watches each participant do them while modifying thoughtfully for individual injuries. She’s also the perfect mix of professional and personable. The studio is impeccably clean, run really well, the staff are all wonderful. Every instructor is great, though this review in particular is about Cyndi, I have never had a class there that wasn’t great. Highly recommend this studio.
+  - name: "Sharlene Baergen-Fladager"
     rating: 5
-    date: "2025-01-14"
     comment: |
-      Nicole W. is the most amazing and attuned pilates instructor! She has helped me tremendously to increase my flexibility and strength. The studio is welcoming and calm. This place has made me totally fall in love with pilates and all the benefits that it offers.
-  - name: "Lyss"
+      I have been attending classes at InCentre Pilates studio for many years. I have found all of the Instructors to be very knowledge. What I appreciate the most is their ability to help me make modifications to the exercises to take into account my particular physical issues and any injuries I have had or recovering from. The classes with Cindy are challenging and fun! I enjoy the workout along with the social connection with other participants. I am looking forward to many more years there!
+  - name: "David and Fran Turner"
     rating: 5
-    date: "2022-03-14"
     comment: |
-      My first ever Pilates class was taken at InCentre Pilates with Mirella as my instructor. The studio is beautifully designed, inviting and clean. I generally have concerns about trying new activities as I have previous shoulder and knee injuries. Mirella did not hesitate to adjust certain exercises to accommodate any tightness / limitations. I was thoroughly impressed with my experience and highly recommend this studio to all skill levels! Pilates will become a staple in my exercise regime.Trust me, your body will thank you!!
-  - name: "Twyla Lalonde"
+      Over 10 years at Incentre and I’ve loved it from day one. The instructors are fabulous and the variety of classes are geared to all levels of practice. The studio is modern and inviting with lots of light. I highly recommend Incentre Pilates to people of all ages.
+  - name: "Charmaine Poulin"
     rating: 5
-    date: "2024-02-08"
     comment: |
-      Incentre Pilates has made a dramatic difference in my health and wellness journey. I do the intermediate reformer classes with Cindy and Nicole. These gals are highly skilled and very observant to make form corrections when necessary. They keep our classes fresh and evolving.
-  - name: "Shannon Hatfield"
+      Exceptional training, every class is a challenge, yet it is also beginner friendly. Instructors are very well trained and help make adjustments to get the most of the movements and prevent injuries.
+  - name: "Lynn Audet"
     rating: 5
-    date: "2019-01-22"
     comment: |
-      I have had the pleasure of attending both Cindy and Mirella's classes for many years. These ladies are "rock stars" in the world of Pilates. They have the ability to push your limits in a safe, fun and friendly atmosphere! I am a mom, but they have re defined what core strength can mean after having children. If you are looking for strength training that focuses on the whole body yielding outstanding results, then Incentrepilates needs to be in your calendar every week!
+      Best Pilates facility in Sherwood Park. Excellent instructors that truly care about your well-being.
 ---

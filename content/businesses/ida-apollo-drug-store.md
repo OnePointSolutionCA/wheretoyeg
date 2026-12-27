@@ -24,7 +24,7 @@ photos:
   - "/photos/ida-apollo-drug-store-g1.jpg"
   - "/photos/ida-apollo-drug-store-g2.jpg"
 rating: 4.8
-review_count: 103
+review_count: 111
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -34,7 +34,6 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Jane Mac"
     rating: 5
-    date: "2026-08-24"
     comment: |
       ⭐⭐⭐⭐⭐
       
@@ -47,32 +46,26 @@ reviews:
       I would not hesitate for a second to recommend this pharmacy to anyone looking for exceptional service and people who genuinely care about what they do and the people they serve.
       
       An absolute 10/10 from me. Highly, highly recommended!
-  - name: "Pat Armitage"
+  - name: "Amy Vincent"
     rating: 5
-    date: "2026-04-04"
     comment: |
-      Yesterday my Np was writing a prescription and noticed there was a shortage. She called the Pharmacy to ask availability.  She called me back and told me good news and went out of her way to tell me that this is the kindest Pharmacist she has dealt with in her 25yrs and i am lucky to have them.
-      I agree. I have had nothing but 5 Star interactions and they are the nicest people to speak with.
-  - name: "Mike Kichton"
-    rating: 5
-    date: "2026-03-08"
-    comment: |
-      Very prompt and helpful they don’t degrade you when you are not feeling well. Best pharmacy I have ever been to.
+      I appreciate how wonderful the team at Apollo is every time I enter the pharmacy. They are courteous, knowledgeable and don’t keep you waiting.
       
-      Mike K.
-  - name: "Barrhead Paw Spa"
-    rating: 5
-    date: "2026-02-22"
-    comment: |
-      As a busy working mom they are one of the only places that truly make my life easier. They are always so helpful and will efficiently fill prescriptions with very little notice. Always quick and friendly. I really appreciate all the guys in there.
-  - name: "Deanna McRae"
-    rating: 5
-    date: "2025-11-11"
-    comment: |
-      This is the best Pharmacy in Stony Plain and likely Alberta.
+      I also have to mention how amazing they all were when my dad was terminally ill. He was on a lot of different medications , and they were a huge help when it came to keeping his prescriptions organized.
       
-      Friendly and knowledgeable staff.
-      I will never go to a big box store pharmacy ever. I never knew filling a prescription could be so easy and pleasant.
-      
-      Thank you to your entire team for always being so helpful, caring and knowledgeable.  I am truly grateful for you all!
+      10/10 recommend.
+  - name: "Kristine Lutz"
+    rating: 5
+    comment: |
+      Apolo is the best pharmacy in Stony Plain or even Alberta. The staff are absolutely wonderful extremely friendly and helpful almost make you feel like family. I I got my family and some of my friends to switch over and they are extremely happy. I wish we would’ve known about Apolo years ago.
+      Thank you guys for everything you do for us
+      Kevin Lutz
+  - name: "Celine Nobert"
+    rating: 5
+    comment: |
+      I couldn’t ask for better service if they don’t have the product that you need they will get it for you in no time at all. I love them to bits. I I do recommend them to all my friend to go there. The service is fantastic.
+  - name: "Frank Fudge"
+    rating: 5
+    comment: |
+      Pharmacist are fantastic.  They are there for you. Very friendly and helpful. Service is quick and easy. Definitely recommend Apollo.
 ---

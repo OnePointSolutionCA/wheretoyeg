@@ -24,38 +24,36 @@ photos:
   - "/photos/impact-physio-sports-clinic-g1.jpg"
   - "/photos/impact-physio-sports-clinic-g2.jpg"
 rating: 4.9
-review_count: 506
+review_count: 510
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Jody W"
+  - name: "Mom’s Kitchen & Review"
     rating: 5
-    date: "2026-06-11"
     comment: |
-      This is by far the BEST physiotherapy I have EVER received!!! I came here completely unable to even just exist without excruciating pain - turns out I have cervical radiculopathy - a pinched nerve in my neck. Mani has been and still is the most exceptional physiotherapist I have ever been to. The depth of his knowledge is refreshing, and his continued assessments outstanding! Mani is always educating both his clients and staff at every step of the way. He knows exactly what needs to be done and his exercises are on point. He is always reminding me of the things that are triggers to ensure I avoid them. Mani is proficient in dry needling, acupuncture, ultrasound therapy, tens machine, and maximizes everything with precise positioning. What’s more, is that he genuinely cares about his clients. Mani will work with you and listen to you so that he can customize your care plan. Each visit this is reassessed and tailored to your individual needs. I should also mention that every single staff (and sometimes students) that I’ve had the pleasure of interacting with, are amazing. This is one high functioning team! Please do your self a huge favour, if you are suffering any physical ailment, do not look further and book your self in here! You will NOT be disappointed!
+      I suffered from Benign Paroxysmal Positional Vertigo (BPPV), caused by displaced ear crystals. The dizziness and spinning sensations were so severe that I couldn't do anything—it was absolutely miserable. Because of this, I decided to seek treatment at Impact Physio & Sports Clinic with Mr. Manikandan. Since then, my symptoms have continuously improved.
+      I want to extend my heartfelt thanks to everyone involved in my care. The entire team was incredibly friendly and provided exceptional help. Thanks to them, I am now able to enjoy activities with my family happily once again.
+      If anyone is looking for a physical therapist, I highly recommend consulting and getting treated at Impact Physio & Sports Clinic (Beaumont). You definitely won't be disappointed!
+  - name: "Amber Huet"
+    rating: 5
+    comment: |
+      They are incredible. They were so quick to help figure out all of my insurance, they have chiropractic and massage and physio and everything inside the building which is huge and so helpful. I was able to get in the same day and they were able to start real treatment right away
   - name: "Benita Nichols"
     rating: 5
-    date: "2026-07-23"
     comment: |
       We had an absolutely wonderful experience here. We were in a car accident and had lots of issues that needed to be addressed. They got us in to see a physiotherapist very quickly to start treatment, and they were very accommodating to our schedule. The receptionist staff, along with every employee that we came across, were very welcoming and helpful in any way we needed. They were very patient with my kids who also needed treatment so it really helped alleviate some of the stress that came along with this accident.
       I am so grateful for the team here, and would recommend them to anyone looking for physio, massage, or acupuncture!
-  - name: "Joanne"
+  - name: "Yvonne Voormeer"
     rating: 5
-    date: "2026-07-16"
     comment: |
-      My acupuncturist River is an incredibly caring and kind professional. He takes the time to guininely hear what you are going through and have to say. He caters his care to your specific health conditions and needs. I feel safe and supported. I am so grateful to be able to see River for my health and wellbeing. He truly make a difference in people's lives. I highly recommend this kind soul.
-  - name: "Sukhi"
+      In January of this year I broke my ankle and needed after.6 weeks Physio Therapy so I decided to go with Impact Physio & Sports clinic instead of with the Therapists that WCB gave me.
+      My physiotherapist was Manikadan and from day one I felt in good hands with him and his incredible team.
+      There very professional and when I had to go to the Millard Health Centre for the WCB check up the there Therapist told me that if I ever get injury again I definitely should go back to them there they did a fantastic job on my ankle!
+  - name: "KARREN MOGG"
     rating: 5
-    date: "2026-01-27"
     comment: |
-      I have had an amazing experience at this physio clinic since I started coming here nearly two months ago. From the front desk to my therapist, everyone is welcoming, and the environment always feels calm. Booking has been easy, and the team is very understanding when I need to cancel or rebook. Unnati, my physiotherapist, is excellent, very thorough and thoughtful in creating a sustainable treatment plan. She keeps me on track, and I have seen significant improvement in my ankle. It has truly been an amazing experience. Thank you to Unnati and the entire team!
-  - name: "M Rivera"
-    rating: 5
-    date: "2026-02-14"
-    comment: |
-      I had a great experience working with Artiben for my back injury. Her treatment plan was clear and practical, and she explained everything in a way that made it easy to follow and stay consistent.
-      She created a supportive and comfortable environment and I’ve seen noticeable improvement in my pain and mobility. Thank you to Arti and the Impact Physio team for their care and expertise throughout my recovery process.
+      They are very friendly and care about their clients. The physiotherapist has a good sense of humour and staff get along very well. My physiotherapist was complemented by the therapist who did my functional assessment at Millard Health. I was able to ace my assessment thanks to the staff at Impact Physio.
 ---
