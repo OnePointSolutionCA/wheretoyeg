@@ -101,6 +101,13 @@ async function formResult(req: Request, env: Env): Promise<Response> {
   return env.ASSETS.fetch(new Request(new URL(`/get-listed/result/${RESULTS.has(status) ? status : "error"}`, req.url)));
 }
 
+/** Links to the photo resizer the site had on Vercel (/_next/image?url=/photos/a.jpg&w=640) go to the photo itself. */
+function oldImage(url: URL): Response | null {
+  const file = url.searchParams.get("url") ?? "";
+  if (url.pathname !== "/_next/image" || !/^\/(photos|logos)\/[\w.\/-]+$/.test(file) || file.includes("..")) return null;
+  return new Response(null, { status: 308, headers: { Location: file, "Cache-Control": "public, max-age=86400" } });
+}
+
 const ROUTES: Record<string, { method: string; run: (req: Request, env: Env) => Promise<Response> }> = {
   "/api/contact": { method: "POST", run: contact },
   "/api/get-listed": { method: "POST", run: getListed },
@@ -112,10 +119,13 @@ export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     useDb(env.AD_DB);
     useLimiter(env.FORM_LIMIT);
-    const { pathname } = new URL(req.url);
+    const url = new URL(req.url);
+    const { pathname } = url;
     if (pathname === "/get-listed/result" && (req.method === "GET" || req.method === "HEAD")) return formResult(req, env);
     const route = ROUTES[pathname];
     if (!route) {
+      const image = oldImage(url);
+      if (image) return image;
       const page = await env.ASSETS.fetch(new Request(new URL("/404", req.url)));
       return new Response(req.method === "HEAD" ? null : page.body, { status: 404, headers: page.headers });
     }

@@ -7,6 +7,7 @@ import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
+import { keepOld } from "./keep-old.mjs";
 
 const require = createRequire(import.meta.url);
 const ROOT = path.resolve(import.meta.dirname, "../..");
@@ -90,6 +91,9 @@ fs.writeFileSync(
 );
 
 fs.rmSync(WORK, { recursive: true, force: true });
-const files = fs.readdirSync(OUT, { recursive: true, withFileTypes: true }).filter((e) => e.isFile());
+const list = () => fs.readdirSync(OUT, { recursive: true, withFileTypes: true }).filter((e) => e.isFile());
+const site = live ? "https://wheretoyeg.ca" : "https://wheretoyeg-test.onepointsolutions-alberta.workers.dev";
+const kept = await keepOld({ out: OUT, site: process.env.KEEP_FROM || site, room: 19800 - list().length });
+const files = list();
 const count = (re) => files.filter((f) => re.test(f.name)).length;
-console.log(`\nBuilt ${live ? "LIVE" : "TEST"} copy: ${files.length} files (${count(/\.html$/)} pages, ${count(/\.txt$/)} txt), ${rules.length} redirects`);
+console.log(`\nBuilt ${live ? "LIVE" : "TEST"} copy: ${files.length} files (${count(/\.html$/)} pages, ${count(/\.txt$/)} txt, ${kept} older scripts), ${rules.length} redirects`);

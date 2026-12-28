@@ -33,6 +33,10 @@ or analytics on the test copy.
   photos), so about 440 more listings fit, around 10 months at the pace of December (41 in 30 days). The build prints
   the count. At about 19,500, drop the .txt twins of the pages: that frees 4,800 files and no page goes away
   (clicks then load the full page).
+- Older scripts: a deploy removes the files of the build before it, while open tabs and Google can still ask for them. So
+  every build takes the older `/_next/static` files from the live site and serves them for 30 more days
+  (`scripts/cloudflare/keep-old.mjs`, list in `/_next/kept.json`). When the total nears 19,800 files, the oldest go first.
+  `KEEP_FROM=<address>` takes them from another place. Old `/_next/image?url=` links go to the plain photo (worker.ts).
 - The page after a form sent without JavaScript (`/get-listed/result?status=`) needs a server in Next, so build.mjs makes
   one plain page per result and worker.ts picks the right one.
 - Sponsor ads, daily picks and past events change with the build, so between midnight and the 4 AM refresh the page
