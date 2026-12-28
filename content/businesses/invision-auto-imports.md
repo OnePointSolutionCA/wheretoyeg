@@ -33,12 +33,10 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Faiq Hussain"
     rating: 5
-    date: "2026-05-27"
     comment: |
       Just go. Trust me they are good and they know what they are doing and their service is beyond God tier. Be respectful and clear on what you need and these passionate folks will get you where you need to be. I brought both my vehicles here, suspensions and my wife's wheels. I'll post an update.
   - name: "Alexander Milo"
     rating: 5
-    date: "2025-12-02"
     comment: |
       When looking for wheels, Peter helped me dial everything in. Never rushed or pressured me into anything and only showed how passionate he was about it. it’s like he’s been doing this for 13 years or something. Clearly the man to trust.
       
@@ -47,19 +45,16 @@ reviews:
       Both of them went out of their way to make sure I was getting the best. Definitely recommend coming here!
   - name: "Grant Cucio"
     rating: 5
-    date: "2024-08-16"
     comment: |
       Definitely the go to shop for anything wheels and tires related. They offer so much more as well with bride seats and custom order parts. Anything you need for your vehicle they can get.
       
       Gerald is always fun and friendly to talk to every time we drop in the store. He went out of his way to make sure that the wheels were ready and mounted on the vehicle in a limited amount of time. For that alone, I can't recommend them enough.
-  - name: "Bernadette Vasquez"
+  - name: "Alfred Santos"
     rating: 5
-    date: "2026-03-23"
     comment: |
-      Finally ditched the stock wheels on my Type R for a new set of mags from Invision, from inquiry to installation they are really awesome! If you’re looking to level up your car's stance, this is the spot. Highly recommended!
-  - name: "Nikolai Donskov"
+      Just want to give a huge thanks for Gerald at Invision Auto Imports for providing an awesome customer experience when I was purchasing my TE37XT's from them! Please do go here if you ever need high end Japanese wheels as that they have a huge selection! They also carry/can order other performance parts as well! But definitely do give these guys a try!
+  - name: "Jeff Trelenberg"
     rating: 5
-    date: "2026-08-28"
     comment: |
-      Super amazing staff, quick answers, very knowledgeable and helpful… definitely the best experience I’ve had buying online… Gerald is the Goat!!
+      Always a good experience with this group! Friendly and helpful Staff that always make sure you are satisfied and getting the right thing for your cars. Been using them for Years on my FRS. From my Supercharger kit, exhaust parts and the Rays ZE40 rims I just got for my FRS after a long wait due to Covid supply issues from Ray's. Shout out Gerald and Peter for all the help over the years. Highly recommend this place for all your car needs!
 ---

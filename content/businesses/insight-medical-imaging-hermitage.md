@@ -24,34 +24,35 @@ photos:
   - "/photos/insight-medical-imaging-hermitage-g1.jpg"
   - "/photos/insight-medical-imaging-hermitage-g2.jpg"
 rating: 4.2
-review_count: 189
+review_count: 205
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "diagnostic-imaging"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "D Degan"
-    rating: 5
-    date: "2026-04-07"
+  - name: "fateme miri"
+    rating: 1
     comment: |
-      The absolute nicest, helpful, most professional front office staff we’ve ever found.  🙆🏻‍♀️ A very well managed office.  Thank you, thank you, thank you.
-      The technicians were efficient and professional.
-      💜💜💜
-      What was upsetting while waiting, were all the flippant patients whom missed their appointments. No phone call, no apologies.   🤦🏻‍♀️ They come in last minute, demand to be seen because they have correspondent doctors appts or procedures.  PEOPLE need to have some respect, CANCEL OR RESCHEDULE your appointments so others can get in 🤷🏻‍♀️.  You’re wasting everyone's time. The staff were still polite and professional.  I would have sent them packing “No Appointment for YOU!!!”
-  - name: "RM"
-    rating: 5
-    date: "2026-02-10"
+      We had a very frustrating experience at this center. My husband and I checked in for his chest X-ray around 3 p.m. Although only a few people were there, we waited an hour and forty minutes while people who arrived after us were already finished.
+      
+      We approached the front desk several times to ask what was happening. Each time, our concern was brushed off and no one checked anything. We were told my husband's name was at the top of the list, yet five other people were taken in ahead of him. Only after we pushed again did staff finally discover that they had forgotten to send his requisition to the X-ray technician.
+      We spent most of that time in an almost empty waiting room because the front desk didn't take us seriously. I wish this center had more respect for clients' time. A quick check the first time we asked would have saved us over an hour.
+  - name: "adnan mattok"
+    rating: 1
     comment: |
-      I had an ultrasound done today with one of the specialized techs, Heather, and she was absolutely wonderful. I waited a long time for this appointment—over a month—but it was truly worth it. I’ve never met someone so friendly, kind, and genuinely fun to talk to during a medical visit. Heather, you’re doing an amazing job!
+      ​I had a very disappointing experience today around 1:00 PM due to the hostile and unprofessional behavior of one specific front desk receptionist. To be fair to the rest of the staff, there were three receptionists working at the front desk at that time, and the issue was strictly with the one on the far right who handled my check-in and paperwork.
+      ​When she asked about the cause of my injury and whether my imaging was for a WCB claim, I wasn't familiar with the abbreviation and politely asked her to clarify what WCB meant. Instead of simply explaining it, she responded with an aggressive, condescending, and discriminatory attitude. Patients coming in with injuries deserve basic respect and clear communication, not hostility for asking a simple question.
   - name: "Kirk Dewhurst"
     rating: 4
-    date: "2019-03-28"
     comment: |
       I came for an ultrasound appointment, I was happy with the experience.  The technician was friendly and courteous.  I have been to this place a few times over the years and have always been treated well.  The appointment times have been met for the most part.  The place is clean and tidy.  There is lots of seating in the waiting room.  Parking can be an issue at times as there does not seem to be enough spots for all the additional businesses in Hermitage Square but that’s minor.  This is the closest imaging place from where I live so I’m sure at some point in time I will be back and I have no problem with that as my experience has always been good.
   - name: "Ram"
     rating: 5
-    date: "2019-08-09"
     comment: |
       I have visited this place today for an ECG and Xray. Had a good experience and the staffs were very friendly. The place is clean and tidy. Very well trained and knowledgable staffs. Waiting time is way less compare to other places. It is a great place once again whoever close to this location can utilize this Medical Imaging centre for their appointments.
+  - name: "Jessica Petrov"
+    rating: 5
+    comment: |
+      Friendly, efficient, knowledgeable, and timely, compared to a lot of other places. The staff are always welcoming and helpful.
 ---

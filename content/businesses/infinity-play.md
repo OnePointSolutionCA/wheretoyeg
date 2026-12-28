@@ -6,7 +6,7 @@ subcategory: "indoor-playground"
 neighborhood: "Edmonton"
 address: "13560 Fort Rd NW, Edmonton, AB T5A 1C5"
 rating: 4.7
-review_count: 73
+review_count: 80
 tier: "featured"
 phone: "(780) 999-1003"
 google_maps: "https://maps.google.com/?cid=230405725779518153&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
@@ -14,10 +14,14 @@ photos:
   - "/photos/infinity-play-g0.jpg"
   - "/photos/infinity-play-g1.jpg"
 reviews:
-  - name: "Ayan Ali"
+  - name: "S"
     rating: 5
     comment: |
-      A good place to have fun with friends.varieties of games to play.  Lots of board games.The food was 10/10. Try their chicken and rice.Very friendly staff and a very clean&ambient atmosphere. For  greater experience ask for the private room. It’s cozy and comfortable.
+      I had my son's 11th Birthday party during the week here. The business owners are friendly, professional and accommodating. They had the eating area booked off for us and several gaming stations already set up before I arrived. The prices were extremely reasonable and less than other spots. Not only that, they paid for my son to take a scooter ride around the parking lot outside. Hands down recommend this business. Perfect for your children or teens who love gaming. I only needed to bring the cake and pizza and balloons. Pop, chips and table cloth was included in the pricing. Thank you for creating an amazing experience for my son. Truly grateful.
+  - name: "Mohamad"
+    rating: 5
+    comment: |
+      Infinity Play in Edmonton is a lively lounge and gaming spot featuring console rooms, a huge board game selection, and tasty food like chicken and rice. It’s an ideal hangout for friends and family looking for casual fun and friendly service.
   - name: "Kateryna Bohdan"
     rating: 5
     comment: |
@@ -26,18 +30,14 @@ reviews:
       Everything is absolutely for a symbolic price, which cannot be found in Edmonton.
       Separately, there is a VIP room where a group of people can spend time in a private room with comfortable sofas, 2 TVs, a playstation and VR.
       What's especially nice is that if you're thirsty or hungry, you can order drinks and snacks for an absolutely reasonable price
-  - name: "Ahmad El Ahmad"
-    rating: 1
-    comment: |
-      Fam worse place I did book a room and when I get there they said it’s not available like come on at lest answer the phone or do ur work good
-  - name: "Abigail Liboiron"
-    rating: 1
-    comment: |
-      I visited on a Friday. The employees were engaged in loud conversations and FIFA gameplay, creating a boisterous atmosphere, especially since no other customers were present. The lack of music and overly bright lighting detracted from the ambiance. I believe a more engaging environment, perhaps with diverse music selections, would enhance the experience. A broader gaming selection would make the environment way better there was like a couple games otherwise I rather just play at home the environment wasn't compelling enough to stay.
-  - name: "Paddy"
+  - name: "Hamzeh Almasri"
     rating: 5
     comment: |
-      What a wonderful owner. The man showed me around, was courteous and and answered all of my questions. Wow, 7 dollars an hour per station!!  I bought some bread thing (sorry can't remember it's nane) I guess you eat it with tea, wow soooo good. The samosas were out of this world. Another item can't remember its name either, like a crepe but omg so frigging good. I bought 2 breads, 2 samosas and the crepe for 11 dollars and again everything was so good. It's a wonderful little gem you did not know we had. See you soon. 😘
+      Amazing place and perfect for a night out, very well designed and very well maintained.
+  - name: "Ayan Ali"
+    rating: 5
+    comment: |
+      A good place to have fun with friends.varieties of games to play.  Lots of board games.The food was 10/10. Try their chicken and rice.Very friendly staff and a very clean&ambient atmosphere. For  greater experience ask for the private room. It’s cozy and comfortable.
 hours:
   monday: "2:00 PM–1:00 AM"
   tuesday: "2:00 PM–1:00 AM"

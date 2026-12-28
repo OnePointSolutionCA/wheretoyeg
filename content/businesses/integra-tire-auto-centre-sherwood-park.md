@@ -24,7 +24,7 @@ photos:
   - "/photos/integra-tire-auto-centre-sherwood-park-g1.jpg"
   - "/photos/integra-tire-auto-centre-sherwood-park-g2.jpg"
 rating: 4.8
-review_count: 172
+review_count: 174
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
@@ -33,29 +33,27 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Ro Edwards"
     rating: 5
-    date: "2026-09-05"
     comment: |
       Such an honest and trustworthy auto shop. I've been a few times now, and just really impressed with their service. Dean is amazing. If you are looking for an honest mechanic shop with reasonable prices, give them a try. Big thanks to all of you!
+  - name: "Frances McLean"
+    rating: 5
+    comment: |
+      Just wanted to Thank Craig and his awesome team for helping me get winter ready with my winter tires swap!!  They had me in and out and back on the road quickly and efficiently!!  I will be back!!
+  - name: "Ray Ambeault"
+    rating: 5
+    comment: |
+      Recently I had a string of car issues which Integra ShwdPk dealt with professionally and promptly:
+      - An out-of-province inspection, where they found a ball joint needing replacing and some small lights requiring replacing. The next day, the 'check engine' light came on, I went back and they determined the issue and fixed the issue - no charge.
+      - Shortly after the above, my other car had a starting problem. They said 'bring it in, we'll fit you in'.  Well, before I could consume my coffee and muffin at nearby McD's, they had the problem solved. New battery and ignition sys checked and I was on my way in an hour.
+      These guys are polite and always ready to help me. I highly recommend them.
   - name: "Ernie"
     rating: 5
-    date: "2026-07-28"
     comment: |
       We had FANTASTIC SERVICE from the mechanical team at IntegraTire. Courteous, helpful in getting a tow( went from 6 hrs to 1hour) they got us into the shop and had my truck road ready the next morning!
       Can’t say enough about Integra! Prompt ,Professional, Polite and got us on our way !
       Thankyou to the INTEGRA TEAM !!
-  - name: "Ashley Bordenuik"
+  - name: "John Haliburton"
     rating: 5
-    date: "2026-07-08"
     comment: |
-      Incredible service here. I recommend Integra Tire to everyone that needs any service on their vehicle. So friendly and knowledgeable. You made my day!
-  - name: "Brooke McInnes"
-    rating: 5
-    date: "2025-12-23"
-    comment: |
-      Got a flat tire this morning, Craig was able to get me in right away this afternoon to have it checked out and I was out of there in 30 minutes. Very friendly and knowledgeable staff with an affordable price! 100% will be coming to integrate tire for any of my car issues in the future👍🏼👍🏼
-  - name: "Anna Di Luigi"
-    rating: 5
-    date: "2026-04-06"
-    comment: |
-      I had a slow low leak in my car tire and called around a few places and all they all said “first come first serve” and Integra actually gave me an appointment time. I was in and out in about a 1/2 hour. Great service!
+      I’ve dealt with Randy, and now Craig since 1992.. The pricing and service has been outstanding.  Definitely worth getting to know them
 ---

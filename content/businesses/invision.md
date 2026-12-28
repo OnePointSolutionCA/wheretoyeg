@@ -23,41 +23,36 @@ hours:
 photos:
   - "/photos/invision-g1.jpg"
   - "/photos/invision-g2.jpg"
-rating: 4.8
-review_count: 117
+rating: 4.7
+review_count: 127
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "eye-care"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Elise Johnston"
-    rating: 5
-    date: "2026-06-16"
+  - name: "Stephanie M"
+    rating: 1
     comment: |
-      I went to Invision to fix a few pairs of sun glasses. The ladies that worked there were very kind and knowledgeable.
+      The older lady working here who wears glasses is very rude. Every time I come here to look at frames, she has the nerve to repeatedly tell me they are too expensive for me. Please stop being rude to me and my children. I took my business to a different eye care centre instead.
       
-      They also have a beautiful selection of both sun glasses and reading glasses.
+      Respond:
       
-      Would highly recommend
-  - name: "Kelly Roy"
-    rating: 5
-    date: "2025-11-19"
+      Thank you for the generic, copy-pasted response. However, your standard template completely avoids taking accountability for how your staff actually treated my children and me. If your team truly valued every customer, your employee wouldn't have repeatedly insulted our budget. I am glad I took my business to an eye care center that actually practices the professional service you claim to provide.
+  - name: "Kayla Tate"
+    rating: 1
     comment: |
-      Finally after several years got my eyes checked for a new pair of prescription glasses the staff here where very friendly knowledgeable and helpful  at the time there was a 40% special on frames (bonus) good selection overall within a week my glasses had arrived so nice to see clearly at a distance and for reading, 💯 recommend this Eyewear store very happy with my purchase
-  - name: "Beth Murray"
+      Unfortunately, I cannot recommend this place. I spent $400 on a pair of glasses and the lenses are horrible. They smudge so easily, they feel like the thinnest plastic ever, and they do not provide a lot of clarity at all. I spent $150 on a pair from eye buy direct and they’re way nicer.
+  - name: "Kayla Hewitt"
     rating: 5
-    date: "2024-03-06"
     comment: |
-      My husband and I both needed to get new glasses. Last time we cheaped out and ordered through an online glasses service that starts with a Z. It was definitely cheap! This time we went to Invision and after we talked with Rhonda a.k.a. Optical Yoda a.k.a. the Queen of Frames, we decided to buy our new glasses there. She has been in the business for decades and gave us so much wisdom and insight about lenses and what to look for. They actually are priced competitively with Costco and other chains but don’t recommend the low quality lenses (you can get them there if you want to). Their recommended lens are premium and have larger field of vision. They are digital lenses and they come with glare coating and UV protection, etc. Rhonda also has a great gift to picture what frames will suit your face/colouring/shape. She helped both of us to select the nicest frames we’ve had in a long time. High quality and stylish. We received them in less than a week. After wearing them for a few hours I can’t believe what a difference the higher quality lenses make (and she didn’t even upsell us to the most expensive ones). The entire staff was friendly and helpful. Would definitely recommend. Plus you’re supporting local and getting valuable expertise and experience.
-  - name: "Sutherland Rebecca"
+      The ladies that were working today were phenomenal to deal with, very polite, professional, attentive and helpful! Was very pleased with their service and smooth ordering of our glasses.  Thank you!
+  - name: "Iain Foulds"
     rating: 5
-    date: "2026-08-28"
     comment: |
-      Staff was very helpful and fixed my glasses free of charge
-  - name: "pamela dodd"
+      ... Absolutely the best service and advice. I am completely confident that I was guided towards the best possible pair of glasses for me, along with the best value. Thank you!
+  - name: "Shauna Schock"
     rating: 5
-    date: "2026-05-08"
     comment: |
-      The best experience!! Rhonda was so helpful !! If you are a senior this is the place to go !!
+      Staff was very knowledgeable, helpful, and kind.  I won't go anywhere else to get glasses, repairs on my glasses, or any of my glasses needs in the future.  They were absolutely wonderful!
 ---

@@ -24,7 +24,7 @@ photos:
   - "/photos/insight-eye-care-g1.jpg"
   - "/photos/insight-eye-care-g2.jpg"
 rating: 5.0
-review_count: 53
+review_count: 54
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "eye-care"]
@@ -33,29 +33,24 @@ date_listed: "2026-10-02"
 reviews:
   - name: "ceejay mcd"
     rating: 5
-    date: "2026-06-12"
     comment: |
       Absolutely first class service with Dr. Mahal and her fantastic Technical Assistant.  Both care about you as a person and both understand the problems you are having and go out of their way to assist you.
       Thank you again Dr. Mahal.
       The location is easy to find and it took me only 20min to drive there from the S side of Edmonton.
   - name: "BL S"
     rating: 5
-    date: "2026-02-07"
     comment: |
       This was a refreshing experience. Myself, my husband and our son went in for the first time. Not only was the office clean and lovely but all 3 of our appointments exceeded expectations. Thorough, informative and kind. When it came time to look at glasses, it didn't feel like we were being attacked by a car salesman making commissions. Prices varied as all places do but some incredible budget friendly options. Highly recommend!
   - name: "Kailie C"
     rating: 5
-    date: "2026-05-11"
     comment: |
       Super friendly and accommodating for my toddler's first visit with an optometrist!
   - name: "Tahia Duce"
     rating: 5
-    date: "2026-08-05"
     comment: |
       Wonderful service from start to finish and very accommodating to budgets and helping find the perfect fit of eyewear!
-  - name: "A Gill"
+  - name: "Michelle Johnson"
     rating: 5
-    date: "2021-06-10"
     comment: |
-      Amazing staff and clinic!  I came to Dr. Mahal after researching tons of clinics as my previous optometrist had retired.  She's very thorough, knowledgeable and polite! The staff was very welcoming and they have a great selection of products at great prices!  My whole experience from beginning to end was wonderful! Wish I had found them earlier!
+      Dr.Mahal has taken excellent care of my eye health and provided me with glasses that fit me perfectly. She is very knowledgeable and makes me feel comfortable every visit I have. Her staff is also very friendly and have excellent customer service. I see myself returning to see them every time I have any issues or need new glasses. Nothing but great things about her and her staff, absolutely outstanding.
 ---

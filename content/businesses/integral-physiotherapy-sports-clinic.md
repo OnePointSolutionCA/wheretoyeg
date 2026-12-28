@@ -22,7 +22,7 @@ photos:
   - "/photos/integral-physiotherapy-sports-clinic-3.jpg"
   - "/photos/integral-physiotherapy-sports-clinic-2.jpg"
 rating: 4.9
-review_count: 841
+review_count: 852
 price_range: "$$"
 amenities:
 
@@ -30,34 +30,30 @@ tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Amal De Silva"
+  - name: "lucas h"
     rating: 5
     comment: |
-      I have just attended my first physiotherapy session following the injuries I sustained in a previous accident. The session was conducted by Physiotherapist Amal Kamal, and my first impression was extremely positive.
-      
-      She is highly knowledgeable, thorough in her assessment, and demonstrates excellent professional skills. At the same time, she is friendly, approachable, and makes patients feel comfortable throughout the treatment.
-      
-      I look forward to continuing my treatment with her and will be happy to provide a more comprehensive review after completing additional sessions. Based on my initial experience, I believe she is a valuable asset to the organization.
-      
-      Thank you for the excellent care and professionalism.
-  - name: "Derek Skarban"
+      Kaitlyn on the physio side and Hank on the massage side are both absolute gems, and make me feel like an old friend whenever i come in. The entire team always makes me feel tremendously well cared for each visit, and everything is explained so well that i never have any questions. Top notch team, could not recommend enough!!
+  - name: "Livinia Lynn Luz"
     rating: 5
     comment: |
-      I had a great experience with Kaitlyn at Integral Physiotherapy. She was friendly, welcoming, and made me feel comfortable right from the start. She took the time to ask plenty of questions to fully understand what was going on and quickly identified the issue. I appreciated how thorough she was with her assessment and how promptly she moved into treatment. Her professional and caring approach made the entire appointment a very positive experience. I would highly recommend Kaitlyn to anyone looking for physiotherapy care.
-  - name: "Melina Martino"
-    rating: 5
-    comment: |
-      Where do I even start I am so glad my friend recommended Integral physiotherapy ! Kaitlyn has worked wonders on my lower and upper back the dry needling is the only thing working for me and stretching ! This place is always clean the boys in the front are always super helpful and polite ! Kaitlyn I can’t thank you enough from being a listening ear to how my day is going to working a miracle  to being so non judgmental and welcoming from someone has super bad anxiety you made this experience easier and I’m glad I’m getting help after all this years! So thankful I have found you ! Highly recommend this place you won’t be disappointed! This is a bit of a drive from my place but so worth it ! Keep up the good work guys !
-  - name: "Mohammad Karimi"
-    rating: 5
-    comment: |
-      I was a client of Kaitlyn’s a few years ago while dealing with lower back pain during some particularly tough years of my life. She helped me tremendously through her personalized exercise programs, treatments, and dry needling.
+      I had a really great experience with Amal, Hayden, and Chan. They were all friendly and made me feel comfortable from my first appointment.
       
-      Kaitlyn is professional, kind, patient, and genuinely understanding. I’m very grateful for the care and support she gave me during that time.
+      Amal was amazing at explaining what was going on with my shoulder and what we needed to do to help it recover. She always took the time to answer my questions and never made me feel rushed.
       
-      It’s unfortunate that I’ve since moved to Toronto and can no longer see her, but I would highly recommend Kaitlyn to anyone looking for an excellent physiotherapist! :-)
-  - name: "baraa alkanakre"
+      Hayden and Chan were also awesome. They were patient, encouraging, and always made sure I was doing my exercises correctly. They made every session feel relaxed and helped keep me motivated.
+      
+      I’m really thankful for all their help and would definitely recommend them to anyone looking for a great physiotherapy team. 🫶🏻🫶🏻🫶🏻
+  - name: "Lynne Knox"
     rating: 5
     comment: |
-      Integral physio clinic team are highly knowledgeable and helpful. Daniel has been helping me throughout my recovery journey and I highly recommend him. He explains everything and listens to your concerns and answers questions!
+      Great place! Very organized and efficient. After the assessment was made …treatment began. There were exercises assigned with a demonstration of them from their in house gym area. Paper copy of exercises provided along with them being emailed out also. I am on the road to recovery! One treatment has certainly made a great improvement in mobility and pain.  Thanks Amal and all staff!  You are a part of great team with the service provided.  Thanks you all!  👍🏼👍🏼
+  - name: "Scott Pyle"
+    rating: 5
+    comment: |
+      Saw Kaitlyn and the team today. Even though this was a first appointment, I felt comfortable and confident almost immediately. Incredible knowledge and fantastic at explaining things. I feel like I’m in really great hands here!
+  - name: "Cassandra Pandohie"
+    rating: 5
+    comment: |
+      I recently had to move to another part of the city and this place was the hardest to say goodbye to. I received excellent care here from Kaitlyn for the past 2 years. On top of providing great physio, she is also great at making conversation and making you feel comfortable and welcome. I would highly recommend her to anyone looking for a new physiotherapist.
 ---

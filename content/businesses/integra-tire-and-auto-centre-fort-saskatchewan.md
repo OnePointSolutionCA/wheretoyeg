@@ -23,44 +23,38 @@ hours:
 photos:
   - "/photos/integra-tire-and-auto-centre-fort-saskatchewan-g1.jpg"
   - "/photos/integra-tire-and-auto-centre-fort-saskatchewan-g2.jpg"
-rating: 4.7
-review_count: 196
+rating: 4.8
+review_count: 229
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Holly Merritt"
+  - name: "Brittaney Maschmeyer"
     rating: 5
-    date: "2026-06-26"
     comment: |
-      I brought a customer’s vehicle here for an alignment today. They were so fantastic! I called and explained that I was in a pickle and needed an appointment as soon as possible. They fit me in right away!! The staff was friendly and super accommodating! The price was fantastic and the shop atmosphere was relaxed and comfortable! I’m super impressed and will be bringing all of my alignments to this shop!! From one shop to another - thank you! You are so appreciated! 5 ⭐️⭐️⭐️⭐️⭐️ (Holly from Revved Up 😊)
-  - name: "Crystal Valor"
+      Had a great experience here! The owner even took the time to call me personally to explain the different tire styles and brands and help me understand which options would be best for my needs. I really appreciated the extra effort and customer service. They got my studded winter tires installed right on schedule, and I was in and out within the hour. Friendly, knowledgeable, efficient service from start to finish. Highly recommend!
+  - name: "Steve Stuber"
     rating: 5
-    date: "2026-06-18"
     comment: |
-      Excellent service from start to finish! Dave and his team were incredibly friendly, professional and accommodating. They took great care of my vehicle, handling my tires, oil change and other service needs efficiently and honestly. Dave went above and beyond to make sure everything was taken care of, and the customer service was outstanding! I highly recommend this business and will be definitely returning in the future!
-  - name: "kim plourde"
-    rating: 5
-    date: "2026-06-26"
-    comment: |
-      Had the misfortune of catching a nasty roofing nail in my tire , one call made to the staff at Integra Tire they got me in right away , Dave and his staff were great !  Was back on in no time. Most definatly will be back , great service all around!! Most definatly will recommend to friends for any of there vehicle repair and tire needs !
-  - name: "Ward Nicholson"
-    rating: 5
-    date: "2026-06-19"
-    comment: |
-      On a Friday afternoon we had a rush fix needed on our car trailer tire that went flat south of town. Integras competition said they couldn't repair the rim. I went to integra and within 1 minute they had the rim and tire in the shop making all the required repairs! They were so helpful and put us top on priority list and got us back out on the road within 1/2 hour! Thank you to the Ft. Sask integra team!
-      Ward and Walker Nicholson
-  - name: "Thomas Beaulieu"
-    rating: 5
-    date: "2026-06-23"
-    comment: |
-      ⭐⭐⭐⭐⭐
+      I cannot recommend Integra Tire Fort Saskatchewan enough! The level of customer service here is exceptional, largely thanks to Dave, the owner.
       
-      I've had great experiences with Integra Tire. My old beat-up truck kept developing issues and leaks, and every time they stood behind their work and took care of it under warranty without any hassle.
+      Dave takes a truly hands-on approach to ensure every single customer leaves happy. His attention to detail, commitment to quality control, and dedication to getting things done right give you complete peace of mind. He’s honest, transparent, and genuinely cares about his customers.
       
-      What really stood out was the customer service. They even gave me rides to and from the shop when my truck was in for repairs, which made a huge difference.
-      
-      I really appreciate a company that stands behind its warranty and treats customers well. Thanks to the team for the great service and support. Highly recommend.
+      It’s rare to find a business owner who takes such personal pride in his team's work and treats everyone like family. Fast, professional, and trustworthy service from start to finish
+  - name: "jacob gregory"
+    rating: 5
+    comment: |
+      I had the pleasure of running audio for their Scream and Dreams fundraiser, and now I have a new favourite tire shop. I entered their raffle draw and ended up winning 4 new tires, which I gifted to my fiancée for Christmas! What a generous offering, and she loves them. I will definitely be getting more tires here in the future. Bravo to the team.
+  - name: "Conrad Howse"
+    rating: 5
+    comment: |
+      First experience at Integra Tire out in Fort Sask! Well say came in with a flat tire sort of in a mess. Service staff was in incredible and prompt. Got me in right away and fixed me up in style. Staff was great to deal with a pleasure to chat too. Cheers lady’s and gents thanks for the great work
+  - name: "T"
+    rating: 5
+    comment: |
+      They went above and beyond when servicing and maintaining my last car, a highly tuned BMW. Extremely nice people with extremely great service and are never looking to get into your pockets for things that don't need maintained.
+      If you want reliable, honest service, and a good scare on Halloween, come here.
+      Easy 5 stars.
 ---

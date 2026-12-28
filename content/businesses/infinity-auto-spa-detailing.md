@@ -20,7 +20,7 @@ hours:
   sunday: "Closed"
 photos: ["/photos/infinity-auto-spa-detailing-1.jpg", "/photos/infinity-auto-spa-detailing-2.jpg", "/photos/infinity-auto-spa-detailing-3.jpg"]
 rating: 4.9
-review_count: 367
+review_count: 371
 price_range: "$$"
 amenities:
 
@@ -28,10 +28,14 @@ tags: ["edmonton", "detailing"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Joanne O"
+  - name: "Digital"
     rating: 5
     comment: |
-      I got a fantastic job for interior and exterior detailing at Infinity Auto Spa.  They did an amazing job.  I would recommend this shop to anyone.  Very good crew to work with.  I felt Eddie went out of his way to make sure my experience was positive right from the first phone call.  I have already had two of our vehicles done, and next week I will drop off one more.
+      This was the first place I found randomly and never went anywhere else. The detail literally is the highlight in the name, they are serious about the cleanliness of your car, and even kept the prices the exact same after all the inflation and cost increases!
+      
+      Spoke with the owner of the place, and he is very humble and attentive. He would rather you leave happy with your car than to just drop your keys in your hand after paying. Hands down Edmonton's best and the actions and results show for themselves. Thank you guys for even staying after hours to ensure nothing was missed, I've NEVER seen that type of service before. You got a regular out of me anytime I need a clean, and have been telling family, friends even strangers about your business.
+      
+      YOU DESERVE TO GROW!! 5 STARS!! 🔥⚡️
   - name: "Brian Blatz"
     rating: 5
     comment: |
@@ -40,14 +44,12 @@ reviews:
     rating: 5
     comment: |
       Had a great experience with them! They did a paint correction on my truck before I sold it. Easy to deal with and made sure I was happy with everything.
-  - name: "Jesse"
+  - name: "pepino decapri"
     rating: 5
     comment: |
-      Eddie is a great guy very honest! He fit me in early for a headlight restoration, service was quick and professional with the most reasonable quote out of the 10 places I called! Thanks Eddie!
-  - name: "Danielle Brayford"
+      Words cannot describe how amazing this place is. Eddie continues to amaze me after all these years. He’s one of the most amazing guys/Businessman I have ever met. They do amazing job and they care about their customers. I will continue to recommend this place to friends, family, and colleagues. Don’t go anywhere else….go see these guys!!!
+  - name: "Joanne O"
     rating: 5
     comment: |
-      Brought my work car in to get cleaned and didn’t have high expectations because of the amount of grime and sticky tack covered asphalt that it was covered in. Told them I just wanted it cleaner than it was and anything they did would be good for me so don’t worry if they can’t get it looking spotless. Picked it up and was blown away by how clean it was, I don’t even think it was that good when I bought the car. I’ll definitely be bringing it back when the seasons done for a touch up.
-      
-      It was nice to get a call after leaving to make sure I was happy with the job, makes you feel like they actually care about their work.
+      I got a fantastic job for interior and exterior detailing at Infinity Auto Spa.  They did an amazing job.  I would recommend this shop to anyone.  Very good crew to work with.  I felt Eddie went out of his way to make sure my experience was positive right from the first phone call.  I have already had two of our vehicles done, and next week I will drop off one more.
 ---

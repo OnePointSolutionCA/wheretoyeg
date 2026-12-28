@@ -22,22 +22,32 @@ hours:
 photos:
   - "/photos/indian-asian-hut-g1.jpg"
   - "/photos/indian-asian-hut-g2.jpg"
-rating: 4.6
-review_count: 75
+rating: 4.5
+review_count: 82
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "south-asian"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Jennifer Thomas"
+  - name: "Divya Malik"
     rating: 5
-    date: "2023-08-04"
     comment: |
-      Indian Asian Hut is a new grocery store in the beautiful and developing area called Aster in South Edmonton. This store is on the 17 street opposite Laurel crossing , closer to the 23 Avenue where the Medows Recreation center is located.This store is big and expansion plans are in place . It's located inside a shopping complex which also has a gas station, restaurant,meat shop , medical clinic etc. This is an East Indian grocery store and is very well stocked with plenty of fresh produce and other products from all over India. The shop owner was very welcoming. I noticed many items on sale and these were new good quality products at a very reasonable price. The stores location is great as it's visible from the main road on 17 street . They sell all East Indian vegetables,fruits, different kinds of rice, spices, curry powders, Indian snacks,frozen items etc. I noticed some beautiful glazed clay pots for cooking which were of different sizes and styles. They also have figurines of Indian Gods and Goddesses and prayer items. The price of the products were moderate . There is  wheelchair parking just in front of the store. The shop is well lit and welcoming. It's a great place to shop for East Indian products.
-  - name: "Kajal Sharma"
+      I had a wonderful experience shopping at Indian Asian Hut grocery! I visited to buy some Diwali items and I was so happy with the service. A lovely girl helped me choose the things I needed and guided me with so much patience and kindness. She was incredibly helpful and welcoming. I really appreciate everything and highly recommend this store for Indian stuff and Diwali items as well.
+  - name: "Yogita Malik"
     rating: 5
-    date: "2025-08-13"
     comment: |
-      Wonderful experience first time I visit. The service is courteous, the food is authentic and variety of Indian grocery and food and the staff treat customers with great respect. Highly recommend this Indian store for quality.
+      I had a wonderful experience shopping at Indian Asian Hut Grocery. The store has a great variety of indian and asian grocery products and everything was well organized. They provided excellent customer service specially the young girl there. Highly recommended for anyone looking for quality products and great service!
+  - name: "Armaan dhah"
+    rating: 5
+    comment: |
+      Great indian store with a wonderful selection of products! Everything is fresh, well organized and there are plenty of options to choose from. The staff  is very friendly, helpful and welcoming. Highly recommended this store for quality indian products and excellent customer service.
+  - name: "Prachi Vij"
+    rating: 5
+    comment: |
+      Great store with a good variety of Indian  groceries, They provide excellent customer service, The employees are very friendly, polite, and helpful. They are always willing to assist customers and make sure you have a good experience. Highly recommend this store👍🏻😊
+  - name: "gurleen kaur"
+    rating: 5
+    comment: |
+      This is my go-to place for everyday grocery shopping! They always have fresh vegetables and a great variety of daily essentials such as dairy essentials , all households items , frozen products. Everything I need is usually available in one place. Definitely recommend!
 ---

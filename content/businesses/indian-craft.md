@@ -24,7 +24,7 @@ photos:
   - "/photos/indian-craft-g1.jpg"
   - "/photos/indian-craft-g2.jpg"
 rating: 4.6
-review_count: 221
+review_count: 296
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -36,33 +36,24 @@ tags: ["edmonton", "indian"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Alnoor Saleh"
+    rating: 5
+    comment: |
+      A group of six friends came here for the first time for lunch. We were thrilled to have found such a nice place with amazingly hot and amazing tasting food. Each dish was excellent. We would definitely come back again in the evenings.
   - name: "umesh chandra singh"
     rating: 5
-    date: "2026-05-26"
     comment: |
       Had a wonderful experience! Great food, top-notch service, and a beautiful ambience. The staff were friendly and welcoming, and everything was well prepared. Highly recommended for anyone looking for a great dining experience. A fantastic new addition to the community. Wishing them great success ahead!
   - name: "Maria"
     rating: 5
-    date: "2026-06-14"
     comment: |
       We were craving authentic Indian food and came to this restaurant and it did not disappoint. We had the pani puri, lamb biryani, butter chicken and the garlic naan and everything was so incredibly good! The staff were so accommodating (special mention to Jaz) and the place was really clean too! We will definitely be coming back! So happy to have a great Indian restaurant in our community ❤️
-  - name: "Maanit Shah"
+  - name: "rohini maturwar"
     rating: 5
-    date: "2026-06-02"
     comment: |
-      A friend recommended this new spot, and it absolutely lived up to the hype. We ordered a variety to try a bit of everything to they had on the menu. Cheese Dosa, butter chicken, special paneer makhni, veg momos, and Malai chaap, and I have to say every single dish was a hit. The portions were generous, and the presentation was beautiful.
-      A special shoutout to the naans, which were incredibly soft and fluffy (the garlic naan is a must-try). For drinks, the shikanji (Indian lemonade) tasted incredibly authentic and took me right back to my childhood, while my kids absolutely guzzled down their milkshakes.
-      The ambiance was lovely, the experience was great, and we will definitely be returning to try the rest of the menu!
-  - name: "Nauman Mehmood"
+      We had a wonderful dinner at Indian craft today, we loved there fried momo, chicken egg fried rice, tandoori chicken.. good portion with reasonable rates... staff girl was friendly... no complaints, everything was perfect....
+  - name: "Rahul Bagga"
     rating: 5
-    date: "2026-06-09"
     comment: |
-      Tried this place for the first time today and it was amazing!
-      The food is the absolute highlight. The South Asian menu tastes right, the Hakka good tastes right. We also got a dosa as part of a deal and even though I'm generally not a dosa person, I LOVED it!
-      Definitely a hidden gem of a place! Please try, you will not be disappointed.
-  - name: "Ashlynn Lafleche"
-    rating: 5
-    date: "2026-07-27"
-    comment: |
-      Came here with my husband during lunch hour and it was so good! We ordered the Chicken Biryani, Veg Momo’s and Kadai Paneer with Naan! So good we found our new favourite indian restaurant. Portions were so big and they didn’t cheap out on the chicken! Jaz or Jess I think her name is was so friendly and the service is quick. Highly recommend
+      I mean what an experience at this restaurant. Great food, especially their Delhi style chole bhature with excellent client service and guess what it was our first time dining at this restaurant and the chef was generous enough to treat us with a complimentary dessert on this day. Kudos to the chef, staff and the management!
 ---

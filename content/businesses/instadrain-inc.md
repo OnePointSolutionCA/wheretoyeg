@@ -24,41 +24,37 @@ photos:
   - "/photos/instadrain-inc-g1.jpg"
   - "/photos/instadrain-inc-g2.jpg"
 rating: 4.9
-review_count: 123
+review_count: 131
 amenities: []
 tags: ["edmonton", "drain-cleaning"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Shey Ergil"
+  - name: "Anthony Simmons"
     rating: 5
-    date: "2026-08-20"
     comment: |
-      Osvaldo and his staff were excellent. They were knowlegeable, professional, they listened and considered alternatives before recommending the best solution for the problem at hand (which they did) and that also fit within a reasonable budget. They did an excellent job and their fee was both fair and reflected the high standard of their performance. I'll recommend them every time.
-  - name: "AG Property Services"
+      Instadrain did an outstanding job inspecting the underground infrastructure from CB to CB and completing a high-quality repair. The team worked hard and finished the job quickly for my client. Special thanks to Osvaldo for his hard work and diligence.
+  - name: "Yuxiao Gu"
     rating: 5
-    date: "2026-06-25"
     comment: |
-      We use Instadrain for drain issues across our properties and they are exactly what you want in a vendor! Fast, reliable, and they get it sorted the first time. Drain problems can't wait and Instadrain always responds quickly and gets the job done without any hassle. Fair pricing and easy to work with. Would recommend to anyone in Edmonton!
-  - name: "Ross"
+      I had a severely blocked kitchen drain that had gotten progressively worse, to the point where the sink would barely drain at all. I had already replaced the under-sink piping, used a drain snake, and done some investigation myself, but I still couldn't identify the cause.
+      The technician from Instadrain was professional, knowledgeable, and extremely efficient. He performed a camera inspection, quickly located the blockage inside the cast iron drain line, and showed me exactly what was causing the problem.
+      The drain is now flowing perfectly, and the camera confirmed that the line was completely cleaned out. The entire process was straightforward, transparent, and reasonably priced.
+      I was especially impressed by the technician's honesty, communication, and ability to explain the findings clearly. I would not hesitate to use Instadrain again and would highly recommend them to anyone dealing with drain or sewer issues.
+      Thank you for the excellent service!
+  - name: "Dumitru Iancu"
     rating: 5
-    date: "2026-05-26"
     comment: |
-      Very satisfied with the service provided by Instadrain. Completed an initial inspection and provided recommendations to address the sewer pipe issues from my house to the property line. Decided to have the sewer pipe relined and was completed within a day. Provided me with a video of the relined pipe after the work was completed as well. Technicians were courteous and professional.  Would recommend.  Thank you!
-  - name: "David Garvey"
+      As a Home Inspector myself, I highly recommend Instadrain INC for sewer scope inspections. They are incredibly easy to deal with, their response time is outstanding, and the reports are top-notch, complete with clear photos and a YouTube link of the entire line.
+      Keep up the good work, Osvaldo!
+      Best regards,
+      Dumitru
+  - name: "María Castillo"
     rating: 5
-    date: "2026-07-10"
     comment: |
-      Great company, professional and experts in their industry. They opened up and identified the location of a sewer drain that 2 other companies failed to do. Very happy with their service and incredible emergency response. Highly recommended.
-  - name: "Shaun McGregor"
+      Excellent service! Other plumbing companies couldn’t give us an appointment for two weeks, but they came to our home the same day. They fixed our clogged bathroom drain and used a camera to look inside the pipe and find the cause of the blockage. They were very professional, friendly, and clean, and explained everything clearly. We really appreciated their quick and excellent service. Highly recommend them!
+  - name: "Max London"
     rating: 5
-    date: "2026-07-16"
     comment: |
-      I had a backup that was causing things to come out of the shower drain that should never come out of the shower drain.
-      
-      The absolute legends at Instadrain came, same day, scoped the sewer pipe found a washcloth had been flushed somehow (kids!! am I right?) then despite the disgusting shower being not their fault, nor their responsibility, they. Cleaned. The. Gross. Shower. Too!
-      
-      I can recommend them with a whole heart. They do e-transfer too which is nice.
-      
-      Thanks guys you’re real life savers!
+      Osvaldo and his team complimented our recent home inspection by scoping our sewer lines. He identified a relatively minor issue and provided a quote for the fix, He was professional, efficient and very pleasant to work with. I have no reservations in recommending his services.
 ---

@@ -13,48 +13,41 @@ google_maps_url: "https://maps.google.com/?cid=7935007191341943860&g_mp=Cidnb29n
 latitude: 53.600416
 longitude: -113.514083
 hours:
-  monday: "8:00 AM–9:00 PM"
-  tuesday: "8:00 AM–9:00 PM"
-  wednesday: "9:00 AM–9:00 PM"
-  thursday: "8:00 AM–9:00 PM"
-  friday: "8:00 AM–9:00 PM"
+  monday: "8:00 AM–8:00 PM"
+  tuesday: "8:00 AM–8:00 PM"
+  wednesday: "9:00 AM–8:00 PM"
+  thursday: "8:00 AM–8:00 PM"
+  friday: "8:00 AM–8:00 PM"
   saturday: "8:30 AM–4:30 PM"
   sunday: "Closed"
 photos:
   - "/photos/insight-psychological-north-g2.jpg"
 rating: 4.4
-review_count: 42
+review_count: 47
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "counselling"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Angel Zzz"
-    rating: 5
-    date: "2026-05-08"
+  - name: "Rob Armstrong"
+    rating: 1
     comment: |
-      Cynthia is absolutely the best Therapist anyone could ever ever ask for.
-      I never want to see anyone but her.
-      I am beyond comfortable with her, she truly understands me and feels my pain and I truly appreciate her for all that. Keep up the great work Cynthia. Much love 🥰🥰🥰🥰❤️❤️❤️👍👍👍👍
-  - name: "Yasmin LK"
+      Met with Bonnie yesterday. She is a shining example of why men don't talk about their feelings. Mocked me, told me I was a bad parent and overall made me feel extremely uncomfortable. 10/10 Do NOT recommend. Honestly, after that one session, our first session at that, I don't think I will ever do couples therapy again. Absolute waste of time and money
+  - name: "Moriah"
     rating: 5
-    date: "2022-04-22"
     comment: |
-      Had my hesitations about starting therapy in person but I’m very happy with the services at Insight. Professional, clean, friendly, available, and well organized. The booking system they use is easy and provides booking reminders by text and email, which is great for my busy schedule. Also works with my insurance provider (and assuming most insurance companies). Highly recommend.
-  - name: "Cori Ramsay"
+      Kathryn is truly a Christian counselor and takes care of me and values me as human, with emotions. She reminds me of how human I am as I'm going through this very tough times of my life for the first time. She approached me and my concerns like a real friend who is only looking after my well being. My session today with her helped me a lot seeing my situation as temporary, that I only need time to heal and be positive about the challenges on my plate right now. That I have to be patient and take appropriate pacing towards healing and accept where I'm at right now and not to compare my now self with my pre-accident self. And that, this too will pass!
+  - name: "Michael F Belliveau"
     rating: 5
-    date: "2026-08-30"
     comment: |
-      Dr. Dan is a great psych for kids who have a hard time talking about their feelings or opening up to strangers.
-  - name: "Carla Lam"
+      Hannah is a very knowledgeable, personable and empathetic person who has a wonderful disposition. She has a solid grasp on hearing your difficulties and has a  extensive "tool kit" of methods to assist you to feel better and move forward. An excellent experience to spend time with her, she's incredibly helpful.
+  - name: "SDM Media"
     rating: 5
-    date: "2026-06-08"
     comment: |
-      I had a great experience, starting out with Kim Phua.  I was comfortable and felt completely safe and seen.
-  - name: "Danielle St. Laurent"
+      The environment is very lovely and peaceful.   All of the staff are very nice. My therapist listens and gives me practical things to do when I get home.
+  - name: "Noona Dow"
     rating: 5
-    date: "2026-02-24"
     comment: |
-      Hanady is wonderful. She has helped me in so many ways. She has lots of experience and is very resourceful and non-judgmental.
+      Dr. Phillip Hau was very respectful, listened to details and was non judgemental.  I felt very comfortable to open up to him when I was struggling to talk or explain my situation.  I highly recommend his service.  Thank you Dr. Phillip.
 ---

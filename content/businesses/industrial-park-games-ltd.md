@@ -24,38 +24,31 @@ photos:
   - "/photos/industrial-park-games-ltd-g1.jpg"
   - "/photos/industrial-park-games-ltd-g2.jpg"
 rating: 4.9
-review_count: 149
+review_count: 153
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "board-games"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Dorian Block"
-    rating: 5
-    date: "2026-04-11"
-    comment: |
-      A chill and safe place to game with a great and talented community. Great management and staff! Plenty of space to play. They support a wide variety of games, even some you can't play anywhere else.
   - name: "Ozdemir Kurtoglu"
     rating: 5
-    date: "2026-07-29"
     comment: |
       Amazing staff, great place to play. Very helpful and clearly huge enthusiasm for wargames and tabletop games in general. The table play space is massive and the selection of terrain is also massive. Highly highly highly recommend.
+  - name: "Dorian Block"
+    rating: 5
+    comment: |
+      A chill and safe place to game with a great and talented community. Great management and staff! Plenty of space to play. They support a wide variety of games, even some you can't play anywhere else.
+  - name: "R Rieker"
+    rating: 5
+    comment: |
+      Great little hole in the wall that smells like cardboard and motor oil, plenty of game tables its a shame I usually see empty. Its a little out of the way but its a great spot to find some more rare wargaming minis and boxes.
   - name: "Balint Josa"
     rating: 5
-    date: "2025-08-30"
     comment: |
       Friendly place for games and meeting fellow card and figure enthusiasts and play deadly matches of WH40k and World of tanks
   - name: "Shon Fox"
     rating: 5
-    date: "2026-07-24"
     comment: |
       Ok this is the first time I ever was in this store I will tell you that the staff are awesome and so friendly. I recommend this place.
-  - name: "David Bricker"
-    rating: 5
-    date: "2024-10-27"
-    comment: |
-      Great place with ample parking. Small enough to feel comfortable but large enough to have six full sized tables for any game you want. I always see a great deal of different table top games being played. They carry a wide array of games including board, card, and table top. Also they have a huge selection of modelling supplies including some unique basing items/tools  that I have only seen here.
-      
-      All the staff and owner are quite helpful, cheery, and knowledgeable. They have two walls of mats/terrain of all sorts for your games and are always more than happy to help with set up.
 ---

@@ -24,16 +24,19 @@ photos:
   - "/photos/innovation-physical-therapy-belvedere-g1.jpg"
   - "/photos/innovation-physical-therapy-belvedere-g2.jpg"
 rating: 4.7
-review_count: 122
+review_count: 125
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Prab Singh"
+    rating: 5
+    comment: |
+      I had a great experience with Daksh! After breaking my wrist, even simple everyday tasks like lifting things, opening jars, and showering were a struggle. Daksh was very caring, patient, knowledgeable, and thorough throughout my recovery. After just seven sessions, I’m pain-free, my strength and mobility are back, and I can finally go about my day normally again. I really appreciate the time and care he put into helping me recover. I wouldn’t hesitate to recommend Daksh to anyone needing physiotherapy. Thank you for making such a difference!
   - name: "Raya Rammal"
     rating: 5
-    date: "2026-08-12"
     comment: |
       I was getting ready for a marathon when, during the last month of my training, I started having pain in different areas, starting with my lower back. Since I still wanted to keep training and didn’t want the pain to get worse, I decided to go to Innovation Physical Therapy, and I’m really glad I did.
       
@@ -44,27 +47,16 @@ reviews:
       The reception staff are also super friendly and welcoming. They’re always kind and make you feel comfortable as soon as you walk in.
       
       Overall, I’ve had a really great experience at Innovation Physical Therapy and would definitely recommend Ozge and Sarah!
-  - name: "Glen Lewis"
+  - name: "Arty"
     rating: 5
-    date: "2026-06-01"
     comment: |
-      This place is great. I’ve just finished over a year of therapy on a major hand injury and am very impressed with everything about this place. My principal therapist was Ozge but I also saw Fern and Daksh. They were amazing, as were the rest of the staff. The appointments were very conveniently arranged twice a week around my schedule and it was easy to change one if necessary. Parking was no problem and it was easy to get there. Therapy went well, the treatments were very effective and they had a great understanding of what would help me. I’ve gone here years ago for a torn rotator cuff and a torn tendon in my knee. Ozge fixed me up then as well. My wife has gone here and my son. I’ve also had acupuncture here, highly recommended, it really helped. Can’t recommend this place enough.
-  - name: "Lin"
+      Great place to do physiotherapy. All the staff are friendly and helpful. The physiotherapist I got ( daksh) and the assistant (Marge) are great and very knowledgeable. He has a great sense of humor as does the rest of the staff and they do everything to make you comfortable. To watch ( or listen to as the case may be) them work is like a well oiled machine. They help many patients at once and they never miss a beat. Go from one patient to the next so smoothly and never make you wait that long after timers go off. Would definitely recommend this place if you are in need of physiotherapy. The only downside is they are not open on weekends but other than that they are awesome 😎
+  - name: "Roz D"
     rating: 5
-    date: "2026-07-31"
     comment: |
-      Daksh is very personable and listens to what his patients are saying which is very important. Physio is successful when both work together for a common goal and after completing 7 sessions  my knee has never felt better and I have my confidence back. Thank-you Daksh.
-  - name: "Brendalyn Espiritu"
-    rating: 4
-    date: "2026-06-02"
-    comment: |
-      Highly recommend Acupuncture at this location!!!  She was great  .helped immensely with pain management!
-      Marjorie (sp) was also great!!
-      Dahsk(sp) was great. Would definitely  recommend .
-      Had a horrible experience with the lady that was filling in for him tho which caused me to switch to a different  provider. I heard from other ppl that go to this location that its normal of her and shes only there  sometimes. Which is good I guess.
-  - name: "Kerry Bushey"
+      I came to this clinic following a knee injury, and I couldn't be happier with the care I received. Daksh was super helpful in guiding my recovery, crafting a clear rehabilitation plan with easy to follow exercises. Thanks to his guidance, my knee is healing back to normal. On top of that, booking appointments is always easy, and the whole staff is incredibly caring and welcoming. I definitely recommend them to anyone needing physiotherapy! :)
+  - name: "Ashlynn Campbell"
     rating: 5
-    date: "2026-06-05"
     comment: |
-      I saw their acupuncturist, Zen, and she is the best I've had. She listens, cares and I got great results. I saw her for multiple injuries including shoulder and TMJ. I awoke the next morning feeling and breathing better than I had in a long time. Thanks Zen, and I'll see you soon 🙏☝️💜
+      I’ve had a fantastic experience at Innovations Physiotherapy on 66 Street. The team is welcoming, professional, and made me feel comfortable from the moment I walked in. My physiotherapist took the time to listen to my concerns, explain everything clearly, and create a treatment plan that actually worked for me. I never felt rushed, and every visit was positive and encouraging. The clinic is clean, well-organized, and has a friendly atmosphere. I highly recommend Innovations Physiotherapy to anyone looking for knowledgeable, compassionate care.
 ---

@@ -23,37 +23,59 @@ hours:
 photos:
   - "/photos/insight-medical-imaging-sherwood-park-g2.jpg"
 rating: 4.2
-review_count: 138
+review_count: 152
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "diagnostic-imaging"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Sharon Siba"
+  - name: "Whitney Storey"
     rating: 5
-    date: "2026-05-25"
     comment: |
-      The employees at this location are so pleasant. They arre friendly, helpful and very professional. I was called on time and both times I was there my technicians were so nice and professional, working quickly but not rushed at all. Thank you for the great service.
-  - name: "rp124ster"
+      Highly recommend Insight Medical! I had to go for some tests and was anxious about it. I got an appointment next day and the staff were kind and accommodating. Special shoutout to Michelle who was compassionate, genuine and kind . She made the experience so much better!
+  - name: "Nova Macapagal"
+    rating: 1
+    comment: |
+      I visited the Insight Sherwood Park location for an urgent ultrasound due to pain. Despite leaving early for my appointment, snowy and slushy road conditions caused major traffic on every route. I called ahead to notify the clinic I would be 12 mins late and the clerk made a note for the delay. The clerk  was polite, understood the road conditions when she check me in.
+      When I was called by the technician in the exam room she told me, she will only do 1 test and the other test will be rebooked. I asked the reason why and she said because you were late. I told her I can not control the road situation and traffic. I told her I am in so much pain and with the full bladder prep caused another discomfort. Instead of proceeding with the scan she spent several minutes arguing. I told her I am going to seat Im in pain she then did the abdomen and pelvic ultrasound.
+      I am grateful to the front desk for their kindness but the lack of empathy, patient care and professionalism from the technologist during a painful and urgent situation was very disappointing and unacceprable.
+  - name: "Melisa K"
+    rating: 1
+    comment: |
+      The receptionist are ridiculously rude and self-absorbed. I was there with a friend and sat in the waiting room so I had lots of time to watch and listen. These women talk non-stop about their personal lives while patients wait.
+      
+      I watched as an older woman came in. They asked her if she fasted (she had) and then asked if she had a full bladder(she didnt know she needed to). Instead of offering her water from the water cooler right there, they admonished her and told her they would likely have to reschedule. She waited for 20 minutes for the technician and she could have been drinking water for that time. The gossip gang at the front desk dont care about patients. They care about their personal conversations and their phones.
+      
+      I really dont care if they chat or look at their phones as long as patient care is taken care of first and foremost.
+  - name: "TRF cleaning solutions"
+    rating: 1
+    comment: |
+      Patient Feedback – Reception Staff and Customer Service
+      
+      I would like to share my experience during my visit today, as I believe there is an opportunity for improvement in the quality of customer service provided at this location.
+      
+      When I arrived, the facility had just opened a few minutes earlier, and there was no line or other patients waiting. Both receptionists were present. One was on the phone, and after hanging up, immediately made another call, while the other was working at her computer.
+      
+      What I found particularly disappointing was the lack of courtesy and basic customer service. There are numerous signs throughout the facility emphasizing respect, kindness, and a zero-tolerance policy toward inappropriate behaviour. However, I believe these expectations should apply equally to patients and staff.
+      
+      When one of the receptionists finally attended to me, there was no greeting, not even a simple “Good morning.” Unlike my previous experiences at other Insight locations, where staff routinely collect and verify identification, this receptionist simply told me to hold on to my ID and take a seat, without any further explanation or courtesy.
+      
+      Unfortunately, this interaction left me with a very negative first impression.
+      
+      On a much more positive note, when it was finally my turn to proceed with the imaging procedure, the Imaging Technologist was absolutely wonderful. She was courteous, kind, professional, and took the time to explain the entire procedure clearly. Her attitude and professionalism made a significant difference in my overall experience.
+      
+      I would also like to point out that the QR code displayed at the entrance, which invites patients to scan it and answer “How did we do today?”, does not work. Given my experience, this was particularly disappointing and made me wonder whether patient feedback is genuinely encouraged and whether the system is being properly maintained. I sincerely hope this is simply a technical issue and not a reflection of how patient feedback is handled.
+      
+      My recommendation would be to provide additional customer service training to the reception staff, with a particular emphasis on courtesy, communication, empathy, and treating patients with respect. The quality of care and professionalism demonstrated by your Imaging Technologists is excellent, and I encourage you to maintain that same standard throughout every stage of the patient experience.
+      
+      Also, a simple greeting, a respectful tone, and a little kindness can make a significant difference.
+      
+      Unfortunately, based on today’s experience, I would prefer to visit another Insight location in the future where I can expect to be welcomed and treated with the courtesy and respect every patient deserves.
+      
+      Thank you for taking the time to consider my feedback.
+  - name: "ameryn lim"
     rating: 5
-    date: "2025-11-06"
     comment: |
-      When I walked in here I paused because this place felt immediately different from the last few imaging places I've been to. Everything looked so clean and tidy, it didn't have that grungy rundown look that most of the places have now. When I looked around the staff were smiling and the other clients all seemed to be in a good mood.
-      The receptionist that helped me was a breath of fresh air, she was friendly, engaging, open and sincere. In the brief conversation we had she mentioned how much she liked working there, not something I hear so much anymore.
-      I waited less than 5 minutes in a clean and tidy area that didn't make me think about what I might catch there. IYKYK.
-      Sara took me to the room I would be having my ultrasound in, explained what would be done and left me to change. She was engaging, put me completely at ease and answered all of the questions I had. Sara struck me as a very knowledgeable professional who really enjoyed what she was doing. When we were done she left me to change and when I came out she was waiting there to make sure I knew the way back to the lobby.
-      Kudos and thanks to the management and staff, I really felt like they were trying to create the kind of place that they would want to walk into if they were a client. It was so refreshing to not feel like an income stream but like a real person, someone who they wanted to and enjoyed being able to help out.
-      I'm actually writing this from my vehicle in the parking lot because I wanted to make sure I passed this review on instead of getting busy with life and not doing it. I really appreciated and enjoyed this experience that much.
-  - name: "Kiran"
-    rating: 5
-    date: "2026-01-21"
-    comment: |
-      I want to leave a huge thank you for Gloria. I had an appointment for some scans at 8:00 AM today, and she made the entire experience wonderful. She is truly the kindest, sweetest, most amazing person I’ve ever met in a medical setting. We spent the appointment laughing and joking, which made everything go by so quickly. She has a pure heart of gold and a genuine gift for making patients feel comfortable. Gloria brings such warmth, and her positive energy is infectious. The facility is lucky to have her!
-  - name: "Sadi"
-    rating: 5
-    date: "2024-11-22"
-    comment: |
-      Excellent experience!
-      I visited Sherwood Insight today. To my surprise, both customer service; Sarah & and Lori welcomed me with a smile (though it was closing time).
+      The staff were very nice and friendly. I was greeted warmly upon arrival. I felt comfortable and well taken care of throughout my experience. It was a pleasant and enjoyable visit, and I truly appreciated the excellent hospitality.
 ---
