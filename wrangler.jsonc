@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // Cloudflare copy of the site. No domain or route is set here on purpose.
-  // Top level = test copy. "--env live" = the real site (not deployed until Moe says yes).
+  // The site on Cloudflare.
+  // Top level = test copy. "--env live" = the real site, wheretoyeg.ca.
   "name": "wheretoyeg-test",
   "account_id": "ec03cf0d594ed601bffc8e7b2cb20356",
   "main": "cloudflare/worker.ts",
@@ -28,9 +28,9 @@
   "env": {
     "live": {
       "name": "wheretoyeg",
-      // At the switch (README step 9): set workers_dev to false and add
-      // "routes": [{ "pattern": "wheretoyeg.ca/*", "zone_name": "wheretoyeg.ca" }]
-      "workers_dev": true,
+      // The real site since the switch of 27 Dec 2026 (README "Switch plan" and "Undo").
+      "workers_dev": false,
+      "routes": [{ "pattern": "wheretoyeg.ca/*", "zone_name": "wheretoyeg.ca" }],
       // Secrets to set before the switch (names only): RESEND_API_KEY, AD_STATS_TOKEN
       "vars": { "FORMS_MODE": "live" },
       "d1_databases": [{ "binding": "AD_DB", "database_name": "wheretoyeg-ads", "database_id": "f0ffd114-3c8b-4499-b8a0-75bdd761ea0d" }],
