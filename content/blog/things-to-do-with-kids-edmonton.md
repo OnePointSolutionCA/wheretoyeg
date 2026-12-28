@@ -96,6 +96,7 @@ Hungry kids end fun days early. Plan the meal before you leave the house. Our [b
 - [Winter things to do in Edmonton](/blog/winter-things-to-do-edmonton-2026), for ideas the whole family can enjoy once the snow sticks.
 - [Rainy day activities in Edmonton](/blog/rainy-day-activities-edmonton-2026), for indoor plans with older kids and teens, like climbing and laser tag.
 - [Christmas markets in Edmonton 2026](/blog/christmas-markets-edmonton-2026), with confirmed dates for late November and December.
+- All [things to do in Edmonton](/activities-fun), from museums and parks to bowling and mini golf.
 - [Edmonton events](/events), with what is on today and this weekend. Tap Family to see only the kid friendly ones.
 - Our [Family Sundays collection](/collections/family-sundays), with easy picks for a slow weekend.
 

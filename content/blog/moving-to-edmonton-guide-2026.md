@@ -96,6 +96,6 @@ That's literally what WhereToYEG is for. Start here:
 
 - **Edmonton has incredible food.** Seriously. The halal food scene, the Vietnamese strip on 97 Street, the bakeries in Mill Woods: it punches way above its weight.
 - **The river valley is massive.** 160 km of trails. You can mountain bike, cross-country ski, and hike without leaving the city.
-- **Festival City is a real nickname.** Fringe, Folk Fest, Heritage Days, K-Days, Ice on Whyte. There's something almost every weekend in summer.
+- **Festival City is a real nickname.** Fringe, Folk Fest, Heritage Days, K-Days, Ice on Whyte. There's something almost every weekend in summer. For the rest of the year, browse [things to do in Edmonton](/activities-fun).
 - **Winters are long but manageable.** Block heater, warm layers, and accepting that you'll idle your car for 10 minutes in January. Everyone does it.
 - **People are genuinely friendly.** This isn't marketing copy. Edmontonians are disarmingly nice and it takes newcomers a while to stop being suspicious about it.

@@ -76,4 +76,4 @@ If you want to actually hear each other without shouting:
 - **Parking downtown is free after 6 PM and weekends.** Don't pay for a lot if you don't have to.
 - **Dress code is relaxed.** Edmonton is not a suit-and-tie dining city. Clean jeans and a nice top are fine almost everywhere.
 
-Browse the [Date Night collection](/collections/date-night) on WhereToYEG or explore all [Edmonton restaurants](/restaurants).
+Browse the [Date Night collection](/collections/date-night) on WhereToYEG or explore all [Edmonton restaurants](/restaurants). Want a plan for before or after dinner? See [things to do in Edmonton](/activities-fun).

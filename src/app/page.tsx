@@ -147,7 +147,7 @@ export default function HomePage() {
     { label: "Karahi", href: "/restaurants/pakistani" },
     { label: "Lash lifts", href: "/lash-techs" },
     { label: "Dim sum", href: "/restaurants/chinese" },
-    { label: "Escape rooms", href: "/activities-fun" },
+    { label: "Escape rooms", href: "/activities-fun/escape-rooms" },
     { label: "Indoor playgrounds", href: "/activities-fun/indoor-playground" },
     { label: "Biryani", href: "/restaurants/indian" },
     { label: "Boba", href: "/cafes-coffee-shops" },
@@ -378,7 +378,7 @@ export default function HomePage() {
       {/* 05 THINGS TO DO */}
       {mosaic.length >= 5 && (
         <section className="container-page mt-24 sm:mt-32" data-reveal="up">
-          <SectionHead index="05" kicker="Things to do" title="Bored?" accent="Not for long." intro="Climbing gyms, escape rooms, VR, padel, and racing sims. Edmonton's rainy-day and date-night scene, ranked." href="/activities-fun" linkLabel="All activities" />
+          <SectionHead index="05" kicker="Things to do" title="Bored?" accent="Not for long." intro="Climbing gyms, escape rooms, VR, padel, and racing sims. Edmonton's rainy-day and date-night scene, ranked." href="/activities-fun" linkLabel="Things to do in Edmonton" />
           <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:auto-rows-[220px] lg:grid-cols-4">
             {mosaic.map((b, i) => (
               <Link

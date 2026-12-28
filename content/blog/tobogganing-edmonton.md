@@ -64,4 +64,4 @@ Parents and guardians are responsible for their children on the hill.
 
 ## More winter fun in Edmonton
 
-If the hills are closed, there is plenty more to do. See our [winter things to do in Edmonton](/blog/winter-things-to-do-edmonton-2026), [skating in Edmonton](/activities-fun/skating), [indoor playgrounds](/activities-fun/indoor-playground) and [things to do with kids](/blog/things-to-do-with-kids-edmonton). For December 31, here is what is on for [New Year's Eve in Edmonton](/blog/new-years-eve-edmonton-2026).
+If the hills are closed, there is plenty more to do. See our [winter things to do in Edmonton](/blog/winter-things-to-do-edmonton-2026), [skating in Edmonton](/activities-fun/skating), [indoor playgrounds](/activities-fun/indoor-playground) and [things to do with kids](/blog/things-to-do-with-kids-edmonton), or browse all the [fun things to do in Edmonton](/activities-fun). For December 31, here is what is on for [New Year's Eve in Edmonton](/blog/new-years-eve-edmonton-2026).

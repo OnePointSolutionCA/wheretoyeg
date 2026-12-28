@@ -67,6 +67,6 @@ Edmonton has a solid escape room scene. [Escape Hour Edmonton](/activities-fun/e
 
 ## The bottom line
 
-Edmonton is not a boring city. From VR gaming to national parks, retro arcades to axe throwing. There's something for every mood and every budget. Stop scrolling and go do something.
+Edmonton is not a boring city. From VR gaming to national parks, retro arcades to axe throwing. There's something for every mood and every budget. Stop scrolling and go do something. Want the full list? Browse all [things to do in Edmonton](/activities-fun) and sort them by Google rating.
 
 Planning December 31? See our guide to [New Year's Eve in Edmonton](/blog/new-years-eve-edmonton-2026) for family events and fireworks.

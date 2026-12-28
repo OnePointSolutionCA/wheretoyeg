@@ -90,7 +90,7 @@ export default function EventsPage() {
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             {guides.map((g) => <Link key={g.slug} href={`/blog/${g.slug}`} className="chip">{g.label} <span aria-hidden>→</span></Link>)}
-            <Link href="/activities-fun" className="chip">Activities in Edmonton <span aria-hidden>→</span></Link>
+            <Link href="/activities-fun" className="chip">Things to do in Edmonton <span aria-hidden>→</span></Link>
             <Link href="/collections/restaurants-by-occasion" className="chip">Dinner before or after <span aria-hidden>→</span></Link>
           </div>
         </section>
