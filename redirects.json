@@ -2201,7 +2201,7 @@
   },
   {
     "source": "/cleaning-services/self-storage/:area",
-    "destination": "/moving-storage/self-storage/:area",
+    "destination": "/moving-storage/self-storage",
     "statusCode": 301
   },
   {
@@ -2211,7 +2211,7 @@
   },
   {
     "source": "/cleaning-services/moving/:area",
-    "destination": "/moving-storage/moving/:area",
+    "destination": "/moving-storage/moving",
     "statusCode": 301
   },
   {
@@ -2221,7 +2221,7 @@
   },
   {
     "source": "/cleaning-services/painting/:area",
-    "destination": "/home-services/painting/:area",
+    "destination": "/home-services/painting",
     "statusCode": 301
   },
   {
@@ -2231,7 +2231,7 @@
   },
   {
     "source": "/cleaning-services/landscaping/:area",
-    "destination": "/home-services/landscaping/:area",
+    "destination": "/home-services/landscaping",
     "statusCode": 301
   },
   {
@@ -2241,7 +2241,7 @@
   },
   {
     "source": "/cleaning-services/pest-control/:area",
-    "destination": "/home-services/pest-control/:area",
+    "destination": "/home-services/pest-control",
     "statusCode": 301
   },
   {
@@ -2251,7 +2251,7 @@
   },
   {
     "source": "/cleaning-services/junk-removal/:area",
-    "destination": "/home-services/junk-removal/:area",
+    "destination": "/home-services/junk-removal",
     "statusCode": 301
   },
   {
