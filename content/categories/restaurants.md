@@ -193,7 +193,7 @@ subcategories:
   - { name: "Ice Cream", slug: "ice-cream" }
   - { name: "Uyghur", slug: "uyghur" }
 ---
-Looking for restaurants in Edmonton? Every restaurant here is ranked by Google rating and review count, so the places people keep going back to rise to the top. Each listing has hours, photos, a map and real reviews. Filter by cuisine, area, price, halal or what's open right now.
+Looking for restaurants in Edmonton? Sort by Highest rated or Most reviewed to see the places people keep going back to. Each listing has hours, photos, a map and real reviews. Filter by cuisine, area, price, halal or what's open right now.
 
 Know what you're craving? Start with our guides to the [best brunch in Edmonton](/blog/best-brunch-edmonton-2026), [the best shawarma](/blog/best-shawarma-edmonton-2026), [Pakistani food](/blog/best-pakistani-food-edmonton-2026) or the full list of [halal restaurants in Edmonton](/halal-restaurants).
 

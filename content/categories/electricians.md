@@ -40,6 +40,6 @@ subcategories:
       - q: "Should I repair or replace an old furnace?"
         a: "If an older furnace needs a costly repair, ask for written quotes for both a repair and a replacement and compare them. A good company explains both options instead of pushing one, and you can get a second quote from another company on this page."
 ---
-From a new EV charger to a panel upgrade or a light that won't stop flickering, find an Edmonton electrician here. Listings are ranked by Google rating and review count. Ask about permits and get a written quote before work starts.
+From a new EV charger to a panel upgrade or a light that won't stop flickering, find an Edmonton electrician here. You can sort the listings by Google rating or by number of reviews. Ask about permits and get a written quote before work starts.
 
 Furnace not working? Heating and cooling companies have their own page: [furnace repair and HVAC companies in Edmonton](/electricians/hvac). For tips on hiring, read our guide to the [best electricians in Edmonton](/blog/best-electricians-edmonton-2026).

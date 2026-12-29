@@ -42,7 +42,7 @@ subcategories:
   - { name: "Gaming & Internet Cafes", slug: "internet-cafe" }
   - { name: "Vegan Cafes", slug: "vegan" }
 ---
-Looking for a coffee shop near you in Edmonton? This page lists cafes and coffee shops across the city and nearby towns, ranked by Google rating and review count, with hours, photos and a map for each one.
+Looking for a coffee shop near you in Edmonton? This page lists cafes and coffee shops across the city and nearby towns, with hours, photos and a map for each one. You can sort them by Google rating or by number of reviews.
 
 The mix is wide: [specialty coffee](/cafes-coffee-shops/specialty) and [local roasters](/cafes-coffee-shops/roasters), [bubble tea](/cafes-coffee-shops/boba-bubble-tea) shops, [dessert cafes](/cafes-coffee-shops/dessert-cafes) and [international cafes](/cafes-coffee-shops/international). Planning to work from a cafe? We do not track wifi or outlets, so check recent reviews and photos for seating first. Want an evening coffee? Dozens of the cafes listed here stay open until 10 PM or later on Fridays, and the Open now filter shows who is serving right now.
 

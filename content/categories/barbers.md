@@ -33,7 +33,7 @@ subcategories:
   - { name: "Straight-Razor Shaves", slug: "straight-razor" }
   - { name: "Walk-in Barbers", slug: "walk-in-barbers" }
 ---
-Looking for a good barber in Edmonton? This page lists barbershops across the city and nearby towns, ranked by Google rating and review count, so the shops people keep going back to rise to the top. Each listing has hours, photos, a map and recent reviews.
+Looking for a good barber in Edmonton? This page lists barbershops across the city and nearby towns. Sort by Highest rated or Most reviewed to see the shops people keep going back to. Each listing has hours, photos, a map and recent reviews.
 
 Before you book, look at the shop's photos for fades and lineups like the cut you want, and look for barbers that reviewers mention by name. Most barbershops listed here show Sunday hours, which helps if your week is busy. If a shop takes bookings, booking ahead saves a wait on Saturdays.
 

@@ -24,4 +24,4 @@ subcategories:
   - { name: "Massage", slug: "massage" }
   - { name: "Medical Spas", slug: "medspa" }
 ---
-Book a facial, a massage, or a full spa day. Compare Edmonton spas and esthetics studios for facials, waxing, laser hair removal and medical spa treatments, ranked by Google rating and review count.
+Book a facial, a massage, or a full spa day. Compare Edmonton spas and esthetics studios for facials, waxing, laser hair removal and medical spa treatments, and sort them by Google rating or number of reviews.

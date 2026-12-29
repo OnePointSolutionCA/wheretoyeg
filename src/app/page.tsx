@@ -378,7 +378,7 @@ export default function HomePage() {
       {/* 05 THINGS TO DO */}
       {mosaic.length >= 5 && (
         <section className="container-page mt-24 sm:mt-32" data-reveal="up">
-          <SectionHead index="05" kicker="Things to do" title="Bored?" accent="Not for long." intro="Climbing gyms, escape rooms, VR, padel, and racing sims. Edmonton's rainy-day and date-night scene, ranked." href="/activities-fun" linkLabel="Things to do in Edmonton" />
+          <SectionHead index="05" kicker="Things to do" title="Bored?" accent="Not for long." intro="Climbing gyms, escape rooms, VR, padel, and racing sims. Edmonton's rainy-day and date-night scene." href="/activities-fun" linkLabel="Things to do in Edmonton" />
           <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4 lg:auto-rows-[220px] lg:grid-cols-4">
             {mosaic.map((b, i) => (
               <Link

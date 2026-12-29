@@ -21,4 +21,4 @@ subcategories:
   - { name: "Window Cleaning", slug: "windows" }
   - { name: "Airbnb Turnovers", slug: "airbnb" }
 ---
-Moving out, hosting family, or just behind on the house? Compare Edmonton cleaning companies for homes, offices and move outs, plus carpet, window and Airbnb cleaners. Everything is ranked by Google rating, so read the reviews and ask for a quote. Looking for movers or storage? See [Moving & Storage](/moving-storage). Painters, landscapers, pest control and junk removal are under [Home Services](/home-services).
+Moving out, hosting family, or just behind on the house? Compare Edmonton cleaning companies for homes, offices and move outs, plus carpet, window and Airbnb cleaners. Sort by Google rating, read the reviews and ask for a quote. Looking for movers or storage? See [Moving & Storage](/moving-storage). Painters, landscapers, pest control and junk removal are under [Home Services](/home-services).

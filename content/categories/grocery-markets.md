@@ -22,4 +22,4 @@ subcategories:
   - { name: "Bulk & Health Food", slug: "bulk-health" }
   - { name: "Butcher Shops", slug: "butcher" }
 ---
-Looking for a certain spice, a cut of meat, or a snack from back home? Find halal butchers, South Asian, Middle Eastern, East Asian, African and Caribbean markets, farmers markets and health food stores, ranked by Google rating so you can see where locals shop.
+Looking for a certain spice, a cut of meat, or a snack from back home? Find halal butchers, South Asian, Middle Eastern, East Asian, African and Caribbean markets, farmers markets and health food stores. Sort by Google rating or number of reviews to see which ones shoppers like most.

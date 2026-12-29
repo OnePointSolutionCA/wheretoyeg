@@ -26,4 +26,4 @@ subcategories:
   - { name: "Windshield & Auto Glass", slug: "windshield" }
   - { name: "Towing & Roadside", slug: "towing" }
 ---
-A good mechanic is worth driving across town for. Compare general repair shops, collision centres, tire and glass shops, and specialists for European and Japanese cars, all ranked by Google rating and review count. Read the reviews, then call ahead for a quote.
+A good mechanic is worth driving across town for. Compare general repair shops, collision centres, tire and glass shops, and specialists for European and Japanese cars. You can sort the list by Google rating or by number of reviews. Read the reviews, then call ahead for a quote.

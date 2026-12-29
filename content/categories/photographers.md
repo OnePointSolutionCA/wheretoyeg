@@ -22,4 +22,4 @@ subcategories:
   - { name: "Maternity", slug: "maternity" }
   - { name: "Graduation", slug: "graduation" }
 ---
-Look at the portfolio first, then the reviews. Compare Edmonton photographers for weddings, family sessions, headshots, events, products and real estate, ranked by Google rating and review count.
+Look at the portfolio first, then the reviews. Compare Edmonton photographers for weddings, family sessions, headshots, events, products and real estate, and sort them by Google rating or number of reviews.

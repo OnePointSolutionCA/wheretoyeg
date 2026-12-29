@@ -23,4 +23,4 @@ subcategories:
   - { name: "Artisan Bread", slug: "artisan-bread" }
   - { name: "Middle Eastern Bakeries", slug: "middle-eastern" }
 ---
-Need a birthday cake by Saturday, or just a really good croissant? Start here. We list bakeries across Edmonton and nearby towns, from custom cake shops to halal and Middle Eastern sweets, ranked by Google rating so the favourites are easy to spot.
+Need a birthday cake by Saturday, or just a really good croissant? Start here. We list bakeries across Edmonton and nearby towns, from custom cake shops to halal and Middle Eastern sweets. Sort by Highest rated and the favourites are easy to spot.
