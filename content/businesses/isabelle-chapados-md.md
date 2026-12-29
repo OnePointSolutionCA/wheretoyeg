@@ -14,7 +14,7 @@ longitude: -113.520237
 photos:
   - "/photos/isabelle-chapados-md-g1.jpg"
 rating: 4.5
-review_count: 36
+review_count: 37
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "pediatricians"]
@@ -23,23 +23,23 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Mariia Onyshchuk"
     rating: 5
-    date: "2025-04-14"
     comment: |
       Great professionals and a wonderful place. Everything is made to keep your child healthy. Even the picture on the walls feel healing. Thank you, Dr. Isabelle!
-  - name: "Sonja Bott"
-    rating: 5
-    date: "2026-06-11"
-    comment: |
-      So happy she's been part of our journey
   - name: "Ethan R"
     rating: 5
-    date: "2023-12-31"
     comment: |
       Dr. Chapados is a great doctor. Very friendly and very kind. She ensures you know the risks of any hormone replacement medications or any hormome blockers before perscribing them, but she does not gatekeep them. The only complaint I have is the waittimes, often being seen 20 minutes to an hour after my appointment time. However as that has been the case for every single doctor's office I've ever been to, I do not hold this against Dr. Chapados personally, and rather blame overbooking/understaffed.
       Overall a very nice, clean place with a friendly and welcoming atmosphere!
   - name: "Tish D"
     rating: 5
-    date: "2019-01-15"
     comment: |
       So glad this was the Doctor that walked into my room the morning after my first born child came almost 6 years ago. While I have been fortunate to not need her expertise beyond check-ups; I always feel my children are in great hands and that our healthcare will always align with our values.
+  - name: "Sonja Bott"
+    rating: 5
+    comment: |
+      So happy she's been part of our journey
+  - name: "Casey"
+    rating: 3
+    comment: |
+      A amazing doctor unfortunately she is too busy to see my kids when they are sick and I can only get in for the annual appointments with her and she’s supposedly my kids pediatrician. This is frustrating having a doctor but then left to go to walk in clinics because they never have any openings when I actually need to see a doctor with a sick child. Very disappointed
 ---

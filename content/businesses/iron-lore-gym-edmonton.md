@@ -6,7 +6,7 @@ subcategory: "gyms"
 neighborhood: "South Edmonton"
 address: "2803 50 Ave NW, Edmonton, AB T6P 0E1"
 rating: 5
-review_count: 39
+review_count: 141
 tier: "featured"
 active: true
 date_listed: "2026-10-19"
@@ -21,26 +21,26 @@ photos:
   - "/photos/iron-lore-gym-edmonton-g1.jpg"
   - "/photos/iron-lore-gym-edmonton-g0.jpg"
 reviews:
-  - name: "Adam Kirby"
+  - name: "Keely Van Vlack"
     rating: 5
     comment: |
-      I’ve been going to this gym since November. I love it! The equipment is top tier,  the facility is always spotless. You can tell that the members care about this place.  The owners are fantastic and are often there on the floor as well.
-  - name: "Ken Gibbs"
+      Absolutely in love with this gym!!  Hands down the best gym in Edmonton and the best people!!  It’s my favourite place to come.  Equipment is top notch.  You won’t find a better facility!!
+  - name: "Diana Billings"
+    rating: 4
+    comment: |
+      Iron Lore Gym is great , friendly staff, very helpful. The selection of equipment is extensive. I don’t seem to have to wait to use things and always find what I need for my workouts.
+  - name: "Dan Koren"
     rating: 5
     comment: |
-      I have been to Fitness facilities all over the world and this Facility is by far  the best I’ve ever seen. Staff are absolutely fabulous. The equipment is of the highest caliber, facilities are super clean, and there is space for everybody.
-  - name: "Releve Fitness Inc"
+      Really impressed with Iron Lore Edmonton. The facility is massive, with a huge variety of equipment and everything you need for an amazing workout. Staff were super friendly and welcoming. They did a great job putting this place together. Definitely one of the nicest gyms I’ve been to. 10/10 recommend
+  - name: "Manraj Sibia"
     rating: 5
     comment: |
-      Unbelievable space. Carefully selected equipment, tailored to all fitness levels and immaculate vibes. Easily the best gym in YEG! If you live south side or don’t mind the drive, this is the place to be.
-  - name: "Jordyn Miller"
+      Great gym, good atmosphere. I haven't been to a gym in a while now and im really glad that I came here today. Machines were really good and staff was super friendly
+  - name: "Chris R"
     rating: 5
     comment: |
-      Wow!!! We are proud members of their Beaumont location. Can't wait to come here, this place is insane.
-  - name: "Preston Ng"
-    rating: 5
-    comment: |
-      This gym features a unique selection of equipment and an impressive, albeit unfinished, posing room. It currently offers natural lighting for a realistic look, with plans to add professional stage lighting soon. The cardio machines, particularly the stair climbers, are high-quality, and the facility includes a wonderful sauna and a well-equipped classroom. I love the modern style of the bathrooms. If you are looking for a place to lift at any time of day, this is the gym for you; the staff is welcoming, and they even offer a discounted supplement bar. I can def see pull day here being crazy 😜
+      Great place to lift with all the best equipment, well worth the drive from anywhere in the city.
 hours:
   monday: "Open 24 hours"
   tuesday: "Open 24 hours"

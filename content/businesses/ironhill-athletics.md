@@ -12,14 +12,14 @@ website: "https://www.ironhillathletics.ca/"
 google_maps: "https://maps.google.com/?cid=2425447930338778253&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 photos: []
 reviews:
+  - name: "Katie DeBoer"
+    rating: 5
+    comment: |
+      Love this place! (I don’t think the reviewer EPI IPE is a real person). Becky is professional and very experienced. The vibe here is so positive and encouraging. She reaches all levels and anyone is welcome. I started weight training for the first time this year and have learned so much. Highly recommend.
   - name: "Brandan Chretien"
     rating: 5
     comment: |
       Becky is awesome. She has built an amazing space and community! Great if you are experienced or a beginner. Get ready to get your Butt kicked into shape!
-  - name: "Mirine Yoon"
-    rating: 5
-    comment: |
-      Searching for a gym with the right vibe? Ironhill has it all: a high-energy environment, friendly members, and expert coaching. Whether you're a beginner or experienced, you’ll feel right at home here. Highly recommended! 👍
   - name: "Eric McQueston"
     rating: 5
     comment: |
@@ -28,10 +28,10 @@ reviews:
     rating: 5
     comment: |
       I have been doing group training with Becky for about a month now and I am absolutely loving it! I'm 50 and have only ever done home workouts, so this was very new to me. I am learning so much and already feeling so much better and stronger! Becky is wonderful, so helpful and she knows her shit! Looking forward more classes and getting stronger & healthier :)
-  - name: "Jenice Schneider"
+  - name: "Mirine Yoon"
     rating: 5
     comment: |
-      Becky is an amazing personal trainer, she is driven, knowledgeable and provides workouts that are challenging and rewarding. The gym is designed for small groups, is clean and  outfitted with the best equipment. Becky fosters an environment of inclusion, no matter your fitness level, you’re welcome here.
+      Searching for a gym with the right vibe? Ironhill has it all: a high-energy environment, friendly members, and expert coaching. Whether you're a beginner or experienced, you’ll feel right at home here. Highly recommended! 👍
 hours:
   monday: "6:00 AM–7:00 PM"
   tuesday: "6:00 AM–7:00 PM"

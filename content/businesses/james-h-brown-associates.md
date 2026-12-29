@@ -24,57 +24,52 @@ photos:
   - "/photos/james-h-brown-associates-g1.jpg"
   - "/photos/james-h-brown-associates-g2.jpg"
 rating: 4.9
-review_count: 1689
+review_count: 1811
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "legal"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Brad Gibson"
+  - name: "Iris"
     rating: 5
-    date: "2026-05-13"
     comment: |
-      In short, my experience with James H Brown was one of the most professional, client-focused and caring interactions I've had in any professional service industry thanks to Ryan and Taija.
+      I had the pleasure of working with Colin Neil and Jackie, and I cannot say enough wonderful things about my experience.
       
-      Thankfully I haven't had the need for a lawyer often, however if you're ever in need of guidance or seeking legal counsel in the event of an accident, don't hesitate to contact them. I first worked with Ryan who as the lawyer assigned to my case, listened carefully to my injury concerns and explained the various paths forward in simple, easy to understand language (no jargon). He made sure my treatment and recovery was kept on track and maintained direct contact at key points throughout my journey. He always ensured any questions I had were explored and answered to the full extent of his knowledge and experience. Ryan is highly professional, attentive, skilled, yet also very pragmatic when it comes to navigating complex situations.
+      I understand that every case is different, and having dealt with numerous law firms and lawyers over the years, I truly appreciate the support I received from Colin, Jackie, and their entire team.
       
-      I also want to give a very special mention to Taija who as my assigned legal assistant, supported my case so well from start to finish. She was extremely diligent in keeping me updated as information and details changed, and was highly professional in every interaction. What stood out to me the most was how caring and attentive she was, especially during the final stage of the process. She went over and above to ensure I was 100% satisfied as a client and made the process feel so easy as well as personalized! Taija is an absolute pleasure to work with - if only her level of client service quality could be found across more organizations these days!
+      Their approach was absolutely wonderful — thoughtful, empathetic, professional, and refreshingly straightforward. They have a genuine, no-nonsense way of communicating while still making you feel heard, understood, and supported throughout the process.
       
-      Thank you Ryan and Taija, and to everyone out there - don't hesitate to look them up via James H Brown should the need arise. They will take care of you all the way!
-  - name: "Harsimaran Sidhu"
+      I am genuinely grateful that our paths crossed and that I had the opportunity to work with such a lovely, compassionate, and supportive group of people.
+      
+      Thank you, Colin and Jackie, for everything. Your support and kindness truly made a difference.
+  - name: "Simran Kaur"
     rating: 5
-    date: "2026-09-04"
     comment: |
-      Definitely shop around before you settle. I switched over from an unprofessional male lawyer who made me feel so small (in the same firm).
-      I asked to see a female lawyer instead and I'm so glad I did!. Not only did Kamila get me a swift and easy settlement, she gave me advice and genuine hope about my situation !
-      She checked in on me and kept me informed about the ongoings of the case. Very competent and professional to deal with.
-      Highly recommend kamila surkont for your needs.
-  - name: "Jennifer"
+      We had an excellent experience dealing with James H. Brown & Associates LLP, our Lawyer was Mr, Quinton. They helped us successfully recover compensation following our accident, and we couldn’t be happier with the service we received. The entire process was smooth, and the team was always available whenever we needed assistance. They were professional, supportive, and took the time to answer all our questions and address every inquiry. We truly appreciated their dedication, communication, and guidance throughout the process. Highly recommend their services to anyone looking for a reliable and professional legal team!
+  - name: "Anthony Jnr"
     rating: 5
-    date: "2026-07-09"
     comment: |
-      I can't recommend this team enough. From the very beginning, David Huculak and his team took so much weight off my shoulders and handled everything with professionalism, compassion, and confidence. Having someone that was truly advocating for me made an incredibly stressful situation so much easier to get through.
-      Kristy the Litigation Assistant was also amazing. She always answered my questions quickly, kept me informed, and was so kind and easy to talk to. She made me feel comfortable and never made me feel like any question was too small.
-      Thank you to the entire team for all of your hard work. I truly appreciate everything you did for me and would highly recommend your team to anyone needing an accident injury lawyer.
-  - name: "hanna semere"
+      I had a great experience with James Brown Injury Law Firm, especially working with my lawyer, Kwaku Adu. He was professional, knowledgeable, patient, and always kept me informed throughout the process. He genuinely cared about my case and worked hard to achieve a good outcome. I truly appreciate his dedication, support, and communication. I highly recommend Kwaku Adu and James Brown Injury Law Firm to anyone needing legal representation. Thank you for everything!
+  - name: "Marcel Therrien"
     rating: 5
-    date: "2026-04-23"
     comment: |
-      I was referred to James H. Brown & Associates after my accident, and I honestly had a really great experience with them.
+      My Lawyer who help me  was Kamila S.
       
-      From the very beginning, everything felt organized and easy to understand. They explained the process clearly and kept me updated along the way, so I always knew what was happening with my case even during the quieter periods.
+      I would like to express my sincere appreciation to Kamila for her outstanding legal services.
       
-      Communication was always professional, friendly, and straightforward. Any questions I had were answered quickly and in a way that made things simple to understand, which really helped during a stressful time. I always felt like my case was being taken seriously and handled properly.
+      Kamila demonstrated exceptional professionalism, knowledge, dedication and compassion throughout the process. She took the time to listen carefully, explain every step clearly, and ensure that I felt supported and informed.
       
-      As things moved forward, it was clear a lot of effort was going on behind the scenes to work toward the best outcome.
+      Her responsiveness, attention to detail and commitment to achieving the best possible outcome were truly appreciated.
       
-      I also want to specifically mention Ryan Girtel, who was great throughout the process. He was approachable, easy to talk to, and always took the time to explain things properly so I fully understood my options. He stayed consistent, supportive, and honest the whole way through, which made a big difference in how confident I felt about everything.
+      It is reassuring to work with someone who combines strong legal expertise with genuine care for her clients.
       
-      In the end, the outcome was even better than I expected when I first started my claim. I’m really happy with how everything turned out and would definitely recommend James H. Brown & Associates, especially Ryan Girtel, to anyone needing help with a personal injury case.
-  - name: "Angie Chand-Verma"
+      I highly recommend Kamila to anyone looking for a knowledgeable, trustworthy and dedicated lawyer.
+      
+      Thank you, Kamila, for your excellent work and support!
+  - name: "Catherine D."
     rating: 5
-    date: "2026-06-12"
     comment: |
-      I was directed to James H Brown through a Google search however the services that I have received from Colin Neal was far beyond my expectations. He took over my file and all I heard from him was good news. I highly recommend Colin and I would definitely appoint him and his firm for any future needs.
+      Colin Neal was very helpful with my claim. He went above and beyond the amount that I could ever get!! Got the case down in under 2 years and a great amount.
+      He wasn’t like the typical lawyer where you have to wait months back for a reply to your email because his assistant and him are on it! 5 out of 5 starts! Amazing service .. thank you!
 ---

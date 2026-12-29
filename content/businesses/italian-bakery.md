@@ -24,7 +24,7 @@ photos:
   - "/photos/italian-bakery-g1.jpg"
   - "/photos/italian-bakery-g2.jpg"
 rating: 4.6
-review_count: 1393
+review_count: 1427
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -35,9 +35,14 @@ tags: ["edmonton", "pastries"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Cory."
+    rating: 5
+    comment: |
+      The aroma,of baked goods,delights the senses.The cakes,are delicious,are over 35.00.
+      A small cappuccino bar,along with gelato.
+      The banana Chocolate,dessert was awesome.
   - name: "Hammad Shahbaz"
     rating: 5
-    date: "2026-08-29"
     comment: |
       I am annoyed that I didn't find this place sooner. We got half dozen donuts, biscotti, baby biscotti, chocolate dipped shortbread cookies, butterscotch cookies and tarts.
       
@@ -50,17 +55,14 @@ reviews:
       Also, the staff here is great, patient and attentive.
   - name: "D Lavallee"
     rating: 5
-    date: "2026-03-17"
     comment: |
       The Italian Bakery is well worth visiting. They have cakes, donuts, sandwiches, deli meats, cheeses, cookies, bread, and many other in-store made items. Their donuts are especially good, and they also had a day-old rack with dropped prices. I am never disappointed when stopping into the Italian Bakery:)
-  - name: "Nneka Pepple"
+  - name: "Princess"
     rating: 5
-    date: "2026-08-27"
     comment: |
-      I ordered the 11inch carrot cake for my Hubs birthday earlier this month - it was a big hit! Very well made, my guests & myself enjoyed every bite. The lady that took my order was also amazing- she took time to explain/guide me. I recommend this cake and this place 101%!!!!
+      This bakery bakes bread with the flavour and texture of homemade bread. Their breads do not contain preservatives, additives,or chemicals; how novel these days! I cannot eat most breads but here I have found my perfect match. Their donuts are light , the cream pies are amazing (and huge I might add), and they have delicious pastries. The cream puffs, oh what can I say-they are Divine! They have baguettes, French bread, sourdough bread,white and brown bread, rye bread as well as various buns. They have a deli counter and a frozen foods area with pizza crusts that are so light and other culinary delights. The staff are so engaging, explaining and recommending products. I wish I lived next door but my long trip is well worth the time. They even have a couple of tables where one can sit and enjoy a coffee and pastry. Wow! Everything I have tried is beyond delish! You have to come visit this bakery to believe!
   - name: "Phat Boy"
     rating: 5
-    date: "2026-01-27"
     comment: |
       Downtown location had to shut down, but fortunately we still have this location doing their thing! Awesome sandwiches, delicious doughnuts, cakes and pastries, excellent customer service and great prices! One of my favourite joints for a quick bite and tasty sweets! All the staff are friendly and welcoming, but I absolutely love when Caroline is on shift because she’s always happy and makes me the best sandwiches ever!
 ---

@@ -24,7 +24,7 @@ photos:
   - "/photos/italian-centre-shop-ltd-sherwood-park-g1.jpg"
   - "/photos/italian-centre-shop-ltd-sherwood-park-g2.jpg"
 rating: 4.6
-review_count: 1305
+review_count: 1365
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -32,9 +32,29 @@ tags: ["edmonton", "pastries"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Maria"
+    rating: 1
+    comment: |
+      My family visited the Italian Centre Bakery at the Sherwood Park location on July 3, 2026, at around 7 pm. The display case was full of appealing items like Tiramisu Cake, Flourless Chocolate Cake, croissants, tarts, and more (see attached photos of the exact area).
+      While we were there, an employee opened the glass door of the case and sprayed Windex to clean the glass door while the food was still present on the shelves. Even after the case was closed, the strong chemical smell penetrated and lingered around the enclosed food.
+      I raised this with the store supervisor, who said it was safe. I strongly disagree — I urge the store management to stop using chemical cleaning solutions like Windex in areas where food is stored, displayed, and served to customers. This practice risks contaminating products and is not in line with proper food safety standards.
+      Otherwise, it’s a nice bakery with fresh-looking treats. I hope they review and improve their cleaning procedures so everyone can enjoy the food with confidence.
+      
+      * second review - October 1, 2026
+      
+      I have been going to Italian Centre at other Edmonton locations since 2010, often 2–3 times a week with my child, and it used to be my favourite. This Sherwood Park location opened a few years ago. I do not think I will be coming back, and I would not recommend it now.
+      
+      The last two times I ordered soup — once beef with vegetables, once wild rice chicken — there was almost no meat, just one small piece. I went back and asked the names of the soups. When they said meat with vegetables, I had to ask where the meat was.
+      
+      Takeout has slipped too. I ordered two pizzas to take home. When I got there, the middle was undercooked or wet, and a slice would not hold together. I also asked for an extra-hot latte and asked that the croissant not be cut, because my child is picky and will not eat it if it is cut. They still cut the croissant, and the latte was not extra hot.
+      
+      I am not sure if staff are unhappy working there, or if the service depends on the tip, but the attitude and the food quality are not what they used to be at the other locations. I hope the manager brings this place back to the standard Italian Centre had for years. It is sad to see how it has changed.
+  - name: "Princess Trinidad - Morton"
+    rating: 5
+    comment: |
+      I thoroughly enjoyed every aspect of this establishment, from the deli to the pastries, which offered a fantastic selection of high-quality products at prices that were quite reasonable compared to other stores in the city. Last Sunday, I purchased two types of salami, each weighing 100 grams, for approximately $3.00 CAD or less. I had them for lunch today, and they were absolutely delicious and fresh. The staff members were exceptionally warm and helpful.
   - name: "Tim Wall"
     rating: 5
-    date: "2026-04-19"
     comment: |
       We didn’t just try The Italian Centre Shop in Sherwood Park… we accidentally turned it into a full-day event.
       
@@ -63,25 +83,12 @@ reviews:
       
       Bottom line: this place is dangerous, in the best possible way.
       Saskatoon, we’re missing out.
-  - name: "Princess Trinidad - Morton"
+  - name: "David Meurer"
     rating: 5
-    date: "2026-08-11"
     comment: |
-      I thoroughly enjoyed every aspect of this establishment, from the deli to the pastries, which offered a fantastic selection of high-quality products at prices that were quite reasonable compared to other stores in the city. Last Sunday, I purchased two types of salami, each weighing 100 grams, for approximately $3.00 CAD or less. I had them for lunch today, and they were absolutely delicious and fresh. The staff members were exceptionally warm and helpful.
-  - name: "Ro Edwards"
+      We ordered our panini tray to be ready the day before our event. Jeff was concerned about the quality of the sandwiches for our guests as they are best served the day of. We took his advise and returned the next morning. The panini trays were fresh and great and well appreciated after the memorial for a long time customer of the Spinelli’s, Camille Miranda. Her husband John and the whole the family appreciated the care and concern for quality that Jeff showed. Thank you very much for insisting on always providing quality product and quality service. From the the Mirandas to you, thank you. 🙏
+  - name: "christine gauthier"
     rating: 5
-    date: "2026-08-28"
     comment: |
-      I love the Italian Centre and I love Joe who is an exceptional man and manager. He just has this amazing, welcoming, vibe along with fantastic communication skills. I don't know him well at all. But my interactions with Joe have been incredibly positive and a wonderfully memorable experience. And the store is run incredibly well in my opinion, which is truly appreciated. How fortunate they are to have him.
-      As for as the Centre itself goes... the staff are all wonderful, except for the man that seems to be in charge of the deli. He isn't very nice or respectful to the staff,  which is hard to witness. But the cashiers, bakery, produce, deli staff are all friendly and exceptionally helpful. I often shop here, mostly in the produce department as there are always a few good deals, although I have noticed prices have increased, and not as affordable as they were. But, as we all know, prices are up everywhere. The bakery girls are a delight, especially the lady with black hair, who has been there for quite sometime. And lastly, the cashiers are wonderful as well. They know their job well and checkout is always a breeze. I'm so thankful you landed here in the park. Thank you to all!
-  - name: "OLHA"
-    rating: 5
-    date: "2026-02-22"
-    comment: |
-      This store has a very good selection of European products and delicacies. They sell delicious sauerkraut, cheeses, meat delicacies, olives, spices and much more. Always polite staff. And you can also eat deliciously here! And there is an Italian bakery with delicious pastries and coffee!
-  - name: "Jordan K"
-    rating: 5
-    date: "2026-05-30"
-    comment: |
-      Was introduced to the shop at the beginning of May and have stopped at least once every 3 days otw home. Prices are great, nice selection of quality brands and products. Plus the bakery well I haven't found an item I haven't craved more of. Highly recommend checking out the deli selection. Parking space is ample with 3 easy access handicap spots right at the front of the store. Staff is friendly and very helpful. Only complaint that I can think of is that the bakery is sometimes sold out of cinnamon buns before I make it there lol yes I get it's trivial but had to list something to improve 😁
+      We ordered a platter for around 15-20 people and were extremely happy with the variety and amount of items on the board. All guests were impressed and commented about how great it was. Very impressed and thankyou to Joe and his staff for making it happen. Merry Christmas .🎄 From John &Christine Gauthier.
 ---

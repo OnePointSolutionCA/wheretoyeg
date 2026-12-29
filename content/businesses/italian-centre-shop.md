@@ -18,7 +18,7 @@ hours:
   sunday: "9:00 AM–9:00 PM"
 photos: ["/photos/italian-centre-shop-1.jpg", "/photos/italian-centre-shop-2.jpg", "/photos/italian-centre-shop-3.jpg"]
 rating: 4.6
-review_count: 3305
+review_count: 3343
 price_range: "$$"
 amenities:
   - "Deli"
@@ -37,6 +37,28 @@ reviews:
       I also stopped by the restaurant/café side and picked up a sandwich and some desserts. Everything on display looked incredibly fresh and appetizing, and what I ordered tasted amazing. The staff on the café side were just as friendly and provided great service.
       
       Overall, I really enjoyed the atmosphere, the quality of the food, and the customer service. Everything looked fresh and tasted delicious. I’ll certainly be back!
+  - name: "Oksy Gen"
+    rating: 1
+    comment: |
+      Yesterday,  early morning stooped for a cup of coffee and a plane croissant at the Italian coffee shop, at 95 st,  it's like 8am, the day is just starting.  Always had a positive experience dining there. Yet, my day yesterday was shadowed  by food in there.
+      This is the message for those who make a croissant from yesterday's pizza dough or whire bread,  who knows what that was. It wasn't a croissant what I paid for. Desapointed.
+      P.S. only Mónica can get coffee right every time. My yesterdays coffee had some like sand grains on the top of the cup, and even I haven't spilled any, my cup was leaving a coffee ring on the plate.
+  - name: "M M"
+    rating: 5
+    comment: |
+      I love going to the Italian Center shop. There's a great selection of unique items from jams, desserts, deli foods, candy, and fresh produce that is number one in Edmonton! Staff are friendly and informative. The deli is also accommodating they will give you samples so you can try it before you buy it. The store is always clean and they have a little restaurant that you can relax in. I love the bustling busy nature here
+  - name: "Jeff Jay"
+    rating: 4
+    comment: |
+      Wide variety of pastries in here - the Pistachio takes it home for sure though -
+      
+      Cousin also grabbed a pizza, and deli sandwich here, didn't remember to grab any photos -
+      
+      Food was all very delicious - and ingredients tasted fresh
+      
+      Service waiting was on the slower end, however they were pretty busy so it's understandable.
+      
+      would revisit when visiting Edmonton again.
   - name: "Samuel Nagy"
     rating: 5
     comment: |
@@ -44,20 +66,4 @@ reviews:
       
       The deli staff are always attentive .They take their time slicing meats and cheeses just right and are generous with samples.
       Reliable, well-stocked, and always worth the visit.
-  - name: "Kavita Upadhyay"
-    rating: 5
-    comment: |
-      Loved the vibe , the food , the service .. everything here . There was a tiny line up but the pizza.. definitely worth it .. the margarita was plain and delicious while the vegitariana was finger licking good with pesto sauce in the base and mushroom , cherry tomato , onions as topping .
-      
-      The desert we tried were eclairs with cream and another thingy with cream and raspberries- they both were fresh and the cream was super light and lesser in sugar . The pastries 🥮 were a definite must try
-  - name: "Beck Heinz"
-    rating: 5
-    comment: |
-      The best Italian centre shop in town, always has what I need for both groceries and the bakery/cafe in stock. Has the expected affair of European groceries and other things that are hard to find elsewhere. Definitely the best deal for produce and one of the best places to stop in for a treat/light lunch in the area. It’s also fun to eat a pizza on the patio here during the summer.
-  - name: "Paul Hill"
-    rating: 5
-    comment: |
-      My favorite shopping in Edmonton. Such a rich alternative offering of foods all responsibly priced considering the quality.
-      Fruit and vegetables last 4 times longer than the big superstores and you can always buy in smaller quantities which is perfect for one off meals.
-      The pizza dough is 🤌
 ---

@@ -11,7 +11,7 @@ phone: "(780) 752-2442"
 website: "https://istanbulkebabdonair.com/"
 google_maps_url: "https://maps.google.com/?cid=13592432898025121539&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "Closed"
+  monday: "11:00 AM–9:00 PM"
   tuesday: "11:00 AM–9:00 PM"
   wednesday: "11:00 AM–9:00 PM"
   thursday: "11:00 AM–9:00 PM"
@@ -20,7 +20,7 @@ hours:
   sunday: "11:00 AM–9:00 PM"
 photos: ["/photos/istanbul-kebab-and-donair-1.jpg", "/photos/istanbul-kebab-and-donair-2.jpg", "/photos/istanbul-kebab-and-donair-3.jpg"]
 rating: 4.8
-review_count: 2367
+review_count: 2613
 price_range: "$$"
 amenities:
   - "Halal"
@@ -31,6 +31,35 @@ tags: ["edmonton", "turkish", "halal"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Deena"
+    rating: 5
+    comment: |
+      The best iskendar I have ever had! I think even better than the ones I had in Turkey 😆 And the kebab just melted in my mouth! I 100000000000% recommend you all to come here! Also, there is a wood fire oven for the bread. Absolutely must have the appetizer plate.
+      
+      Plus the seating is very cute.
+  - name: "Arsalan Kaleemi"
+    rating: 5
+    comment: |
+      We came to Istanbul Kebab and Donair in Edmonton specifically for the Turkish breakfast and it completely delivered. The spread was generous, fresh, and truly authentic — think perfectly soft cheeses, ripe tomatoes and cucumbers, good olives, eggs (menemen-style if you go that route), warm fresh bread, honey, and all the little accompaniments that make a proper Turkish kahvaltı feel special. Everything tasted homemade and high-quality.
+      The atmosphere is cozy and welcoming, the staff were friendly and attentive, and the whole experience felt like a little trip to Turkey without leaving Edmonton. Portions were plentiful and the value was excellent. If you’re craving real Turkish breakfast (or any of their excellent kebabs and pides later), this is the spot. We’ll definitely be back!
+  - name: "Nick Reddy"
+    rating: 5
+    comment: |
+      Absolutely outstanding experience from start to finish!
+      
+      Istanbul Kebab and Donair truly deserves all five stars! We ordered the Family Platter for Two, and everything from the food to the hospitality was exceptional. The meal was delicious, full of flavour, and a fantastic experience overall.
+      
+      What really stood out was the incredible hospitality. We were pleasantly surprised with complimentary tea and dessert, which was such a thoughtful gesture and made the experience even more memorable. It’s those little touches that show how much a restaurant genuinely values its customers.
+      
+      The service was warm, welcoming, and attentive, and the atmosphere made us feel right at home. You can tell there’s real pride and care behind what they do.
+      
+      Amazing food, exceptional hospitality, and the kind of service that makes you want to come back. This is exactly how a dining experience should be!
+      
+      Highly recommend Istanbul Kebab and Donair. We’ll definitely be returning! 👏
+  - name: "Syzar Coral"
+    rating: 5
+    comment: |
+      Amazing Turkish food! Everything we ordered was fresh, flavourful, and cooked perfectly — you can tell they use quality ingredients. The service was excellent too, friendly and attentive without being pushy. The atmosphere is warm and welcoming, perfect for a family dinner. One of the best Turkish restaurants in Edmonton. Highly recommended, we will definitely be back!
   - name: "Mahsa & Tëma"
     rating: 3
     comment: |
@@ -65,23 +94,4 @@ reviews:
       The restaurant had a steady lunch crowd, but it did not feel overly busy or chaotic. Service was impressively efficient, and everyone we interacted with was friendly and professional.
       
       Overall, we truly enjoyed our experience at Istanbul Kebab and Donair in Edmonton.
-  - name: "Sumaya Sharif"
-    rating: 5
-    comment: |
-      An amazing culinary experience! Came here with family and we were not disappointed. The Turkish bread alone is worth the visit! It’s fresh out of the oven, soft and fluffy! The mixed grill platter was massive and had something for everyone, all well seasoned with a nice char on everything. We ended with the künefe and it was the perfect finish made using original ingredients from Türkiye. Generous portions and the food came out quickly. Highly recommend, will definitely be back🤍
-  - name: "Yaxiang Xing"
-    rating: 5
-    comment: |
-      Had an amazing experience at Istanbul Kebab and Donair today! A friend brought us here and honestly, I was blown away. The food was absolutely delicious — everything was fresh, flavorful, and perfectly cooked. The meat was juicy, the portions were generous, and the sauces were incredible.
-      The staff were also super friendly and welcoming, which made the whole experience even better. You can really tell they care about quality and customer experience.
-      Definitely one of the best donair/kebab spots I’ve tried. Will 100% be coming back and recommending this place to everyone!
-  - name: "shouq al zaid"
-    rating: 5
-    comment: |
-      I had such a great experience at this restaurant! I went there for breakfast and everything was amazing. The eggs were absolutely delicious, the bread was fresh and incredible, and they had such a wonderful variety of teas to choose from. Our waitress was also very kind and welcoming, which made the experience even better.
-      I enjoyed it so much that I went back again two days later for lunch, and once again everything was excellent. I truly enjoyed every visit and will definitely be coming back. Highly recommended!
-  - name: "Rabeeh Ebrahem"
-    rating: 5
-    comment: |
-      The food was absolutely delicious and authentic, and the service was truly outstanding. The staff is incredibly welcoming, professional, and attentive to every detail. It was a wonderful dining experience from start to finish—highly recommended!"
 ---

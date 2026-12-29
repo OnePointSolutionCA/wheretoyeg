@@ -23,7 +23,7 @@ photos:
   - "/photos/jane-rose-photography-3.jpg"
   - "/photos/jane-rose-photography-g3.jpg"
 rating: 5
-review_count: 84
+review_count: 88
 price_range: "$$"
 amenities:
 
@@ -31,35 +31,33 @@ tags: ["edmonton", "family"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Arianne Hopkins"
+  - name: "Lana Larson"
     rating: 5
     comment: |
-      Sara created such a warm and safe experience. We had so much fun and felt at ease bringing our newborn in- she was so patient and allowed time for me to nurse and change the little one to ensure no fussiness.
-      We are in love with our album! Thank you Sara!
-  - name: "Taryn Ebertz"
+      I honestly cannot say enough good things about Sara! She was incredibly professional, so easy to work with, and our photos turned out absolutely beautiful. Even my kids were disappointed when our 20 minute session was over because they wanted to hang out with her longer!  😂 That alone says so much about how wonderful she is with families. I would recommend her a million times over. If you’re thinking about booking a family session, DO IT! You won’t regret it! ❤️
+  - name: "Nikita Vanin"
     rating: 5
     comment: |
-      Absolutely outstanding newborn photography!
+      I have so much to say, but will keep it as short as possible. In summary: Sara is amazing. Book her now.
       
-      From start to finish, the experience was seamless and professional. Sara has an incredible eye for detail and captured every moment of my family beautifully. Not only were the photos high quality, but they also felt natural and full of emotion. It honestly felt like Sara had been photographing our little family for years!
+      From first contact: Sara was prompt with all email correspondence and sending over any and all information requested. Her emails were thorough and she offered an amazing client closet option. I didn't think we would utilize this, but when our outfits fell through a few days before the shoot, I was SO relieved that Sara offered this option. She saved the day. All her apparel is gorgeous, well made and photographs stunningly.
       
-      Communication was clear and timely, and the final edits were delivered quickly without compromising quality. If you're looking for someone who truly understands how to bring life’s greatest moments to life, she is the one to choose. Can’t not recommend Sara anymore and will be referring her to all of our friends and family ♥️
-  - name: "A L"
+      From the moment of meeting her, I felt like I had known her for years. It was instantly such a comfortable vibe, like we were doing photos with an old friend. Any stress from getting ready for the shoot (with a toddler) melted away, and the pictures were taken so organically. We frolicked in the flower garden, while hearing a few words of direction, while Sara captured the moments beautifully.  Sara knew different poses to suggest, different angles, different actions - her guidance gave our photos such range. The whole thing was so much fun and I can't wait to do it again with her.
+      
+      A couple days after the shoot, our sneak peak video came and I was in tears. I had never had anything so beautiful be created for my daughter and I. It was so touching and captured the love so perfectly. I cry every time I watch it, still. I will treasure it forever.
+      Then, after a few weeks, our gallery came. The photos were absolutely stunning. Every single picture I would have framed. It is hard enough for mom's to get into photos with their children, but to have so many beautifully captured moments of my daughter and I ... it was such a treat and I can not be more thankful.
+      
+      Sara, you are such a kind and gifted person. Thank you for your exceptional photography skills. I will treasure the photos you've taken for my entire life - and we can't wait to do another shoot with you in a couple years time.
+  - name: "Kashton Haydon"
     rating: 5
     comment: |
-      Sara took our maternity/family photos, and they turned out beautifully! I love her style and philosophy behind her business. She is communicative, accommodating, and I appreciate how she helped our toddler feel comfortable during the shoot (despite all the mosquitoes). Her client closet is quite large, and I liked that there were also options for my toddler as well. Would highly recommend!
-  - name: "Heather Heath"
+      Sara has done both of our maternity and newborn photos now. Every time working with her was the perfect experience. she makes it so easy to be in front of the camera and her work is magical! We're obsessed with every gallery we've received. She was especially good with our toddler for our seconds new born photos. our toddler wanted nothing to do with having pictures taken and Sara pulled out a sticker sheet for her and had her place stickers on us to keep her involved in the photos and later edited them out. Those photos came out amazing and the extra effort to insure our oldest stayed involved with the photos was greatly appreciated!
+  - name: "Madison Kot"
     rating: 5
     comment: |
-      I did Maternity and Newborn photos with Sara. We couldn't have asked for a better photographer! She captured such beautiful photos, and our galleries exceeded every expectation. The quality, editing, and attention to detail are incredible. The photos are absolutely stunning. Thank you so so so much for this experience.
-  - name: "Jamie McCrary"
+      When we decided that we wanted to invest in family photos, I searched high and low for someone I didn't believe existed. I came across Sara's portfolio and I was instantly blown away - could it be that I had found the person I trusted to capture our first family photos? From day one, my experience with Sara was easy and seamless. I was absolutely amazed at the final product and it took ages to select our favourites, because they were all THAT good. I could not have been happier with our photos and I will 100% be seeking her services as our family continues to grow. Thanks, Sara!
+  - name: "Laurin Parker"
     rating: 5
     comment: |
-      I had the absolute pleasure of having Sara take our newborn photos, and I truly couldn’t be happier with my decision. From start to finish, the entire experience felt seamless, calm, and incredibly reassuring.
-      
-      Sara has an amazing talent for posing everyone in a way that feels natural and looks beautiful. She is patient, gentle, and creates such a relaxed environment, which makes a huge difference—especially with a newborn. What really sets her apart is her attention to detail. She notices and perfects the smallest things—like hand placement, chin angles, and hair—details that make a big impact on the final images. It’s so comforting, especially if you feel self-conscious in front of the camera, knowing she’s thoughtfully guiding everything to help you look your absolute best.
-      
-      Her client closet is incredible and takes so much stress (and extra cost) out of planning. She also makes sure to capture any specific poses you have in mind, allows for outfit changes, and even coordinates hair and makeup for moms—again, removing so much of the pressure from the experience.
-      
-      I can’t recommend her enough.
+      I can’t say enough good things about Sara. Our journey together started with engagement photos and blossomed into maternity & newborn sessions x 2, mama and me, and Christmas minis. Her talent with photography is amazing and she is always making us feel comfortable, confident and at ease. Watching her work with babies is truly special. She is in her element and it shows. I am always in awe of the finished photos and without a doubt will continue to book more.
 ---

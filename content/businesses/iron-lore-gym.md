@@ -6,7 +6,7 @@ subcategory: "gyms"
 neighborhood: "Beaumont"
 address: "5305 Magasin Ave #102, Beaumont, AB T4X 1V8"
 rating: 4.9
-review_count: 137
+review_count: 144
 tier: "featured"
 phone: "(587) 206-0060"
 website: "http://loregym.com/"
@@ -14,6 +14,30 @@ google_maps: "https://maps.google.com/?cid=15791288718336527451&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/iron-lore-gym.jpg"
 reviews:
+  - name: "Amanda McLeod"
+    rating: 5
+    comment: |
+      Great Gym, equipment is very high end. Layout could be a bit better for grouping machines, specifically legs, but you still find things eventually. Very clean and tidy in all areas including washrooms/showers. I do wish there was some sort of platform to put things on in the bathroom stalls and showers, ie, shelf/bench. There is nowhere but the floor unless you can hang it on the one hook provided. I do love that there is a good selection of energy drinks and meals from Bite Me if needed. The drop in rate is really steep but they do half off drop ins here and there that bring it to a normal price. Currently it is hard to find on Google maps as it is all new development. The entrance is on the highway on Google. I have included a picture of the side of the building at the back that will take you around to the entrance. I can see that once this place starts getting really busy during peak hours, parking will suck. Overall, I will return for another workout, but only on a half price day as this gym is across the city for me.
+  - name: "Eric Lister"
+    rating: 5
+    comment: |
+      Every year, I make my annual trip to Edmonton for Christmas shopping, and finding a quality gym to train at is always a priority.
+      After some research, I came across Iron Lore Gym in Beaumont. It looked like a smaller, quieter gym with decent equipment, so I decided to check it out. I reached out to the owner, Aaron, who made the entire process incredibly easy.
+      BOY, WAS I SURPRISED!
+      Don't let the square footage fool you! This place is an absolute gem! Top-notch Prime and Atlantis equipment, with everything a serious bodybuilder needs for a great workout.
+      You can tell this gym was put together by someone who truly understands training and appreciates quality equipment.
+      Honestly, I'm jealous! I wish we had a gym like this in Grande Prairie.
+      100% THUMBS UP! FIVE STARS! An absolutely incredible gym that I highly recommend!
+  - name: "Alexis Paradis"
+    rating: 5
+    comment: |
+      I’ve been looking for a long time for a gym that feels like a space I want to be in and a community I want to be part of. Iron Lore is definitely that gym. It might seem a little intimidating at first, but Aaron and Eleni have made it incredibly welcoming.
+      
+      The equipment is top of the line and well maintained, so you can actually follow your workout plan without rearranging everything because something is out of commission. It’s open 24/7, which is a huge bonus for those of us working odd shifts and crazy hours. The space is incredibly clean and well looked after, and you can tell they take pride in it.
+      
+      Also, the sound system is unreal, and you can pick your own music. Being able to put on something you actually want to train to makes it even better.
+      
+      Iron Lore got its start in Beaumont, and Edmonton is incredibly lucky to have this space now. Honestly, I’m really happy I found it
   - name: "Michelle Dodson-Finn"
     rating: 5
     comment: |
@@ -30,32 +54,12 @@ reviews:
       Trained consistently for over 15 years. Over 150 gyms in more than 50 countries and i can tell you without any doubt for those serious about their physique there is no better gym to hit your goals in Edmonton, than Iron Lore.  Will you actually look better, perform better and be stronger just because you came here with superior equipment, mindset and "vibe" instead of the "chain gyms"?  Minute for minute.  Rep for rep?   Absolutely.
       
       Originally had a miscomunication and software issue ... this review has been updated after the team at Iron Lore solved the issues and i got me access to the best gym in Edmonton.
-  - name: "Daniel Harper"
-    rating: 5
-    comment: |
-      There are very few, potentially no gyms in Alberta that can match the level of equipment in this facility. It’s basically an Atlantis show room. Extremely well maintained and clean. The owners are actively involved in the space so the environment is very welcoming.
-  - name: "Raph"
-    rating: 5
-    comment: |
-      Amazing gym, equipment is top notch and really well organized. I was in the city for a couple days and the owner facilitated me doing a few drop ins. Will definitely be back when in Edmonton again!
-  - name: "D J"
-    rating: 5
-    comment: |
-      I’ve been going to Iron Lore Gym for a couple of years now, and even though I live way up on the north side of Edmonton, I still make the drive out to Beaumont once a week because this place is that special to me. Right from the first time I walked in, I knew it was the kind of gym I’d want to keep coming back to. The equipment selection is unreal—especially the pieces they’ve chosen for leg day. I’ve trained in a lot of different gyms over the years, but I’ve never found the same kind of machines and setup anywhere else.
-      
-      For me, Iron Lore has been about more than just physical progress. The private atmosphere has given me the space to push myself and grow mentally as well. It’s the kind of environment where you walk in and immediately feel focused and comfortable.
-      
-      Aaron and Eleni deserve a ton of credit for what they’ve built here. They care so much about the gym and the people who come through the doors. The space is always spotless, organized, and ready to go, but beyond that, they’ve created a community. The people who train here are supportive, respectful, and motivated, which makes a huge difference in your own training.
-      
-      Another thing I really appreciate is the supplements they offer. Being able to order directly through them with 25% off has honestly been a game changer for me. I place an order every month, and when you add up the savings, my gym membership basically pays for itself. It’s one of those little extras that just shows how much thought they’ve put into supporting their members.
-      
-      At the end of the day, Iron Lore is more than just a place to lift weights—it’s a space where I’ve grown stronger physically, mentally, and even socially by being part of the community. I’m really grateful to Aaron and Eleni for putting their heart into this gym and for giving all of us a place where we actually look forward to training.
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
   sunday: "Open 24 hours"
 ---

@@ -24,7 +24,7 @@ photos:
   - "/photos/iqra-meat-supermarket-g1.jpg"
   - "/photos/iqra-meat-supermarket-g2.jpg"
 rating: 4.3
-review_count: 103
+review_count: 102
 amenities:
   - "Halal"
   - "Delivery"
@@ -35,12 +35,24 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Rahat Aziz"
     rating: 4
-    date: "2023-11-09"
     comment: |
       The shop is quite large and I visited there for halal meat. I am happy with their service and quality of the meat. However, they still have the space to occupy various types of grocery items and vegetables. It'll be helpful for their customers to complete their weekly shopping from one place rather than moving other shops.
+  - name: "Sharmin Zaman"
+    rating: 1
+    comment: |
+      This is what I got inside a fish head. A huge parasite. Already fried the fish and this parasite was inside. I have been throwing up ever since. First I thought only their customers service was mannerless. Especially a guy named Russel, he has zero training on how to talk to customers. Train your employees. They should be trainable. But now that seems trivial. We are eating parasites here. This might be the last time I am shopping here.
+  - name: "Sahjad Khan"
+    rating: 1
+    comment: |
+      I am extremely disappointed with the quality of the mutton I received. The meat was completely spoiled and had a foul smell, making it unsafe and unfit for consumption. This is absolutely unacceptable, especially when customers pay a high price expecting fresh and hygienic products. Such carelessness not only causes financial loss but also poses serious health risks. I will never recommend this seller to anyone and will definitely not purchase from here again.
+  - name: "Ahsan habib"
+    rating: 2
+    comment: |
+      The store is more organised than before and staffs are very friendly. Even though there is another grocery store close to my house I usually visit this store for doing my groceries.Today I just bought around 2lbs of drumsticks with some other stuffs. However, I found them smell like rotten eggs and colour is turning yellow. I thought it will be okay after washing, unfortunately it’s not. It became sticky, so I choose not to cook to avoid food borne illness. Im not quite sure how long they are allow to keep the prepped item in the cooler but I can suggest them to double check the expiry to provide good service to their customers.
+      
+      Not going to visit them anymore.
   - name: "MD. AHSAN HABIB"
     rating: 5
-    date: "2025-09-12"
     comment: |
       I always prefer to buy my groceries, Halal fresh meats, frozen block fish from IQRA because of their best customer service, Fresh and quality products with competitive prices. I highly recommend this supermarket because it’s clean environment and for dedication of maintenance  products quality.
 ---

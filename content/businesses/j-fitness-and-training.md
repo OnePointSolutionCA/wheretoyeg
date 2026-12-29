@@ -24,37 +24,36 @@ photos:
   - "/photos/j-fitness-and-training-g1.jpg"
   - "/photos/j-fitness-and-training-g2.jpg"
 rating: 5.0
-review_count: 42
+review_count: 43
 amenities: []
 tags: ["edmonton", "personal-training"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Kenny Hebel"
+    rating: 5
+    comment: |
+      Jay has helped me a tonne with my EDS and vertigo, Jay is a great guy to deal with and your best choice for personal trainer.
   - name: "Rochelle Laplante"
     rating: 5
-    date: "2026-04-29"
     comment: |
       Jay has changed my life and I truly wish could give more then five stars! Before I started seeing him I was already an active person but I had come to terms with the idea that being active meant that I would also constantly be injured. Since I started training with him that has changed.
       
       I finally learned how to actively move my muscles. He actively listens and makes exercises work for you. He meets you where you are at and will always work to address and alleviate your pain. I haven’t been seriously injured in over a year (which for me is a huge accomplishment). I feel stronger than ever and actually optimistic about the things my body can undertake and it is all thanks to Jay.
       
       Go see him, you will never regret it!
-  - name: "gordon brunin"
+  - name: "Michael Dunham"
     rating: 5
-    date: "2026-01-26"
     comment: |
-      Very informative and has been giving to the community for 8+ years.
-      Has won multiple awards and accreditation for exemplary service.
-  - name: "Ryan Priebe"
-    rating: 5
-    date: "2024-03-04"
-    comment: |
-      I’ve been working out with Jay for years and am in the best shape of my life as a result. My goal was simple, I only wanted more stamina and energy, but his understanding of pain free performance techniques helped me through a few sports related injuries as well.
+      I can't recommend Jay enough! I've been dealing with chronic pain for months, and after trying so many treatments with minimal relief, I finally found Jay, and it's been a complete game-changer. From the very first session, it was clear he truly understands how the body works and has a wealth of knowledge about managing and alleviating pain. Jay tailored each session to address my specific issues, not just providing temporary relief but working to target the root causes of my pain.
       
-      He’s extremely knowledgeable, but more importantly for me he makes our sessions fun and engaging. I’d have given up on this fitness stuff years ago if it wasn’t for him.
+      He’s incredibly patient and attentive, always checking in to make sure exercises feel right and explaining why each movement matters. I’ve gained so much more mobility and feel stronger than I have in years. Jay’s approach is both holistic and practical, blending expert technique with a deep level of care and understanding. If you're struggling with chronic pain, do yourself a favor and book a session with Jay—you won’t regret it!
+  - name: "Megan Karius"
+    rating: 5
+    comment: |
+      Jay has worked with me through multiple phases of life — accommodating injuries, preferences, and even pregnancy — to help me achieve my fitness goals. His friendly approach put me at ease immediately. He keeps fitness fun by varying the workout routines and he is always flexible to help meet my needs. I also like that he provides an app for working out and tracking health goals; it helps keep me accountable during my off-days!
   - name: "Kathryn Babowal"
     rating: 5
-    date: "2025-08-26"
     comment: |
       I have AuDHD, EDS - Hypermobility and POTS. And a whole lot of perimenopause wreaking havoc on the A-Z of my physical, emotional and mental state.
       
@@ -69,9 +68,4 @@ reviews:
       Jay is always receptive to meeting my autism needs for information by happily explaining his process, showing me how my muscles work and explaining optimal function as compared to the muscle groups that can incorrectly take over on my body.  He has helped me substantially for improving proprioception (properly sensing which muscles are engaging) so that I can be a lot more successful self-correcting when I work at home.
       
       Ultimately, I cannot stress enough how magical it feels to have found somebody willing and sufficiently knowledgeable to adjust exercises so that I can do them without pain, or who works around avoiding me getting faint from POTS (without standing, or without my arms needing to be in the air, or getting too hot). Jay is a little rainbow of sassy happiness and I not only feel great leaving his sessions but also totally enjoy his hysterical and entertaining banter.
-  - name: "Adam Burns"
-    rating: 5
-    date: "2025-10-24"
-    comment: |
-      @J Fitness and Training wasn't my first attempt to find an honest, talented service provider but it wasn't long after first meeting "the man" that my exhaustive research had finally borne fruit. Save yourself the same literal hell I went through finding this guy, run don't walk to the nearest phone and call this guy. Blessings on your castle, brah. ✌️♥️
 ---

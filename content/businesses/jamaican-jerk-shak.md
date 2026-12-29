@@ -22,7 +22,7 @@ photos:
   - "/photos/jamaican-jerk-shak-2.jpg"
   - "/photos/jamaican-jerk-shak-g0.jpg"
 rating: 4.7
-review_count: 376
+review_count: 391
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -32,32 +32,30 @@ tags: ["edmonton", "jamaican"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Spoms Maghetti"
+  - name: "G Whizz"
     rating: 5
     comment: |
-      Absolutely fantastic! Been wanting to try Jamaican food for a while and decided to give it a try while i was at the mall and was not disappointed at all! The lady running the place was super kind and let me try a small taste test to make sure it was not to spicy for me (I'm white as heck lmao) but the food was awesome and my wife loved the beef patty!! We WILL be back again!! Thank you :)
+      This is a review from Bernard, I just ordered and tasted my delicious meal from this place, and I am astounded. I got the regular oxtail combo, with my girlfriend, bronwyn. The food here is as to be expected with such a lovely couple of ladies working behind the counter, the authenticity and combos of flavours I’m getting in my mouth make me smile like it’s my own grandmothers cooking. I absolutely and highly recommend this place, and as a first time purchaser I am astounded that I liked it as much in the first few bites as honestly I’m quite a picky eater. Thank you jerk shak for such an amazing and high quality meal, topped with such high standards in customer service.
+  - name: "Bronwyn Baker"
+    rating: 5
+    comment: |
+      Wow wow wow! Me and my boyfriend Bernard just came in and got the regular oxtail and wow!! Such lovely people and amazing food. My family is from South Africa but this tastes exactly like home. We will definitely be back regularly, this place needs its own stand alone restaurant!
+  - name: "Shellyyy"
+    rating: 5
+    comment: |
+      I absolutely love coming to this place, I’ve been coming here for almost two years ever since I started school and this is the best place to go for Jerk chicken on the west end, the ladies working are always so kind everytime I go there and the food never disappoints! I come here every time I’m on the west side 😋
+  - name: "Michael"
+    rating: 5
+    comment: |
+      Delicious jerk chicken!
+      
+      Definitely not what I would expect in a mall food court.  Pleasantly surprised by the home style food and portions.
+      
+      Excellent and pleasant service, as well.
+      
+      Highly recommend!
   - name: "Israel"
     rating: 5
     comment: |
       This is a great place one of the best Jamaican food i’ve tired, very authentic as well. All the meat is cooked perfectly and tender.  Service is absolutely amazing and I reckoned anyone to give it at try. Personally my favourite are the curry goat and oxtail.
-  - name: "Jrbro8"
-    rating: 5
-    comment: |
-      Unreal flavour added with very tender chicken. I payed for a large which cost as much as a large form any other restaurant, and it was packed with a ton of food. Very very good, if you can handle your spice, I highly recommend this place over any other of the options.
-  - name: "Monique Manzanillo"
-    rating: 5
-    comment: |
-      I decided to stop at Jamaican jerk shak in West Ed. The staff, I think owner actually was very friendly and sociable, the food was so delicious and the macaroni salad OMG! I definitely recommend this place if you’re looking for authentic Jamaican food.
-  - name: "mehdi ebrahimi"
-    rating: 5
-    comment: |
-      If you're looking for real, homemade food made with care and love, you have to try Jamaican Jerk Shake!
-      
-      I ordered rice with goat meat and chicken, and honestly, it was one of the most delicious meals I’ve had in a food court. The goat meat was rich, tender, and full of flavor, and the chicken leg had an absolutely magical grilled taste—perfectly seasoned and cooked to perfection.
-      
-      What made the experience even more special was the incredibly warm and welcoming service. The lady there was just like a caring mom—kind, genuine, and full of warmth. She treated us like guests in her home, not just customers, and was very generous with the portions, even giving us more than a standard serving.
-      
-      Great portion size, high quality, amazing taste, and a genuine homemade feeling—something that’s hard to find these days.
-      
-      Definitely one of my best food experiences. I’ll absolutely be coming back and highly recommend everyone to give it a try!
 ---

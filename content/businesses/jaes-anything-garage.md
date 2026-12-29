@@ -16,46 +16,41 @@ hours:
   monday: "12:00 AM–12:00 AM"
   tuesday: "Closed"
   wednesday: "Closed"
-  thursday: "Closed"
-  friday: "12:00 AM–12:00 AM"
+  thursday: "9:00 AM–5:00 PM"
+  friday: "Open 24 hours"
   saturday: "Closed"
   sunday: "Closed"
 photos:
   - "/photos/jaes-anything-garage-g1.jpg"
   - "/photos/jaes-anything-garage-g2.jpg"
 rating: 5.0
-review_count: 108
+review_count: 110
 amenities: []
 tags: ["edmonton", "garage-door"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Saggy Potato"
+  - name: "M C"
     rating: 5
-    date: "2026-08-28"
     comment: |
-      Jae was a life saver! My garage door shit the bed at the worst time, and he came out same day to save me. He was so kind, courteous, efficient and did an amazing job. Going above and beyond.  I can’t thank him enough. Thanks, Jae! I hope your business flourishes, as all your success is well deserved.
+      Garage door wouldn't open and needed a spring replacement. I was fortunate to recieve prompt service the same day shortly after calling Jae.  He replaced the spring, checked everything out and provided helpful advice for maintenance. I will definitely reach out to Jae for any future issues and highly recommended if your looking for quick and pleasant customer service. Thanks again Jae.
   - name: "Bryan L"
     rating: 5
-    date: "2026-07-23"
     comment: |
       Jae and his crew were the ultimate professionals. Jae responded quickly to my request to look at my garage door and was honest about its condition. He assisted in picking the new door based on my budget and it was installed without issue including all hardware. Highly recommend.
-  - name: "Christopher"
-    rating: 5
-    date: "2026-04-23"
-    comment: |
-      I cannot recommend Jae enough for your garage door needs. He came by our house yesterday ahead of schedule & after a few tries, was able to repair the various issues we had with our garage door opener & number pad & did not even charge us! I have put Jae in my contacts and will be using him again & will be recommended to anyone we know! Tracy
-  - name: "Dustin O"
-    rating: 5
-    date: "2026-04-28"
-    comment: |
-      I called Jae to come replace my garage springs, some rollers, and the rubber bottom seal. He did an excellent job. A few months later I had an issue where the garage door wouldn’t close. He came out to check and knew it was the sensor. It was a very quick fix and he don’t even charge to fix it. I definitely will be using him for any garage issues I have in the future.
   - name: "Luke Schauerte"
     rating: 5
-    date: "2025-07-03"
     comment: |
       Jae runs an exceptional small business with attention to detail and customer care at its core.
       Last winter he came out to our house late at night and during the holidays - when no one else would - because our garage door failed and at -25 degrees Celsius this was a major problem. This was almost 75km out of St Albert where Jae is based. He made a temporary repair and said call him in the summer for a full repair. He was just here this week and did an amazing job of a proper and full repair that will give us the safety and peace of mind that the doors will work for years to come.
       Can’t say enough good things about Jae, his crew, and their commitment to doing exceptional work on garage doors.
       Thanks Jae!
+  - name: "Saggy Potato"
+    rating: 5
+    comment: |
+      Jae was a life saver! My garage door shit the bed at the worst time, and he came out same day to save me. He was so kind, courteous, efficient and did an amazing job. Going above and beyond.  I can’t thank him enough. Thanks, Jae! I hope your business flourishes, as all your success is well deserved.
+  - name: "Lara Parry"
+    rating: 5
+    comment: |
+      Jae was great! Came the same day to look at a problem on my garage door and fixed it! Then did an inspection of the whole garage door to make sure it was in working order, gave me advice for the future. Also as a woman who was alone, felt super comfortable and safe with him there! Thank you!
 ---
