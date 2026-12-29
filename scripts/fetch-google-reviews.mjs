@@ -153,6 +153,8 @@ async function processOne(file) {
   const address = peekField(parsed.fmRaw, "address");
 
   if (ONLY && slug !== ONLY) return { slug, status: "skipped-filter" };
+  // No Google profile of its own: a search would return another company.
+  if (/^google_profile:\s*false/m.test(parsed.fmRaw)) return { slug, status: "no-google-profile" };
   if (hasReviewsBlock(parsed.fmRaw) && !FORCE) return { slug, status: "already-has-reviews" };
 
   const query = address && !/^edmonton$/i.test(address.trim())

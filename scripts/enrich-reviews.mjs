@@ -65,6 +65,7 @@ async function main() {
     const nameMatch = txt.match(/^name:\s*"([^"]+)"/m);
     const addrMatch = txt.match(/^address:\s*"([^"]+)"/m);
     if (!nameMatch) continue;
+    if (/^google_profile:\s*false/m.test(txt)) continue; // no Google profile of its own: a search would return another company
 
     // Prioritize: no reviews at all, then low review count
     const countMatch = txt.match(/^review_count:\s*(\d+)/m);

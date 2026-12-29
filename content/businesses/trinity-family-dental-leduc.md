@@ -4,29 +4,32 @@ slug: "trinity-family-dental-leduc"
 category: "medical"
 subcategory: "dentists"
 tier: "featured"
-description: ""
-address: "50th street Leduc Plaza, 4809 43a Ave Unit 110 & 111, Leduc, AB T9E 8J6"
+description: "Trinity Family Dental Leduc is a family dental clinic in Leduc led by Dr. Mary Karolin, a University of Alberta dentistry graduate. The clinic has moved from 4809 43A Ave to Unit 101, 4401 48A St.\n\nThe team does checkups and cleanings, children's dentistry, dental bonding, crowns, bridges, root canals, extractions, dentures, implants, Invisalign and teeth whitening. It also sees dental emergencies, on the same day when there is room.\n\nThe clinic is open Saturdays from 8 AM. It accepts the Canadian Dental Care Plan, follows the Alberta Dental Fee Guide and bills most insurance plans directly."
+address: "4401 48A St Unit 101, Leduc, AB T9E 5Y7"
 neighborhood: "Leduc"
-phone: "(587) 906-8559"
-website: "https://www.leducdental.com/?utm_source=GMB_Listing&utm_medium=organic&utm_campaign=Website_URL"
+phone: "(780) 980-9222"
+email: "trinity@leducdental.com"
+website: "https://www.leducdental.com/"
 google_maps_url: "https://maps.google.com/?cid=2439894088301884022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-latitude: 53.256479
-longitude: -113.546667
+latitude: 53.2581396
+longitude: -113.5482874
 hours:
   monday: "10:00 AM–6:00 PM"
-  tuesday: "10:00 AM–6:00 PM"
+  tuesday: "9:00 AM–5:00 PM"
   wednesday: "10:00 AM–6:00 PM"
   thursday: "10:00 AM–6:00 PM"
   friday: "10:00 AM–6:00 PM"
   saturday: "8:00 AM–4:00 PM"
   sunday: "Closed"
-photos:
-  - "/photos/trinity-family-dental-leduc-g1.jpg"
-  - "/photos/trinity-family-dental-leduc-g2.jpg"
+photos: []
 rating: 4.8
-review_count: 343
+review_count: 347
 amenities:
-  - "Wheelchair Accessible"
+  - "Saturday Appointments"
+  - "Emergency Dental Care"
+  - "Children's Dentistry"
+  - "Direct Billing"
+  - "Canadian Dental Care Plan"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"

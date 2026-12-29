@@ -130,6 +130,8 @@ async function processOne(file) {
   const photosStr = (fields.photos ?? "").trim();
 
   if (ONLY_SLUG && slug !== ONLY_SLUG) return { slug, status: "skipped-slug-filter" };
+  // No Google profile of its own: a search would return another company.
+  if (/^google_profile:\s*false/m.test(raw)) return { slug, status: "no-google-profile" };
 
   const hasRealPhoto = photosStr.includes(`/photos/${slug}`) && !photosStr.includes("/_stock/");
   if (hasRealPhoto && !FORCE) return { slug, status: "already-has-real-photo" };
