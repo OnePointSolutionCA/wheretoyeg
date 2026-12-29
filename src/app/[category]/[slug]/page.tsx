@@ -157,6 +157,10 @@ export async function generateMetadata({ params }: { params: { category: string;
   const norm = (s: string) => ` ${s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()} `;
   const areaCore = (b.neighborhood ?? "").trim();
   const nameHasArea = place === "Edmonton" ? norm(b.name).includes(" edmonton ") : !!areaCore && norm(b.name).includes(norm(areaCore));
+  // A listing with no Google rating must not promise reviews, and one without real hours must not promise hours.
+  const rated = b.rating > 0 && b.review_count > 0;
+  const hasHours = Object.values(b.hours ?? {}).some((h) => /\d/.test(h ?? ""));
+  const suffix = rated ? "Reviews & Hours" : hasHours ? "Hours & Contact" : "Contact Details";
   const title = fitTitle(
     [
       ...(b.seo_title ? [b.seo_title] : []),
@@ -164,19 +168,19 @@ export async function generateMetadata({ params }: { params: { category: string;
       ? [
           // Edmonton neighbourhoods keep the city (e.g. "Downtown Dental: Dentist in Edmonton").
           ...(place === `${areaCore}, Edmonton` && !norm(b.name).includes(" edmonton ")
-            ? [`${b.name}: ${Type} in Edmonton | Reviews & Hours`, `${b.name}, Edmonton | Reviews & Hours`, `${b.name} | Edmonton Reviews`]
+            ? [`${b.name}: ${Type} in Edmonton | ${suffix}`, `${b.name}, Edmonton | ${suffix}`, ...(rated ? [`${b.name} | Edmonton Reviews`] : [])]
             : []),
-          `${b.name}: ${Type} | Reviews & Hours`,
-          `${b.name} | Reviews & Hours`,
-          `${b.name} Reviews`,
+          `${b.name}: ${Type} | ${suffix}`,
+          `${b.name} | ${suffix}`,
+          ...(rated ? [`${b.name} Reviews`] : []),
           b.name,
         ]
       : branch
       ? [
-          `${b.name}, ${branch}, ${place} | Reviews & Hours`,
-          `${b.name}, ${branch} | Reviews & Hours`,
+          `${b.name}, ${branch}, ${place} | ${suffix}`,
+          `${b.name}, ${branch} | ${suffix}`,
           // Long names keep the word Reviews (people search "<name> reviews") before dropping it.
-          `${b.name} | ${branch} Reviews`,
+          ...(rated ? [`${b.name} | ${branch} Reviews`] : []),
           `${b.name} | ${branch}, ${place}`,
           `${b.name} | ${branch}`,
           `${b.name}, ${branch}`,
@@ -184,13 +188,13 @@ export async function generateMetadata({ params }: { params: { category: string;
           `${clip(b.name, TITLE_MAX - branch.length - 2)}, ${branch}`,
         ]
       : [
-          `${b.name}: ${Type} in ${place} | Reviews & Hours`,
-          `${b.name}, ${place} | Reviews & Hours`,
+          `${b.name}: ${Type} in ${place} | ${suffix}`,
+          `${b.name}, ${place} | ${suffix}`,
           // Long names keep the word Reviews (people search "<name> reviews") before dropping it.
-          `${b.name} | ${place} Reviews`,
+          ...(rated ? [`${b.name} | ${place} Reviews`] : []),
           `${b.name}: ${Type} in ${place}`,
           `${b.name} | ${place}`,
-          `${b.name} | Reviews & Hours`,
+          `${b.name} | ${suffix}`,
           b.name,
           // Very long names: shorten the name, not the area, so the title stays specific.
           `${clip(b.name, TITLE_MAX - place.length - 2)}, ${place}`,
@@ -199,11 +203,10 @@ export async function generateMetadata({ params }: { params: { category: string;
   );
   const article = /^[aeiou]/i.test(type) ? "an" : "a";
   const written = !b.generatedDescription && b.description ? b.description : "";
-  const rating =
-    b.rating > 0 && b.review_count > 0
+  const rating = rated
       ? `Rated ${Number(b.rating).toFixed(1)} stars from ${nf(b.review_count)} Google review${b.review_count === 1 ? "" : "s"}.`
       : "";
-  const sevenDays = b.hours && Object.values(b.hours).length === 7 && Object.values(b.hours).every((h) => h && !/closed/i.test(h));
+  const sevenDays = b.hours && Object.values(b.hours).length === 7 && Object.values(b.hours).every((h) => h && /\d/.test(h) && !/closed/i.test(h));
   const desc = b.seo_description ? metaDescription([b.seo_description]) : metaDescription(
     [
       written || `${b.name} is ${article} ${type} in ${place}.`,
@@ -211,14 +214,16 @@ export async function generateMetadata({ params }: { params: { category: string;
       streetLine && !written ? `Find it at ${streetLine}.` : "",
       sevenDays ? "Open 7 days a week." : "",
     ],
-    [
-      "See hours, photos, reviews and directions.",
-      "See photos, reviews and directions.",
-      "See photos and Google reviews.",
-      "See photos and reviews.",
-      "Get directions.",
-      "Call ahead.",
-    ],
+    rated
+      ? [
+          "See hours, photos, reviews and directions.",
+          "See photos, reviews and directions.",
+          "See photos and Google reviews.",
+          "See photos and reviews.",
+          "Get directions.",
+          "Call ahead.",
+        ]
+      : [hasHours ? "See hours, location and contact details." : "See location and contact details.", "Get directions.", "Call ahead."],
   );
   const canonicalPath = duplicateCanonicals().get(b.slug) ?? `/${b.category}/${b.slug}`;
   return {
@@ -564,9 +569,9 @@ function BusinessView({ business: b, category: cat }: { business: ReturnType<typ
                 <div>
                   {b.rating > 0 && b.review_count > 0 && <StarRating value={b.rating} count={b.review_count} size={18} compact />}
                   <div className="mt-1.5 font-semibold text-teal">
-                    {b.review_count > 0 ? `${b.review_count.toLocaleString("en-CA")} Google review${b.review_count === 1 ? "" : "s"}` : "No reviews yet"}
+                    {b.review_count > 0 ? `${b.review_count.toLocaleString("en-CA")} Google review${b.review_count === 1 ? "" : "s"}` : "No Google reviews shown here"}
                   </div>
-                  <div className="mt-0.5 text-xs text-teal-300">Ratings from Google Maps</div>
+                  {b.rating > 0 && b.review_count > 0 && <div className="mt-0.5 text-xs text-teal-300">Ratings from Google Maps</div>}
                 </div>
               </div>
               {b.google_maps_url && (

@@ -160,7 +160,8 @@ function listJoin(items: string[]) {
 }
 
 function describeHours(hours?: Business["hours"]) {
-  if (!hours || WEEK.some((d) => !hours[d])) return "";
+  // Every day needs real hours or "Closed"; "Hours not confirmed" says nothing about being open.
+  if (!hours || WEEK.some((d) => !/\d|closed/i.test(hours[d] ?? ""))) return "";
   const closed = WEEK.filter((d) => /closed/i.test(hours[d]));
   if (closed.length === 0) return "Open 7 days a week.";
   if (closed.length > 3) return "";
