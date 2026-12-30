@@ -43,7 +43,12 @@
         "l": "vs. Jets"
       }
     ],
-    "checked": "2026-12-24"
+    "checked": "2026-12-24",
+    "host": {
+      "name": "Edmonton Oilers",
+      "url": "https://www.nhl.com/oilers/",
+      "performs": true
+    }
   },
   {
     "slug": "edmonton-oil-kings-home-games",
@@ -75,7 +80,12 @@
         "l": "vs. Warriors"
       }
     ],
-    "checked": "2026-12-24"
+    "checked": "2026-12-24",
+    "host": {
+      "name": "Edmonton Oil Kings",
+      "url": "https://chl.ca/whl-oilkings/",
+      "performs": true
+    }
   },
   {
     "slug": "world-juniors-2027",
@@ -144,7 +154,11 @@
         "s": "18:00"
       }
     ],
-    "checked": "2026-12-24"
+    "checked": "2026-12-24",
+    "host": {
+      "name": "City of Edmonton",
+      "url": "https://www.edmonton.ca/"
+    }
   },
   {
     "slug": "new-years-festival-sherwood-park",
@@ -168,7 +182,11 @@
         "e": "20:00"
       }
     ],
-    "checked": "2026-12-24"
+    "checked": "2026-12-24",
+    "host": {
+      "name": "Strathcona County",
+      "url": "https://www.strathcona.ca/"
+    }
   },
   {
     "slug": "new-years-eve-fireworks-st-albert",
@@ -190,7 +208,11 @@
         "s": "20:30"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-15",
+    "host": {
+      "name": "City of St. Albert",
+      "url": "https://stalbert.ca/"
+    }
   },
   {
     "slug": "new-years-eve-beach-ball",
@@ -427,7 +449,12 @@
     "to": "2027-02-07",
     "daysVary": true,
     "hours": "Show days vary, check the theatre's page",
-    "checked": "2026-12-15"
+    "checked": "2026-12-15",
+    "host": {
+      "name": "Shadow Theatre",
+      "url": "https://www.shadowtheatre.org/",
+      "performs": true
+    }
   },
   {
     "slug": "edmonton-renovation-show",
@@ -483,7 +510,12 @@
         "s": "19:30"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-15",
+    "host": {
+      "name": "Edmonton Opera",
+      "url": "https://www.edmontonopera.com/",
+      "performs": true
+    }
   },
   {
     "slug": "edmonton-rv-show",
@@ -648,7 +680,11 @@
         "e": "22:00"
       }
     ],
-    "checked": "2026-12-24"
+    "checked": "2026-12-24",
+    "host": {
+      "name": "Valley Zoo Development Society",
+      "url": "https://www.buildingourzoo.com/"
+    }
   },
   {
     "slug": "magic-of-lights",
@@ -751,7 +787,12 @@
         "s": "19:30"
       }
     ],
-    "checked": "2026-12-17"
+    "checked": "2026-12-17",
+    "host": {
+      "name": "Edmonton Symphony Orchestra",
+      "url": "https://www.winspearcentre.com/",
+      "performs": true
+    }
   },
   {
     "slug": "german-greats-eso",
@@ -775,7 +816,12 @@
         "s": "14:00"
       }
     ],
-    "checked": "2026-12-17"
+    "checked": "2026-12-17",
+    "host": {
+      "name": "Edmonton Symphony Orchestra",
+      "url": "https://www.winspearcentre.com/",
+      "performs": true
+    }
   },
   {
     "slug": "the-mixtape-chronicles",
@@ -820,7 +866,12 @@
         "s": "19:30"
       }
     ],
-    "checked": "2026-12-17"
+    "checked": "2026-12-17",
+    "host": {
+      "name": "Edmonton Symphony Orchestra",
+      "url": "https://www.winspearcentre.com/",
+      "performs": true
+    }
   },
   {
     "slug": "the-simon-and-garfunkel-story",

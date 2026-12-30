@@ -38,6 +38,8 @@ export type YegEvent = {
   hours?: string;
   /** Long run, listed under "Running for longer" even when it has exact dates. */
   season?: boolean;
+  /** Who runs it, only when the event's own page says so. performs: they are also the ones on stage or on the ice. */
+  host?: { name: string; url: string; performs?: boolean };
   checked: string;
 };
 
@@ -176,7 +178,9 @@ export function eventListSchema(events: YegEvent[], today: string, pageUrl: stri
           ...(single && next.e ? { endDate: iso(next.d, next.e) } : next && lastDate(e) <= next.d ? {} : { endDate: lastDate(e) }),
           eventStatus: "https://schema.org/EventScheduled",
           eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-          ...(e.free ? { isAccessibleForFree: true } : {}),
+          ...(e.free ? { isAccessibleForFree: true, offers: { "@type": "Offer", price: 0, priceCurrency: "CAD", url: e.url } } : {}),
+          ...(e.host ? { organizer: { "@type": "Organization", name: e.host.name, url: e.host.url } } : {}),
+          ...(e.host?.performs ? { performer: { "@type": e.types.includes("hockey") ? "SportsTeam" : "PerformingGroup", name: e.host.name, url: e.host.url } } : {}),
           location: {
             "@type": "Place",
             name: e.venue,

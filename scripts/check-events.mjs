@@ -14,6 +14,7 @@ for (const e of events) {
   if (!/^https:\/\//.test(e.url ?? "")) bad("url must be https");
   if (/[–—]| - | -- /.test([e.name, e.summary, e.price, e.hours, e.venue, e.address].join(" "))) bad("dash in visitor text");
   if (!!e.free !== (e.price === "Free")) bad('free and price "Free" must go together');
+  if (e.host && (!e.host.name || !/^https:\/\//.test(e.host.url ?? ""))) bad("host needs a name and an https url");
   if (!okDate(e.checked) || e.checked > today) bad("checked date");
   if (e.sessions) {
     if (!e.sessions.length) bad("empty sessions");
