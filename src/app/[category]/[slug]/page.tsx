@@ -799,7 +799,7 @@ function listingFaq(b: Business): FaqEntry[] {
     const directions = b.google_maps_url ? " Tap Get directions on this page for a map" : "";
     const takeout = b.amenities?.includes("Takeout") ? (directions ? ", or call ahead for takeout" : " Call ahead for takeout") : "";
     items.push({
-      q: `Where is ${name} in Edmonton?`,
+      q: `Where is ${name} in ${b.address.match(/,\s*([A-Za-z. ]+),\s*AB\b/)?.[1]?.trim() ?? "Edmonton"}?`,
       a: `${name} is at ${b.address}.${directions}${takeout}${directions || takeout ? "." : ""}`,
     });
   }

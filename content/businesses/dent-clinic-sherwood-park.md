@@ -43,6 +43,19 @@ amenities:
   - "Wheelchair Accessible"
 tags: ["sherwood park", "dent repair", "hail damage", "paintless dent repair", "body-shops"]
 featured: true
+faq:
+  - q: "Where can I get paintless dent repair in Edmonton?"
+    a: "Dent Clinic Edmonton does paintless dent repair from its shop at Unit 160, 167 Provincial Ave in Sherwood Park, just east of Edmonton. The same team worked on 99 Street in Edmonton before moving here in November 2026 and has fixed dents in the Edmonton area since 1997. Open Monday to Friday, 8 AM to 5 PM."
+  - q: "Who does hail damage repair for Edmonton drivers, and do they help with the insurance claim?"
+    a: "Dent Clinic Edmonton repairs hail damage with paintless dent repair, so the original paint stays, and helps you with the hail insurance claim. Hail estimates are booked ahead, so call (780) 466-4468 to book a time."
+  - q: "Can door dings and crease dents be fixed without paint in Edmonton?"
+    a: "Often, yes. Dent Clinic Edmonton removes door dings and crease dents by pushing the metal back from behind the panel, with no sanding, filler or paint. Paintless repair works when the paint is not cracked, so they check each dent first."
+  - q: "How much does dent removal without paint cost, and where do I go?"
+    a: "Dent Clinic Edmonton gives a free estimate, so you know where you stand before any work starts. Walk in to Unit 160, 167 Provincial Ave, Sherwood Park, Monday to Friday, 8 AM to 5 PM, for a dent, door ding or crease estimate."
+  - q: "Is Dent Clinic Edmonton a mobile service or a shop?"
+    a: "It is a shop. You bring your vehicle to Unit 160, 167 Provincial Ave in Sherwood Park, and the repair is done there. Dent estimates are walk in, with no appointment needed, and hail estimates are booked ahead."
+  - q: "Does Dent Clinic Edmonton serve Fort Saskatchewan?"
+    a: "Yes. Fort Saskatchewan is in the service area of the Sherwood Park shop, along with Strathcona County and Edmonton. Bring your vehicle to Unit 160, 167 Provincial Ave for paintless dent repair, door dings, creases and hail damage."
 active: true
 date_listed: "2026-11-23"
 reviews:
