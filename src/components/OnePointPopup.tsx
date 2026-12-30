@@ -5,28 +5,38 @@ import { useEffect, useMemo, useState } from "react";
 import type { Advertiser, AdvertiserId } from "@/lib/advertisers";
 import { ROTATION, adHref, advertiser } from "@/lib/advertisers";
 import { trackAdClick, trackAdView } from "@/lib/adTrack";
+import { useNavMenuOpen } from "@/lib/navMenuState";
 
 const DELAY_MS = 4000;
 
 /**
  * Dismissible homepage popup for one of the sponsors. Picks a random sponsor each
- * page load so all of them get roughly equal exposure.
+ * page load so all of them get roughly equal exposure. Never shares the screen with the
+ * header menu: it waits until the menu is closed, and goes away for good if the menu opens.
  */
 export function OnePointPopup() {
-  const [open, setOpen] = useState(false);
+  const [state, setState] = useState<"waiting" | "open" | "done">("waiting");
+  const menuOpen = useNavMenuOpen();
+  const open = state === "open" && !menuOpen;
   const [adId] = useState<AdvertiserId>(() => ROTATION[Math.floor(Math.random() * ROTATION.length)]);
   const ad = useMemo<Advertiser>(() => advertiser(adId), [adId]);
 
   useEffect(() => {
+    if (menuOpen) setState((s) => (s === "open" ? "done" : s));
+  }, [menuOpen]);
+
+  // An open menu stops the wait; closing it starts the full delay again.
+  useEffect(() => {
+    if (state !== "waiting" || menuOpen) return;
     let io: IntersectionObserver | null = null;
     const t = setTimeout(() => {
       // On phones the popup would cover the Local partners strip: wait until it is off screen.
       const strip = document.querySelector('section[aria-labelledby="partners-title"]');
-      if (!strip || window.innerWidth >= 640) return setOpen(true);
+      if (!strip || window.innerWidth >= 640) return setState("open");
       io = new IntersectionObserver((entries) => {
         if (entries.every((e) => !e.isIntersecting)) {
           io?.disconnect();
-          setOpen(true);
+          setState("open");
         }
       });
       io.observe(strip);
@@ -35,14 +45,14 @@ export function OnePointPopup() {
       clearTimeout(t);
       io?.disconnect();
     };
-  }, []);
+  }, [state, menuOpen]);
 
   useEffect(() => {
     if (open) trackAdView(ad.id, "home-popup");
   }, [open, ad.id]);
 
   function dismiss() {
-    setOpen(false);
+    setState("done");
   }
 
   if (!open) return null;

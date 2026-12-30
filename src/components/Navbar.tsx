@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { NavLogo } from "./NavLogo";
 import { NavSearch } from "./NavSearch";
+import { setNavMenuOpen } from "@/lib/navMenuState";
 
 type NavCategory = { name: string; slug: string };
 
@@ -15,6 +16,11 @@ export function Navbar({ categories = [] }: { categories?: NavCategory[] }) {
   useEffect(() => {
     setOpenMenu(null);
   }, [pathname]);
+
+  useEffect(() => {
+    setNavMenuOpen(openMenu !== null);
+    return () => setNavMenuOpen(false);
+  }, [openMenu]);
 
   useEffect(() => {
     if (!openMenu) return;
