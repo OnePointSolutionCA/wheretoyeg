@@ -283,7 +283,9 @@ export function getRecentReviews(limit = 4) {
         .filter((r) => (r.comment ?? "").length > 40);
       return reviews[0] ? [{ ...reviews[0], business: b }] : [];
     })
-    .filter((r) => (r.rating ?? 0) >= 4);
+    .filter((r) => (r.rating ?? 0) >= 4)
+    // No dashes in homepage copy. These are real customers' words, so skip the review, never edit it.
+    .filter((r) => !/[\u2013\u2014]|--|\s-\s/.test(r.comment));
 
   // Seeded shuffle for daily rotation
   const arr = [...perBusiness];
