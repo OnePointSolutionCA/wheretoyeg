@@ -20,7 +20,7 @@ hours:
   sunday: "9:00 AM–10:00 PM"
 photos: ["/photos/jerusalem-shawarma-west-edmonton-1.jpg", "/photos/jerusalem-shawarma-west-edmonton-2.jpg", "/photos/jerusalem-shawarma-west-edmonton-3.jpg"]
 rating: 4.9
-review_count: 10777
+review_count: 11584
 price_range: "$$"
 amenities:
   - "Halal"
@@ -31,23 +31,30 @@ tags: ["edmonton", "shawarma", "halal"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "ralyousuf_"
+  - name: "Hajar Ghorbani"
     rating: 5
     comment: |
-      I always enjoy coming to this restaurant. The food is consistently amazing, the atmosphere is welcoming, and the restaurant is always clean and well maintained. A special thank you to Rasheed for his outstanding service. He served us with a warm smile, a positive attitude, and made us feel truly welcome. His professionalism and kindness made our dining experience even more enjoyable. Highly recommended, and I will definitely keep coming back!
-  - name: "Carl j. Peralta"
+      I really enjoyed the atmosphere here—the Arabic pop music created a welcoming environment, and the hot cinnamon tea was delicious. However, the food temperature was noticeably cooler than what I’ve experienced at the South location. With hotter food, this place would be spot-on.
+  - name: "Lila Berg"
     rating: 5
     comment: |
-      ⭐⭐⭐⭐⭐
+      The food, service and atmosphere were all exceptional. From the minute our large group came in for the Sunday buffet, the staff was overwhelmingly attentive and accommodating. We had an affordable and delicious meal in a fun place; the owner made sure we had a nice time and clapped along to the music!
+  - name: "Maria C."
+    rating: 5
+    comment: |
+      Didn’t expect to enjoy this meal as much as we did! It was actually really good, and the place itself is huge, clean, beautiful, and nicely decorated.
       
-      Kudos to the whole Jerusalem Shawarma team! 🎉❤️
+      There are so many choices on the menu, and the prices are pretty reasonable too. The portions are generous, so you definitely get a lot of food for your money.
       
-      I celebrated my birthday today at your restaurant, and it turned out to be such a memorable experience. The warm birthday surprise and the kindness shown by the staff truly made my day extra special.
+      And the Adani Tea is a must try! Their hummus was also amazing, along with the other sauces that came with our meal...I honestly don’t even know what some of them were, but they were SO good!
       
-      A BIG THANKS TO OSMAN AND THE WHOLE TEAM
-      I’m genuinely impressed by how everyone treats their customers with care and respect. You don’t just serve great food—you set a high standard for customer service and make people feel valued.
-      
-      Thank you for making my birthday celebration so special. I’ll definitely be coming back and recommending Jerusalem Shawarma to my family and friends! 🎂🥙
+      Definitely a pleasant surprise and a place I’d be happy to try again!
+  - name: "Khaoula Bagha"
+    rating: 5
+    comment: |
+      I had a wonderful experience at this restaurant! The service was excellent, the atmosphere was lovely, and everything was handled with so much care and attention.
+      A special thank you to Ayman, who truly went above and beyond to make our experience memorable. He was friendly, attentive, professional, and made sure we had everything we needed. His exceptional service really stood out and made the visit even more enjoyable.
+      Thank you, Ayman, and the whole team for such a great experience! I would definitely recommend this place and look forward to coming back.
   - name: "On The Road Again"
     rating: 5
     comment: |
@@ -69,12 +76,4 @@ reviews:
       Looking forward to visiting again before we head on to Calgary for a few days. Highly recommended!
       
       #JerusalemShawarma #WestEdmonton #BrunchBuffet
-  - name: "olivia sparkman"
-    rating: 5
-    comment: |
-      Everything's I tasted here was so delicious.  The Adana kabab plate was  massive and prepared with a lot of care and added details for each item included.The hummus was so silky and the toum was fluffy and flavorful. I was really impressed with the entire dish and  wish I had allotted time to go in a sit for a meal here. They have a lot of scrumptious looking desserts and treats in the case, and the atmosphere is inviting. There were fresh juices also for sale, and the mango was amazing! For all of that food and the high  quality, it is really an excellent value.
-  - name: "Cigdem Karaaslan"
-    rating: 5
-    comment: |
-      Delicious food and friendly staff, as always! Mahshid was very helpful and kind. It was sad to learn that our favourite dessert, the Chocolate Snickers Pistachio, was no longer available. We tried the mango cake and French crème caramel instead, and both were amazing!
 ---

@@ -23,36 +23,36 @@ hours:
 photos:
   - "/photos/janitorial-xpress-inc-g1.jpg"
 rating: 5.0
-review_count: 43
+review_count: 46
 amenities: []
 tags: ["edmonton", "commercial-cleaning"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "fatima Hamoud"
+    rating: 5
+    comment: |
+      bsolutely Outstanding Cleaning Service!
+      
+      Janitorial Express is truly exceptional! Their professionalism, attention to detail, and commitment to quality are second to none. They go above and beyond to ensure every space is spotless, fresh, and perfectly maintained.
+      
+      Their dedication, reliability, and high standards make them stand out from other cleaning companies. If you're looking for a cleaning service that takes pride in its work and delivers outstanding results, Janitorial Express is the perfect choice!
+      
+      Highly recommended!
+  - name: "Hani Omar"
+    rating: 5
+    comment: |
+      I had an amazing experience with Janitorial XPress Inc, specifically with Ireri! She did an incredible job cleaning, but what impressed me most was her communication. When I gave her a bit of feedback on a few specific things I wanted done, she listened carefully, understood exactly what I needed, and went above and beyond to make it perfect. Her customer service and attention to detail are top-notch. She truly did an exceptional job and I highly recommend this company!
+  - name: "Amina Najmeddine"
+    rating: 5
+    comment: |
+      I had Crystal and Fernanda clean my home and the results were amazing!! They did a deep clean and didn’t miss a spot. Definitely recommend hiring Janitoral Xpress if you’re needing your house cleaned
   - name: "Muzna Choudhry"
     rating: 5
-    date: "2026-03-14"
     comment: |
       The cleaners were very thorough and polite and did an excellent job with the deep cleaning. They paid close attention to detail and left my house looking fresh and spotless. I really appreciated their professionalism and care, and would definitely recommend their services.
-  - name: "Manaal Ramadaan"
-    rating: 5
-    date: "2026-06-10"
-    comment: |
-      The cleaner was efficient in using the time, dusted, vacuum, and mopped without anything direction. I highly recommend them!
   - name: "Family Friendly Edmonton"
     rating: 5
-    date: "2024-08-17"
     comment: |
       Highly recommended. The team is reliable, shows up on time and doesn’t miss a thing. They even go above and beyond to organize and make the space look really nice, not just clean. Would hire again for any of my cleaning needs. Thank you guys!
-  - name: "Stephanie Labelle"
-    rating: 5
-    date: "2025-08-31"
-    comment: |
-      The entire experience was fantastic, start to finish. It was the first time I’d hired a cleaner and I have two codependent cats so I was worried. Rola was very friendly and reassuring when confirming my schedule and matched me up with the PERFECT cleaner for my home. Crystal did a phenomenal job! The first thing she did was ask if there was anything specific I wanted done and addressed it immediately. She was so friendly and thoughtful and works INCREDIBLY hard! This is hands down the cleanest my apartment has ever been. 11/10 recommendation!
-  - name: "Engelica Neufeld"
-    rating: 5
-    date: "2025-05-22"
-    comment: |
-      Wonderful experience from start to finish!
-      The response time was incredibly prompt, quick to provide a quote, answer all my questions, and get me booked in without any hassle. The cleaner who came to our home today was fantastic and did an amazing job. Everything was spotless, and I had zero complaints, nothing needed to be redone. I’m extremely happy with the service and will absolutely be using them again. Thank you so much for making my move-out clean stress-free!
 ---

@@ -23,7 +23,7 @@ photos:
   - "/photos/jellybeanz-kids-hair-g1.jpg"
   - "/photos/jellybeanz-kids-hair-g2.jpg"
 rating: 4.6
-review_count: 204
+review_count: 206
 price_range: "$$"
 amenities:
   - "Family Friendly"
@@ -32,29 +32,27 @@ tags: ["edmonton", "fades"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Laryssa Waldal"
+  - name: "Amy Jansen"
     rating: 5
-    date: "2026-05-22"
+    comment: |
+      I am so grateful for Nicole at Jellybeanz! I have been taking my daughter for bang cuts since she was a year old and each time I leave so happy. She is amazing to talk to as a parent and she is so amazing with kids. We leave with my daughter's hair perfect and I am so thankful to have found someone I can trust cut her hair! Highly recommend
+  - name: "Ana crep"
+    rating: 5
+    comment: |
+      My daughter got her ears pierced yesterday, the ladies were super friendly. They are all so patient and welcoming!
+      definitely recommend!!
+  - name: "Laryssa Waldal"
+    rating: 2
     comment: |
       I took my almost 2 year old for his first haircut today, and we had a fantastic experience! We were running behind and they were still able to fit us in no problem. Karlene was the only person working when we were there, and she was able to professionally manage walk-ins while cutting hair. She obviously loves children, and was very kind and patient with my son. She cut his curly hairy into a baby mullet and it turned out beautifully! I can’t say enough good things about our visit. We’ll be back!
-  - name: "Lola"
+      
+      Update: my husband took our son back last week, and asked for the dead ends to be trimmed. Instead 4” of his ringlets were cut off. I’m SO disappointed. Unfortunately, we won’t be back now.
+  - name: "Ciaranxo Xo"
     rating: 5
-    date: "2026-09-05"
     comment: |
-      I put five star for Elisha. She is an apprentice. She really did a great job for my kid’s perm and really nice lady. My son was so happy with the outcome. Thank you Elisha!
-  - name: "Katelyn"
+      Karlene saved my sons hair many years ago after he tried to cut his own mullet, she did what she could, blended what she had to work with, and left us with a beautiful, flowy mullet that my guy dreamed about. She’s now been renamed “my mullet lady” by my son 🤣,she’s been maintaining his mullet ever since and we always leave happy! 10/10 recommend her, friendly, great with the kids, clean work space and great stylist overall!
+  - name: "Aleksandra Pyszczek"
     rating: 5
-    date: "2026-08-01"
     comment: |
-      Such a great experience. Karlene did an amazing job helping our baby boy with his first professional haircut. Highly recommend :)
-  - name: "Heather Kleckner"
-    rating: 5
-    date: "2026-08-18"
-    comment: |
-      Beautiful,  clean, welcoming, kid friendly salon. Kind, patient and friendly stylist. Great value for services and extras if you want them. My daughter said "I did NOT think that was going to be that much fun" 🤩
-  - name: "Stacy Matlock"
-    rating: 5
-    date: "2026-07-31"
-    comment: |
-      Had a great stylist for my daughters haircut. She was talented and engaging. My kids hair looks very good. Thank you Elisha
+      Friendly environment! I took my 1 year old today and she was fantastic. Unfortunately I don’t remember her name. Clean hair salon, very accommodating. My baby was crying so bad because he is scared of the buzzing sound but she still managed to do a nice haircut for him. Would recommend to everyone!
 ---

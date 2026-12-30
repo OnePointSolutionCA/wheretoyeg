@@ -24,44 +24,31 @@ photos:
   - "/photos/jensen-lakes-dental-st-albert-g1.jpg"
   - "/photos/jensen-lakes-dental-st-albert-g2.jpg"
 rating: 4.9
-review_count: 242
+review_count: 266
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "dentists"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Roya Rahbar"
+  - name: "Harmony"
     rating: 5
-    date: "2026-06-11"
     comment: |
-      The best dental team ever! From the reception staff to the dental hygienists and doctors, everyone is incredibly professional, friendly, and welcoming. They always make me feel comfortable and take the time to explain everything clearly. The clinic is well organized, and the level of care and attention to detail is outstanding. Whether it’s a routine cleaning or a dental procedure, I always feel that I’m in good hands. I highly recommend this amazing team to anyone looking for exceptional dental care! ⭐⭐⭐⭐⭐
-  - name: "Lisa Laforce-van Lierop"
+      I had the same dentist up until my 20’s in Lethbridge. It was challenging for me at first to find a new Denfist when I moved here.. until I pondered upon Jensen Lake Dental. All the staff there is incredible, they make you feel cared about and all work together as a team. I’ve recommended this dentist to many of my friends and family. I appreciate all the hard work and knowledge all the staff has! Everyone is so kind!
+  - name: "Jared Brenneis"
     rating: 5
-    date: "2026-08-20"
     comment: |
-      I highly recommend this dental practice! The dental hygienists are incredibly personable and remember the little details about patients’ lives, including professional milestones and recent holidays. They are highly knowledgeable, skilled, punctual, and very flexible.
-      
-      The dentists are equally excellent! They are friendly, thorough, gentle, and professional. They create a comfortable environment, explain everything clearly, and take the time to answer questions. The entire team genuinely cares about their patients and consistently provides exceptional care. I could not recommend their practice more!
-  - name: "April Garn"
+      Great place to take my daughter! The whole visit went smoothly and she actually looked forward to coming. The waiting room has iPads with her favorite game, which kept her happy while we waited. At the end she got a toy, which was the perfect finish. The staff were friendly and patient with her, and it felt like a comfortable environment for kids. We’ll definitely be back.
+  - name: "Monica Bernard"
     rating: 5
-    date: "2026-06-05"
     comment: |
-      All staff including the front end/reception team, dental hygienists and dentists (I’ve seen a few there over the years) are very kind, knowledgeable and excellent at what they do. I have never once felt judged or disappointed with service, it’s just always the best. I am extremely nervous when it comes to the freezing needle, and my current Dentist Dr. Barlow is so so gentle and understanding. So are her assistants. She always makes my experience a whole lot better than other dentists I’ve visited in the past at other practices, who have the tendency to be impatient with me. I strongly recommend this dental clinic, especially if you’re fearful like me. It’s also in a beautiful state every visit, I have never questioned the cleanliness. Great job guys, so glad I found you ❤️
-  - name: "Connie Hicks"
+      Had my first dental visit here today!  The staff were so welcoming!  I am usually a very anxious dental patient, but all my anxiety disappeared.  Dr. Le was very gentle and Michelle was amazing.  They went above and beyond to make me feel comfortable.  I would highly recommend them.
+  - name: "Trinity Birch"
     rating: 5
-    date: "2026-07-16"
     comment: |
-      If you had told my younger self I’d one day be leaving a 5 star review for a dentist, I would’ve laughed… with a mouth full of cavities.
-      
-      This office is amazing! The reception team deserves an award for keeping up with my ever changing mom schedule, multiple reschedules, and very specific appointment requests. They always follow up with reminders and make sure my whole family stays on track.
-      
-      I have a childhood fear of dentists, but everyone here has been so patient, kind, and understanding. The assistants are always friendly, the conversations are full of laughs, and the dentist is informative, gentle, and makes every visit feel comfortable.
-      
-      Being close to home is just a bonus. They somehow make going to the dentist… dare I say… enjoyable. Highly recommend!
-  - name: "Tanya McBride"
+      I’ve been going to Jensen Lakes Dental ever since I turned 18 and have never been disappointed. Everyone is always super nice and accommodating, giving me as much information I need to make an informed decision regarding my teeth. Recently, I went in on crutches and the ladies at the front desk were super friendly and helpful, opening the door when I had to leave as I stubbornly refused help when I first went in. Karl was my hygienist and he was super charismatic and knowledgeable, using diagrams to visual help explain what he was talking about, and just generally welcoming. I’ve never had issues here, and I don’t expect to in the future. Thanks again for the wonderful experiences and the many more to come.
+  - name: "T J"
     rating: 5
-    date: "2026-06-08"
     comment: |
-      I was very impressed. The office is beautiful, the staff was so friendly; this is a brand new facility with impeccable equipment. I’ve only had a cleaning done so far, but they use guided biofilm technology which I love and it was performed by Dr. Barlow herself. She was super friendly and patient. She took her time and it never felt rushed. I’m thinking about bringing my kids and husband here too!
+      Been going to my old dentist for years but finally made the switch to Jensen Lakes Dental. My hygienist, Michelle, was excellent at what she does. She was attentive, friendly, and provided genuine advice for my teeth. Will definitely continue coming here for my cleanings and check ups.
 ---

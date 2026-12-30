@@ -19,8 +19,8 @@ hours:
   saturday: "Closed"
   sunday: "Closed"
 photos: ["/photos/jass-auto-inc-1.jpg", "/photos/jass-auto-inc-2.jpg", "/photos/jass-auto-inc-3.jpg"]
-rating: 4.8
-review_count: 117
+rating: 4.7
+review_count: 120
 price_range: "$$"
 amenities:
 
@@ -28,6 +28,10 @@ tags: ["edmonton", "mechanics"]
 active: true
 date_listed: "2026-08-20"
 reviews:
+  - name: "Davis Anderson"
+    rating: 5
+    comment: |
+      Jazz is my first choice for auto repair even though I live 30 minutes away and have other mechanics near me. They always have good communication and are very kind/informative. I find their prices to be fair as well. Thanks guys.
   - name: "Michael Suian"
     rating: 5
     comment: |
@@ -40,22 +44,18 @@ reviews:
       Whether it’s routine maintenance or a major repair, they always explain everything clearly and never recommend unnecessary work. Their professionalism, integrity, and attention to detail are second to none. 🙌
       
       After two decades of outstanding service, I can confidently say JassAuto is the best. If you’re looking for skilled, trustworthy mechanics who stand behind their work, look no further. Highly recommend! ⭐🚘🔧 Thank you for 20 years of amazing service! 😊
-  - name: "Andrew Moreland"
+  - name: "willow canda"
     rating: 5
     comment: |
-      Awesome shop with great mechanics. I brought my C5 corvette here a year ago to replace to harmonic balancer. They were able to swap that out with adding a bunch of other belts/fluids for cheaper than just the balancer at a different shop.
+      Came in for a second opinion and had a fantastic experience. Anthony gave top-notch customer service—he was kind, respectful, and took the time to answer all my questions. It's a wonderful small shop. I’ll absolutely be back and highly recommend them!
+  - name: "Zee"
+    rating: 5
+    comment: |
+      Great experience from start to finish. The team was super friendly, explained everything clearly, and made the whole experience comfortable and stress free. Fair prices and great service !!
       
-      Just brought my truck in for suspension parts and they had it all finished in a day also way cheaper than any other shop. Highly recommend!
-  - name: "Jon Leighton"
-    rating: 5
-    comment: |
-      My family and I have been using Jass for years. They are extremely honest and professional. They make recommendations and never do work that is not authorized but never let you drive off in an unsafe vehicle. Highly recommended.
+      I had a few extra questions along the way, and Anthony was amazing at taking the time to answer everything and make sure I understood. Thank you to the whole team.  I’m really glad I found this place.Highly recommend!!
   - name: "Josh"
     rating: 5
     comment: |
       Anthony is a great guy and great mechanic. This shop is honest and fair priced, they don’t lie about what the vehicle needs and are always happy to go above and beyond for customers. Highly recommend Jass Auto to anybody looking for a honest mechanic.
-  - name: "SK"
-    rating: 5
-    comment: |
-      Best Shop around by far. Wouldn’t take my vehicles anywhere else!
 ---

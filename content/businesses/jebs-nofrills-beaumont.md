@@ -24,21 +24,35 @@ photos:
   - "/photos/jebs-nofrills-beaumont-g1.jpg"
   - "/photos/jebs-nofrills-beaumont-g2.jpg"
 rating: 4.3
-review_count: 1214
+review_count: 1231
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "bulk-health"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Lacey Zills"
-    rating: 5
-    date: "2026-08-05"
+  - name: "Jennifer Nower"
+    rating: 2
     comment: |
-      No Frills is a great place to shop with a wide selection of products, great value, and a convenient way to save on everyday essentials. The staff are friendly and helpful, and it’s clear they work hard to provide a positive shopping experience for their customers. It’s wonderful to support a business that is also involved in giving back to the community. Highly recommend!
+      This is the second time that ordering online from No Frills has disappointed me. The first time I ordered green grapes and they were mush. You could tell that there was a temperature tamper. So I stopped ordering grapes… This time I ordered meat and specifically wrote in notes to check the expiration date! These pork chops expire in 5 hours. 🤢 What is wrong with management? Check your shelf life. You could be potentially poisoning your customers! Management needs to change. This is unacceptable.
+  - name: "Adetoyese Oyedun"
+    rating: 5
+    comment: |
+      Immaculate and organized store. I am happy to have this store close by as it compensates for not having a Real Canadian Superstore in Beaumont. The staff are very courteous and friendly. However, I don't like that only five items or less can use the self-checkout system. I will shop here more often.
+      
+      I am still impressed and updating stars to 5 now.
   - name: "Francois Grenier"
     rating: 5
-    date: "2026-06-22"
     comment: |
       Fresh products, big parking, clean place, friendly staff!
+  - name: "Lacey Zills"
+    rating: 5
+    comment: |
+      No Frills is a great place to shop with a wide selection of products, great value, and a convenient way to save on everyday essentials. The staff are friendly and helpful, and it’s clear they work hard to provide a positive shopping experience for their customers. It’s wonderful to support a business that is also involved in giving back to the community. Highly recommend!
+  - name: "Mukesh Kumar"
+    rating: 1
+    comment: |
+      Very disappointing experience. The staff have serious attitude and ego problems. During checkout, they literally threw my receipt on the counter after I paid, which felt very disrespectful.
+      
+      And one more thing—it’s 2026. Please upgrade your printer or POS system. If a customer asks for a reprint of the receipt, it shouldn’t be treated like an impossible task. Time to modernize your technology and improve your customer service.
 ---

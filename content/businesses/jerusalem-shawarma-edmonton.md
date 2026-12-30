@@ -20,7 +20,7 @@ hours:
   sunday: "10:00 AM–10:00 PM"
 photos: ["/photos/jerusalem-shawarma-edmonton-1.jpg", "/photos/jerusalem-shawarma-edmonton-2.jpg", "/photos/jerusalem-shawarma-edmonton-3.jpg"]
 rating: 4.9
-review_count: 11393
+review_count: 12896
 price_range: "$"
 amenities:
   - "Halal"
@@ -31,30 +31,30 @@ tags: ["edmonton", "shawarma", "halal"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Chad Peters"
+  - name: "Jacque Le (Jacque)"
     rating: 5
     comment: |
-      My taste buds are still saying thank you! I’ve been here now 3 times to make sure it wasn’t a one off. The servers here went above and beyond every time. Every dish I’ve tried so far is delicious. To end my meal I tried a dessert I’ve never tried before called Kunafa! I’m not sure what kind of magic is involved in making this, but WOW! Together with their top shelf coffee, this dessert surpassed my wildest expectations!
-  - name: "Karen Dron"
+      Incredible atmosphere with bright lightings. Very spacious and comfortable seating arrangement. One of the staffs (his name was Dera I think) was very friendly and offered our group complimentary tea and baklava before we even ordered anything. Very fast on the order, even though restaurant was crowded with orders. The wrap was amazing and full of flavors.
+      
+      10/10 recommended and would definitely go again.
+  - name: "Lara Alkhatib"
     rating: 5
     comment: |
-      Words cannot express the love I have in my belly!
-      I ordered the Chicken Shawarma Platter hoping I would have some leftover to take to lunch. I was mistaken as I have enough leftover for two meals.
-      I was warmly greeted with a cup of tea and some fresh baklava. This is almost a fast food restaurant so I wasn't expecting over and above hospitality.
-      I ordered my food to go as it was quite busy-limited seating due to renovations. The food was ready after my first bite of the delicious dessert. And food is an understatement!! 23 dollars all in for a heaping mound of rice, garlic potatoes and toum. Pita bread wrapped separately to dip in my silky smooth hummus (which had some kind of tamarind sauce on it which added to the flavour). A crisp salad to finish it off. I am a bit shocked as I feel for under 25 dollars this was highway robbery.
-      Thank you again for the great service and food.
-      Definitely a new favourite place to stop!
-  - name: "Shamas Iqbal"
+      We had such a wonderful experience at Jerusalem Shawarma! Rida and his Moroccan colleague Mohamad were incredibly welcoming, friendly, and full of positive energy. They made us feel right at home and truly made our visit special. Their hospitality and great attitude made all the difference. Thank you both for making our experience so enjoyable! We’ll definitely be back. Highly recommend! ❤️
+  - name: "Marianne Detka"
     rating: 5
     comment: |
-      Best shawarma in town!  I came to visit my Sister all the way from Surrey
-      I Try today Beef Rice plate . Beef was perfectly seasoned, juicy, and packed with flavor. The fresh vegetables, creamy garlic sauce, and soft pita made every bite amazing. The portions are generous, the prices are fair, and the staff are very  friendly. Highly recommended!
-  - name: "Swit Beeltah"
+      The staff are very friendly and kind, the food is fresh, hot and so delicious! They made us a special falafel plate with pickled vegetables, drizzled with hummus and tahini sauce and fresh parsley too! And they give you complementary tea and baclava for dessert! The service is amazing, especially Reda who kept bringing us the awesome tea!
+      We will be back real soon and will tell are family and friends about this great restaurant!
+  - name: "j l"
     rating: 5
     comment: |
-      Not just a meal here,it's a guest experience. Great service, friendly smile, and the flavors in each dish were perfectly balanced and fresh ingredients were used. We were greeted by Abo Elabd he served us baklava and tea he was very hospitable. Highly recommend 100/10. 😍😍😍
-  - name: "M W"
+      Huge portion and delicious. For me, I cannot finish at one go. I was warmly welcomed by Reda, a nice young gentleman, with delicious baklavas. They are so good as well cuz it’s not too sweet to me. All the staff are very kind and professional. The lady at cashier always gives me a good recommendation 👍
+  - name: "Munita love"
     rating: 5
     comment: |
-      This location as well as the downtown location provide absolutely beautiful food. We love the all meat dish which two can eat as it has so much items on the plate. The food is so vibrant in color, taste and textures. You will never be disappointed eating here. They take pride in their food. Delicious! Highly recommend.
+      ⭐⭐⭐⭐⭐ Amazing food and wonderful service!
+      We came here with our family and had such a great experience! The food was absolutely delicious, fresh, full of flavour, and the portions were very generous. Everything looked beautiful and tasted even better.
+      A special thank you to Odai, who was absolutely wonderful! He was friendly, welcoming, attentive, and made sure our family was well taken care of throughout our meal. His excellent service really made our experience extra special.
+      We truly enjoyed our time here and left very happy and full! ❤️ We will definitely be coming back and highly recommend this restaurant to anyone looking for delicious food and amazing hospitality. Thank you, Odai, for taking such great care of us! 🌟
 ---

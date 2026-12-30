@@ -20,7 +20,7 @@ hours:
   sunday: "11:00 AM–10:00 PM"
 photos: ["/photos/jerusalem-shawarma-downtown-1.jpg", "/photos/jerusalem-shawarma-downtown-2.jpg", "/photos/jerusalem-shawarma-downtown-3.jpg"]
 rating: 4.9
-review_count: 5649
+review_count: 6163
 price_range: "$$"
 amenities:
   - "Halal"
@@ -31,35 +31,35 @@ tags: ["edmonton", "lebanese", "halal"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Sadegh Pour-Ali"
+  - name: "Nebiyu Kedir"
     rating: 5
     comment: |
-      We had an amazing experience at Jerusalem Shawarma today! The food was delicious as always, but what made this visit unforgettable was the incredible kindness of the staff. When they found out it was my birthday, they surprised me with a complimentary cake, lit a candle, and all the staff gathered around to clap and celebrate with me. It was such a thoughtful and heartwarming gesture that turned an ordinary dinner into a beautiful memory. Thank you to the entire team for making my birthday so special. Your kindness and hospitality mean more than you know. I’ll definitely be back and highly recommend this place to everyone!
-  - name: "I SAREEN"
-    rating: 4
-    comment: |
-      🌯🍮 My first visit to Jerusalem Shawarma was for their kebab plate, which was delicious, but what really won me over were the desserts!
-      
-      After dinner, I couldn’t resist trying the Milk Cake and Caramel Custard Pudding, and both were absolutely amazing. 🤩 The Milk Cake was rich and flavorful, and the Caramel Custard Pudding was one of the best I’ve had. In fact, I’ve gone back several times since then just for dessert!
-      
-      The food, desserts, and service have always been great. The restaurant is usually quite busy, which speaks to its popularity, though it can get a little loud during peak hours. 😊
-      
-      Overall, a fantastic spot for a satisfying meal and some truly irresistible desserts!
-  - name: "Brian Ho"
+      I had an incredible experience at Jerusalem Shawarma Downtown. From the moment you walk in, the place feels warm, clean, and genuinely inviting, making it a great spot to sit down and enjoy a meal.
+      The food is outstanding—everything tastes fresh, well-seasoned, and generous in portion size. Pairing the meal with their tea was the perfect touch, adding to the comforting, authentic feel of the visit. What really sets this location apart, though, is the hospitality. The staff are welcoming, attentive, and make you feel right at home from start to finish. I will definitely be coming back!
+  - name: "Faye Wong"
     rating: 5
     comment: |
-      This was our first time at the downtown location (by MacEwan University and the Ice District)that has been open for a year now.  You can expect the same quality food, generous portions and menu choices you'd find at the other locations. You can also expect the sane attention to service with complimentary samples of tea and baklava.  We consider this a phenomenal option for a healthy meal at a reasonable price. If you like lamb... try their lamb chops which are absolutely amazing!
-  - name: "Yahaira Delgado"
+      Beyond expectation! Ayman is so friendly and serves us nice tea several times and the tea is really good ( black tea with ginger and brown sugar! ).  We ordered the royal kebab plate and the portion is stunningly generous and they were so fresh and tasty! I like everything! The yogurt and hummus is so delicious with anything! Even the baked potatoes are good! I like the pickles and veggies they are seasoned uniquely. And the hygiene of restaurant is superb and their kitchen is just in front of us and was fun to watch them cooking like a chef show.
+  - name: "K Wong"
     rating: 5
     comment: |
-      I love the food, the service, the music.
-      All is worth it, even coming while raining or snow, just I miss they to have the delicios dessert that is like a cheesecake covered in chocolate and pistachio 🥲 bring it back.
-      
-      The detail of giving tea and mint lime tea is always on point!
-      
-      Thank you all for your hard work and the love you put in food 🫶!
-  - name: "Nguyn Anh"
+      Our large family group had a fantastic dinner dining experience. The staff were  welcoming and helpful. Customer service with timely and professional, the food was hot, fresh, with very generous servings. The complimentary sweet tea was very nice, and we greatly enjoyed a family Shawarma platter, side of felafel and poutine, with baklava, milk cake & cheesecake for dessert. Everything was delicious! The restaurant is clean and orderly. The waitress in the dining room is very friendly, attentive and a great hostess. Thank you to the entire restaurant staff :)
+  - name: "Farah Dar"
     rating: 5
     comment: |
-      I was going to this restaurant yesterday! As a Vietnamese, this restaurant is really good! Everything from the food, services and employees is really excellent! I am not here to be flattery ! Because I am just a customer to pay my money to have a service here. However, it is really worth with your money because you will receive more what you give. I recommended Ya akhee whose name is Yaseen. He is really kind and serves me and my friends considerately! I swear you will not regret if Yaseen serves your meal in this restaurant! From Vietnam with love 🇻🇳❤️. Oh btw! You can also be served with free tea! It is really delicious and tasty ! And It is all free! So you don’t have to be worried too much !!!!
+      We visited Jerusalem Shawarma (Downtown Edmonton) and had a great experience. While waiting to order, the staff served us tea, which was such a warm and welcoming touch.
+      
+      We ordered the Meat Lovers Platter along with a few ground lamb skewers, and everything was exceptionally good. The skewers were extremely delicious—perfectly seasoned and cooked. The rice, potatoes, salad, garlic sauce, and hummus were all full of flavour. The only small downside was that the pita bread was a bit cold.
+      
+      Overall, the food was excellent, the seating was comfortable, and the environment felt nice and inviting.
+  - name: "Travel Bilash"
+    rating: 5
+    comment: |
+      We were visiting Edmonton briefly before our flight and decided to stop for lunch at Jerusalem Shawarma after seeing their strong Google reviews. It didn’t disappoint — in fact, we were very happy with both the food and the service.
+      
+      The staff offered us free tea, which was a lovely bonus. When we realised the tea already had sugar, they kindly prepared a fresh sugar‑free black tea without hesitation. That small gesture showed how willing they were to go above and beyond. We also received free sweet treats, which made the experience even more special.
+      
+      Coming from London, we’ve never had this level of thoughtful service in any kebab restaurant. The food itself was excellent, the prices very reasonable, and the portion sizes were so generous that I couldn’t finish mine.
+      
+      Absolutely brilliant — highly recommended for anyone who enjoys kebab, shawarma, or similar dishes. Well done to all the staff, and thank you😊👌👍🏼
 ---

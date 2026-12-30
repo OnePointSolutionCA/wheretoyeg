@@ -6,7 +6,7 @@ subcategory: "middle-eastern"
 neighborhood: "Windermere"
 address: "1297 Windermere Way SW, Edmonton, AB T6W 2P3"
 rating: 4.9
-review_count: 4876
+review_count: 5358
 tier: "featured"
 phone: "(587) 400-9088"
 website: "https://jerusalem-edmonton.com/"
@@ -14,26 +14,28 @@ google_maps: "https://maps.google.com/?cid=1580366940526119811&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/jerusalem-shawarma-windermere.jpg"
 reviews:
-  - name: "Erin"
+  - name: "debbie darnel"
     rating: 5
     comment: |
-      Fathi was incredibly friendly and provided excellent service from start to finish, making us feel very welcome! The food was delicious with great portions, and the atmosphere was bright and enjoyable. We will definitely visit again soon!
-  - name: "Meg Diaz"
+      Great food! We love coming to Jerusalem Shawarma in Windermere, whether we’re dining in or ordering takeout. The food is always delicious, and the hospitality is wonderful. When you dine in, they offer complimentary tea and baklava, which are absolutely delicious and such a nice touch! Definitely one of our favourite spots. Highly recommend!
+      Shoutout to Ben for being so attentive and bringing us tea and baklava ! Great service
+  - name: "jonathan castillo"
     rating: 5
     comment: |
-      This branch at Windermere has been a favorite for quite some time. We keep coming back for the food—good value for money and tastes really good! When you visit, you order diner style and you get to see them prepare your meal through glass windows. Service is really warm. Ben was friendly and as we ended our meal, he served us green tea and baklava. It is always a good experience eating here!
-  - name: "Zaraara"
+      Great restaurant! Greeted by friendly staff, with tea and a sweet. I’ve ordered here many times, and have also eaten in. Lots of seating for 2-4ppl as well as seating for larger groups. Place is always clean and tidy, food is always great, the atmosphere and decor very authentic. I’ve been through when they have the brunch buffet, it’s always busy and the food looks fantastic.
+  - name: "Kyla Stotski"
     rating: 5
     comment: |
-      I had a great experience here! The shawarma was absolutely delicious, fresh, and full of flavor. The gentleman who offered tea and baklava was incredibly kind and welcoming, which made the visit even more enjoyable. The hospitality was outstanding, and the food was excellent. I will definitely be coming back. Highly recommended!
-  - name: "Dante Okazaki"
+      This place is one of the best places for portion, Service and good quality!
+      Mohammad was super nice and he is so polite! I’ve gone here once before and I will continue to keep coming!!
+  - name: "MZTWEET11 Bird"
     rating: 5
     comment: |
-      Amazing food, every time! Restaurant is clean, cozy and the staff is very friendly even being absolutely busy behind the counter.
-  - name: "Bonnie Park"
+      I love it! Very generous serving and consistent always fresh. Ben is amazing, friendly and the lady who serving free baklava for dessert she’s very nice. You feel that you are welcome to this restaurant. Good job team windermere!!!
+  - name: "milana"
     rating: 5
     comment: |
-      Amazing portions! One plate feeds two of us. The flavors are so good. DELICIOUS. THANKS SO MUCH for the amazing tea as well. Ben was awesome.
+      AWESOME experience at Jerusalem shawarma Windermere, we both got the lamb kebab plate, and I had food leftover to take home! Great portions, great flavour, and great service, it is just a little hot inside. While eating we received some hot green tea from Palestine (delicious tea by the way) and a complimentary baklava!!
 hours:
   monday: "10:00 AM–10:00 PM"
   tuesday: "10:00 AM–10:00 PM"

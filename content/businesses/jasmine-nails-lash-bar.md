@@ -23,7 +23,7 @@ hours:
 photos:
   - "/photos/jasmine-nails-lash-bar-g1.jpg"
 rating: 4.4
-review_count: 182
+review_count: 186
 price_range: "$$$"
 amenities:
   - "Wheelchair Accessible"
@@ -31,14 +31,23 @@ tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Tesslyn Tennille Noble"
+  - name: "Olivia Monkiewicz"
     rating: 5
-    date: "2025-06-10"
     comment: |
-      I've been going to Jasmine Nails for over a year now, and Atifa has been my go-to nail tech. She’s fantastic – not only do we get along great, but she always exceeds my expectations with her work. The salon itself is clean, spacious, and well-lit, which adds to the overall experience.The staff are friendly and efficient, ensuring you get exactly what you're looking for. Every visit has been a great experience!
+      Love this place best nail salon I’ve been to yet. They try their best to get the shape perfect and it really makes the nails look exceptional. The attention to detail makes all the difference.
+  - name: "Pj Janhsen"
+    rating: 5
+    comment: |
+      Sweet Chloe was super amazing. Very quiet yet super gentle. She fixed another salons mistake and as you can see turned out the most beautiful set. I am going back for sure.
+  - name: "Rina Burnell"
+    rating: 5
+    comment: |
+      My go to place for lashes!!
+      I’m yet to try their nail services, but I decided to get my lashes done as I needed a last minute set for an event, and they were the only place I could find with availability and reasonable pricing. Since then, it’s become my regular spot because the work is clean, precise, and fast! No sticky’s or poor application! The retention is also sooo good. I think the price is very reasonable for the time that they last.
+      The staff are also all very sweet.
+      Highly recommend!!
   - name: "Ksenia Koetilova"
     rating: 5
-    date: "2025-05-26"
     comment: |
       Diana did an amazing job with my pedicure with regular polish and manicure with gel polish and a chrome add-on.
       My feet feel as light as a feather again and my nails are completely ready for spring and are sparkling like magic!
@@ -46,27 +55,11 @@ reviews:
       Thanks a lot for the great care.
       P.s.
       The gel polish holds on perfectly, even 4 weeks later and while doing all the house chores.
-  - name: "Nicole Hegarty"
-    rating: 5
-    date: "2025-07-20"
+  - name: "Jaclyn Bell"
+    rating: 1
     comment: |
-      I visited the spa for the first time this Friday. The receptionist listened to my concerns when booking and took notes. She good at her job.
+      I had my legs and bikini line waxed. The aesthetician did not communicate about how much hair to remove for the bikini wax as most aestheticians do. The leg waxing technique used caused a lot of hair to break rather than pull out, so much of the hair grew back much faster than it should have. The worst part was that the aesthetician pulled my skin up in one spot while waxing, causing it to significantly bruise and significant pain which continued for hours after the appointment. She tried to finish that area later on during the appointment, running her hands along the bruised area and quietly examining it. She did not apologize or acknowledge what had happened. I was also left completely naked from the waist down for my entire appointment with no towel provided for modesty. After the appointment, the aesthetician spoke to the receptionist in a language that was not English to inform her of the price to charge me, which I believe was slightly higher than listed online.
       
-      I had my nails and toes done by Ada. I told Ada I need her to be as gentle as possible. My real nails are long and thin. I didn’t want them damaged from the drill. Ada was very nice and extremely accommodating. I paid extra as she took longer with me, which I appreciated.
-      
-      She did such a lovely service. My nails still look very natural, thin, and feel good. I will continue to go to this spa and see Ada.
-      
-      Ada is talented and she is also a very nice person. I felt comfortable and I felt she listened to all my concerns.
-      
-      I was looking at other customers nails and I can say everyone at the spa was sweet and is talented. I love this place!
-  - name: "Kristopher Maharaj"
-    rating: 5
-    date: "2025-10-21"
-    comment: |
-      An excellent place for a Mani/Pedi. They have other services as well. But I got the Spa Pedicure and Regular Manicure. Both were phenomenal. Great atmosphere and you can have a drink while getting the services done.
-  - name: "Vanessa Vuong"
-    rating: 5
-    date: "2026-04-09"
-    comment: |
-      I get my lashes done with Atifa. She is always so quick and the sets come out perfect every time without fail. The lashes look full, opens up your eyes, and the retention lasts weeks. She is so kind and always makes me laugh during our appointments, it’s like going for a gossip session with an old friend! Definitely book your appointments with Atifa :)
+      Other notes: The receptionist seemed uncomfortable when I arrived, as she whispered “bikini wax” to me to confirm why I was there; then seemed unsure of how to ask me to clean myself prior to the waxing.
+      The aesthetician also tried to sell me on getting a pedicure while I was there.
 ---

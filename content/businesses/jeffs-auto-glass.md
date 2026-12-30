@@ -21,7 +21,7 @@ hours:
 photos:
   - "/photos/jeffs-auto-glass-2.jpg"
 rating: 4.8
-review_count: 473
+review_count: 498
 price_range: "$$"
 amenities:
 
@@ -29,29 +29,35 @@ tags: ["edmonton", "windshield"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Dmytro Kosolap"
+  - name: "Vladimir Kostjurecko"
+    rating: 1
+    comment: |
+      I am very disappointed with the service at this shop. I expected them to be professionals, but unfortunately, that was not the case.
+      
+      I left my vehicle with them to have the windshield replaced. However, while waiting, I watched the entire process on the security camera in the waiting room. The workers did not use a small step ladder to access the vehicle. Instead, they climbed onto it wearing dirty work boots, stepping directly on the door sills and plastic trim, scratching and dirtying them with their boots.
+      
+      Nothing inside the vehicle was covered or protected during the installation.
+      
+      This is completely unprofessional and unacceptable. I expected much better care and respect for my vehicle. I would not recommend this shop based on my experience.
+  - name: "Tay Hourihan"
     rating: 5
     comment: |
-      I recently got the windshield replaced on my SUV at Jeff's Auto Glass, and I couldn't be happier with the service.
-      First of all, their customer service is top-notch. Karen was incredibly helpful, professional, and answered all my questions right away. The price they quoted me was by far the best in town, and true to their word, there were absolutely no hidden fees or surprise shop supplies added at the end.
-      The installation itself was very fast—they had the car ready exactly when promised. The quality of the new windshield is excellent, and the installation work is flawless.
-      I've already shared their contact info with a coworker of mine, and he is also planning to visit them soon for a windshield replacement.
-      Highly recommend them to anyone in the Edmonton area looking for quality work at a fair price. I will definitely be back if I ever need auto glass service again!
-  - name: "Joynab solaiman"
+      I just had my sunroof replaced here and from beginning to end, they made the whole process simple. They were quick to get me a quote for both options and booking was easy. When I dropped my vehicle off, they were even quicker than anticipated to complete the work. And they did a good job at the cleanup of the remainder of the glass. Customer service was all around great.
+  - name: "Peter Moody"
     rating: 5
     comment: |
-      Excellent service at Jeff Auto! Very welcoming staff, great workmanship, and a very reasonable price. We are extremely happy with the windshield repair and would definitely recommend them. ⭐⭐⭐⭐⭐
-  - name: "Ingrid Homeniuk"
+      Jeffs is awesome. Good pricing and phenomenal service. They went over and beyond on our last windshield.  We drive an hour to see them, local guys can't compete. As I waited I saw other customers receive fantastic service and all were repeat customers.
+  - name: "Roth Kousol"
     rating: 5
     comment: |
-      Consistent stellar customer service in all interactions. Competitive pricing and high quality work. 5 well earned stars. Thanks so much! Highly recommend!
-  - name: "Shayne Krueger"
-    rating: 5
+      It’s not the price that impressed me—it’s the service. I had my car windshield replaced by them, and one day while cleaning it, I noticed a crack in a hidden spot on the glass. I went back to them to have it checked out. That same afternoon, the owner contacted me directly and said they would replace it under warranty. I was blown away not only by their commitment to their materials and workmanship, but also by their dedication to customer satisfaction.
+  - name: "Stephen Wright"
+    rating: 1
     comment: |
-      Well ever since I did reviews on Vehicle glass replacements I’ve been going to Jeff’s. A couple of windshields and a couple of side windows and with 100% satisfaction. Just can’t get over there low prices and there great staff, so friendly and always keep you updated on how things are going. If you wait there they have comfy lounge chairs and a great place next door to grab a bite to eat.
-      I send all my friends there. To some it all up you will never find a better place for price and Quality!!!!
-  - name: "Mackenzie Brimacombe"
-    rating: 5
-    comment: |
-      Brought my car in for a replacement windshield after calling 6 places and Jeffs being the best priced. From the moment I entered everyone was very friendly and helpful. They have a spacious waiting area I was able to work remotely in as well. I'd definitely recommend Jeffs for all your glass work needs!
+      First. Ordered passenger front window glass from them. Its the wrong tint.
+      Second. Brought the car in for replacement. They didn't clean the broken glass from inside the door. It rattles every time. Told me the regulator is broken and they can't install the window properly.
+      Three. They unplugged power for both front and back passenger door so they did not lock, have any lights, or any window operations. And said "all done!" I even had to back my car out of their shop for them (can't drive manual transmission in reverse I guess)
+      Four. I had to bring my car back for them to plug the power back into the doors. I said when making the appointment I may be back after hours to retrieve my car and have a second key. They are closed the next day for remembrance day. When Karen called me to say it was finished I told her again I would not be there before they close but have a second key. 4:45 Karen calls me again to say they are locking my car inside the shop (and it won't be available for two days.) 5 minutes later I called and call went to Voice-mail, no answer. I left a vm once again saying not to lock my dlcar up as I need it. Tried calling again. No answer. Later i take an uber to see if my car is outside and nooe, it's locked up inside their shop.
+      So basically, I paid full price for a (now) week long ordeal and now I am forced to pay for a taxi/uber to get around for 2 days until they are open to pick up my car and the paperwork i need inside of it. Beyond Extremely frustrating.
+      Apparently they finish at 4:45 so don't bother calling after that because you're gonna be speaking to a voice-mail machine.
 ---

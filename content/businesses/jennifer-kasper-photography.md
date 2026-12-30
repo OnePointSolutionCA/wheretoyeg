@@ -13,6 +13,14 @@ google_maps: "https://maps.google.com/?cid=4290822019455064257&g_mp=Cidnb29nbGUu
 photos:
   - "/images/businesses/jennifer-kasper-photography.jpg"
 reviews:
+  - name: "Kady Dibben"
+    rating: 5
+    comment: |
+      Jennifer and Amy were absolutely amazing! From the moment they arrived, they were so friendly, organized, and easy to be around. They were incredibly efficient but never made us feel rushed, which was so important on our wedding day. We actually felt like we got to enjoy our day instead of constantly worrying about getting photos done.
+      
+      They had so many great ideas and knew exactly how to get the best shots, while also catching all the little candid moments that we probably wouldn’t have even noticed. They were so good with our family, wedding party, and guests and made everyone feel comfortable.
+      
+      We honestly couldn’t have asked for a better photography team. They were fun, professional, relaxed, and just genuinely great people to have there with us. We are so excited to see all the photos and will definitely recommend Jennifer and Amy to anyone looking for wedding photographers!❤️
   - name: "Heather Jennings"
     rating: 5
     comment: |
@@ -37,16 +45,12 @@ reviews:
     rating: 5
     comment: |
       Jenn is an absolutely incredible photographer. From the moment we met her, we knew she was the right photographer for us. Her communication throughout the entire process was seamless and my husband and I felt SO comfortable around her right from the start. When we got our engagement photos back, we were in love with her work and couldn’t wait to see how our wedding photos would turn out. At our wedding, Jenn was so kind and considerate when we were running a bit behind schedule. She stayed later than she was booked for and she was happy to do so to ensure she got the best photos. I can’t say enough great things about Jenn - don’t hesitate to book her if you’re looking for stunning photos and a great experience all around. You won't find anyone better!! :)
-  - name: "Mariah Duncan"
-    rating: 5
-    comment: |
-      Jennifer has been taking our photos from engagement all the way to family photos. We get pictures done with her every year and she always does amazing job! She is quick and great with kids. Highly recommend.
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
   sunday: "Open 24 hours"
 ---
