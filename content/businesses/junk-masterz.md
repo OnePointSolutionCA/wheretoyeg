@@ -13,47 +13,40 @@ google_maps_url: "https://maps.google.com/?cid=4598373770214475085&g_mp=Cidnb29n
 latitude: 53.641946
 longitude: -113.465240
 hours:
-  monday: "7:00 AM–8:00 PM"
-  tuesday: "7:00 AM–8:00 PM"
-  wednesday: "7:00 AM–8:00 PM"
-  thursday: "7:00 AM–8:00 PM"
-  friday: "7:00 AM–8:00 PM"
-  saturday: "7:00 AM–8:00 PM"
-  sunday: "7:00 AM–8:00 PM"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
+  sunday: "Open 24 hours"
 photos: []
 rating: 5.0
-review_count: 407
+review_count: 449
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "junk-removal"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Marissa Nociar"
+  - name: "Kaden Deniz"
     rating: 5
-    date: "2026-08-27"
     comment: |
-      I had an AMAZING experience with junk Masterz. Would highly recommend to anyone and will be using them again in the future.  They were super friendly, informative and quick. I had sent a photo that didn’t show the true volume (by accident) and they were incredibly accommodating and able to complete the task still.
-      
-      Overall an outstanding company and Adam is a delight to work with. Cannot recommend him enough.
-  - name: "Samuel B"
+      Excellent service from Junk Masterz. The team was professional, respectful, and completely transparent about the price before starting. They worked quickly, handled everything carefully, and made the entire process stress-free. Fair pricing and reliable service—I would definitely recommend them. Here’s some before and after of the work they did.
+  - name: "Nelma Grant"
     rating: 5
-    date: "2026-07-17"
     comment: |
-      Great pair of brothers That take pride in their work. They did a really good job at picking up my junk and took a few extra items at no cost really appreciated for their work.
-  - name: "manpreet kaur"
+      I had a great experience with their service! I needed to get rid of my tv’s and they made the whole process so easy. They showed up right on time, no waiting around, no hassle at all. I was also really impressed with how simple and high-tech their payment system was. Everything went smoothly from start to finish. It’s so nice to deal with people who are reliable and make things stress-free. I would definitely use their service again and highly recommend them!
+  - name: "Lorraine Cameron"
     rating: 5
-    date: "2026-07-29"
     comment: |
-      I had a great experience with this  junk masterz!! Their prices are very affordable, and the customer service was excellent. The team was friendly, professional, and efficient. I really appreciate their quick service and reasonable pricing. I would definitely recommend them to anyone looking for reliable and affordable junk removal services!
-  - name: "Lori Cameron"
+      Junk Masterz were awesome, very efficient, super friendly and helpful. Very respectful whilst in your home. They kept going until the job was done and as fast as they could. I would use and recommend them again.
+  - name: "Cassandra Latvala (Cassie)"
     rating: 5
-    date: "2026-01-08"
     comment: |
-      Two lovely men came yesterday to help haul away so much garbage and misc items from our rental property. They were efficient, understanding and hardworking. They dug right in eventhough the garbage was buried in the snow and cleaned up the best we could see. We really appreciated their good communication and fast service. I recommend them 100%
-  - name: "Shone Virata"
+      These guys were awesome! Very friendly and they got everything out of my house, yard and driveway so fast, and were flexible to work with me for schedule changes and were very clear about pricing! Will be using them again and highly recommend!
+  - name: "Connie"
     rating: 5
-    date: "2026-07-16"
     comment: |
-      Excellent service from start to finish! Booking was quick and easy, they arrived exactly on time, and the entire process was fast and hassle-free. The team was professional, friendly, and took great care when removing everything. I highly recommend them to anyone looking for reliable junk removal. I wouldn't hesitate to use them again!
+      Junk Masterz showed up on time, to my place, to remove lots of junk from my basement. Adam walked me through everything, from booking my appointment to completing their job for me. Very reasonably priced. Their work was also fast paced. I really appreciated that they were able to deal with my old insulation and mattress, among lots of other junk. So very pleased with everything, and highly recommend. Very professional service. Thank you so very much!  Will definitely call them again for future junk removal 😌
 ---

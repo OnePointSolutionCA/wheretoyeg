@@ -6,7 +6,7 @@ subcategory: "cuts-styling"
 neighborhood: "Spruce Grove"
 address: "420 King St, Spruce Grove, AB T7X 2C6"
 rating: 4.7
-review_count: 109
+review_count: 112
 tier: "featured"
 phone: "(587) 461-0159"
 website: "http://www.johnkenneth.ca/"
@@ -33,12 +33,6 @@ reviews:
       When it was dry, i was honest that i wasn't happy with the color but paid and tipped anyways because she was pleasant and it was awkward. She suggested i text her if it was too dark after washing it a few time, but i don't have faith that she has the knowledge to fix it.
       
       By far, the WORST salon experience i have ever had.
-  - name: "Sarah-Kate Bergmuller"
-    rating: 5
-    comment: |
-      Brooklyn is awesome. She cuts both me and my husband's hair and it always turns out great!
-      
-      Also, if you have really long hair, and are scared of having a bunch chopped off (iykyk), she listens and will give you the exact amount removed that you requested.
   - name: "Matthew Baranieski"
     rating: 5
     comment: |
@@ -47,6 +41,12 @@ reviews:
       I will definitely keep going here.
       
       Some of the work they do in the pictures
+  - name: "Sarah-Kate Bergmuller"
+    rating: 5
+    comment: |
+      Brooklyn is awesome. She cuts both me and my husband's hair and it always turns out great!
+      
+      Also, if you have really long hair, and are scared of having a bunch chopped off (iykyk), she listens and will give you the exact amount removed that you requested.
   - name: "Miranda Wensel"
     rating: 4
     comment: |

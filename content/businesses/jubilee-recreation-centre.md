@@ -15,8 +15,8 @@ longitude: -113.210523
 photos:
   - "/photos/jubilee-recreation-centre-g1.jpg"
   - "/photos/jubilee-recreation-centre-g2.jpg"
-rating: 4.2
-review_count: 117
+rating: 4.3
+review_count: 124
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "outdoor"]
@@ -25,22 +25,22 @@ date_listed: "2026-10-02"
 reviews:
   - name: "Noah Goodz"
     rating: 4
-    date: "2026-07-30"
     comment: |
       New renovations are cool. Benches are tight and close to each other. Reff room is very small
+  - name: "Christine Raw"
+    rating: 5
+    comment: |
+      Nice rebuild! Arena is warm.
+  - name: "Sam Jackel"
+    rating: 5
+    comment: |
+      Very nice arena, lovely bathrooms. Clean and new, inside and out. Wish there was an option to have heaters on while watching hockey games.
   - name: "Adam Behiels"
     rating: 5
-    date: "2026-03-07"
     comment: |
       Nice Reno, got tables overlooking the rink with power, lots of space in the lobby and a multi-purpose room you can rent.
-  - name: "David Moore"
-    rating: 5
-    date: "2026-04-12"
+  - name: "Sean whelan"
+    rating: 2
     comment: |
-      Was a nice place to watch some hockey. Friendly staff and was nice and clean
-  - name: "Sue H (Suzy ESUA)"
-    rating: 4
-    date: "2026-05-16"
-    comment: |
-      It's old but still adequately fitted with a great cook confection.
+      decent arena in the fort, but STILL under renovations after a many months and parking is and issue.  the heat wasn't turned on either so pretty cold even with a packed playoff crowd.
 ---

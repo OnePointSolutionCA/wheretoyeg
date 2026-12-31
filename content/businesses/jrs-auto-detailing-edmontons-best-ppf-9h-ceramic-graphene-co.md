@@ -23,7 +23,7 @@ photos:
   - "/photos/jrs-auto-detailing-edmontons-best-ppf-9h-ceramic-graphene-co-3.jpg"
   - "/photos/jrs-auto-detailing-edmontons-best-ppf-9h-ceramic-graphene-co-g3.jpg"
 rating: 4.9
-review_count: 1171
+review_count: 1180
 price_range: "$$"
 amenities:
 
@@ -35,6 +35,21 @@ reviews:
     rating: 5
     comment: |
       I had the triple ceramic coating as well as paint protection on the front hood and headlights. JRs did a great job the staff were very professional. This was my first time getting this service for one of my new vehicles a F150 XLT. I will definitely return and recommend JRs
+  - name: "Alwin Todoc"
+    rating: 1
+    comment: |
+      I am  posting this only to make other customers aware of my experience.
+      
+      Three years ago, JR'S Auto Detailing installed 3M paint protection film on my vehicle. My hood bug deflector was already installed before the film application. When I recently removed the bug deflector because it was starting to come off, I discovered damage to the hood paint underneath.
+      
+      The damage appears consistent with a blade cutting into the paint while the film was being trimmed during installation. This issue remained hidden for years because it was covered by the bug deflector.
+      
+      I have included photos of the damage for reference. I am not expecting it to covered the cost of re-paiting as the work was completed three years ago. My purpose in sharing this is simply to inform other customers and encourage them to inspect the quality of the installation work on their vehicles
+  - name: "Stephen Taylor"
+    rating: 5
+    comment: |
+      Took my Ram 1500 to JR’S for a graphen coating and power polish and I tell you I couldn’t be more happy.
+      JR’s staff are amazing in what they do as well as making sure every detail is professionally done. Could not be more happy in the way my truck turned out and would definitely recommend JR’S auto detailing to my friends and family. Amazing job.
   - name: "Mike Morton"
     rating: 5
     comment: |
@@ -47,16 +62,4 @@ reviews:
       JR and his staff were amazing from start to finish. They were easy to work with and responded promptly to any questions/need for clarification. I was never pushed or hurried to make a decision as they understood the services inquired was a lot of money. This is the second vehicle we have had ppf’d by JR and it turned out beautifully. This recent visit was for a full vehicle ppf and by far the most reasonable price wise as well. I am also confident that if there was anything that required a redo after the film set, he would honor his word.
       
       If you are contemplating getting ppf or wrapping done and unsure who to consider, please pay them a visit. JR is approachable and friendly.
-  - name: "Logan Irvine"
-    rating: 5
-    comment: |
-      I recently had my 2026 Ford Explorer ceramic coated at JR’s Auto Detailing, and I’m extremely impressed with the results. The team was professional, knowledgeable, and took the time to explain the coating process and aftercare.
-      
-      My Explorer came back looking better than new, with incredible gloss and a smooth finish. The attention to detail and quality of workmanship really stood out. It’s clear they take pride in their work and care about customer satisfaction.
-      
-      If you’re considering ceramic coating or detailing services, I highly recommend JR’s Auto Detailing. Great service, excellent results, and a fantastic experience from start to finish!
-  - name: "Aman Al"
-    rating: 5
-    comment: |
-      I had my PPF and ceramic coating done, JR and his crew not only did a phenomenal job but also exceeded my expectation. Their level of workmanship and professionalism is truly impressive. Once again, thank you for doing such an amazing job.
 ---

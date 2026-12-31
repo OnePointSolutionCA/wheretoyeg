@@ -18,38 +18,36 @@ hours:
   wednesday: "9:00 AM–6:00 PM"
   thursday: "9:00 AM–6:00 PM"
   friday: "9:00 AM–6:00 PM"
-  saturday: "10:00 AM–5:00 PM"
+  saturday: "10:00 AM–6:00 PM"
   sunday: "Closed"
 photos:
   - "/photos/jks-tire-and-lube-g1.jpg"
   - "/photos/jks-tire-and-lube-g2.jpg"
-rating: 4.4
-review_count: 94
+rating: 4.2
+review_count: 117
 amenities: []
 tags: ["edmonton", "oil-change"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Imranullah wafa"
-    rating: 5
-    date: "2026-04-27"
+  - name: "Troy Salai"
+    rating: 1
     comment: |
-      I had an excellent experience at JK’S Tire and Lube. Honestly, their service is better than many bigger tire and lube shops I have visited before. The team is very friendly, respectful, and honest, and they really care about the customer instead of just trying to sell unnecessary services.
-      
-      Their prices are affordable, the service is fast and professional, and they explain things clearly. You can feel that they are customer-focused and genuinely want to help. For tires, lube, and general vehicle service, I highly recommend this place. Exceptional service, honest people, and great value.
-  - name: "Omar Ismail"
+      Absolutely terrible service. I needed 4 new tires.m, While they were being installed he mentioned i should change out my brakes. Fast forward 2 weeks and I started changing my brake pads. Every single lug nut was over torque to the point that my impact wouldn't break them loose. I brought my car back to the shop to simply have them loosen them as they were the ones who tightened them. They refused to do anything unless I payed them. I explained that they were the ones who installed the tires and over torqued them. They said they wouldn't help unless I paid. Absolutely terrible service, do not recomend at all.
+  - name: "Jennifer Jorgensen"
     rating: 5
-    date: "2025-04-03"
     comment: |
-      Absolutely amazing establishment. Great prices and customer service. Gave me an INSANE deal on these tires. $350 for 4 Pirelli scorpion plus 3 A/S tires in mint condition. That has to be the best deal I have ever seen on tires. Will come back again, and definitely will recommend them to all my friends and family.
-  - name: "Lexi"
+      An update to my previous G Review, as Ive had to go back to their shop for two well used valve stem replacements after getting new winter tires this season. They have gotten me in quickly for this service and I'm appreciative of that. Highly recommend if youre getting new tires and it's been a long while since you've had your stems replaced to ask them to do it while they've got your vehicle in.
+  - name: "Jon Tim"
+    rating: 1
+    comment: |
+      Very bad place the owner and his relatives work there; they lack sufficient experience and prioritize money above all else. On three separate occasions, they damaged the tire pressure sensors and denied responsibility, forcing me to spend more money elsewhere to fix the issue. I will never return there, and I do not recommend the place to anyone.
+  - name: "Anne P"
     rating: 5
-    date: "2026-07-14"
     comment: |
-      The boys did a good job, fast and efficient.Nice shop very nice guys did my tire change in 15 min
-  - name: "Katherine Luknowsky"
-    rating: 5
-    date: "2026-05-20"
+      It was a great experience! The staff were very accommodating, and everyone was friendly and welcoming. The prices are reasonable, too. I’ll definitely be coming back for any of my tire needs. Thank you, guys, for the excellent service!
+  - name: "King J"
+    rating: 1
     comment: |
-      These guys quoted us half what another garage did for the same work. Really exceptional honest people and good at their work. Highly recommend.
+      Beware! Do Not Waste your time with these guys. There is a person who said that these guys are not honest, it is true. They are not honest. They display one price for tires on Facebook marketplace, and promise the same price. When you get to the shop, the same tires, they change the prices to very high one. And they remove the Facebook ad so you can not alert other buyers, or tell the truth about them. Do not trust them, they are dishonest just like those people who posted before here said. They waste your time to drive all that far only to try to trick you. The listed tires for 370, they changed to 520. The same tires, and I even showed him the Facebook add and msgs that we spoke and agreed with them.  I have the proof if you want to see.
 ---

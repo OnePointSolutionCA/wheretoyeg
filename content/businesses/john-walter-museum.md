@@ -24,38 +24,31 @@ photos:
   - "/photos/john-walter-museum-g1.jpg"
   - "/photos/john-walter-museum-g2.jpg"
 rating: 4.6
-review_count: 114
+review_count: 122
 amenities:
   - "Family Friendly"
 tags: ["edmonton", "museums"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Francisco Cuarenta"
+    rating: 5
+    comment: |
+      Stopped by the John Walter Museum again last week and it's still one of those spots I keep bringing out-of-town guests to see. The log cabins are tucked right along the river valley and the view down toward the Low Level Bridge is honestly worth the trip alone. A volunteer docent walked us through the history of the ferry crossing and Walter's role in early Edmonton, super knowledgeable and clearly loves the subject. Parking by Rafters Landing was easy to find even on a weekend afternoon. It's a small museum so you won't need more than 45 minutes, but it's free and gives real insight into how this city actually started.
   - name: "Lino fli"
     rating: 5
-    date: "2026-08-09"
     comment: |
       Took the kids here on a Sunday morning and honestly it was such a pleasant surprise for a museum that sits right inside a historic house. The staff were incredibly welcoming and seemed genuinely happy to have little ones running around asking questions. My two loved the old medical equipment displays and kept pointing things out to each other, which is always a good sign when you have restless seven and nine year olds. Easy parking nearby and the whole visit was done in about two hours, perfect for a family that likes to keep moving.
-  - name: "kim ga"
+  - name: "Sudasi Mowar"
     rating: 5
-    date: "2024-10-17"
     comment: |
-      The museum is surrounded by many trees and is located next to the parking lot. There are some historical houses here, along with infromation boards. People can take a tour during opening hours to learn about the lives of the past owners.
-      
-      We were here in the autumn. Although some of the leaves had fallen, the surrounding environment was very beautiful, making it a great spot for taking pictures.
-  - name: "instaMek Support B"
-    rating: 4
-    date: "2026-03-24"
-    comment: |
-      A wonderful glimpse into local history! The John Walter Museum beautifully preserves the story of early settlers and offers a peaceful, educational experience. The buildings and exhibits are well maintained, and the atmosphere really takes you back in time.
-  - name: "D Lavallee"
+      Took my colleague here on a whim after a meeting nearby and we ended up staying way longer than planned. Parking was easy to find right out front, which is always a relief downtown. The exhibits on early Edmonton settlers were way more interesting than I expected, and the staff member at the front desk gave us a quick rundown of what not to miss, which really helped. It wasn't crowded at all on a weekday afternoon, so we could take our time at each display without feeling rushed. Definitely one of those underrated spots we'll be recommending to friends for a cheap, solid weekend outing.
+  - name: "hggfhjhtgu"
     rating: 5
-    date: "2025-05-21"
     comment: |
-      This is the first time visiting the John Walter Museum and area since moving to Edmonton 7+ years ago. I am glad that I could take some time, and enjoy walking through some of Edmonton's original historical sites on a sunny winter's day. Once the Museum opens up I would definitely take in a tour so I can learn about some history of Edmonton through John Walter in the past. I greatly appreciate the effort people have put into helping preserve these historical landmarks.
-  - name: "Tina G"
+      Stopped by on a Sunday morning when it was nearly empty, which made it easy to get clean shots of the exhibits without people wandering into frame. The lighting in the main hall is surprisingly good for photography, soft and even, no harsh glare off the display cases. One of the staff members noticed my camera and pointed out a few angles and lesser known pieces I would have otherwise walked right past. Parking out front was free and plentiful that early, so overall a relaxed and well worth the visit for anyone into museums or photography.
+  - name: "Christena Cole"
     rating: 5
-    date: "2016-08-17"
     comment: |
-      We had a great family day.  Volunteers were knowledgeable and friendly.  Kids loved making  real lemonade and picking the fresh mint (not always offered).
+      Took the kids to the John Walter Museum Saturday afternoon and it ended up being the perfect low key outing for a couple hours. The staff member giving tours was great with the kids, patient with all their questions about the old houses and how people lived back then. There's free parking right by the site which made unloading the stroller so much easier. It's a small, quiet spot with a lot of character, and both kids were still talking about the old photographs on the drive home.
 ---

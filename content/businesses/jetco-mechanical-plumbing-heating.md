@@ -11,16 +11,16 @@ phone: "(780) 451-2732"
 website: "https://jetcomechanical.com/hot-water-tank-replacement-edmonton/?utm_source=GBPlisting&utm_medium=organic"
 google_maps_url: "https://maps.google.com/?cid=8133262733175854144&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
   sunday: "Open 24 hours"
 photos: ["/photos/jetco-mechanical-plumbing-heating-1.jpg", "/photos/jetco-mechanical-plumbing-heating-2.jpg", "/photos/jetco-mechanical-plumbing-heating-3.jpg"]
 rating: 4.9
-review_count: 236
+review_count: 248
 price_range: "$$"
 amenities:
 
@@ -28,30 +28,28 @@ tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "Mark McCormack"
+  - name: "S H"
     rating: 5
     comment: |
-      Johnny was personable and easy to chat with while he worked and quickly fixed my sink and toilet. These guys have big hearts and do their best to go up and above. My place was a mess due to a 138 day hungerstrike I am on but he worked around it and still finished the job quickly, cleanly and throughly. Give him a promotion!
-  - name: "Tami Weber"
+      At 4:30 pm I discovered our hot water tank decided to stop working. Called around and few places that advertised as 24/7 service to be told since we still have water to the house that doesn’t count as an emergency and I have to call them the next day to find out when is going to be their next availability. Called Jetco, and spoke with Jordan. He was very happy and pleasant to help me to come out and replace my hot water tank. He provided an excellent and professional service. He made the stressful situation easy to navigate. I would highly recommend Jetco Mechanical.
+  - name: "Luis Walsh"
     rating: 5
     comment: |
-      Johnny changed out the hot water system at the  Sunset Grill restaurant today. He was very friendly, professional and considerate. Johnny ensured that all areas of the business could run as smoothly as possible while he completed the refit. When he finished the area he worked in was very clean and everything was back in its proper place. Thank you again Johnny. Your effort and considerate manner were appreciated.
-  - name: "John Olson"
+      Jordan from Jetco was awesome with the work he completed. He was very knowledgeable, personable, efficient and cared about the little details with his work. I had to get a service valve replaced in short notice to restore my hot water and Jetco was able to complete it in the same day. Would highly recommend.
+  - name: "Gina Paron"
     rating: 5
     comment: |
-      Worked performed by Matthew M was amazing. He knows his stuff, highly recommend.
-      Straight shooter, gets to the bottom of the issue.
-      He was able to contact navien and get me almost my entire unit covered under warranty (thank you to navien too, for going above and beyond). Had Matthew install soft water system while he was at my place. Nice install, neat & tidy, and work area cleaned up.
-  - name: "Diane Simpson"
+      Johnny visited our home to inspect a leak from our bathroom faucet. He was able to diagnose the issue quickly and offered several options for how to proceed. He was extremely knowledgable as well as honest about choices and prices. He also had some time left in the service call so he helped us out with reassembling our humidifier on the furnace. He was very patient with questions and gave a lot of great advice for maintaining our plumbing over the long term. I was also very impressed with the preciseness and thoroughness of his after-visit notes that were shared with me. A super friendly and personable individual! Based on our experience with Johnny, we will definitely contact Jetco again for any of our plumbing needs.
+  - name: "Jim Henry"
     rating: 5
     comment: |
-      Jetco was the sub trade on our Renovation. We reached out to their service department when unexpectedly water appeared at the base of our toilet. We also wanted to move the garburator.
+      Our very old furnace died one evening two weeks ago. I called Jetco who had installed a new water heater for us in 2025, Jetco dispatched Matthew, their on-call tech for that evening, he managed to get it up and running. My wife and I knew the old furnace was well past its life expectancy so contacted Jetco about a replacement. The service co-ordinator Ruairi Gallagher contacted me, he went over the options for the size of house that we have and provided a quote, which we were happy with. He sent Matthew out to do the measurements and answer any questions regarding the install and the options that we had requested. On the date for the install the techs Matthew and Gage arrived right on time, they did a great job, were conscientious and professional. The furnace is humming along nicely, it's a huge leap from what was in there before. We couldn’t be happier. Thank you, Matthew, Gage, Ruairi, and Jetco!
+  - name: "Jack Mo"
+    rating: 5
+    comment: |
+      Johnny Shanks came to our home at Cavanagh to flush our tankless water heater. He was on time, polite, professional, and very knowledgeable. He took the time to explain each step of the process and answered all our questions.
       
-      Meeting Johnny was a pleasure. He was extremely knowledgable and made sure nothing had been missed. He went above and beyond in ensuring the problem was solved. He worked efficiently and explained in detail what needed to be done.
+      We’ve had several Jetco employees come to service our home, and every one of them has been excellent. We truly appreciate the outstanding service and professionalism.
       
-      I would definitely reach out to Jetco (Johnny Shanks) if I ever need a service technician in the future. Johnny is very professional and ensures that he’s focussed on providing superior workmanship
-  - name: "Andrew Canterbury"
-    rating: 5
-    comment: |
-      Great crew all around.  Johnny Shanks is very conscientious and detailed with his knowledge about all the systems in the home.  Matt redid my AC, he was awesome too.  Would highly recommend Jetco.
+      Thank you, Jetco, and especially Johnny, for a job well done!
 ---

@@ -19,12 +19,12 @@ hours:
   thursday: "11:00 AM–9:00 PM"
   friday: "11:00 AM–9:00 PM"
   saturday: "11:00 AM–9:00 PM"
-  sunday: "Closed"
+  sunday: "12:00 PM–8:00 PM"
 photos:
   - "/photos/js-donair-g1.jpg"
   - "/photos/js-donair-g2.jpg"
 rating: 4.5
-review_count: 302
+review_count: 314
 price_range: "$"
 amenities:
   - "Dine-In"
@@ -35,20 +35,28 @@ tags: ["edmonton", "shawarma"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Nena P."
+  - name: "Ron Jackson"
+    rating: 3
+    comment: |
+      Ordered donair pizza. Tbh I thought it would have donair sauce on it but it doesn’t all it has is some donair meat with little pizza sauce and plenty cheese. It’s lacking flavour. Doesn’t taste bad but that’s because it doesn’t have much flavour.
+  - name: "Brian A"
+    rating: 3
+    comment: |
+      Always a pleasure dealing with the lady inside! Unfortunately I'm not sure what happened to the tzatziki and sweet sauces for the donairs. Tonight, the tzatziki was so sour and the sweet sauce also had some sourness to it. The worst sauces we've had for donairs. The meat itself is still decent. Honestly used to love coming here.  Hadn't been back in quite some time because the taste wasnt as good as it used to be. And now it'll probably be another few years until we try it again. So unfortunate. We used to eat here once or twice a week years ago.
+  - name: "Ruth"
     rating: 5
-    date: "2026-04-10"
     comment: |
-      Fresh ingredients. Fries are excellent. Had a regular donair and it was delicious. The sauces are really good as well. Only reason I didn't give 5 stars on atmosphere is because it is lacking in esthetics, older tables and chairs. Blank walls.
-  - name: "Doulton Hutchinson"
-    rating: 5
-    date: "2025-09-19"
+      The Jumbo was huge!! Way bigger than I expected but it tasted so good. The staff was really friendly. They have an amazing tzaziki i would try on my donair next time. Next time I know to order just the super though.
+  - name: "Adam"
+    rating: 3
     comment: |
-      Had a fantastic HUGE! SPICY!!! Bonaire Poutine prepared by Prezy.
-      Thank you so much for a Fantastic first visit!
-  - name: "Peter Moody"
-    rating: 4
-    date: "2023-03-14"
+      First time eating a donair outside of Edmonton. Pushed my lunch back to the end of the day and had to get a donair right away. I couldn't wait till I was back in Edmonton. J's was about 2 mins away and had good reviews. Shop is very clean and presentable, lone staff member was very friendly and she answered all my questions and built a well crafted donair. Price was fair, the regular donair was slightly lower than of a jumbo in Edmonton and was bigger than most jumbos in Edmonton. I noticed that my donair meat was already cut and stored in a warming tray and was steamed before being built. Not common but I've had decent steamed donairs before but prefer a quick fry on a flat grill. Donair flavour was good and spicy, sweet sauce was generous and tasty. Only other sauce option was tzatziki. Again, built well and generously packed with long strips of meat. The overall experience was really good but I have to say that something needs to be done about the overcooking of the donair meat on the rotisserie spit. The meat was dry as shoe leather, lost most of its beautiful brown complexion and obviously overcooked. No amount of steaming could have saved this poor donair. Was only able to handle about half of this and tossed the rest. Sure this may have been an off day considering the mainly great reviews, I'm willing to try this place out again if I'm in the area.
+  - name: "Martin Smith"
+    rating: 1
     comment: |
-      Got a regular donair 2 person combo.  Dined in.  Place was clean.  Donair was good, though should have asked for less sweet sauce as I am not a donair pro and it was messy to eat.  Just a random drive by eating.
+      Came just over year ago forgot to write a review. One word, horrible. Bad donair, meat was so dry and unflavourful. Staff was racist towards chinese people and conspiracies about covid and such.
+      
+      Many mentions of the lady who works here, I want to clairfy that the person working there at the time was a guy acting in this way.
+      
+      To reply to the owner: what can I say a bad donair sticks in the mind...
 ---

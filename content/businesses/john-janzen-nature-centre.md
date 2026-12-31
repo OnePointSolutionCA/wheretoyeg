@@ -9,16 +9,16 @@ address: "7000 143 St NW"
 neighborhood: "West Edmonton"
 google_maps_url: "https://maps.google.com/?q=John%20Janzen%20Nature%20Centre%20Edmonton"
 hours:
-  monday: "9:00 AM - 5:00 PM"
-  tuesday: "9:00 AM - 5:00 PM"
-  wednesday: "9:00 AM - 5:00 PM"
-  thursday: "9:00 AM - 5:00 PM"
-  friday: "9:00 AM - 5:00 PM"
-  saturday: "10:00 AM - 5:00 PM"
-  sunday: "10:00 AM - 5:00 PM"
+  monday: "9:00 AM–4:00 PM"
+  tuesday: "9:00 AM–4:00 PM"
+  wednesday: "9:00 AM–4:00 PM"
+  thursday: "9:00 AM–4:00 PM"
+  friday: "Closed"
+  saturday: "9:00 AM–4:00 PM"
+  sunday: "9:00 AM–4:00 PM"
 photos: ["/photos/john-janzen-nature-centre-1.jpg", "/photos/john-janzen-nature-centre-2.jpg", "/photos/john-janzen-nature-centre-3.jpg"]
-rating: 4.5
-review_count: 153
+rating: 4.6
+review_count: 172
 price_range: "$"
 amenities:
   - "Family Friendly"
@@ -29,24 +29,24 @@ tags: ["nature", "kids", "family-friendly", "river-valley", "free"]
 active: true
 date_listed: "2026-08-18"
 reviews:
-  - name: "Hugo Clark"
+  - name: "Farhan Mohamed"
     rating: 5
     comment: |
-      Brought my golden retriever here a couple of weeks ago hoping to find some trails around the area, and while the nature centre itself is a museum that doesn't allow dogs inside, the surrounding grounds were a nice spot for a quick walk. The staff member out front was super friendly and actually pointed us toward a nearby path along the creek that we would have missed otherwise. We ended up spending way more time outside than planned, and my dog was absolutely losing her mind over all the smells from the adjacent natural area. Really a gem tucked into the river valley, and I'll definitely be back to check out the indoor exhibits on my next visit without the pup.
-  - name: "Bailey C"
+      Stopped by last Saturday afternoon with my partner and honestly didn't expect much, but the taxidermy displays upstairs are genuinely well done, especially the beaver lodge cutaway showing the whole underwater entrance. Parking was easy, plenty of free spots right by the trail entrance, which isn't always the case at Edmonton attractions. The staff member at the front desk walked us through the live animal room and pointed out the porcupine's feeding schedule, that kind of small detail makes a visit. It's not huge, so don't expect a full afternoon, but it's clean, well organized, and connects nicely to the river valley trails outside if you want to extend the trip. We'll definitely swing by again next time we're in the area, it's a solid stop for the price of admission.
+  - name: "M ayub Yaseen"
     rating: 5
     comment: |
-      Visited here with a friend and her toddler recently. He had a blast in the nature playroom which is a unique take on an indoor playground. He could have stayed all day and not been bored! The little gift shop is cute, and the staff are knowledgeable. There’s also a gallery as well as a rooftop garden! Plus it’s close to Fort Edmonton and the river. Makes for a nice day, summer or winter.
-  - name: "Julia Araujo"
+      Stopped by on Friday evening with the kids after work and the taxidermy displays and little aquarium sections kept both of them entertained way longer than I expected. The staff at the front desk were friendly and pointed us straight to the nature trails out back, which made for a nice quick loop before closing. Parking was easy and free right next to the building, which is always a relief when you've got two tired kids in tow. It's a small spot but perfect for a quick after work family outing, and we'll definitely be back.
+  - name: "hggfhjhtgu"
     rating: 5
     comment: |
-      Nice little nature centre next to the Fort Edmonton Park. A lot of things for kids to see and learn. They also have live bees that kids can see and read about their story. There is a playground area with the nature theme built in for kids to play. A great place for a play date or birthday parties. They have multi-function rooms for rent as birthday party spaces. Lovely experience. Would recommend!
-  - name: "Molly Chen"
+      Went last Saturday afternoon while visiting family in Edmonton and really didn't expect to spend two hours at a nature centre museum. The taxidermy displays and exhibits on local wildlife were way more detailed than I thought they'd be, and my kids loved the hands on touch tables. One of the staff members took the time to explain the beaver exhibit to us even though we clearly weren't locals, which made the whole visit feel more personal. Parking was easy and free, and honestly as someone from out of province I'd tell anyone coming through Edmonton to make a stop here.
+  - name: "Sara Moraleshk"
     rating: 5
     comment: |
-      The John Janzen Nature Centre in Edmonton is an outstanding choice for a birthday bash! With interactive exhibits and trails, it's a venue that brings the joy of the great outdoors into a party setting. The kids had a blast exploring and learning, making the birthday celebration both fun-filled and educational. Highly recommend for a unique and memorable event!
-  - name: "Cassandra Bigstone"
+      Took my kids back here on a random weekday afternoon a couple weeks ago and the place was practically empty, which made the hands-on exhibits way more relaxing to go through. The taxidermy displays on the local wildlife are still the highlight for me after all these years, and the staff at the front desk were happy to point out which trails connect to the centre if you want to walk it off afterward. Parking right out front is free and never an issue, even on a nicer day when the trails get busier. It is a small museum so do not expect to spend hours there, but for the price and the walk along the ravine after, it is one of my go to spots to bring visitors from out of town.
+  - name: "S Sarkar"
     rating: 5
     comment: |
-      I recently booked a birthday party for my 5 year old with the “Fairy tale & Folk lore” theme. We had an absolute blast! The staff were very seamless to communicate with, the space was spacious, clean & set up with different activities to keep the kids entertained. We had a generous amount of time between being outside & inside, and the play areas were fun for all. I highly recommend booking John Janzen for a birthday party. :)
+      Visited the John Janzen Nature Centre a few days ago while up from BC and it was such a nice surprise, way more interactive than I expected for a small museum. My kids loved the live animal displays and the taxidermy exhibits explaining the local ecosystem, and one of the staff members took extra time walking us through the beaver pond setup out back. Parking right at the centre was free and easy, which was a relief after fighting for spots downtown all week. Honestly a great low key stop if you want something educational but not too touristy, we'll definitely swing by again next time we're in Edmonton.
 ---

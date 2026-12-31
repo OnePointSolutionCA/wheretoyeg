@@ -19,8 +19,8 @@ hours:
   saturday: "5:00 AM–10:00 PM"
   sunday: "5:00 AM–10:00 PM"
 photos: ["/photos/junk-king-edmonton-1.jpg", "/photos/junk-king-edmonton-2.jpg", "/photos/junk-king-edmonton-3.jpg"]
-rating: 5
-review_count: 147
+rating: 4.9
+review_count: 157
 price_range: "$$"
 amenities:
 
@@ -40,16 +40,16 @@ reviews:
       I had an excellent experience with the Junk King team!
       Jason and Matt were incredibly professional, and friendly throughout the entire process. They took great care when removing the cabinets and wood from the garage walls, making sure everything was handled safely. They were efficient, fast, careful, and clearly experienced in what they do.
       Thank you, Jason and Matt, for your amazing work! I would absolutely recommend Junk King to anyone looking for a professional and reliable team.
-  - name: "M M"
+  - name: "Ella McEvoy"
     rating: 5
     comment: |
-      WONDERFUL EXPERIENCE. If I could give them 6 stars, I would. Fast, friendly, skilled craftsmen took my large dilapidated shed away in record time. HIGHEST RECOMMEND.
+      Jason and his coworker arrived on time to give me an estimate. Luckily, they had enough room to take my junk at that time without scheduling an appointment. They were very polite, accommodating, and even helped move a piece of furniture from one end of the yard to the garage. I would highly recommend this team as they definitely made my day!
+  - name: "Pam Meaver"
+    rating: 5
+    comment: |
+      Jason and Matt were amazing. I have been tasked with removing about 60 years of memories, junk and donations. Two very difficult and heavy pieces presented a challenge and they both proved to be exceptional at the logistics of moving them up a steep set of basement stairs, all the while keeping their pleasant attitude. They worked so hard, were courteous, kind , helpful and professional. If I could give more stars I would!
   - name: "Maria"
     rating: 5
     comment: |
       Jason and his staff did a great job of clearing out the junk from my son's basement.  Then a few weeks later delivered a new mattress from my friend's condo to my son's  place and removed the old mattress.  They are very efficient,  reply to you promptly and are very competitively price.  I am very satisfied.
-  - name: "Simon Bennett"
-    rating: 5
-    comment: |
-      The representative from junk king was able to respond quickly to our needs with only one days notice on a holiday. Found them to be very accommodating, professional with fair pricing. Would Highly recommend.
 ---

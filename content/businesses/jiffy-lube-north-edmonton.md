@@ -23,36 +23,36 @@ hours:
 photos:
   - "/photos/jiffy-lube-north-edmonton-g1.jpg"
   - "/photos/jiffy-lube-north-edmonton-g2.jpg"
-rating: 4.5
-review_count: 195
+rating: 4.6
+review_count: 230
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "oil-change"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Xyrex Reyes"
+  - name: "Nessren Yehia"
     rating: 5
-    date: "2026-06-09"
     comment: |
-      Great service by :Andrew, Kyle & Jerome 👍 i love ❤️ the quick, fast & efficient service. Will come back again on my next oil change. Well done ✅ boys!
-  - name: "Breyanna Fraser"
-    rating: 5
-    date: "2026-03-18"
-    comment: |
-      I had such a great experience getting my oil change here! It was sooo quick and easy, which honestly made my whole day better. The technician was super knowledgeable and explained everything clearly, which I really appreciated.
+      I’ve been coming to this location for years, and the service has always been exceptional! Everyone is so kind, friendly, honest, and genuinely goes above and beyond to provide excellent customer service.
       
-      And bonus points because they complimented my car… instant 10/10 from me 🥰
+      During my most recent visit, Gerard Skyle was absolutely amazing and provided outstanding service. I truly appreciate the level of care and professionalism from the entire team.
       
-      Amazing service all around, and I’ll definitely be coming back!
-  - name: "Dwayne McDonald"
+      I highly recommend this location!
+  - name: "Steven Kisby"
     rating: 5
-    date: "2026-05-25"
     comment: |
-      This team is very professional and courteous.   They have never pressured me to get other work done, only advise when I ask.  I will not go anywhere else for any vehicle oil service.
-  - name: "Emily Roddis"
+      Great respectable business. Shop does not have its employees pressure customers. Was great to hear what issues my car had and if they actually req work to be done or if it could wait. Gerald was the tech that I dealt with. Great guy, even cleaned a large mouse nest out of my cabin air filter. If you want honest advice with great service, this is the spot.
+  - name: "barry budgell"
+    rating: 4
+    comment: |
+      The staff here are very welcoming and dont try to push up sales. They listened to what I wanted and did exactly what I asked for. For once a quick lube shop that doesn't push added sales. In and out in under 10 min. Thanks for the great service
+  - name: "Stephane Maalwa"
     rating: 5
-    date: "2026-05-02"
     comment: |
-      Went in for an oil change this morning and Kyle helped us out, he was so informative and had such a chipper attitude. it was very refreshing to see someone put so much care into their job. Will definitely going back to see kyle at jiffy lube
+      This is my go to spot for oil changes, Gerard who helped me today was amazing. Any questions I had, he had an answer. Andrew, who was working under the vehicle was fast and efficient as well!
+  - name: "Kenneth Triumbari"
+    rating: 5
+    comment: |
+      Great service nice people did all the extras even rinsed off the bottom has different choices of oils and filters one of the best oil shop places I've ever been too  very good pricing too only 180 for an amsoil change wicked price 110 percent would recommend
 ---

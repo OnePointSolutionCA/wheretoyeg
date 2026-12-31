@@ -21,7 +21,7 @@ hours:
   sunday: "10:00 AM–10:00 PM"
 photos: ["/photos/jerusalem-shawarma-1.jpg", "/photos/jerusalem-shawarma-2.jpg", "/photos/jerusalem-shawarma-3.jpg"]
 rating: 4.9
-review_count: 24340
+review_count: 24341
 price_range: "$$"
 amenities:
   - "Halal"

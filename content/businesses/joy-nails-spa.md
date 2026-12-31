@@ -23,7 +23,7 @@ hours:
 photos:
   - "/photos/joy-nails-spa-g1.jpg"
 rating: 4.8
-review_count: 486
+review_count: 646
 price_range: "$$$"
 amenities:
   - "Family Friendly"
@@ -32,38 +32,33 @@ tags: ["edmonton", "gel"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Nicole Collyer"
+  - name: "Maja Petrovic"
     rating: 5
-    date: "2026-09-04"
     comment: |
-      I came on a whim and they made time for me within 10 minutes. I had a beautifully done design of a dragonfly; Mandy’s nail art is incredible. I feel better about me after my appointment.
+      This salon was beautiful, clean, and had the nicest, kindest workers. My pedicure was done by Lee and he was so gentle, gave the best foot massage ever, and paid so much attention to detail making sure everything was perfectly spick and span. Prices were very reasonable especially for the services done. I will definitely be returning and I recommend to everyone.
+  - name: "Tia Wood"
+    rating: 5
+    comment: |
+      Such a friendly and welcoming environment! They made my son’s very first pedicure such a great experience, and he’s already excited to go back again! ❤️
       
-      Thank you for your service, I will be back.
-  - name: "Ashley Ferguson"
-    rating: 5
-    date: "2026-06-11"
-    comment: |
-      I went here for the first time today and I’m so glad I stopped in. The salon is super clean and everyone here was so friendly and helpful!
-      They definitely love what they do and do such an amazing job too.
-      They were also very open and upfront about any additional costs that services might include. I’ve definitely been a victim of hidden costs and surprises at the register so I really appreciated this.
-      I’ll definitely be coming back!
-  - name: "Simona Chalifoux"
-    rating: 5
-    date: "2026-02-24"
-    comment: |
-      As a mom and a teacher, my life is crazy busy. This place is right near my home and is an oasis wherever I go. They provide the best service I’ve ever experienced and I’m so happy so have this gem in my neighborhood! Couldn’t recommend more!
-  - name: "Annie MacDonald"
-    rating: 5
-    date: "2026-06-07"
-    comment: |
-      What a fantastic experience we had here!  This evening my daughters and I walked in for manicures and pedicures. We were met with only smiles and accommodations. My girls were treated so well.
-      I especially the way that the staff members checked in with me to make sure that my girls were getting the nails and designs that they wanted, but also the ones that I approved of. So grateful!
-      Nina was wonderful and so sweet to me.
+      My sister absolutely loves her nails as well! As for me, my stylist made me feel incredibly comfortable and confident throughout the entire appointment. She continuously checked in to make sure I was happy with everything, and when I mentioned something didn’t look quite right, she fixed it without hesitation or making me feel like I was being a bother.
       
-      I would recommend this location if you’re looking to enjoy some time with your kids and have them treated so well. They sipped juice and visited with each other while I finished up my pedicure. Thank you so much Joy Nails!! We can’t wait to come back!
-  - name: "Starlight Wisdom"
+      That kind of customer service goes a long way! Everyone deserves to feel comfortable, heard, and beautiful when they leave. We all left happy, and we will definitely be back! 💕
+  - name: "Nicole Rivera"
     rating: 5
-    date: "2026-08-30"
     comment: |
-      I had an amazing time. My mom and I felt comfortable. Very welcoming atmosphere. Very passionate workers who pays attention to every detail. They are very patient in the art they do. Nothing felt rush. Everything felt authentic.  Nails are beautiful plus the massage chairs are a bonus. Felt like a million bucks walking out. Thanks Lindsey for taking care of me and thank you to the other staff members for all the good energy and craft that you have created. I recommend Joy Nails & Spa to everyone.  Will come again. Thank you very much.
+      This was my first time visiting this nail salon, and I must say, I had such a wonderful experience! From the moment I walked in, I felt welcomed by the warm and relaxing ambience. Everyone was so friendly, always smiling, and genuinely kind, which made the atmosphere even more inviting.
+      
+      What I appreciated the most was how attentive they were and how they took the time to listen to exactly what I wanted. They made sure I felt comfortable and that I was happy with the results.
+      
+      First impressions mean everything, and this salon definitely left a great one! It's refreshing to find a place where the staff are not only talented but also genuinely care about their customers. I will definitely be coming back and would highly recommend this salon to anyone looking for great service and a welcoming atmosphere! 💅💕
+  - name: "Megin Chirnside"
+    rating: 5
+    comment: |
+      Absolutely amazing experience! The prices are great, and this was honestly the most thorough pedicure I’ve ever had! The salon is very clean and welcoming, with beautiful new massage chairs. The staff are so kind, friendly, and attentive. Nina did an incredible job, and I have little nails to work with and they got all the festive details. I couldn’t be happier with my little toes. Highly recommend!
+  - name: "Megan Roter"
+    rating: 5
+    comment: |
+      Mandy just did nails for me with designs and they are beautiful! She was efficient while also doing amazing quality, and she is so kind and sweet!
+      I also got a pedicure here before a recent trip and they did a great job then too.
 ---

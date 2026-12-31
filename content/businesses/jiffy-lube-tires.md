@@ -6,7 +6,7 @@ subcategory: "oil-change"
 neighborhood: "Beaumont"
 address: "6308 50 St, Beaumont, AB T4X 0B6"
 rating: 4.4
-review_count: 131
+review_count: 133
 tier: "featured"
 phone: "(780) 929-1610"
 website: "https://jiffylubeservice.ca/locations/beaumont/jiffy-beaumont/?utm_source=google&utm_medium=gmb&utm_content=1101"
@@ -14,30 +14,26 @@ google_maps: "https://maps.google.com/?cid=12998885134698458384&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/jiffy-lube-tires.jpg"
 reviews:
+  - name: "Harv Grewal"
+    rating: 5
+    comment: |
+      Great experience at Jiffy Lube in Beaumont. The staff were friendly, straightforward, and got me in and out quickly without any pushy upselling. Smooth, reliable service from start to finish, and I'll definitely be coming back here.
+  - name: "Shane"
+    rating: 1
+    comment: |
+      Far be it to call myself funny but the staff couldn't joke with me about the price when I was quoted the price for a simple oil change...I nearly fell over. And I commented in hindsight my comment was a little off base but the staff run me down and 2 members of the started berating me...needless to say I left without service from jiffy.  I went to the competition and was given great service and for $33  less than jiffy quoted. Think twice before you take your investment to this place
   - name: "Harsimrat Pandher"
     rating: 5
     comment: |
       Got my car's tyres filled with air today huge thanks to Puneet, who was fantastic! Quick, precise, and made sure every tyre was at the right pressure without me having to ask twice. Really appreciate the attention to detail. Harshpreet was also great such a friendly guy, made the whole experience pleasant too. Good team overall, but Puneet's service really stood out.
-  - name: "Jeffrey Mclellan"
+  - name: "Calvin Patterson"
     rating: 5
     comment: |
-      I take my work trucks here, and they've always done a good job. One of my cube vans had a transmission leak, and the owner of this location personally got involved to make sure the leak was fixed, and my transmission had enough fluid. The leak persisted, and I brought it back and they tried a different O-ring and it worked. No more leak. The owner was there to help when I brought it back. Great service!
-  - name: "Steven Justus"
-    rating: 1
-    comment: |
-      Went in for an oil and filter change. Folks were very nice and very quick. Paid and left and about 10 minutes later had an oil pressure light come on. I checked the oil and it still showed full. Went back to ask if they could take a look. They checked the oil, saw that it was full, and told me to see a mechanic. I asked if they were sure they used the correct filter and they assured me they did. They did not check under the vehicle. They did not offer to check the sensor. They did not offer to check the filter.
-      
-      I left nd went to a competitor in town and asked them to look at it. They checked for leaks, checked the level, then asked if I wanted them to check the filter. I said yes. They removed the filter cover and found the filter improperly installed. When the filter was installed they didn’t line up the pin on the end of the filter and it sheared off and was impeding the flow. They replaced the filter for me and everything was back to normal.
-      
-      Terrible service. Untrained and/or lazy workers. Do not recommend.
-  - name: "Dale"
+      Showed up with stuck on oil filter that was all mangled. They were able to get it off quickly. And they went above and beyond and replaced a bunch of broken push clips in the underbody splash shield. Definitely recommend.
+  - name: "Davvy"
     rating: 5
     comment: |
-      I get my oil and small mechanicals done here.  Professional and quick.  Prices seem fair.
-  - name: "Matt Baker"
-    rating: 5
-    comment: |
-      Good service, quick tire swap while my oil is getting changed, I went over to the mcdonalds next door and by the time we are done, the car is ready!
+      I went for an oil change , great service by the manager Puneet  and the co worker. Excellent guys working.
 hours:
   monday: "9:00 AM–6:00 PM"
   tuesday: "9:00 AM–6:00 PM"

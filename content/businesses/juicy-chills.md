@@ -33,24 +33,28 @@ tags: ["edmonton", "juice-bar"]
 active: true
 date_listed: "2026-08-30"
 reviews:
-  - name: "Mona VanKhade"
+  - name: "Dhan Kaur"
     rating: 5
     comment: |
-      So delicious had to go there 2 days in a row! I ordered the sugarcane juice and grill sandwich 🥪 . Both were tasty. Sandwich 🥪 was well priced. Good quality. 20oz Sugarcane juice is a bit pricey at $13 but I'm still a fan
-  - name: "Rajbir Singh Chopra"
-    rating: 1
+      Good service from navneet. She was very respectful. We drank sugar can juice and the Indian style of the drink was excellent. We would come here again and we recommend it too.
+  - name: "Parul jain"
+    rating: 5
     comment: |
-      I wish I could give negative million. I am a doordash driver and earlier today around 4-5pm I went to this store to pick up 2 orders for the same customer. Later the customer gives me a call and says that a milkshake is missing out of the 2 orders delivered to him. After 15 minutes of waiting at the store for that order, the man working there missed the milkshake. On top of that, the WHOLE blame went on me instead of the one who made the mistake and the payment I supposed receive for delivering those orders was not paid. If there is a camera PLEASE verify that there was no milkshake given to me. My time, gas was all wasted. Tell me, is this fair, taking advantage of the innocent????!!
+      Yesterday I stopped by and ordered the Apple & Pink juice, and I was honestly impressed! It tasted incredibly fresh, healthy, and full of natural flavor. I couldn't believe how good it was.
+      
+      It truly felt like every penny was worth it. I'll definitely be coming back for another one!
   - name: "Aryan Sandhu"
     rating: 5
     comment: |
       Jass always serves fresh, delicious juices with a smile. She is friendly, welcoming, and provides excellent customer service every time. Her positive attitude and attention to detail make every visit enjoyable. If you’re at Juicy Chill, ask for Jass—you’ll get great service and an amazing drink. Highly recommended!
-  - name: "Albert"
-    rating: 5
-    comment: |
-      I've been here once, but I can tell you I will be here again. When I wasn't sure what to order, this boy named Harshal with a very warm and welcoming personality helped to pick my order by giving me the most ordered juice, Sugar cane and Jungle juice. 5 star experience and I will be coming back.
   - name: "Abrar Islam"
     rating: 5
     comment: |
       Came across this spot randomly and decided to try the fresh sugar cane juice. Was pleasantly surprised by the different taste it has. They add Himalayan salt, ginger and mint. It doesn't taste too sweet and the flavour just works really well in my opinion. Nice cool beverage for the summer and I'll definitely be getting it again!
+  - name: "tanvi mahajan"
+    rating: 4
+    comment: |
+      We heard advertisement of this place on radio and decided to try their fresh juice. It reminded me of India..juice was fresh, made with fresh fruits in front of me. My husband tried their milk badam and it was really good too. Paneer wrap was good too. Excellent customer by Kamal and lakhwinder
+      
+      Only negative is i think prices are little high
 ---

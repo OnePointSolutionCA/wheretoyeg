@@ -6,7 +6,7 @@ subcategory: "pizza"
 neighborhood: "Edmonton"
 address: "7301 101 Ave NW, Edmonton, AB T6A 0H9"
 rating: 4.7
-review_count: 109
+review_count: 133
 tier: "featured"
 phone: "(780) 456-1266"
 website: "https://www.jomaaspizzacapilano.ca/"
@@ -14,6 +14,16 @@ google_maps: "https://maps.google.com/?cid=15380148244587180040&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/jomaas-pizza-and-donair-capilano.jpg"
 reviews:
+  - name: "Lady V1rgo"
+    rating: 5
+    comment: |
+      After seeing Facebook Ads, I decided to stop in, as I was craving for pizza. I parked at a different lot and walked my way over. The service was quick and efficient. The pizza was made fresh. The toppings was more than what other well name Pizza places like Pizza Hut, Boston Pizza, etc would offer. The cheese was in good ratio with the pizza crust fresh and crispy. I was unable to finish the 2 for 1 pizza specials. The next day, I placed the pizza in an air fryer and it was delicious. Shall be returning.
+  - name: "Ahmed Marzouk"
+    rating: 5
+    comment: |
+      Great food, great prices and very friendly people. Highly recommended!
+      
+      Ordered the chicken rice bowl and chicken pizza, taste great as usual!
   - name: "Will Leo"
     rating: 5
     comment: |
@@ -22,39 +32,22 @@ reviews:
       My first visit was for a super Donaire that literally gave me two full meals and fed me for an entire day. Delicious flavors and fresh vegetables!
       The following day I decided to try their baked lasagna and I was able to have them add hot peppers under the cheese before baking. it really was fantastic! The pizza reviews look really great so I would like to try that out next. Definitely go. Check them out if you get the chance. Their donairs knock it out of the park compared to some of your more typical chain restaurants.
       All  beef donair meat and deliciously seasoned for flavors. I recommend. Yum!
-  - name: "YEGHalalFoodie"
-    rating: 5
-    comment: |
-      Great selection of Pizzas, Donair, Fried Chicken and many more appetizers and side dishes including breaded shrimp, Donair rolls, wings. They have also newly launched their rice bowls.
-      Surprisingly very clean place which is rare for a takeout pizza/fast food place here in Edmonton
-  - name: "A N M MISTA UDDIN KHAN"
-    rating: 5
-    comment: |
-      I ordered a customized pizza from Jomaa's Pizza & Donair Capilano and it turned out amazing. The toppings were fresh, generous, and cooked perfectly. The chicken was flavorful, the vegetables were fresh and crunchy, and the cheese had the perfect melt and taste. Every slice was loaded and satisfying.What I really liked was how well everything was balanced crispy crust, rich cheese, and fresh toppings in every bite. You can tell they pay attention to quality and preparation. The pizza looked exactly how a good custom pizza should look: fresh, hot, cheesy, and full of flavor.
-      The staff were also very friendly and the service was quick. The restaurant was clean and welcoming, which made the experience even better. The price was reasonable for the quality and portion size.Overall, one of the best custom pizzas I’ve had in Edmonton. Definitely recommended for anyone who loves fresh and tasty pizza. I’ll be ordering again for sure!!
-  - name: "Francis K of C"
-    rating: 5
-    comment: |
-      We had the honor to meet the co owner and  we had a great talk with him.
-      We are looking at a opportunity to maybe work together with them and keep up the great work.
-      The pizza 🍕 😋 😍 👌  was so good and tasty with the ingredients we chose.
-      
-      Thanks
-      
-      Wheels24 aka Atif Farhat
-      & Nhlnut74 aka Francis Lajeunesse
   - name: "Suesan"
     rating: 5
     comment: |
       excellent customer service very clean restaurant they were fast and delicious pizza
+  - name: "Kadon Pelayo"
+    rating: 1
+    comment: |
+      Donair pizza is a disappointment! The sweet sauce is pretty much ONLY condensed milk, very little meat, and no tomatoes or onions! Just meat and cheese. Pretty disappointed.
 hours:
   monday: "11:00 AM–11:00 PM"
   tuesday: "11:00 AM–11:00 PM"
   wednesday: "11:00 AM–11:00 PM"
-  thursday: "11:30 AM–11:30 PM"
+  thursday: "11:00 AM–11:30 PM"
   friday: "11:00 AM–12:15 AM"
-  saturday: "11:00 AM–12:00 AM"
-  sunday: "11:00 AM–11:30 PM"
+  saturday: "11:00 AM–11:45 PM"
+  sunday: "11:00 AM–11:00 PM"
 amenities:
   - "Halal"
 ---

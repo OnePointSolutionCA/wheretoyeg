@@ -23,42 +23,37 @@ hours:
 photos:
   - "/photos/juile-glass-g2.jpg"
 rating: 5.0
-review_count: 804
+review_count: 871
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "windshield"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "youssef tarabain"
+  - name: "Alice Logan"
     rating: 5
-    date: "2026-06-01"
     comment: |
-      We recently had our front door installed by Sam and had a great experience. The work was done professionally, everything looks great, and the whole process was smooth from start to finish.
-      
-      We were so happy with the work that we also had our backyard door installed by them, and we’ll be having another door installed soon as well.
-      
-      Thank you, Sam, for the excellent service. Highly recommend!
-  - name: "Lawrence Tibay"
+      Julie Glass was amazing. They replaced 3 windows in my home. Sam and his crew were very professional and respectful to me and my property, and also very efficient. I would definitely do business with them in the future.
+  - name: "Steven Diep"
     rating: 5
-    date: "2026-06-16"
     comment: |
-      I had a shattered glass door that needed urgent replacement, and the service was outstanding. Wesim was very professional, friendly, and efficient throughout the entire process. I called late in the morning, and the glass was replaced the same afternoon.
+      I had a fantastic experience working with Sam at Julie Glass! I needed to replace a custom-sized, triple-pane window that had fogged up, and Sam’s service was top-notch from start to finish.
       
-      The work was completed quickly and to a high standard, and the communication was excellent from start to finish. I highly recommend Julie Glass to anyone looking for fast, reliable, and professional glass repair services. Thank you, Wesim for the excellent service!
-  - name: "Hussein Alazzawi"
+      He was extremely responsive, he came out the very same day I contacted him to measure the glass and gave me a very competitive quote on the spot. Because of the unique size, the glass required a custom order, which Sam placed immediately as soon as I gave him the go-ahead.
+      
+      The installation process was flawless. Sam and his partner were true professionals, completing the entire window replacement in just 30 minutes. They hauled away the old window and left the work area completely spotless.
+      
+      I definitely recommend Sam at Julie Glass for any of your window repair or replacement needs!
+  - name: "Taylor"
     rating: 5
-    date: "2026-07-31"
     comment: |
-      ⭐⭐⭐⭐⭐
-      Excellent service! The technician was very professional, friendly, and efficient. He fixed my window quickly, and the quality of the work was outstanding. Everything was done perfectly, and he made sure everything was clean before leaving. I highly recommend Juile Glass to anyone looking for fast, reliable, and high-quality window repair. Thank you!
-  - name: "Duggan Soul2Sole"
+      Cannot recommend Sam enough! He was able to get our broken window fixed before Christmas and even faster than he originally promised. His price was very competitive and he was so nice and efficient! The other places I called couldn't get it done for weeks; with Sam it was done the next day. I wasn't sure if it was to be too good to be true but Sam fully delivered! Look no further.
+  - name: "William Halabi"
     rating: 5
-    date: "2026-06-01"
     comment: |
-      Wow! This is our second time using their service, and once again, they exceeded our expectations. Sam and his team are truly dependable, kind, considerate, and always willing to go above and beyond to help.
-      
-      My husband and I are incredibly grateful for all their support. It's rare to find people who operate with such integrity, professionalism, and genuine care for their clients.
-      
-      Thank you, Sam and the entire team, for everything you've done for us. We highly recommend your services!
+      Exceptional service, gave me peace of mind, we had two break-ins in a matter of three weeks, this company took great care of me both times, even though it was during a holiday season, they went above and beyond. They were prompt and extremely efficient, they cleaned up after themselves, so for us there was no downtime. I would definitely recommend this company
+  - name: "Sal B."
+    rating: 5
+    comment: |
+      The crew at Julie Glass did an amazing job installing my new front and rear doors. They were very professional all throughout the installation including cleaning up after as well. I would highly recommend them if you are looking to get some work done.
 ---

@@ -24,30 +24,60 @@ photos:
   - "/photos/jiffy-lube-tires-2-g1.jpg"
   - "/photos/jiffy-lube-tires-2-g2.jpg"
 rating: 4.7
-review_count: 464
+review_count: 477
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "oil-change"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "YesPlutosAPlanet"
-    rating: 5
-    date: "2026-06-15"
+  - name: "Samuel James"
+    rating: 1
     comment: |
-      Fantastic service! They helped with a bunch of little issues my car was having on top of doing my oil change, filters, and AC recharge. Highly recommend this store! Mike and Karsyn were great to chat with and did a wonderful job.
-  - name: "Local Guide"
-    rating: 5
-    date: "2026-02-12"
-    comment: |
-      I always go to highly rated Jiffy Lubes for quick affordable oil changes, for my work vehicles and my personal vehicles. I run full synthetic 0w20 and Jiffy Lube is $100 less than the dealership, my car is a 2014 so it doesn't have warranty so there's no need to pay outrageous prices for maintenance.
+      **Extremely Overpriced – Customers Should Be Aware!**
       
-      Save money and feel confident that your car is taken care of by people who may not be mechanics but they are maintenance experts. They do more fluid changes in a week than most journeyman mechanics do in a year.
+      I recently visited Jiffy Lube and was shocked by the final bill of **$293.95 for a routine full synthetic oil change and two air filter replacements** on my 2018 Subaru Forester.
       
-      That being said, it's a business like any other run by human beings. Humans make mistakes, it happens. I've read comments on the internet about how someone will never take their car to a lube shop again and they'll only take it to certified mechanics. Again, the certified mechanics are just as likely to make a mistake on a fluid change. If it was going to happen, it was going to happen. Save yourself thousands of dollars in maintenance costs over the lifetime of the vehicle at no extra risk. You also save money on cabs/uber, and time sitting in waiting rooms. Quick in and out, they inform you of manufacturer recommended services based on mileage but don't pressure you like sleezey salesmen.
-  - name: "Axel JJ"
+      What makes this experience particularly frustrating is the excessive pricing of individual items:
+      
+      - **Cabin air filter: $84.99** – Absolutely ridiculous pricing for a filter.
+      - **Engine air filter: $44.99** – Significantly overpriced.
+      - **Synthetic filter charge: $29.99** – An additional charge that needs a proper explanation.
+      - **Environmental/shop supplies: $9.99** – Another charge added to the bill.
+      
+      The oil change itself was $119.99, bringing the total to $293.95 including GST.
+      
+      Let's be clear: customers are paying for a service, not giving businesses permission to charge unreasonable prices for basic replacement parts. Cabin and engine air filters are relatively inexpensive parts, and charging these amounts is extremely difficult to justify.
+      
+      My biggest concern is that many customers may not know the actual market prices of these items and could end up paying far more than necessary. Not everyone has the time or knowledge to question every line on an invoice.
+      
+      **Businesses should be transparent and charge fair prices, not take advantage of customers who trust them with their vehicles.**
+      
+      I am posting this review so other vehicle owners can check their invoices carefully, compare prices before authorizing additional work, and avoid unpleasant surprises.
+      
+      I would strongly recommend getting a price breakdown and comparing it with other service providers before agreeing to any additional replacements at this location.
+  - name: "Jimmie Dexter"
     rating: 5
-    date: "2026-03-20"
     comment: |
-      Never left a review before but I just had an oil change today here and man Mike is a gem, best customer service I have ever experienced. He checked everything for me and gave me tips and what to do to keep my truck healthy, I will be returning for sure, he definitely deserves a raise.
+      Jimi and the 2 other guys who worked on my car yesterday were absolutely fantastic.  Jimi and another guy with glasses (sorry I can't remember his name) both have exceptional customer service and Jimi actually fought me about what the "W" meant on oil because I didn't know lol. Then the guy with glasses and I talked about cars and his brand knowledge blew me away. They both showed me how bad I had been with my oil BUT without making me feel dumb/bad. Jimi took almost 5 minutes to educate me on what's happening with my oil and problems that can happen if I don't keep up. The guy with glasses showed me the badddd oil filter and by this point we were all laughing and he made fun of me but not in a bad way and then educated me on the filter. He also looked for a cabin filter but it was tucked away so I didn't worry about it.
+      
+      I also had someone check my tires who was obviously new and we laughed over what PSI meant. He did great with my tires.
+      
+      I will definitely be back to get my engine flushed and next oil change for sure.
+      
+      Thanks guys.
+  - name: "Clayton Bowick"
+    rating: 5
+    comment: |
+      Went in the other day for some help with tires, these guys were amazing. I specifically took their names because Mike, Karsyn, and Ethan all jumped in to inform and assist me with my tire issues. Special shout out to Ethan especially for providing me with even more info that I did not know about my vehicle! Above and beyond, can't go wrong with these guys.
+  - name: "Brent Wenarchuk"
+    rating: 5
+    comment: |
+      Great greeting, very informative, respectful, politeful and took great pride in their work. They give you heads up on any issues but they do not force you. I like that as you can direct yourself towards the next appointment that you make. Thank you Jiffy Lube, great Team. Thanks
+  - name: "Clarence Marilyn Bekolay"
+    rating: 5
+    comment: |
+      Been going to this Jiffy Lube for some time and I see no reason to go anywhere else!
+      Same great attitude and altho different staff the same efficient and friendly services.
+      Longtime customer and a very satisfied costumer!
 ---

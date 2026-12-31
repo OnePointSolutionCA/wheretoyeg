@@ -24,40 +24,32 @@ photos:
   - "/photos/jurassic-mechanical-plumbing-heating-ltd-g1.jpg"
   - "/photos/jurassic-mechanical-plumbing-heating-ltd-g2.jpg"
 rating: 4.9
-review_count: 282
+review_count: 303
 amenities: []
 tags: ["edmonton", "residential"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Cody Hodgins"
+  - name: "Gisele McCue"
     rating: 5
-    date: "2026-06-07"
     comment: |
-      We had a great experience with Jurassic Mechanical replacing our hot water tank. They were able to come out the next day and Nevin and his team did a great job on the install! They did the job quick and efficiently and the install was great. Would definitely recommend if you need any work done at your house.
-  - name: "Courtney Martin"
+      We are very pleased with the job done. We had our hot water tank replaced.The boys were friendly and efficient! The job was done in no time at all! Would recommend. I will definitely be using them in the future.
+  - name: "Phil"
     rating: 5
-    date: "2026-05-20"
     comment: |
-      I recently hired Jurassic Mechanical to do 2 bathroom renovations, and they did a really great job!
-      Mike was very accommodating and friendly, he was great about always responding to my many questions in a timely & respectful manner. His  team was very efficient on the day of the Reno’s, and were attentive to not making too big of a mess and cleaning up once they were done. I am overall very happy with the results thanks to this company.
-  - name: "Cameron Wadsworth"
+      We had an unexpected water leak in the kitchen and ended up replacing the kitchen along with all the kitchen plumbing.
+      We used Jurassic Mechanical Plumbing and Heating to disconnect and remove the old plumbing and then come back a second time to install new plumbing, piping, and sink when the new kitchen cabinets were in. They also replaced an outside water tap, and added a shut-off in the downstairs bathroom.
+      Both plumbers on the first and second visits were great. They were friendly, personable, and did excellent work. The appointments were easy to book online. The plumbers were reliable, punctual, and professional. We are completely satisfied with the quality of work and our interaction with this company.  I would highly recommend Jurassic Mechanical Plumbing and Heating for any work you need done.
+  - name: "Rose Boyle"
     rating: 5
-    date: "2026-06-29"
     comment: |
-      The crew at Jurassic is great.  They reached out on the weekend and got me going again.  Unit ended up dying shortly after, but again Jurassic was right there with a replacement installed the very next day.
-      
-      Crew was pleasant and answered any questions we had and cleaned up after themselves.  Very impressed and happy with the service.
-  - name: "Dave Talbert"
+      Used to replace leaking outdoor tap. Unfortunately original installation had not left enough pipe and there was no shut off valve to this tap so that complicated the situation.. needed a professional plumber for the replacement. Was efficient professional and the company was very responsive.
+  - name: "Dennis Babb"
+    rating: 1
+    comment: |
+      They cut pipes and left it open to exhaust and leak into my attic and wouldn't come finish the job and then the owner told me it wasn't them that did it even though I have invoice that I paid from them showing the work very disappointing company many issues with their work had to hire another company to fix the many things they did not to code or wrong they need to learn how to pull proper permits and do things to code also finishing what they start would be a great start I wouldn't recommend them. I was waiting for their service guy to come back and after almost a year I found it was a bigger problem then I originally thought and talked to the owner another reputable company came in and fixed their mistakes... Thank goodness there is better companies out there keep on searching don't touch this place. They should be extinct with the lack of customer service and professionalism. ( Play on their name) Hope I saved someone out there the headache of hiring them
+  - name: "Brenda Trieber"
     rating: 5
-    date: "2026-08-04"
     comment: |
-      Top-notch. Mike was excellent at communication and got someone out to fix our backed up pipe very fast. Workman on site was polite, tidy, and quick, and provided us detailed info about how we could best avoid such a problem in future. Will definitely use again.
-  - name: "Nick Stoffberg"
-    rating: 5
-    date: "2026-08-07"
-    comment: |
-      Required an emergency sump replacement/installation and Jurassic provided a very timely assessment
-      and incredibly fair price. Fit the work in a
-      short time frame to support our needs. Definitely recommended.
+      We had Kelly and Bong from Jurassic Mechanical Do a Rough-in in our en suite for future washer and dryer and also vanity with a double sink. They were quick, efficient and tidy, and we would definitely get them again.
 ---
