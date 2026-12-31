@@ -7,7 +7,7 @@ import { POST as contact } from "@/app/api/contact/route";
 import { POST as getListed } from "@/app/api/get-listed/route";
 import { AD_PLACEMENTS, ROTATION } from "@/lib/advertisers";
 import { edmontonDate } from "@/lib/openNow";
-import { addOne, fromOurPage, isListing, readCounts, readEvent } from "./listing-counts";
+import { addOne, fromOurPage, isListing, readCounts, readEvent, underDayCap } from "./listing-counts";
 import { countFailedForms, useDb, type Db } from "./shims/failed-forms";
 import { allowed, useLimiter, type Limiter } from "./shims/form-limit";
 
@@ -101,9 +101,10 @@ async function listingEvent(req: Request, env: Env): Promise<Response> {
     if (!fromOurPage(req) || BOT.test(req.headers.get("user-agent") ?? "")) return empty();
     const event = readEvent(await req.json().catch(() => null));
     if (!event) return empty();
-    const key = `listing-${event.kind}:${req.headers.get("cf-connecting-ip") ?? "unknown"}`;
-    if (!(await allowed(event.kind === "view" ? env.AD_LIMIT : env.FORM_LIMIT, key))) return empty();
-    if (await isListing(event.slug, env.ASSETS, req.url)) await addOne(env.AD_DB, edmontonDate(), event.slug, event.kind);
+    const ip = req.headers.get("cf-connecting-ip") ?? "unknown";
+    if (!(await allowed(event.kind === "view" ? env.AD_LIMIT : env.FORM_LIMIT, `listing-${event.kind}:${ip}`))) return empty();
+    const day = edmontonDate();
+    if ((await isListing(event.slug, env.ASSETS, req.url)) && underDayCap(day, ip, event.slug, event.kind)) await addOne(env.AD_DB, day, event.slug, event.kind);
   } catch (err) {
     console.error("listing-event failed", err);
   }

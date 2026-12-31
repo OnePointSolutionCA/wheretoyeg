@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { DatabaseSync } from "node:sqlite";
-import { addOne, fromOurPage, isListing, readCounts, readEvent } from "../cloudflare/listing-counts.ts";
+import { addOne, fromOurPage, isListing, readCounts, readEvent, underDayCap } from "../cloudflare/listing-counts.ts";
 
 const db = new DatabaseSync(":memory:");
 db.exec(fs.readFileSync(new URL("../cloudflare/schema.sql", import.meta.url), "utf8"));
@@ -41,6 +41,16 @@ test("a failed list is asked for again, then kept", async () => {
   assert.equal(await isListing("a-cafe", assets, "https://x.test/"), true);
   assert.equal(await isListing("nope", assets, "https://x.test/"), false);
   assert.equal(calls, 2);
+});
+
+test("one address counts at most five times a day per listing and kind", () => {
+  const go = (day: string, ip: string, slug: string, kind: any) => Array.from({ length: 8 }, () => underDayCap(day, ip, slug, kind)).filter(Boolean).length;
+  assert.equal(go("2027-01-01", "1.1.1.1", "a-cafe", "view"), 5);
+  assert.equal(go("2027-01-01", "1.1.1.1", "a-cafe", "call"), 5);
+  assert.equal(go("2027-01-01", "1.1.1.1", "b-shop", "view"), 5);
+  assert.equal(go("2027-01-01", "2.2.2.2", "a-cafe", "view"), 5);
+  assert.equal(go("2027-01-01", "1.1.1.1", "a-cafe", "view"), 0);
+  assert.equal(go("2027-01-02", "1.1.1.1", "a-cafe", "view"), 5);
 });
 
 test("counts add up per day, and nothing else is stored", async () => {

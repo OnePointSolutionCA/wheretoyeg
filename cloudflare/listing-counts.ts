@@ -31,6 +31,23 @@ export async function isListing(slug: string, assets: { fetch(req: Request): Pro
   return slugs.has(slug);
 }
 
+/** One visitor address adds at most this many of one kind to one listing in a day (a home or an office can share an address). */
+const DAY_CAP = 5;
+let capDay = "";
+const seen = new Map<string, number>();
+/**
+ * Keeps one address from pushing a listing's numbers up. Only in the memory of the running Worker: never written
+ * anywhere, and gone at the end of the day at the latest. Each Worker counts for itself, so totals stay approximate.
+ */
+export function underDayCap(day: string, ip: string, slug: string, kind: Kind): boolean {
+  if (day !== capDay || seen.size > 50_000) { seen.clear(); capDay = day; }
+  const key = `${ip}|${slug}|${kind}`;
+  const n = seen.get(key) ?? 0;
+  if (n >= DAY_CAP) return false;
+  seen.set(key, n + 1);
+  return true;
+}
+
 export const addOne = (db: Db, day: string, slug: string, kind: Kind) =>
   db.batch([
     db.prepare("INSERT INTO listing_counts (slug, day, kind, n) VALUES (?, ?, ?, 1) ON CONFLICT DO UPDATE SET n = n + 1").bind(slug, day, kind),
