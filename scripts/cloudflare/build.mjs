@@ -90,6 +90,14 @@ fs.writeFileSync(
   ].join("\n"),
 );
 
+// The listings the counter accepts (cloudflare/listing-counts.ts).
+const matter = require("gray-matter");
+const dir = path.join(ROOT, "content/businesses");
+const listings = fs.readdirSync(dir).filter((f) => f.endsWith(".md")).map((f) => matter(fs.readFileSync(path.join(dir, f), "utf8")).data)
+  .filter((b) => b.active !== false && fs.existsSync(path.join(OUT, b.category, `${b.slug}.html`)));
+if (!listings.length) throw new Error("No listings found for listing-slugs.txt");
+fs.writeFileSync(path.join(OUT, "listing-slugs.txt"), listings.map((b) => b.slug).sort().join("\n"));
+
 fs.rmSync(WORK, { recursive: true, force: true });
 const list = () => fs.readdirSync(OUT, { recursive: true, withFileTypes: true }).filter((e) => e.isFile());
 const site = live ? "https://wheretoyeg.ca" : "https://wheretoyeg-test.onepointsolutions-alberta.workers.dev";

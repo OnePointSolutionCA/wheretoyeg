@@ -59,6 +59,7 @@ import { clip, plainDashes } from "@/lib/text";
 import { IntroText } from "@/components/LinkedText";
 import { WhereToStart } from "@/components/WhereToStart";
 import { BadgeSnippet } from "@/components/BadgeSnippet";
+import { ListingCounter } from "@/components/ListingCounter";
 
 const FOOD_CATEGORIES = new Set(["restaurants", "cafes-coffee-shops", "bakeries", "catering", "grocery-markets"]);
 
@@ -449,6 +450,7 @@ function BusinessView({ business: b, category: cat }: { business: ReturnType<typ
   return (
     <>
       <JsonLd data={businessSchema(b)} />
+      <ListingCounter slug={b.slug} />
       <JsonLd data={breadcrumbSchema(breadcrumbLinks)} />
 
       {/* HEADER */}
@@ -632,7 +634,7 @@ function BusinessView({ business: b, category: cat }: { business: ReturnType<typ
                   </div>
                 )}
                 {b.google_maps_url && (
-                  <a href={b.google_maps_url} target="_blank" rel="noreferrer" className="btn-ghost mt-3 min-h-[44px] w-full gap-2 text-sm">
+                  <a href={b.google_maps_url} data-count="directions" target="_blank" rel="noreferrer" className="btn-ghost mt-3 min-h-[44px] w-full gap-2 text-sm">
                     <NavIcon /> Get directions
                   </a>
                 )}
@@ -644,7 +646,7 @@ function BusinessView({ business: b, category: cat }: { business: ReturnType<typ
                   <ul className="mt-2 space-y-1 text-sm">
                     {b.phone && (
                       <li>
-                        <a href={`tel:${b.phone}`} className="flex min-h-[40px] items-center gap-2.5 font-semibold text-teal hover:text-coral">
+                        <a href={`tel:${b.phone}`} data-count="call" className="flex min-h-[40px] items-center gap-2.5 font-semibold text-teal hover:text-coral">
                           <PhoneIcon className="text-teal-300" /> {b.phone}
                         </a>
                       </li>
@@ -658,7 +660,7 @@ function BusinessView({ business: b, category: cat }: { business: ReturnType<typ
                     )}
                     {b.website && (
                       <li>
-                        <a href={b.website} target="_blank" rel={b.website.includes("onepointsolution.ca") ? "nofollow noopener noreferrer" : "noreferrer"} className="flex min-h-[40px] items-center gap-2.5 text-teal hover:text-coral">
+                        <a href={b.website} data-count="website" target="_blank" rel={b.website.includes("onepointsolution.ca") ? "nofollow noopener noreferrer" : "noreferrer"} className="flex min-h-[40px] items-center gap-2.5 text-teal hover:text-coral">
                           <GlobeIcon className="text-teal-300" /> {displayUrl(b.website)}
                         </a>
                       </li>

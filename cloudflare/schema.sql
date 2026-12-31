@@ -17,3 +17,12 @@ CREATE TABLE IF NOT EXISTS failed_forms (
   form TEXT NOT NULL,
   data TEXT NOT NULL  -- JSON
 );
+
+-- How often each listing was opened and its buttons tapped, one row per listing, Edmonton day and kind. No personal data.
+CREATE TABLE IF NOT EXISTS listing_counts (
+  slug TEXT    NOT NULL,
+  day  TEXT    NOT NULL,
+  kind TEXT    NOT NULL CHECK (kind IN ('view', 'call', 'website', 'directions')),
+  n    INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (slug, day, kind)
+) WITHOUT ROWID;

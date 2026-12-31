@@ -35,6 +35,7 @@ const sections: LegalSection[] = [
     id: "collect", h: "What we collect and why",
     body: <>
       <p><b>Browsing the website.</b> We use Google Analytics (with shortened IP addresses) and Ahrefs Web Analytics to count visits and see which pages are useful: pages viewed, the site you came from, device and browser type, and general area. Google Analytics uses cookies for this. We do not use this information to identify you or to show you ads.</p>
+      <p><b>Listing counts.</b> We count visits that open a business listing or tap its call, website or directions button, once per browser tab. We keep only a daily total for each listing. Nothing about you is saved with it: no name, no cookie and no internet address. We may share a listing&apos;s totals with that business.</p>
       <p><b>Browsing in the app.</b> Nothing that identifies you. If you allow location, the app uses it on your phone to show places near you. It is not sent to us.</p>
       <p><b>Forms on the website.</b> When you contact us or ask to get your business listed, we receive what you type (such as your name, email, phone, business details and message) by email, and use it to answer you and handle your request. If the email cannot be delivered, we keep a private copy so your message is not lost.</p>
       <p><b>Rewards cards.</b> When you get a card: the name you type, and a phone number or email if you choose to give one. We then keep your stamps or points, visits, rewards used, which staff member stamped your card and when, and the random code in your card&apos;s QR. We use this to run your card, to let staff find your card by phone if the code does not scan, and to give the business its numbers.</p>
@@ -73,7 +74,7 @@ const sections: LegalSection[] = [
   },
   {
     id: "cookies", h: "Cookies on the website",
-    body: <p>The website uses cookies from Google Analytics to count visits, and stores small settings in your browser (for example, that you already saw a welcome screen). You can block or delete cookies in your browser settings, or use Google&apos;s opt out add on for Google Analytics. The site works without them.</p>,
+    body: <p>The website uses cookies from Google Analytics to count visits, and stores small settings in your browser (for example, that you already saw a welcome screen, or that your visit to a listing was already counted). You can block or delete cookies in your browser settings, or use Google&apos;s opt out add on for Google Analytics. The site works without them.</p>,
   },
   {
     id: "share", h: "Who can see your information",
@@ -82,7 +83,8 @@ const sections: LegalSection[] = [
       <p><b>Our service providers</b>, only to run the service and under contract:</p>
       <ul>
         <li>Supabase: rewards database, in Canada.</li>
-        <li>Vercel: website and app server hosting. Requests may be processed in the United States.</li>
+        <li>Cloudflare: website hosting, the ad and listing counts, and a private copy of a form message when its email could not be sent. Requests may be processed outside Canada.</li>
+        <li>Vercel: app and Rewards server hosting. Requests may be processed in the United States.</li>
         <li>Google Analytics and Ahrefs: website visit statistics.</li>
         <li>Resend: delivers form messages and sign in emails.</li>
       </ul>
@@ -140,7 +142,7 @@ export default function PrivacyPage() {
   return (
     <LegalDoc
       title="Privacy Policy"
-      effective="December 25, 2026"
+      effective="December 31, 2026"
       intro={<p>This explains what WhereToYEG collects, why, who can see it, and the choices you have. We wrote it in plain words on purpose.</p>}
       sections={sections}
     />

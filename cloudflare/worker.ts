@@ -1,5 +1,5 @@
 /**
- * Server side of the static site on Cloudflare: the two forms and the sponsor ad counts.
+ * Server side of the static site on Cloudflare: the two forms, the sponsor ad counts and the listing counts.
  * Every page, photo and data file is a static asset and never reaches this code. Addresses without a
  * file do, and get the 404 page.
  */
@@ -7,6 +7,7 @@ import { POST as contact } from "@/app/api/contact/route";
 import { POST as getListed } from "@/app/api/get-listed/route";
 import { AD_PLACEMENTS, ROTATION } from "@/lib/advertisers";
 import { edmontonDate } from "@/lib/openNow";
+import { addOne, fromOurPage, isListing, readCounts, readEvent } from "./listing-counts";
 import { countFailedForms, useDb, type Db } from "./shims/failed-forms";
 import { allowed, useLimiter, type Limiter } from "./shims/form-limit";
 
@@ -94,6 +95,34 @@ async function adStats(req: Request, env: Env): Promise<Response> {
   return Response.json({ from, to, timezone: "Edmonton (UTC-6)", totals, bySponsorPlacement, byDay, failedForms: await countFailedForms(), generatedAt: new Date().toISOString() });
 }
 
+/** One listing opened, or its call, website or directions button tapped. The address only feeds the limit and is not kept. */
+async function listingEvent(req: Request, env: Env): Promise<Response> {
+  try {
+    if (!fromOurPage(req) || BOT.test(req.headers.get("user-agent") ?? "")) return empty();
+    const event = readEvent(await req.json().catch(() => null));
+    if (!event) return empty();
+    const key = `listing-${event.kind}:${req.headers.get("cf-connecting-ip") ?? "unknown"}`;
+    if (!(await allowed(event.kind === "view" ? env.AD_LIMIT : env.FORM_LIMIT, key))) return empty();
+    if (await isListing(event.slug, env.ASSETS, req.url)) await addOne(env.AD_DB, edmontonDate(), event.slug, event.kind);
+  } catch (err) {
+    console.error("listing-event failed", err);
+  }
+  return empty();
+}
+
+/** Private, same login as /api/ad-stats. ?slug= gives one listing day by day, without it every listing's totals. */
+async function listingStats(req: Request, env: Env): Promise<Response> {
+  if (!(await authorized(req, env.AD_STATS_TOKEN))) return Response.json({ error: "Unauthorized" }, { status: 401 });
+  const q = new URL(req.url).searchParams;
+  const from = q.get("from") ?? edmontonDate();
+  const to = q.get("to") ?? edmontonDate();
+  if (!DAY.test(from) || !DAY.test(to) || from > to) {
+    return Response.json({ error: "Use from=YYYY-MM-DD&to=YYYY-MM-DD" }, { status: 400 });
+  }
+  const rows = await readCounts(env.AD_DB, from, to, q.get("slug") ?? undefined);
+  return Response.json({ from, to, timezone: "Edmonton (UTC-6)", rows });
+}
+
 /** The page after a form sent without JavaScript. build.mjs makes one plain page per result. */
 const RESULTS = new Set(["sent", "outside", "failed", "busy", "error"]);
 async function formResult(req: Request, env: Env): Promise<Response> {
@@ -113,6 +142,8 @@ const ROUTES: Record<string, { method: string; run: (req: Request, env: Env) => 
   "/api/get-listed": { method: "POST", run: getListed },
   "/api/ad-event": { method: "POST", run: adEvent },
   "/api/ad-stats": { method: "GET", run: adStats },
+  "/api/listing-event": { method: "POST", run: listingEvent },
+  "/api/listing-stats": { method: "GET", run: listingStats },
 };
 
 export default {

@@ -11,17 +11,17 @@ export function QuickActions({ b }: { b: Business }) {
   return (
     <div className="flex flex-wrap gap-2">
       {b.phone && (
-        <a href={`tel:${b.phone}`} className={`${solidCoral} max-lg:hidden`}>
+        <a href={`tel:${b.phone}`} data-count="call" className={`${solidCoral} max-lg:hidden`}>
           <PhoneIcon /> Call
         </a>
       )}
       {b.google_maps_url && (
-        <a href={b.google_maps_url} target="_blank" rel="noreferrer" className={`${solidTeal} max-lg:hidden`}>
+        <a href={b.google_maps_url} data-count="directions" target="_blank" rel="noreferrer" className={`${solidTeal} max-lg:hidden`}>
           <NavIcon /> Directions
         </a>
       )}
       {b.website && (
-        <a href={b.website} target="_blank" rel="noreferrer" className={`${ghost} max-lg:hidden`}>
+        <a href={b.website} data-count="website" target="_blank" rel="noreferrer" className={`${ghost} max-lg:hidden`}>
           <GlobeIcon /> Website
         </a>
       )}
@@ -47,6 +47,7 @@ export function MobileActionBar({ b }: { b: Business }) {
             <a
               key={a.label}
               href={a.href}
+              data-count={a.label.toLowerCase()}
               {...(a.external ? { target: "_blank", rel: "noreferrer" } : {})}
               className={`flex min-h-[48px] flex-1 items-center justify-center gap-2 rounded-full text-sm font-bold transition active:translate-y-px ${a.cls}`}
             >

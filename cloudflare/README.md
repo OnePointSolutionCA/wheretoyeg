@@ -20,6 +20,10 @@ or analytics on the test copy.
 
 - Forms: `FORMS_MODE` is "test" on the test copy: the form is checked and says thank you, but no email is sent.
 - Ad counts: D1 table `ad_counts`. `/api/ad-stats` has the same address, login and answer as on Vercel.
+- Listing counts: `src/components/ListingCounter.tsx` sends one listing and one kind (view, call, website, directions)
+  to `/api/listing-event`, and D1 table `listing_counts` keeps a total per listing and Edmonton day. No personal data.
+  Read them with `/api/listing-stats?from=YYYY-MM-DD&to=YYYY-MM-DD` (add `&slug=` for one listing day by day), same
+  login as `/api/ad-stats`.
 - An email that cannot be sent: the visitor sees an error with our email address, and the submission is kept in the D1
   table `failed_forms`. `/api/ad-stats` shows the number waiting as `failedForms`. Read them with
   `npx wrangler d1 execute wheretoyeg-ads --env live --remote --command "SELECT * FROM failed_forms"`.
