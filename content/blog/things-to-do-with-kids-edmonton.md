@@ -81,7 +81,7 @@ For little beginners, a helmet is a must, and a short first session is better th
 
 ## Free and cheap ideas
 
-You do not need to spend money every weekend. Some of our favourite family days cost almost nothing.
+You do not need to spend money every weekend. Some of our favourite family days cost almost nothing. For museums, skating and tours with no admission, see our list of [free things to do in Edmonton](/blog/free-things-to-do-edmonton).
 
 - **Library programs.** [Edmonton Public Library](https://www.epl.ca/) branches run free programs for kids, from story times for babies to clubs for older kids. Check the events list for your nearest branch.
 - **A walk at Elk Island.** [Elk Island National Park](/activities-fun/elk-island-national-park) is less than an hour east of the city. On a sunny fall day it is a great place to look for bison from the car or on a short trail.
