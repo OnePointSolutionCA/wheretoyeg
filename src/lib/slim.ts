@@ -116,3 +116,31 @@ export function fromListItem(x: ListItem): Business {
     active: true,
   };
 }
+
+/**
+ * One listing in /search-list.json, the file behind the search page: a ListItem plus its service, search words
+ * and sponsor words. Category and service names are not repeated 3,900 times, the page already has them.
+ */
+export type SearchItem = ListItem & { sub?: string; keywords?: string[]; sponsorTerms?: string };
+
+export function toSearchItem(b: Business, sponsorTerms?: string): SearchItem {
+  return {
+    ...toListItem(b),
+    ...(b.subcategory ? { sub: b.subcategory } : {}),
+    ...(b.tags?.length ? { keywords: b.tags } : {}),
+    ...(sponsorTerms ? { sponsorTerms } : {}),
+  };
+}
+
+/** Back to what the search and its cards read. */
+export function fromSearchItem(x: SearchItem, categories: Map<string, { name: string; subs: { name: string; slug: string }[] }>): SearchBusiness {
+  const c = categories.get(x.category);
+  return {
+    ...fromListItem(x),
+    subcategory: x.sub,
+    catName: c?.name ?? x.category,
+    subName: c?.subs.find((s) => s.slug === x.sub)?.name,
+    keywords: x.keywords ?? [],
+    ...(x.sponsorTerms ? { sponsorTerms: x.sponsorTerms } : {}),
+  };
+}

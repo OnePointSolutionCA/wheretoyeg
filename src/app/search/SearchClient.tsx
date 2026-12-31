@@ -6,22 +6,43 @@ import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { BusinessCard } from "@/components/BusinessCard";
 import { useRemoteJson } from "@/components/useRemoteJson";
-import type { SearchBusiness } from "@/lib/slim";
+import { fromSearchItem, type SearchBusiness, type SearchItem } from "@/lib/slim";
 import { pinnedFirst } from "@/lib/pin";
 import { sponsorMatch } from "@/lib/sponsorMatch";
+import { LIST_URL, PAGE } from "./config";
 
-const PAGE = 24;
 const SUGGESTIONS = ["Shawarma", "Halal", "Barber", "Coffee", "Lash", "Brunch", "Dentist", "Mechanic"];
 
 type PickerCategory = { name: string; slug: string; subs: { name: string; slug: string }[] };
 
-export function SearchClient({ neighborhoods, categories }: { neighborhoods: string[]; categories: PickerCategory[] }) {
+export function SearchClient({
+  neighborhoods,
+  categories,
+  first,
+  total,
+}: {
+  neighborhoods: string[];
+  categories: PickerCategory[];
+  /** The first listings of an empty search, and how many there are in all. */
+  first: SearchItem[];
+  total: number;
+}) {
   const sp = useSearchParams();
   const [q, setQ] = useState(sp.get("q") ?? "");
   const [n, setN] = useState(sp.get("neighborhood") ?? "");
   const [cat, setCat] = useState(sp.get("category") ?? "");
   const [visible, setVisible] = useState(PAGE);
-  const [data] = useRemoteJson<SearchBusiness[]>("/search-data.json", true);
+  // An empty search opens with `first`; the full list loads as soon as someone searches or filters, otherwise a little later.
+  const empty = !q.trim() && !n && !cat;
+  const [raw, load] = useRemoteJson<SearchItem[]>(LIST_URL, !empty);
+  useEffect(() => {
+    const t = setTimeout(load, 3000);
+    return () => clearTimeout(t);
+  }, [load]);
+  const [data, opening] = useMemo(() => {
+    const cats = new Map(categories.map((c) => [c.slug, c]));
+    return [raw?.map((x) => fromSearchItem(x, cats)), first.map((x) => fromSearchItem(x, cats))];
+  }, [raw, first, categories]);
 
   useEffect(() => {
     setQ(sp.get("q") ?? "");
@@ -51,7 +72,7 @@ export function SearchClient({ neighborhoods, categories }: { neighborhoods: str
   );
 
   const results = useMemo(() => {
-    if (!data) return [];
+    if (!data) return empty ? opening : [];
     const keep = (b: SearchBusiness) => (!cat || b.category === cat) && (!n || b.neighborhood === n);
     if (!q.trim()) {
       return pinnedFirst([...data].sort((a, b) => (b.review_count ?? 0) - (a.review_count ?? 0)).filter(keep));
@@ -63,7 +84,9 @@ export function SearchClient({ neighborhoods, categories }: { neighborhoods: str
     const strongPinned = hits.filter((r) => r.item.pinned && (r.score ?? 1) <= 0.2).map((r) => r.item);
     const rest = hits.map((r) => r.item).filter((b) => !strongPinned.includes(b));
     return [...sponsors, ...strongPinned, ...rest].filter(keep);
-  }, [q, n, cat, fuse, data]);
+  }, [q, n, cat, fuse, data, empty, opening]);
+  const ready = !!data || empty;
+  const count = data ? results.length : total;
 
   const picked = categories.find((c) => c.slug === cat);
   const catName = picked?.name;
@@ -143,12 +166,12 @@ export function SearchClient({ neighborhoods, categories }: { neighborhoods: str
       </div>
 
       <p className="mt-6 text-sm text-teal-500" aria-live="polite">
-        {!data
+        {!ready
           ? "Loading listings…"
-          : `${results.length.toLocaleString("en-CA")} result${results.length === 1 ? "" : "s"}${q ? ` for “${q}”` : ""}${catName ? ` in ${catName}` : ""}${n ? ` in ${n}` : ""}`}
+          : `${count.toLocaleString("en-CA")} result${count === 1 ? "" : "s"}${q ? ` for “${q}”` : ""}${catName ? ` in ${catName}` : ""}${n ? ` in ${n}` : ""}`}
       </p>
 
-      {!data ? (
+      {!ready ? (
         <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" aria-hidden="true">
           {Array.from({ length: 6 }, (_, i) => (
             <div key={i} className="h-80 animate-pulse rounded-2xl border border-line bg-mist" />
@@ -161,10 +184,10 @@ export function SearchClient({ neighborhoods, categories }: { neighborhoods: str
               <BusinessCard key={`${b.category}/${b.slug}`} business={b} categoryName={b.catName} />
             ))}
           </div>
-          {visible < results.length && (
+          {visible < count && (
             <div className="mt-8 flex justify-center">
-              <button type="button" onClick={() => setVisible((v) => v + PAGE)} className="btn-ghost min-h-[44px]">
-                Show more ({(results.length - visible).toLocaleString("en-CA")} remaining)
+              <button type="button" onClick={() => { load(); setVisible((v) => v + PAGE); }} className="btn-ghost min-h-[44px]">
+                Show more ({(count - visible).toLocaleString("en-CA")} remaining)
               </button>
             </div>
           )}

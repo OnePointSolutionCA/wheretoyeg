@@ -7,6 +7,8 @@ import { CategoryPlaceholder } from "./CategoryPlaceholder";
 import { placeLabel } from "@/lib/place";
 import { plainDashes } from "@/lib/text";
 
+// Card widths: phone = screen minus page padding, tablet = 2 columns, desktop = 3 columns of a 1200 px page.
+export const CARD_SIZES = "(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(50vw - 34px), 380px";
 
 export function BusinessCard({ business, categoryName }: { business: Business; categoryName?: string }) {
   const b = business;
@@ -27,8 +29,7 @@ export function BusinessCard({ business, categoryName }: { business: Business; c
             <ThumbImage
               src={photo}
               alt={`${b.name}${b.neighborhood ? ` in ${placeLabel(b.neighborhood)}` : ""}`}
-              // Card widths: phone = screen minus page padding, tablet = 2 columns, desktop = 3 columns of a 1200 px page.
-              sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(50vw - 34px), 380px"
+              sizes={CARD_SIZES}
               className="object-cover"
             />
           )}
