@@ -18,7 +18,7 @@ hours:
   wednesday: "9:00 AM–5:00 PM"
   thursday: "9:00 AM–5:00 PM"
   friday: "9:00 AM–5:00 PM"
-  saturday: "10:00 AM–2:00 PM"
+  saturday: "10:00 AM–5:00 PM"
   sunday: "10:00 AM–2:00 PM"
 photos:
   - "/photos/medhealth-clinic-g2.jpg"

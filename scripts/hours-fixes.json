@@ -457,5 +457,21 @@
       "why": "The practice's own website shows these hours in its footer and schema; Google shows shorter ones",
       "checked": "2026-12-26"
     }
+  },
+  "medhealth-clinic": {
+    "saturday": {
+      "google": "10:00 AM–2:00 PM",
+      "use": "10:00 AM–5:00 PM",
+      "why": "The clinic asked for this and its own website shows it; Google still shows a 2 PM close",
+      "checked": "2027-01-01"
+    }
+  },
+  "proactive-physiotherapy-west-edmonton": {
+    "saturday": {
+      "google": "9:00 AM–4:00 PM",
+      "use": "9:00 AM–1:00 PM",
+      "why": "The clinic's request and its own website both show a 1 PM close; Google shows 4 PM",
+      "checked": "2027-01-01"
+    }
   }
 }
