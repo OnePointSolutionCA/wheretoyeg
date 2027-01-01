@@ -24,45 +24,40 @@ photos:
   - "/photos/jurix-law-g1.jpg"
   - "/photos/jurix-law-g2.jpg"
 rating: 5.0
-review_count: 753
+review_count: 841
 amenities: []
 tags: ["edmonton", "legal"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "diala alhusin"
+  - name: "Tryeverything"
     rating: 5
-    date: "2026-06-09"
     comment: |
-      I had an excellent experience with this law office, and I highly recommend working with Salman. From the very beginning, he was professional, knowledgeable, and genuinely cared about my case. He took the time to explain everything clearly, answered all my questions with patience, and made sure I felt confident throughout the entire process.
+      Khizer Cheema helped me out more than once with notarizing documents.  He was professional, efficient, friendly and on time. I was able to schedule in easily and when a question came up, I received a satisfactory response promptly.  I will be back for any further notary services.  Highly recommend.
+  - name: "Charos Nizomiddinova"
+    rating: 5
+    comment: |
+      I highly recommend Salman, Devanshu, and Khizer to first-time home buyers. They are true professionals who go into detail on every part of the process, answer questions clearly, and help you feel confident making big decisions. Reliable, thorough, and great to work with from beginning to end.
+  - name: "Ghazanfar Rehman"
+    rating: 5
+    comment: |
+      I highly recommend Jurix Law for corporate legal services. Salman Rajan and his entire team have demonstrated exceptional professionalism, legal expertise, and dedication in handling our corporate legal matters.
       
-      Salman is not only highly skilled but also very honest and dedicated. He handled my situation with great attention to detail and always kept me updated, which gave me real peace of mind. His communication and commitment truly set him apart.
+      A special appreciation to Khizer, Sandal, and Devenshu for their excellent administrative support, prompt communication, responsiveness, and professional assistance throughout the process.
       
-      If you’re looking for a lawyer who is reliable, trustworthy, and goes above and beyond for their clients, Salman is the one to choose.
-  - name: "Nikitha Jain"
-    rating: 5
-    date: "2026-08-25"
-    comment: |
-      I had an excellent experience with Jurix Law, especially Mr. Salman. He was extremely professional, knowledgeable, patient, and supportive.
+      It is always a pleasure working with Salman and his legal team Salman understands business needs and provides practical guidance, personalized attention, and reliable support.
       
-      Mr. Salman took the time to listen carefully, explain everything clearly, and answer all my questions. His guidance and professionalism made a stressful situation much easier to handle, and I truly appreciated how responsive and understanding he was.
+      Thank you, Salman and the entire Jurix Law team, for your outstanding service and continued support. I would highly recommend Jurix Law to business owners and organizations looking for professional and dependable corporate legal services.
+  - name: "Norman Zhu"
+    rating: 5
+    comment: |
+      The reviews speak for themselves. If you want a lawyer that treats you like a friend and not a cash grab, a lawyer that isn't intimidating, a lawyer that you feel extremely comfortable with, a lawyer you genuinely feel like he's looking out for you, and someone that understands and exemplifies excellent customer service, you have to talk to Salman at Jurix Law.
       
-      I would highly recommend Jurix Law and Mr. Salman to anyone looking for reliable, knowledgeable, and genuinely caring legal assistance. Thank you, Mr. Salman , for your outstanding service and support!
-  - name: "Trevor Cornand"
+      I reached out to over 10 lawyers looking for some legal agreement contracts written up. Only 3 responded and only Salman personally responded. The other 2 that replied were just the receptionist.
+      
+      It's been great to connect with Salman and this won't be the last time we work together.
+  - name: "anita adnan"
     rating: 5
-    date: "2026-07-06"
     comment: |
-      I had the pleasure of meeting Salman, and I couldn't be more impressed with the experience. Not only is he professional, knowledgeable, and approachable, but after talking with me for only about half an hour, he learned about my commitment to giving back to the community. As a gesture of kindness, he voluntarily reduced his fee, saying it was his way of giving back as well. That level of generosity and genuine character is rare to find. He took the time to explain everything clearly, made me feel comfortable throughout the process, and treated me with respect from start to finish. I highly recommend Salman and the entire team to anyone looking for honest, compassionate, and professional legal services. Thank you again for your exceptional service and generosity.
-  - name: "Tracey Ewasiuk"
-    rating: 5
-    date: "2026-05-08"
-    comment: |
-      Absolutely wonderful!! Khizer helped us prepare a will under awful circumstances, he understood the urgency and went above and beyond! His caring and kindness was so genuine and calming. The price was more than fair too! I highly recommend Jurix and Khizer. Thank you!!
-  - name: "wasim damad"
-    rating: 5
-    date: "2026-03-13"
-    comment: |
-      We had a great experience with Salman at Jurix Law. He is extremely kind, approachable, and genuinely helpful. Unlike many lawyers, his priority was not to earn more money from us but to resolve our issue as quickly as possible so we would not have to keep paying legal fees or court costs.
-      He handled our matter efficiently and did not drag the case unnecessarily. Salman is very friendly and truly works in the best interest of his clients. His honesty and dedication gave us a lot of peace of mind throughout the process.
-      I would highly recommend Salman and Jurix Law to anyone looking for a trustworthy and supportive lawyer.
+      We had an excellent experience with Mr. Salman Salem Rajan. He was very professional, knowledgeable, and patient. He took the time to understand our concerns, answered all our questions in detail, and provided excellent guidance. His team was equally helpful and supportive. Highly recommended!
 ---

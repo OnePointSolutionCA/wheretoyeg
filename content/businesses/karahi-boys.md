@@ -13,18 +13,18 @@ google_maps_url: "https://maps.google.com/?cid=3542424369955500284&g_mp=Cidnb29n
 latitude: 53.430869
 longitude: -113.478171
 hours:
-  monday: "4:00 PM–11:00 PM"
-  tuesday: "4:00 PM–11:00 PM"
-  wednesday: "4:00 PM–11:00 PM"
-  thursday: "4:00 PM–11:00 PM"
-  friday: "3:00 PM–12:00 AM"
-  saturday: "10:00 AM–12:00 AM"
-  sunday: "10:00 AM–11:00 PM"
+  monday: "12:00 PM–12:00 AM"
+  tuesday: "12:00 PM–12:00 AM"
+  wednesday: "12:00 PM–12:00 AM"
+  thursday: "4:00 PM–12:00 AM"
+  friday: "12:00 PM–12:00 AM"
+  saturday: "12:00 PM–12:00 AM"
+  sunday: "12:00 PM–12:00 AM"
 photos:
   - "/photos/karahi-boys-g1.jpg"
   - "/photos/karahi-boys-g2.jpg"
-rating: 4.8
-review_count: 1478
+rating: 4.7
+review_count: 1824
 amenities:
   - "Halal"
   - "Dine-In"
@@ -36,45 +36,34 @@ tags: ["edmonton", "pakistani"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Imran Khan"
+  - name: "Nooshin Walji"
     rating: 5
-    date: "2026-07-09"
     comment: |
-      A Masterclass in Authentic Pakistani Cuisine: Karahi Boys Edmonton:
-      If you are looking for an uncompromising, truly authentic Pakistani dining experience in Alberta, Karahi Boys (located on Parsons Rd SW) is the undisputed champion. I have had the pleasure of dining here across completely different occasions weekend breakfast, a standard dinner, and a special Ramadan Iftar—and the quality, flavor, and hospitality have been flawlessly consistent every single time.
+      We had an amazing experience at Karahi Boys, thanks to Subreen! From the moment we arrived, she was warm, professional, and incredibly attentive. She made sure everything was perfect, checked in regularly, and went above and beyond to ensure we had a great dining experience. Her friendly attitude and exceptional customer service truly stood out. The food was fantastic, but Subreen’s outstanding hospitality made the visit even more memorable. We’ll definitely be coming back and highly recommend asking for Subreen if you want top-notch service. Thank you for making our visit so enjoyable!
+  - name: "Travel with Armi Rose"
+    rating: 5
+    comment: |
+      Absolutely amazing dining experience at Karahi Boys! The food was bursting with authentic flavour and served fresh and hot. The karahi dishes were rich, aromatic, and perfectly spiced, while the gigantic naan was a showstopper and more than enough to share. The fish pakoras were crispy on the outside and tender on the inside, and the grilled kebabs were juicy and full of flavour. The mango drink was refreshing and paired perfectly with the meal.
       
-      The Dinner: Sizzling Woks and Bold Spices
-      Dinner is where the restaurant’s namesake truly shines. The aroma of roasted spices hits you the moment you walk through the doors.
+      The atmosphere was warm and inviting, and the service was friendly and attentive. Every dish arrived beautifully presented and exceeded our expectations. If you’re looking for delicious Pakistani cuisine with generous portions and outstanding taste, Karahi Boys is a must-visit. We will definitely be coming back!
+  - name: "Ibrahim Khan"
+    rating: 5
+    comment: |
+      A continuation of the same Karahi Boys from GTA, this restaurant serves an awesome menu of variation of Karahis, and Kebab platter.
       
-      Beyond the phenomenal food, what truly sets Karahi Boys Edmonton apart is the staff. The service here isn't just efficient; it’s genuinely warm. Whether they are managing the chaotic rush of an Iftar dinner or pouring you a quiet cup of chai on a Sunday morning, the team goes out of their way to make you feel like a guest in their own home.
-      If you want the best, most authentic Pakistani food in Edmonton served with a smile, this is the place. Highly, highly recommended.
-  - name: "Tanavush Ishtiaq"
+      Karahi and Kebabs are served on a sizzling platter that go well with a selection of Family Naan(s), served fresh on an amazing vertical display.
+      
+      Along with savoury curries and sizzling kebabs, there's a variety of desserts and drinks on the menu.
+      
+      Formal Dining! And lit. space and tables with clean cutlery, and plenty of parking with cool hang out spots in the viscinity, makes this a go to spot for not only refreshing your taste buds but to cater for friend and family events.
+  - name: "Wael Bashir"
     rating: 5
-    date: "2026-02-05"
     comment: |
-      Really good food and service. The ambiance is great. We tried KP special chicken karahi and beef seekh kebab. Love their family butter naan. Everything was fresh and hot. Will definitely visit again. A new favorite restaurant in town.
-  - name: "Lucus"
+      The food is more than excellent, the owner (Mr. Abbed) has a natural hospitality and warmth, he is a very generous man.
+      The portions are great, the food tastes amazing the chef is talented, even the sauces are made from scratch.
+      The whole atmosphere, service and food gives it 10 stars not 5. It’s worth every penny.
+  - name: "Lorin Yochim"
     rating: 5
-    date: "2026-07-22"
     comment: |
-      Had an amazing experience at Karahi Boys in Edmonton! The food was absolutely delicious and full of authentic Pakistani flavors. The karahi was rich, flavorful, and perfectly spiced, and the fried fish was crispy on the outside, tender and juicy inside.
-      The huge family naan was definitely a highlight — freshly baked, crispy, and seriously impressive when it came to the table! Everything tasted fresh and was beautifully presented. The atmosphere was warm and inviting, and the overall dining experience was excellent.
-      Definitely one of my favorite Pakistani restaurants in Edmonton. Highly recommended, and I’ll definitely be coming back!
-  - name: "wubb zy"
-    rating: 5
-    date: "2026-07-19"
-    comment: |
-      Absolutely loved the Chicken Karahi and Chicken Biryani at Karahi Boys  (Edmonton -AB)—rich, flavorful, and cooked to perfection with authentic Pakistani spices. The Achari Naan was the perfect companion: soft, fresh, and packed with a delicious tangy achar flavor that elevated every bite. Great portions, excellent service, and a welcoming atmosphere. Reena was our server, very friendly, nice and accommodating.
-      Definitely one of the best places for Halal, authentic Pakistani cuisine . Highly recommended! 😋👌
-  - name: "Christopher Chaykowski"
-    rating: 5
-    date: "2026-04-05"
-    comment: |
-      My first time Karahi Boys.
-      It was an amazing first experience.
-      I invite all people from Edmonton and area to try this restaurant seriously.
-      I never had Pakistan Cuisine before.
-      The food presentation was great, the taste was fabulous and full of flavor.
-      The restaurant atmosphere with decor and soft music was beautiful.
-      I am definitely coming back to try many other Pakistan cuisine dishes on the menu.
+      The food is absolutely flipping great, but only if you like food with flavour. If turkey dinner with all the fixings is your jam, this place may not be for you. The family naan is a highlight. Reena was the best server south of 23rd ave.
 ---

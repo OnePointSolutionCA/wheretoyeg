@@ -33,4 +33,31 @@ amenities:
 tags: ["edmonton", "detailing", "car wash", "ceramic coating", "oil change"]
 active: true
 date_listed: "2026-12-26"
+reviews:
+  - name: "Mohamed Warsame"
+    rating: 5
+    comment: |
+      I brought my vehicle to Keen Auto Detailing And Carwash, and I couldn't be happier with the results. The team did a fantastic job, their attention to detail is top-notch. From top to bottom, every corner of the car looks immaculate, fresh, and like new again. Outstanding service, quality workmanship, and friendly staff. I highly recommend them to anyone looking to get their vehicle professionally detailed or washed.
+  - name: "Aline Niyonshuti"
+    rating: 5
+    comment: |
+      Amazing job! My car looks so clean and fresh, inside and out. Very professional and detailed. I’m really happy with the service and definitely recommend them! ⭐⭐⭐⭐⭐
+  - name: "Chelsea Halisheff"
+    rating: 5
+    comment: |
+      I would highly recommend Keen Auto Detailing. I honestly had the best service today. Staff were extremely friendly. I have a baby on the way and my car was full of dog hair and really wanted it nice and clean for baby arrival, they did such an amazing job from the trunk to the front. From inside and outside. I wouldn’t hesitate to get service done from them. Appreciated the hard work and would recommend them to anyone! Thank you to Osman and his team!
+  - name: "Mary Virgnalaine Zablan"
+    rating: 5
+    comment: |
+      Help us when we needed to change to winter tires..  Did a good work too! Highly recommended!💯♥️
+  - name: "Andrew Sand"
+    rating: 5
+    comment: |
+      My grandma had body work done
+      The price was amazing
+      The work was amazing
+      And they fixed things that they didn’t even have to, plus even cleaned the car afterwards
+      Thank you for your services
+      I highly reccomend
+      ⭐️⭐️⭐️⭐️⭐️
 ---

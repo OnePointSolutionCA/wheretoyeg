@@ -24,43 +24,38 @@ photos:
   - "/photos/kal-tire-sherwood-park-g1.jpg"
   - "/photos/kal-tire-sherwood-park-g2.jpg"
 rating: 4.7
-review_count: 441
+review_count: 456
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Amanda Babcock"
+  - name: "Andrew Lawrence"
     rating: 5
-    date: "2026-04-03"
     comment: |
-      I had a popped tire that needed to be replaced entirely. I spent all day calling people to fix it and kept getting misinformation and ridiculously high quotes.
+      I’ve been taking both of our vehicles to Kal Tire for the past three years, and their consistency is unmatched. During a recent visit with my Prius, they actually finished the job earlier than expected. We ran into a minor snag afterward, and instead of making excuses, they owned it immediately, fixed the issue right away, and even dropped the car off at my house with a box of chocolates to make up for the hassle. You just don't see that level of accountability anymore. Travis, the owner, is as honest and humble as they come. Easily the most reliable shop I've ever dealt with.
+  - name: "Jared"
+    rating: 1
+    comment: |
+      If I can't trust your technicians to do a simple brake job, then I can't trust your shop with my family's vehicles.
       
-      I finally called Kal Tire and they were so helpful on the phone that I drove my doughnut over there and the tech was SO GOOD! Friendly smile calmed my nerves immediately (I hate vehicle stuff) He explained why I needed a new tire (I didnt get what got damaged prior) measured my remaining tires treads and was able to find a replacement that made it so I didnt need a full new set.
-      
-      I had found one other company that day who was willing to change just the one tire but they were way less friendly, way less informative and 100$ more expensive.
-      
-      And then! After the work was done and I had already drove away look what these sweeties did! Put the jack assembly and doughnut back where it needed to be!
-      
-      Excellent service. Made a bad situation as good as it could possibly be!!
-  - name: "Happy Life Entertainment"
+      My brother told me this shop did great work, so I bought tires, rims, and maintained my family's vehicles exclusively through them for a few seasons. I was told my rear brake pads would be due in the fall. I brought my car in, had the work done, but there was a terrible intermittent squeak that started afterwards, metal on metal, and worse while cornering. I scheduled my car in again, and this time I was quoted for a seized caliper on the same set where work was previously done. I was assured by Craig, presumably the service manager, that it seized on its own, and wasn't caused by the brake job, though it seemed a little more than coincidence at the time. I scheduled in again, paid for the new caliper, picked up my car. And to my disappointment, the squeak was still there. And not only just the squeak, but I noticed my car now shakes when I apply the brakes over about 60km/hr. I only drive my car 1-2 times a week, and we lead busy lives so this all happened over a timeline of months. I spoke to Craig again, he assured me to bring my vehicle in, but I'm reluctant to face the cost of another invoice, and to place faith in the same service technicians who were likely responsible for this cascade of events in the first place.
+  - name: "Colbe Smadu"
     rating: 5
-    date: "2024-10-02"
     comment: |
-      Unreal service, dropped my car off at 4pm on a Friday, and they were calling me Saturday before 12pm!
+      Same review I left on the other Sherwood Park Kal Tire because apparently I don't know how to use technology and selected the wrong one:
       
-      Price was extremely competitive and bang on from the quote. It's hard to find honest places like this now a days!
+      Great and friendly service! Craig was fast and very informative. He didn't push anything we didn't want and was super friendly and honest with us. I definitely will recommend this Kal Tire to other people.
       
-      Highly recommended!
-  - name: "Kaden Johnson"
+      Tires got out on with no issues, everything went perfectly.
+  - name: "Peyton Caljouw"
     rating: 5
-    date: "2026-08-12"
     comment: |
-      As someone whos been on both the service side and customer side, I 100% reccomend you visit Craig and the boys at this location.. Great service, good bunch of dudes, and lots of know-how from tires to mechanical. Check them out if your looking for tires, and tell Craig I sent ya 😎
-  - name: "Morgan Longland"
+      This location has never failed us! The employees are great and have always found the best pricing for goods and services! Special shoutout to the employee Craig, who helped me out when my tire popped with getting me next day service with a brand new winter tire for a great price! Most definitely recommend this location for your car needs!
+  - name: "Shamus D"
     rating: 5
-    date: "2026-05-20"
     comment: |
-      The team at this location have helped me out when in a bind on more than one occasion with punctures in my tires (because it’s happened twice in the last year!!). I would recommend them for tire repairs and seasonal changeovers to anyone! Kind and speedy service. Thanks again!
+      Easton was incredible to deal with. Taking time to explains options, getting my vehicle in quickly and providing some of the best customer service I’ve seen in a very long time!
+      Above and beyond for sure, which is so rare these days. Highly recommend this location and ask for Easton!
 ---

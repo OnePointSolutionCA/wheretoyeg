@@ -24,7 +24,7 @@ photos:
   - "/photos/kahve-turkish-bakery-cafe-g1.jpg"
   - "/photos/kahve-turkish-bakery-cafe-g2.jpg"
 rating: 4.6
-review_count: 223
+review_count: 288
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -34,40 +34,48 @@ tags: ["edmonton", "turkish"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Ammar Fadhil"
+    rating: 5
+    comment: |
+      KAHVE TURKISH BAKERY CAFE brings the taste of Turkey to you! The food is absolutely delicious, full of flavour, and has that comforting homemade taste that makes every bite special. You can taste the care put into the food. Eating here makes you feel like you’ve flown straight to Istanbul and are enjoying a meal at a local Turkish restaurant. A wonderful place to enjoy great food and a little taste of Turkish culture. Highly recommended!
+  - name: "Balkan Farage"
+    rating: 5
+    comment: |
+      ⭐⭐⭐⭐⭐ Absolutely the Best Turkish Café in Alberta! 🇹🇷❤️
+      
+      KAHVE Turkish Bakery & Cafe is an absolute gem! We came here expecting a great Turkish breakfast, but honestly, this place exceeded every expectation. This was hands down the best Turkish breakfast we have had anywhere in Alberta.
+      
+      From the moment the food arrived, the presentation was incredible. Everything was beautifully prepared, fresh, colourful, and clearly made with so much care. And the flavours… absolutely out of this world! Every bite transported us straight back to Turkey. 🇹🇷
+      
+      The Turkish breakfast was phenomenal, and the tea, coffee, and sweets were just as amazing. Sitting there enjoying everything genuinely felt like we were back in Turkey again. It was such a wonderful experience.
+      
+      What makes it even more impressive is that they have only been open for about 8 months, yet the quality, presentation, flavours, and overall experience are already at such a high level. You would never guess they were a new café.
+      
+      We loved it so much that we actually urged them to open a location in Calgary! Calgary absolutely needs a place like this.
+      
+      If you love Turkish food, Turkish coffee, tea, pastries, sweets, or simply want to experience authentic Turkish hospitality and flavours, you HAVE to visit KAHVE.
+      
+      Thank you for such an incredible experience. We absolutely loved everything and cannot wait to come back. Without a doubt, one of the best food experiences we have had in Alberta! 🇹🇷❤️
+      
+      KAHVE — please come to Calgary! 🙏🏼
+  - name: "nader ghraizi"
+    rating: 3
+    comment: |
+      Decent café with good coffee presentation the food  wasn't bad. However, service could be improved. We waited a while even though the café was quiet, with only two tables occupied. All we ordered was coffee and a couple of dishes that just needed reheating and for two people it was pricey .
+  - name: "Wes Inaba"
+    rating: 5
+    comment: |
+      Kahve Turkish Bakery is a cafe in the north west of Edmonton in the Mayfield area. They offer incredible authentic baked goods as well as Turkish breakfast. And Turkish coffee and tea.
+      
+      The space is simple. Cozy. Clean.
+      
+      The servers are extremely kind and positive. Very helpful.
+      
+      The only complaint I have is they would not let me access the washrooms even though I was clearly going to be dining and drinking there. I had to run across the road to the hotel and then came back to order...then I was told I could use the washroom. There has to be a different way to implement their policy. Perhaps tell clients they can use the washroom after they order?
+      
+      5 x ☕☕☕☕☕
   - name: "M A"
     rating: 5
-    date: "2026-09-01"
     comment: |
       Such a nice discovery in our neighborhood! The place is cozy with so many delicious pastries to choose from. I loved the Trilece paired with a caramel iced latte, and we also brought home different kinds of baklava for the family to try. Everything was so good! Definitely coming back to try their Turkish breakfast next time. ❤️☕️
-  - name: "Nini s"
-    rating: 5
-    date: "2026-04-27"
-    comment: |
-      A wonderful new addition!
-      
-      So happy to have found Kahve, a brand new, family-owned Turkish bakery and café. Everything is made in-house, and you can really taste the love and care in every bite. The pastries and baked goods were absolutely delicious — fresh, flavorful, and authentic. We tried several bakery items, and each one was better than the last.
-      
-      Their Turkish tea was excellent, perfectly brewed and served. Service was outstanding — the owners are incredibly kind and welcoming, and they clearly take pride in what they do. The prices are very reasonable, especially given the homemade quality.
-      
-      Whether you’re stopping by for breakfast, dessert, or just a great cup of tea, this place is a must-visit. Highly recommended!
-      
-      Now open — don’t miss it!
-  - name: "Margarete Daugela"
-    rating: 5
-    date: "2026-05-10"
-    comment: |
-      Enjoyed an incredible breakfast experience with a friend today at Kahve. There was so much food - so fresh, beautifully served and so delicious. It was my first time trying Turkish food and Im hooked. We chatted and drank tea in the lovely café atmosphere.  As a wheelchair user I loved that there were accessible door buttons and lots of space to move easily. Also a great accessible washroom.
-      Planning to go back soon for coffee and desserts!
-  - name: "Maureen z"
-    rating: 5
-    date: "2026-04-26"
-    comment: |
-      KAHVE Turkish Bakery Cafe is an absolute gem. Everything tasted incredibly fresh, and you can really tell they use high-quality ingredients in every bite. The flavors were so authentic—it honestly took me right back to my trip to Turkey a year ago. From the pastries and cheese to the tea, everything felt true to tradition and made with care.
-      
-      On top of that, the service was impeccable. The staff were warm, attentive, and made the whole experience even more enjoyable. This place is a must-visit if you’re looking for genuine Turkish taste and a welcoming atmosphere. I’ll definitely be coming back!
-  - name: "Yelda1907"
-    rating: 5
-    date: "2026-06-15"
-    comment: |
-      I recently visited this lovely Turkish café and had the poğaça, ground beef börek, Lotus cake, and tea. Everything was fresh and delicious. The atmosphere is warm and cozy, the staff are very friendly, and it truly feels like a little piece of Istanbul. It made me feel right at home. I highly recommend stopping by if you’re looking for authentic Turkish food and hospitality.
 ---

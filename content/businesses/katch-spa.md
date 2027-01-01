@@ -19,39 +19,34 @@ hours:
   thursday: "8:30 AM–7:30 PM"
   friday: "8:30 AM–7:30 PM"
   saturday: "9:00 AM–4:00 PM"
-  sunday: "10:00 AM–4:00 PM"
+  sunday: "9:00 AM–5:00 PM"
 photos:
   - "/photos/katch-spa-g1.jpg"
 rating: 4.9
-review_count: 95
+review_count: 100
 amenities: []
 tags: ["edmonton", "day-spas"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Kelly Humphreys"
+  - name: "Jenna Mulderrig"
     rating: 5
-    date: "2026-06-07"
     comment: |
-      I had a great experience with my pedicure at Katch Spa! Jackie is so great, and easy to talk to. She is very well rounded and experienced. I will be back for her other services and highly recommend her! My feet have never felt so good! Thanks Jackie.
-  - name: "Rachel Jolliffe"
+      Definitely coming here again, Jackie is so sweet and made me feel comfortable the whole appointment . The lash bed heats up and it’s nice and cozy hard to not fall asleep! I got hybrid lashes and a tooth gem , i’ll definitely be coming back !
+  - name: "Jimmy Prince"
     rating: 5
-    date: "2026-07-01"
     comment: |
-      I loved my experience here! I definitely found my new waxing place. Jackie was incredibly kind, personable and makes you feel so comfortable. I’m so happy I found her!! Highly recommend.
-  - name: "Dave Ardell"
+      I’ve came all the way from Fort St James to Edmonton JUST to see Jackie and get her services that she provides at such a reasonable price. I got a facial and it’s just as good as I remember it at her previous location! Jackie’s new spa is beautiful, well decorated, and welcoming. If you’re looking for a self care day make sure to get it from the Katch Spa!
+  - name: "Dark Horse"
     rating: 5
-    date: "2026-05-31"
     comment: |
-      I go to Katch Spa for back waxing.  Jackie is incredibly fast and does a great job to make you feel comfortable.  Recently I tried for the first time, nose and ear waxing, the results are fantastic and it only took a few minutes.  I would highly recommend getting your waxing done by Jackie.
-  - name: "Sarah Jones"
+      Allison here.  Jackie did a beautiful job today dying my brows & eyelashes! Up to now I’ve never found anyone as skilled. I usually leave with my eyes tearing & brows left with some white hairs not dyed. Not with Jackie! Perfection! Lucky to have found her. She’s a gem inside and out!
+  - name: "Tricia M"
     rating: 5
-    date: "2026-06-15"
     comment: |
-      Jackie is amazing.  Not only is she a lovely person who you can have great conversation with and feel comfortable with, but she is knowledgeable, efficient and probably the best quality lashes I’ve ever had done.
-  - name: "Melissa M"
+      I went here for waxing and Jackie is so amazing! She does a great job and she’s fast! Gets you in and out of there quickly so you can get on with your day. Highly recommend!!
+  - name: "Bianca"
     rating: 5
-    date: "2026-06-04"
     comment: |
-      Absolutely recommend!!! It was the fastest Brazilian I have ever had. The spa is BEAUTIFUL and very clean. Incredibly professional and made me feel very comfortable. 10/10
+      I really loved the service, we chatted it up and I barely felt any of my leg wax. It's affordable and enjoyable in my opinion and I'd definitely return! Best wishes to your business :)
 ---

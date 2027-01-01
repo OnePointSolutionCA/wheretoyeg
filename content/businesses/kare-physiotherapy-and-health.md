@@ -24,46 +24,41 @@ photos:
   - "/photos/kare-physiotherapy-and-health-g1.jpg"
   - "/photos/kare-physiotherapy-and-health-g2.jpg"
 rating: 5.0
-review_count: 16
+review_count: 30
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "physiotherapy"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Amber Ashem"
+  - name: "Iris Melody"
     rating: 5
-    date: "2026-08-26"
     comment: |
-      I had two sessions of Physio with Kam, he was phenomenal, he explained everything he was doing and had a clear treatment plan for my recovery. After my sessions I’m feeling much better and I’m so glad I found Kare.
+      Never have been to physiotherapy before and this was the first clinic I went to. Amal Issa is a very knowledgeable, compassionate, caring physiotherapist. She has helped me tremendously with  my ongoing injuries/health. I would highly recommend going to this business.
+  - name: "nemer-tabitha hammoura"
+    rating: 5
+    comment: |
+      My husband and I had a fantastic experience at this physiotherapy clinic! From the moment we walked in, we were welcomed with professionalism, kindness, and genuine care. The staff are incredibly friendly, knowledgeable, and attentive, making us both feel comfortable and well taken care of throughout the entire process.
       
-      They also have very advanced machines that help with your session. The heating machine really softens your back pain.
+      A special thank you to Amal Issa for her outstanding service, patience, and professionalism. She is absolutely wonderful at what she does. She takes the time to listen, understand our concerns, and explain everything clearly. Her caring personality and dedication truly made our experience even better. It’s clear that she genuinely cares about her patients and goes above and beyond to help them feel their best.
       
-      I will be recommending everyone I know that needs physiotherapy here it is worth the visit!
-  - name: "Leena ####"
-    rating: 5
-    date: "2026-07-14"
-    comment: |
-      Kam is an exceptional physiotherapist with extensive expertise in diagnosing and treating a wide range of musculoskeletal and sports-related injuries. His assessments are thorough, and his treatment plans are both effective and efficient, often leading to significant improvement in a relatively short number of sessions.
-      Over the years, multiple members of our family have received treatment from him for various conditions, including sports-related injuries, with consistently excellent outcomes. His clinical knowledge, gentle approach, and genuine respect and empathy for his patients make every visit a positive experience.
-      His new clinic is modern, clean, and welcoming, creating an excellent environment for patient care. For anyone seeking a highly skilled physiotherapist with particular expertise in sports injuries, joint conditions, and pain management, Kam comes highly recommended.
-  - name: "Krystal"
-    rating: 5
-    date: "2026-07-17"
-    comment: |
-      Kam is absolutely AMAZING! I’ve been seeing him for over two years, and I’ve never regretted a single visit. His knowledge, professionalism, and genuine care for his patients are unmatched.
+      The clinic is clean, well-organized, and has such a welcoming atmosphere. We truly appreciate the excellent service and the attention we received.
       
-      I can honestly say that I often walk into the clinic in pain and leave feeling little to no pain at all. He takes the time to understand the problem and provides treatment that truly works.
+      We both highly recommend this clinic to anyone looking for quality physiotherapy and exceptional patient care. Thank you, Amal, and the entire team for making our experience such a positive one. We couldn’t be happier! ❤️👏
+  - name: "Nemer Hammoura"
+    rating: 5
+    comment: |
+      Absolutely wonderful experience! I would like to give special recognition to Amal Issa for her outstanding professionalism, knowledge, and dedication. Amal goes above and beyond to make sure you feel comfortable, listened to, and well taken care of. Her friendly attitude and genuine passion for helping people truly make a difference.
       
-      If you’re looking for an exceptional physiotherapist who delivers real results, I highly recommend Kam at KARE. You won’t be disappointed!
-  - name: "Ghassan"
+      The entire clinic has a welcoming atmosphere, and the level of customer service is exceptional. It’s refreshing to find people who genuinely care about their patients rather than just doing their jobs.
+      
+      I highly recommend this clinic to anyone looking for professional, compassionate, and quality physiotherapy care. Thank you, Amal, and the entire team for the excellent service! Keep up the great work! 👏
+  - name: "David"
     rating: 5
-    date: "2026-09-03"
     comment: |
-      Amazing clinic,Amal is an great physiotherapist she healed my tendinitis and years of pain in 5 sessions
-  - name: "Assim Halabi"
+      Great experience from start to finish. Amal Issa knows her job, is professional, respectful, and genuinely cares about getting results. She knows what she’s doing and makes sure you’re well taken care of. The clinic is clean, the staff are great, and the service is top-notch. No complaints whatsoever. Highly recommend Amal and the entire team!
+  - name: "Topanga Kosterbok"
     rating: 5
-    date: "2026-07-11"
     comment: |
-      I used to go see amal at other location, I recommend her shes very good and helpful, and she helped me alot. Highly recommend 👌
+      This has been my first ever experience with physiotherapy and I am very happy with the results. Amal is an excellent physiotherapist and has taken great care to ensure that I am always comfortable during my treatments and informed about my treatment plan. She uses excellent communication and explains everything very well. My back pain has completely resolved and I have been given many strategies for preventing its return in the future. The new clinic is also very lovely. Modern, clean, and inviting. It is also very simple to book online or over the phone and having direct billing with AB Bluecross has been very convenient as well. I would highly recommend K.A.R.E to anyone looking for great physio!
 ---

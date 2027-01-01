@@ -23,8 +23,8 @@ hours:
 photos:
   - "/photos/just-bite-me-meals-and-supplements-g1.jpg"
   - "/photos/just-bite-me-meals-and-supplements-g2.jpg"
-rating: 5.0
-review_count: 25
+rating: 4.9
+review_count: 39
 amenities:
   - "Delivery"
   - "Wheelchair Accessible"
@@ -32,29 +32,26 @@ tags: ["edmonton", "bulk-health"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Jordan Harkin"
+  - name: "Tina Wansbrough"
     rating: 5
-    date: "2026-08-29"
     comment: |
-      Happy to have one close to the house. Store is lovely tons of great stuff and lovely layout.
-  - name: "Noah Thompson"
+      First time ever in the store and I was super impressed by the two lovely girls, Heidi & Brinlea, that helped me out!! Great customer service and super helpful when I had no idea what I was wanting to try! Will definitely be coming back!
+  - name: "Madison Mailman"
     rating: 5
-    date: "2026-09-05"
     comment: |
-      Amazing not having to drive to the west end now
-  - name: "Emma Caldwell"
+      Heidi, ⭐⭐⭐⭐⭐
+      
+      Has Amazing customer service! She was super friendly, helpful, and welcoming. went above and beyond to make sure I had a great experience. You can tell she genuinely care about their customers. I would definitely recommend this place and will be coming back!
+  - name: "Lindsey Grover"
     rating: 5
-    date: "2026-09-30"
     comment: |
-      Joie helped me find exactly what I needed and she was so friendly and welcoming. I will definitely return soon.
+      Wonderful new place. Lots of variety and good quality in the meals. Very polite and helpful staff. Danika was efficient and friendly during the check out process. I cannot wait for my next trip.
+  - name: "suzanne basterash"
+    rating: 5
+    comment: |
+      super amazing costumer service!! joie checked me out and helped me find my product was so kind and funny! will definitely be back soon!!!
   - name: "Sophia Broadhurst"
     rating: 5
-    date: "2026-09-30"
     comment: |
       Incredible store. Joie helped me find exactly what I needed and provided great customer service. Hope to see her again!
-  - name: "Tia Ung"
-    rating: 5
-    date: "2026-09-30"
-    comment: |
-      Amazing customer service! Joie helped me find what I needed and was so kind about it.
 ---

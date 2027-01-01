@@ -11,16 +11,16 @@ phone: "(587) 855-8587"
 website: "https://www.kandrplumbingandheating.ca/"
 google_maps_url: "https://maps.google.com/?cid=14229438181280117155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 hours:
-  monday: "8:00 AM–8:00 PM"
-  tuesday: "8:00 AM–8:00 PM"
-  wednesday: "8:00 AM–8:00 PM"
-  thursday: "8:00 AM–8:00 PM"
-  friday: "8:00 AM–8:00 PM"
-  saturday: "8:00 AM–8:00 PM"
-  sunday: "8:00 AM–8:00 PM"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
+  sunday: "Open 24 hours"
 photos: ["/photos/k-r-plumbing-and-heating-1.jpg", "/photos/k-r-plumbing-and-heating-2.jpg", "/photos/k-r-plumbing-and-heating-3.jpg"]
 rating: 5
-review_count: 216
+review_count: 234
 price_range: "$$"
 amenities:
 
@@ -28,16 +28,28 @@ tags: ["edmonton", "emergency"]
 active: true
 date_listed: "2026-08-20"
 reviews:
-  - name: "brett kezama"
+  - name: "AskDrGanz (AskDrGanz)"
     rating: 5
     comment: |
-      After getting a few quotes for A/C installation in Sherwood Park, we decided to go with K & R Plumbing and we're glad we did.
+      Kyle was the only one of many who came to my home to give me a quote. There was a small range of possible cost, but it gave my family peace of mind to know that the end price wasn't going to jump much higher like many other companies told us could happen.
       
-      Kyle was straightforward, easy to talk to, and clearly knew what he was doing. There was no pressure, no upselling, just honest advice and quality work. The installation was clean, professional, and completed exactly as promised.
+      He was able to do the servicing within a week and was able to replace one of the tanks at a very reasonable cost (lowest of all 6 quotes). He serviced both and replaced one.
       
-      It's hard to find good quality trades people who care about the details these days, but Kyle definitely does. Our new A/C unit looks great, runs perfectly, and gives us confidence that the job was done right.
+      He was easy to talk with and responds very quickly by phone/text. Much appreciated. Would hire him in the future and recommend K&R. Thank you.
+  - name: "Chopped Leaf CL110 Namao"
+    rating: 5
+    comment: |
+      I had a great experience from start to finish. I was calling around for quotes on a new water heater, and Kyle was by far the most professional and helpful person I spoke with. He took the time to answer all of my questions, explained everything clearly, and made the whole process easy. The installation was done today and everything went smoothly. The installers were professional, efficient, and respectful of my home. They cleaned up everything when they were finished, took all of the mess with them, and disposed of my old water heater, which was a huge help. I really appreciate the great communication, professionalism, and attention to detail.  It’s refreshing to deal with a company that genuinely cares about providing good service from the first phone call right through to the completed job. I would definitely recommend Kyle and his team to anyone needing a water heater or plumbing work. I’m very happy with the service I received.
+  - name: "Brennen 600"
+    rating: 5
+    comment: |
+      K&R Plumbing and Heating is hands-down the most efficient company I've dealt with. While other places wanted multiple appointments just to give an estimate, K&R took a look at a few pictures of my old boiler, gave me a great upfront price right away, and got me on the schedule quickly. The installation was fast, spotless, and done right. Highly recommend them for anyone with a busy life who wants zero hassle!
+  - name: "K Holberton"
+    rating: 5
+    comment: |
+      I had K&R come for a tune-up on my aging furnace. Kyle was great. He explained everything and didn't try to push me into anything I don't need at the moment. He gave me realistic expectations as to the longevity of my existing furnace, and provided a reasonable quote on a replacement if this one fails.
       
-      If you're looking for A/C installation in Sherwood Park, I would highly recommend Kyle and the team at K & R Plumbing.
+      I wouldn't hesitate to recommend K&R.
   - name: "HoliChai"
     rating: 5
     comment: |
@@ -46,19 +58,4 @@ reviews:
       July 2026 update. Been waiting for my AC electrical permit for 4 months now. I realize this is out of their control but the communication has plummeted. Communication has been sparse and not sure if I’ll ever get this project closed out completely. All I need is an inspection and sticker and this is taking way too frustratingly long.
       
       July 26 update. Issue has been resolved and a refund has been granted. The communication has improved and hopefully continues to, great guys regardless.
-  - name: "Meagan Baskett"
-    rating: 5
-    comment: |
-      On Canada Day my husband went to the basement and found water leaking out of the hot water tank. I decided to do a Facebook post in our neighbourhood group and immediately got tons of advice and recommendations. We ended up going with the first person who responded And privately messaged wanting to help and they were awesome.
-      Gave us a quote and were able to come the next morning And showed up in the time frame predicted.
-      Very professional, very responsive, friendly and hardworking, will absolutely use again for future plumbing needs!
-      Thanks K&R Plumbing for giving us our hot water back and helping to keeping our basement dry!!
-  - name: "Brady Goebel"
-    rating: 5
-    comment: |
-      Absolutely blown away by the service we received on our AC install in our new house. From the very onset of getting a quote all the way through the install and the instructions afterwards. Nice, honest and care about quality of workmanship. Will be using K & R for all of our future plumbing and heating needs
-  - name: "Sergio Rodriguez"
-    rating: 5
-    comment: |
-      After seeing their 5-star Google reviews, I reached out about my failing water heater. Kyle was incredibly responsive and, unlike other companies, didn't try to charge an assessment fee just to show up. He was extremely personable, professional, and gave me clear options and solutions without any 'nickel and diming.' From the first call to a full water tank installation, the entire process took less than 24 hours. Exceptional service and fair pricing, highly recommend for any plumbing or heating emergency and or maintenance.
 ---

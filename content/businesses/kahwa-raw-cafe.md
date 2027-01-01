@@ -18,8 +18,8 @@ hours:
   saturday: "8:00 AM–12:00 AM"
   sunday: "8:00 AM–11:00 PM"
 photos: ["/photos/kahwa-raw-cafe-1.jpg", "/photos/kahwa-raw-cafe-2.jpg", "/photos/kahwa-raw-cafe-3.jpg"]
-rating: 4.7
-review_count: 523
+rating: 4.6
+review_count: 596
 price_range: "$$"
 amenities:
   - "Halal"
@@ -34,33 +34,45 @@ uber_eats: false
 doordash: false
 skipthedishes: false
 reviews:
-  - name: "Dorsa Li"
+  - name: "Leila Mansour"
     rating: 5
     comment: |
-      I tried the Pistachio milk cake… BEST CAKE OF MY LIFE!!!!!!
-      Beautiful atmosphere and amazing friendly staff.
-      Lots of room to sit.
-      Great for studying.
-      Definitely recommend this place to everyone!
-  - name: "Ashley St. Jean"
+      My friend invited me a week to have coffee at Kahwa. The place looked beautiful: welcoming, not noisy [ thank God]  and the decor was tasteful. The cafe  has a 2nd  leve alsol.
+      We ordered the zaatar and the almond croissants:  so delicious! My adani tea and my friend's pistachio latte were fantastic. What stood out for us though was the customer service. Bushra and Azza were very welcoming, friendly and courteous. Excellent service. I went back today with my son, we had a similar experience.  The food and drinks were delicious and the  customer service exceptional !Definitely coming back there soon inshallah.
+  - name: "Otman Ezogdani"
     rating: 5
     comment: |
-      Yummy in my tummmmmyy. I got the brown sugar latte, absolutely delicious 🤤 and the focaccia sandwich was a delight. Definitely would order again. I liked that it gave you a biased when your order was ready, as they do not bring it to your table if you’re staying. I sat upstairs which was cozy. Love the vibe and decor of the place. They also have a bidet hose in the washroom!!
-  - name: "Arsalan Kaleemi"
+      The absolute highlight of my visit was the halloumi sandwich paired with a lovely cup of tea. The sandwich was incredibly delicious, full of flavour, and beautifully balanced. The rich, savoury taste of the halloumi made every bite genuinely enjoyable. It was simple yet wonderfully satisfying, proving that great food doesn't need to be complicated when it's prepared with care.
+      
+      The tea was equally delightful and complemented the sandwich perfectly. There is something special about enjoying a delicious sandwich alongside a comforting cup of tea, and Kahwa Raw Cafe delivered exactly that experience.
+      
+      What impressed me most was how enjoyable the whole experience felt. It's not just about having something to eat or drink; it's about those little moments when you genuinely appreciate what you're being served.
+      
+      I would highly recommend Kahwa Raw Cafe, especially to anyone who appreciates a delicious halloumi sandwich and a good cup of tea.
+      
+      Definitely a place worth visiting, and I would happily return to enjoy that wonderful combination again!
+      
+      A well-deserved five stars! ⭐⭐⭐⭐⭐
+  - name: "Asim Ghani"
+    rating: 3
+    comment: |
+      Excellent food , desserts and drinks . I came twice in one week spend 60$ each time . Unfortunately service is very poor and I hope the owners can hire people who can welcome guest rather than I felt it was forced upon to take the order especially when the counter has no queue. Hope to see this place flourish and do really well . Thanks for bringing a beautiful halal cafe to Edmonton community!
+  - name: "Sal Far"
     rating: 5
     comment: |
-      I absolutely loved my visit to Kahwa Raw Cafe in Edmonton! This spot has quickly become one of my new favorites — a beautiful, modern space with strong Middle Eastern vibes, perfect for chilling with a great drink and dessert.
-      I went for their famous Pistachio Latte, and wow — it did not disappoint. Rich, creamy, and packed with that authentic pistachio flavor without being overly sweet. The balance was spot on, and it had such a smooth, luxurious taste that I savored every sip.
-      Paired with the Ferrero Milk Cake (I’m assuming that’s the Ferrero Rocher-inspired one), I was in dessert heaven. Moist, decadent layers with that signature hazelnut-chocolate crunch on top — it felt indulgent yet perfectly executed. Every bite was a treat!
-      The ambiance is welcoming and spacious, great for working or catching up with friends, and the staff were friendly and attentive. If you’re in Edmonton, do yourself a favor and stop by Kahwa Raw Cafe. I’ll definitely be back soon for more! Highly recommend.
-      10/10 — one of the best coffee and dessert experiences in the city.
-  - name: "Sandy K"
+      Amazing Food, Exceptional Service, and Such a Wonderful Experience!
+      
+      Honestly, we had such a wonderful experience at this restaurant! From the moment we arrived, the owner, Nedal was incredibly welcoming, kind, and helpful. We were a group of four and wanted to sit outside, and he went out of his way to bring a table from outside into the restaurant for us. It might seem like a small gesture, but the effort, kindness, and genuine hospitality he showed us made such a big difference!
+      
+      You can really tell when someone genuinely cares about their customers and wants them to feel comfortable and welcomed. His attitude, kindness, and willingness to help made our experience so special. May Allah bless him for his generosity and beautiful character. ❤️
+      
+      And the food was AMAZING! Everything was delicious, and we genuinely enjoyed our experience. Between the great food and the outstanding customer service, we couldn’t have asked for a better visit.
+      
+      It’s not just about having good food; it’s about how you’re treated, and this place truly exceeded our expectations. We need more business owners like him who go above and beyond for their customers!
+      
+      Highly recommend this restaurant! We will definitely be back, inshaAllah. Thank you, Nedal for making us feel so welcome and for providing such excellent service. You deserve all the success coming your way! Coming all the way from Calgary!
+  - name: "Jenny Brown"
     rating: 5
     comment: |
-      Nice place. Had a Spanish Latte and Pistachio croissant and both tasted great.
-      Although this place looks like an exact replica of another cafe on the North side (even the font on the menu and placement of drinks on the menu is ditto copy), I liked it and would go here as its closer to me. Thanks for a nice experience
-  - name: "Chevilyn Sinnott"
-    rating: 5
-    comment: |
-      I’ve been to a lot of cafes in Edmonton and this is by FAR the best one. The food is so good. The lattes I’ve had always taste exceptional. Very flavourful and high quality. Many fresh options to choose from. There is a lot of seating and a great atmosphere. If you could go to one cafe in Edmonton, go here.
+      Feels very stylish and sophisticated, I really enjoyed being there. I got the nutty latte and I enjoyed it. I will be looking to come back when I come back to the city!
 ---

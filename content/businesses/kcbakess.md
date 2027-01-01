@@ -20,7 +20,7 @@ hours:
   sunday: "12:00 PM–6:00 PM"
 photos: ["/photos/kcbakess-1.jpg", "/photos/kcbakess-2.jpg", "/photos/kcbakess-3.jpg"]
 rating: 4.7
-review_count: 153
+review_count: 164
 price_range: "$$"
 amenities:
   - "Dine-In"
@@ -30,35 +30,25 @@ tags: ["edmonton", "cakes"]
 active: true
 date_listed: "2026-08-30"
 reviews:
+  - name: "Sherilyn M"
+    rating: 5
+    comment: |
+      We had a strawberry latte, and a caramel macchiato for our drinks and I love that the oat milk isn't an extra charge! We also had croissants, a sylvanas (pleasantly surprised, never had it before!), and bought a loaf of brown bread. Great atmosphere, great service! Definitely privately owned which I mean in a positive way hahahaa.
+  - name: "Madelyn Gavins"
+    rating: 1
+    comment: |
+      The cake looked great and the service was good. The cake however was a let down. The outside icing, although beautiful, was not edible (tasted like food coloring). The layered cream cheese icing wasn't much better and the cake was dry. It was $60 for a medium cake. I would expect much better for that price.
   - name: "Shari Keith"
     rating: 5
     comment: |
       The cake I ordered for my friend's 50th birthday celebration was not only beautiful and exceeded all expectations!  An amazing cake that wowed everyone and tasted delicious. Guests kept asking where it was ordered from, to which I happily shared 😊
-  - name: "Petite Madame"
-    rating: 5
-    comment: |
-      I have been buying cakes from this place since I had my first child who is now 4. I have never been disappointed, I get exactly what I ask for each time and its so beautiful! Not only are the cakes beautiful but it tastes really good too! Moist and not too sweet! I look forward to always celebrating my kids birthdays with KC Bakes 🥰
   - name: "Maria Christina Santa Teresa"
     rating: 5
     comment: |
       OMG, this bakery is an absolute gem! Every pastry we tried was really good. The ube cheesecake was rich and delicious. I love the texture and sweetness of the Dubai chewy and the red velvet cake was very moist and flavorful. My children loved the siopao and the pistachio supreme croissant. And of course we really loved the Ube coconut latte, the iced Spanish latte, black iced tea lemonade, brown sugar milk foam. The friendly service, the beautiful presentation, the quality and flavor of every pastry we tried were exceptional. You can tell that a lot of care and love goes into every item they made. Looking forward to our next visit.
       Highly recommend KC Bakess to anyone looking for extra delicious treats. Five stars all the way!!!
-  - name: "Mahsa & Tëma"
-    rating: 4
-    comment: |
-      I was looking for a Yule cake for Christmas Eve and was delighted to find a bakery that offered one with a tree-stump theme. The mocha flavor was an especially pleasant surprise, as it’s not easy to find and was very well done.
-      
-      Ordering was simple, and payment via Interac was smooth and straightforward. The cake was ready for pickup right on time, which I greatly appreciated.
-      
-      Most importantly, the cake was absolutely delicious—rich, moist, and full of flavor. It was enjoyed by everyone. The staff were also warm, friendly, and made the pickup experience very pleasant.
-      
-      The cake photo online featured a detailed tree-stump design, which initially drew me in. The actual design was more subtle than pictured, requiring a bit of imagination to see the tree-stump effect; however, the excellent taste more than made up for it.
-      
-      One small note for future customers: the $5 Christmas topper was quite simple. A photo or description on the website would be helpful for setting expectations. It was a simple stick with “Merry Christmas” cut out. Had there been a photo of the topper on the website, I likely wouldn’t have chosen it, as it didn’t feel worth the additional cost.
-      
-      Overall, this was a great experience. The quality of the cake and the friendly service really stood out, and we will definitely return to try more pastries and order future cakes.
-  - name: "Galyna Paplinska"
+  - name: "King Sacy"
     rating: 5
     comment: |
-      A lovely, cozy café with a great selection of pastries and refreshing summer drinks. But the real highlight is the espresso—rich, bold, and absolutely excellent. If you’re a true espresso lover, this is the place to be!
+      Lovely local coffee shop and bakery! I absolutely love their chicken empanadas, and my favourite has to be the iced Spanish latte. Everything feels welcoming, and it’s always nice to support a local business that puts so much care into what they do. Definitely worth a visit!
 ---

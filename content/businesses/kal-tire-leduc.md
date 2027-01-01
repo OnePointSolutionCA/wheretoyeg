@@ -23,22 +23,37 @@ hours:
 photos:
   - "/photos/kal-tire-leduc-g1.jpg"
 rating: 4.2
-review_count: 329
+review_count: 343
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
-  - name: "Dalis Flett"
+  - name: "Karola Ignacz"
     rating: 5
-    date: "2026-06-01"
     comment: |
-      Was here the other day, needed my tire patched after my son had just got outta surgery, they fit my car in right away and got it fixed and didn’t charge me and give my son some free things. I had such a wonderful experience and would 10/10 go to them again!
-      They were so kind and caring, the whole team was and the atmosphere was also super nice!
-  - name: "Tristan Greentree"
+      I have only had the best experience at this Kal Tire. I've been getting my tires changed here for a few years now, and each visit has been fast and efficient. All the front desk employees I've dealt with are warm and friendly. I started bringing my vehicle for servicing to Alix within the past two years, and he is a fantastic mechanic. Professional, knowledgeable, honest and, most importantly, trustworthy. I would recommend him to anyone, especially if you're a woman looking for a mechanic who won't scam you. On top of all that, prices are very reasonable. I highly recommend this location! Thank you to all the employees for your incredible service!
+  - name: "Ron Muller"
+    rating: 2
+    comment: |
+      I'd been to this KalTire twice before.  First time I brought in a tire from an ATV.   Rim leak.  Turned out the tire wasn't salvageable so I had it replaced.  OK, expensive, but on me.
+      Next time I had brought in another tire from the same ATV.  It also had a rim leak and they "fixed" it only to have it start leaking again a couple of months or so later.  Back in the day, when I fixed rim leaks, you fixed them once.  Anyway, I brought the tire back in and a tech told me that grass and debris gets into the rim sealing area and that caused the leak.  Really?  Certainly a fanciful tale to tell anyone.  Then the tech went on to tell me "wheels flex".  Sure.  Rest assured I can discuss at length the properties of metal rigidity, so yes, I understand that rims flex.
+      Anyway, I asked for the tire to be removed from the rim, checked for suitability for the installation of a tube.  It was found suitable and I asked for them to proceed.
+      Aside from the misinformed / arrogant tech. professing about how rim leaks occur and there being no mention of the leak's recurrence being covered under some warranty or even an apology for having it happen again, the front end staff that day were not at all well versed on their job.  One of them had no experience at all (or so it seemed), another had no patience for my thoughts on rim leaks only needing to be fixed once.
+      Anyway, I was given a price and was told I'd be able to pick it up the next day.  Was called and picked it up.  Price was about 1/2 of what I was quoted.  Needless to say I didn't bother to correct the young lady who helped me that next morning.  To be clear, she was the only reason for a second star.
+      I hate writing bad reviews and don't remember doing so but in this case I thought I'd vent my spleen a little.
+      Across the street from this facility is a brand new tire shop.  Perhaps I'll try them next spring for new truck tires.
+  - name: "Holly Bailey"
     rating: 5
-    date: "2026-08-15"
     comment: |
-      I wanted to give a huge shout out to Chris (I think was his name) and the techs. My fiancé and I blew a tire and got our 2021 Tesla Model 3 towed here in hopes of getting it fixed or replaced. Although we were unable to have the tire fixed, or replaced, as we live 2 hours north of Edmonton and had to be home by tomorrow, we couldn’t be more appreciative of all the help and support each of them provided. They went completely above and beyond to figure out something for us. We couldn’t have thanked them enough. If we ever pass by here again in need of work, this will definitely be our number one destination! Kudos to your team!
+      This is the best location! Huge shout out to the employee "Chris" at the front counter. He provided amazing customer service! He went above and beyond to make sure he took care of me as a customer! He deserves to be recognized for his outstanding professionalism. Way to go Chris. Look forward to seeing you when I get my new tires installed!
+  - name: "Brian Stewary"
+    rating: 1
+    comment: |
+      I had the worst experience ever. I dropped four tires and rims off to make sure everything was good. The rims were good and 2 studed tires were good but 2 winter tires were not good so the ordered 2 new winter tires. Made appointment to get them put on 10 days later because they were busy. Dropped the car off and they confused about the wheels i dropped off before because no one made any notes. But long story short after they found our rims and old tires they wouldn't install our 2 new winter tires with our 2 studed tires after they were the ones that ordered them. Then they said we can get the other ones studed like it's no big deal. I couldn't believe after this all happened they tell me get the new winter tires studed then they will put them on .I will never go back. I will make sure our company trucks will not be taken there.
+  - name: "Kiel Uchtenhagen"
+    rating: 5
+    comment: |
+      I had a great experience with this team. My car broke down, and since I was an out-of-town client they were able to prioritize getting my vehicle up and running again. The mechanic was very knowledgeable, helpful and efficient. The receptionist was very lovely to deal with as well.
 ---

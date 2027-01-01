@@ -5,8 +5,8 @@ category: "auto-repair"
 subcategory: "mechanics"
 neighborhood: "Edmonton"
 address: "6331 76 Ave NW, Edmonton, AB T6B 0A6"
-rating: 4.6
-review_count: 176
+rating: 4.7
+review_count: 213
 tier: "featured"
 phone: "(587) 709-1007"
 website: "https://ktservices.ca/"
@@ -14,32 +14,33 @@ google_maps: "https://maps.google.com/?cid=11180083604148874825&g_mp=Cidnb29nbGU
 photos:
   - "/images/businesses/k-t-services.jpg"
 reviews:
+  - name: "Starr Anne"
+    rating: 5
+    comment: |
+      I showed up in tears at their shop because it was around the corner from my church. My tire blew for the second time in the past month and they were able to get me in immediately to service my tire and helped me calm my anxiety. Thanks for going above and beyond to source a new tire for me!
+  - name: "Ruby Ho"
+    rating: 5
+    comment: |
+      Really appreciate the quick service on my tire repair. I noticed the low tire pressure light on my dash earlier today and then saw the nail while  I was filling air.  I happen to be nearby KT services so I called and asked for a quick repair and they were able to take me in and got it done in less than 30 minutes.
+  - name: "Devyn Lenihan"
+    rating: 5
+    comment: |
+      These guys went above and beyond for me today. Had a list of repairs that needed to be done after I went to them with just one small job. Their whole crew stayed late and got me rolling again also saved me thousands of dollars on parts cause they were able to repair my old ones. Not your typical parts changers. These guys are great!!
   - name: "Alan"
     rating: 5
     comment: |
-      Excellent service! I came in to change my car to winter tires, and the staff were fast, friendly, and professional. They even offered refreshments while I waited. Really appreciated that! Highly recommend.
-  - name: "Wayne Galloway"
+      I went in to get my winter tires changed and had a great experience! The prices were affordable, the service was great, and the staff were super friendly. I also couldn’t help but admire the beautiful vintage military Jeep they had there, such a cool piece of collection!
+      Definitely recommend this place for anyone looking for tire services. Great service and friendly people!
+  - name: "Avan Mander"
     rating: 5
     comment: |
-      These guys are awesome. I was stuck on the highway in my wife's car and they changed and gave me a replacement tire right away. I would recommend these guys to anyone.
-  - name: "Vishal K. Kohli"
-    rating: 5
-    comment: |
-      Great experience at KT Services! They have a 24/7 call option for emergency advice and helped me out with my flat tire. Being open on a long weekend was also a bonus! Thank you to the owners and staff!
-  - name: "Sukhdeep Singh"
-    rating: 5
-    comment: |
-      Kt services Above and beyond services . They always give best service to their customers. Best mechanics and affordable. Pardeep is the awesome guy and very friendly.
-  - name: "Gilberto Ibarra"
-    rating: 5
-    comment: |
-      I had a flat tire and my rim was bent when I was driving in downtown and Harjeet took care of me by fixing my rim and tire very good. Highly recommended place.
+      Really impressed with the quick response. I had a sudden issue with my truck and i called them for help. They respond immediately and got everything fixed quickly in reasonable price. Highly recommend!
 hours:
-  monday: "Closed"
-  tuesday: "Closed"
-  wednesday: "Closed"
-  thursday: "Closed"
-  friday: "Closed"
-  saturday: "Closed"
+  monday: "Open 24 hours"
+  tuesday: "Open 24 hours"
+  wednesday: "Open 24 hours"
+  thursday: "Open 24 hours"
+  friday: "Open 24 hours"
+  saturday: "Open 24 hours"
   sunday: "Open 24 hours"
 ---

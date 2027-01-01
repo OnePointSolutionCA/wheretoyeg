@@ -24,27 +24,42 @@ photos:
   - "/photos/kal-tire-2-g1.jpg"
   - "/photos/kal-tire-2-g2.jpg"
 rating: 4.2
-review_count: 292
+review_count: 308
 amenities:
   - "Wheelchair Accessible"
 tags: ["edmonton", "tires"]
 active: true
 date_listed: "2026-10-02"
 reviews:
+  - name: "Zee Zia"
+    rating: 5
+    comment: |
+      I truly trust KT for my tires and all issue related to my vehicles tires. Honestly, I feel at ease when I purchase or repair my vehicles’ tires. Kudos to the people of KT.
+  - name: "Marianna Henyk"
+    rating: 1
+    comment: |
+      Extremely disappointing customer service.
+      
+      I booked an appointment online for a tire change at their Leduc location. Their website showed availability, and I received a confirmation. I specifically chose them because I needed a last-minute appointment.
+      
+      After driving 30 minutes to get there, I was told they were running 2.5 hours behind and couldn’t accommodate me. I was simply asked to reschedule for two days later. What is unacceptable is that NOBODY bothered to notify me in advance. When I asked why they didn’t call or text, the response was basically that they would have to notify everyone. Well, yes! That’s exactly what customer service is supposed to do.
+      
+      No alternative solution, no shuttle, no genuine apology. Just a careless attitude, as if wasting customers’ time is completely normal.
+      
+      I ended up cancelling my appointment altogether because I have no interest in doing business with a company that treats customers this way. Instead, I found another local tire shop nearby that accommodated me last minute as a walk-in, and I got everything taken care of without wasting any more time.
+      
+      I can’t comment on the quality of their work, but their customer service is absolutely terrible. Your time clearly isn’t a priority here.
+  - name: "Kyle Kovatch"
+    rating: 1
+    comment: |
+      I had sent my wife to this Kaltire and they had told her that the appointment would take 2.5 hours to finish up. Instead of letting her know that there were issues they had told her several times that they would have everything sorted out. She sat there for 6 AND A HALF HOURS. After they wasted her entire day off, almost making her late for picking up our child at daycare they assured her that she would get a 200 dollar refund and a free oil change. When she went back today they basically told her she will get nothing and that it’s not their problem. THIS IS NOT HOW YOU TREAT YOUR CUSTOMERS. Your service is absolute garbage!!
+  - name: "emily balatti"
+    rating: 5
+    comment: |
+      Great Service! How to hit up with tires and ended up half thing to be here after hours, but still proceed to provide excellent service, and the best that they could! Definitely recommend them very happy that they’re able to get my truck finished that day and get me home safely
   - name: "Gloria Strathern"
     rating: 5
-    date: "2026-07-28"
     comment: |
       I have a motorhome that I have taken into this
       Kal Tire shop a couple of times as it is oversize vehicle that doesn't fit in the city shops.  Today I was in again with a tire valve issue in one of the dual tires.  They got me in and out in just under an hour, amazing, and $25 repair/replacement of a new valve.  The intake guy Dawson was really great.  The tech that did the job Shamus was amazing.  To get all that done in under an hour when another truck was in front of me - amazing.  Good guys and good place here.  Highly recommended!!!
-  - name: "Zee Zia"
-    rating: 5
-    date: "2026-08-08"
-    comment: |
-      I truly trust KT for my tires and all issue related to my vehicles tires. Honestly, I feel at ease when I purchase or repair my vehicles’ tires. Kudos to the people of KT.
-  - name: "Jill Cardinal"
-    rating: 5
-    date: "2026-09-02"
-    comment: |
-      We had an emergency with our trailer on our way to Saskatchewan and they fit us in right away, gave us great service and had us back on the road within 40 mins! Great staff all around and extremely helpful!!
 ---
