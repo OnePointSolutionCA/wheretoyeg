@@ -98,6 +98,7 @@ export function SearchClient({
         Find it in Edmonton.
       </h1>
       <form
+        data-clarity-mask="true"
         onSubmit={(e) => e.preventDefault()}
         className="mt-6 flex flex-col overflow-hidden rounded-2xl border border-line bg-white p-1.5 shadow-card focus-within:border-coral focus-within:ring-2 focus-within:ring-coral/20 sm:flex-row"
       >
