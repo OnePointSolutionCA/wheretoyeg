@@ -9,6 +9,12 @@ export const SITE = {
   email: "info@onepointsolution.ca",
   /** Where mail actually delivers, form submissions + mailto links land here. */
   deliveryEmail: "info@onepointsolutionsca.com",
+  /**
+   * Microsoft Clarity project id (clarity.microsoft.com, in the project's address). Empty = Clarity is off and the
+   * privacy page does not mention it. When filling it in, set clarityDate to that day: it becomes the policy's date.
+   */
+  clarityId: "" as string,
+  clarityDate: "",
   neighborhoods: [
     "Downtown",
     "Whyte Ave",

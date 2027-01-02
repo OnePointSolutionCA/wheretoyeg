@@ -71,6 +71,7 @@ export function NavSearch() {
 
   return (
     <form
+      data-clarity-mask="true"
       ref={wrapRef}
       onSubmit={(e) => { e.preventDefault(); submit(); }}
       className="relative hidden lg:block"

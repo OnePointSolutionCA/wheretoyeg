@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 import { LegalDoc, OPERATOR, type LegalSection } from "@/components/LegalDoc";
 
 const TITLE = "Privacy Policy | WhereToYEG";
@@ -35,6 +36,7 @@ const sections: LegalSection[] = [
     id: "collect", h: "What we collect and why",
     body: <>
       <p><b>Browsing the website.</b> We use Google Analytics (with shortened IP addresses) and Ahrefs Web Analytics to count visits and see which pages are useful: pages viewed, the site you came from, device and browser type, and general area. Google Analytics uses cookies for this. We do not use this information to identify you or to show you ads.</p>
+      {SITE.clarityId && <p><b>How visitors use our pages.</b> We use Microsoft Clarity to see how visitors use the site. It records clicks, taps, scrolling and mouse movement as heatmaps and visit recordings, and it uses cookies. What you type into our search boxes and forms is hidden and is not recorded. Microsoft also handles this information under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>.</p>}
       <p><b>Listing counts.</b> We count visits that open a business listing or tap its call, website or directions button, once per browser tab. We keep only a daily total for each listing. Nothing about you is saved with it: no name, no cookie and no internet address. We may share a listing&apos;s totals with that business.</p>
       <p><b>Browsing in the app.</b> Nothing that identifies you. If you allow location, the app uses it on your phone to show places near you. It is not sent to us.</p>
       <p><b>Forms on the website.</b> When you contact us or ask to get your business listed, we receive what you type (such as your name, email, phone, business details and message) by email, and use it to answer you and handle your request. If the email cannot be delivered, we keep a private copy so your message is not lost.</p>
@@ -74,7 +76,7 @@ const sections: LegalSection[] = [
   },
   {
     id: "cookies", h: "Cookies on the website",
-    body: <p>The website uses cookies from Google Analytics to count visits, and stores small settings in your browser (for example, that you already saw a welcome screen, or that your visit to a listing was already counted). You can block or delete cookies in your browser settings, or use Google&apos;s opt out add on for Google Analytics. The site works without them.</p>,
+    body: <p>The website uses cookies from Google Analytics to count visits, {SITE.clarityId && "cookies from Microsoft Clarity to link the pages of one visit together, "}and stores small settings in your browser (for example, that you already saw a welcome screen, or that your visit to a listing was already counted). You can block or delete cookies in your browser settings, or use Google&apos;s opt out add on for Google Analytics. The site works without them.</p>,
   },
   {
     id: "share", h: "Who can see your information",
@@ -86,6 +88,7 @@ const sections: LegalSection[] = [
         <li>Cloudflare: website hosting, the ad and listing counts, and a private copy of a form message when its email could not be sent. Requests may be processed outside Canada.</li>
         <li>Vercel: app and Rewards server hosting. Requests may be processed in the United States.</li>
         <li>Google Analytics and Ahrefs: website visit statistics.</li>
+        {SITE.clarityId && <li>Microsoft Clarity: heatmaps and visit recordings of the website.</li>}
         <li>Resend: delivers form messages and sign in emails.</li>
       </ul>
       <p><b>Google Wallet or Apple Wallet</b>, only if you add a card to your wallet. Google or Apple then keeps that card (your name, stamps and card code) under their own privacy policies.</p>
@@ -142,7 +145,7 @@ export default function PrivacyPage() {
   return (
     <LegalDoc
       title="Privacy Policy"
-      effective="December 31, 2026"
+      effective={SITE.clarityId ? SITE.clarityDate : "December 31, 2026"}
       intro={<p>This explains what WhereToYEG collects, why, who can see it, and the choices you have. We wrote it in plain words on purpose.</p>}
       sections={sections}
     />

@@ -95,6 +95,7 @@ export function HeroSearch({ neighborhoods, categories = [] }: { neighborhoods: 
 
   return (
     <form
+      data-clarity-mask="true"
       onSubmit={(e) => { e.preventDefault(); submit(); }}
       className="mx-auto mt-8 flex w-full max-w-3xl flex-col overflow-visible rounded-2xl border border-line bg-white p-1.5 shadow-lift sm:flex-row"
     >

@@ -221,7 +221,7 @@ export function GetListedForm({ categories }: { categories: FormCategory[] }) {
 
   return (
     <div ref={cardRef} className="scroll-mt-28">
-      <form ref={formRef} onSubmit={submit} action="/api/get-listed" method="post" noValidate={ready} className="space-y-6"
+      <form data-clarity-mask="true" ref={formRef} onSubmit={submit} action="/api/get-listed" method="post" noValidate={ready} className="space-y-6"
         onInput={clearError} onChange={clearError}
         onKeyDown={(e) => {
           // Enter in a field means Next (the steps have no submit button until the last one).

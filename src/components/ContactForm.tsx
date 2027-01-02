@@ -33,7 +33,7 @@ export function ContactForm() {
 
   if (state === "sent") {
     return (
-      <div className="rounded-2xl border border-line bg-white p-8 text-center shadow-card">
+      <div data-clarity-mask="true" className="rounded-2xl border border-line bg-white p-8 text-center shadow-card">
         <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-coral/10 text-2xl">
           <span aria-hidden>✓</span>
         </div>
@@ -53,7 +53,7 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={submit} className="space-y-4">
+    <form onSubmit={submit} data-clarity-mask="true" className="space-y-4">
       {/* honeypot */}
       <div style={{ position: "absolute", left: "-9999px" }} aria-hidden="true">
         <label>
