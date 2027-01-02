@@ -13,8 +13,8 @@ export const SITE = {
    * Microsoft Clarity project id (clarity.microsoft.com, in the project's address). Empty = Clarity is off and the
    * privacy page does not mention it. When filling it in, set clarityDate to that day: it becomes the policy's date.
    */
-  clarityId: "" as string,
-  clarityDate: "",
+  clarityId: "102lp6al9rh" as string,
+  clarityDate: "January 2, 2027",
   neighborhoods: [
     "Downtown",
     "Whyte Ave",
